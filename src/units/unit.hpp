@@ -1754,6 +1754,13 @@ public:
 	bool has_ability_by_id(const std::string& ability) const;
 
 	/**
+	 * Check if the unit has already an ability.
+	 * @param abc the ability intented to be added
+	 * @returns true if the ability is present
+	 */
+	bool has_ability_by_ability_ptr(const ability_ptr& abc) const;
+
+	/**
 	 * Removes a unit's abilities with a specific ID.
 	 * @param ability The type of ability (tag name) to remove.
 	 */
