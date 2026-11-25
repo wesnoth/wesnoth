@@ -265,6 +265,9 @@ static std::string parse_name(std::string::const_iterator& beg, std::string::con
  * `&lt;` `&gt;` `&apos;` `&quot;` `&amp;` and numeric ones are allowed. Any other named entity is an error
  * here, unlike in body text, where unknown entities are kept as they are.
  *
+ * Old-style tags can't be nested, so in an old-style tag a quoted value with no closing quote ends at the next `<`,
+ * which starts the closing tag.
+ *
  * @param[in,out] beg Points to the first character of the attribute name.
  *                    On successful return, it points to the last character of the attribute:
  *                    the closing quote of a quoted value, or the last byte of an unquoted value or bare name.
@@ -275,7 +278,7 @@ static std::string parse_name(std::string::const_iterator& beg, std::string::con
  * @return            A pair with the attribute name as first and its value as second.
  *
  * @throws parse_error If the attribute is malformed, including a quoted value with no closing quote
- *                     (in either style of tag). The value of @p beg is unspecified when this happens.
+ *                     before the end of the input. The value of @p beg is unspecified when this happens.
  */
 static std::pair<std::string, std::string> parse_attribute(std::string::const_iterator& beg, std::string::const_iterator end, bool old_style)
 {
@@ -304,11 +307,20 @@ static std::pair<std::string, std::string> parse_attribute(std::string::const_it
 
 	std::string value;
 	if(beg != end && (*beg == '\'' || *beg == '"')) {
-		config res = parse_text_until(beg, end, *beg++);
+		const char quote = *beg++;
+		// Old-style tags can't be nested, so a '<' always starts the closing tag.
+		// Stop the value there, so a missing closing quote (a common slip in translations) doesn't capture
+		// the closing tag and whatever text follows it.
+		const auto value_end = old_style ? std::find(beg, end, '<') : end;
+		config res = parse_text_until(beg, value_end, quote);
 		if(beg == end) {
 			// No closing quote. Throw rather than return with beg == end,
 			// as the caller would increment beg past end.
 			throw parse_error(beg, "unterminated quoted attribute value");
+		} else if(beg == value_end) {
+			// An old-style value with no closing quote before the closing tag: accept what we have.
+			// Step back so beg points to the last character of the attribute, as the caller expects.
+			--beg;
 		}
 		if(res.has_child("character_entity")) {
 			throw parse_error(beg, "unsupported entity in attribute value");
