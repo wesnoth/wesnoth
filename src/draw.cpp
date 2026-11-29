@@ -709,7 +709,24 @@ void draw::force_clip(const ::rect& clip)
 	}
 	DBG_D << "forcing clip to " << clip;
 
-	const ::rect sdl_clip = to_sdl(clip);
+	::rect sdl_clip = to_sdl(clip);
+
+	// Workaround for https://github.com/libsdl-org/SDL/issues/16827
+	if (sdl_clip.w < 0 || sdl_clip.h < 0) {
+		WRN_D << "clamping negative clip rect dimensions: logical=" << clip << " sdl=" << sdl_clip;
+		sdl_clip = {0, 0, 0, 0};
+	} else if (sdl_clip.x < 0 || sdl_clip.y < 0) {
+		// Intersect with origin (0,0) in viewport space so negative coordinates
+		// never reach SDL_GetRectIntersection if the rect is completely off-screen.
+		if (sdl_clip.x < 0) {
+			sdl_clip.w = std::max(0, sdl_clip.w + sdl_clip.x);
+			sdl_clip.x = 0;
+		}
+		if (sdl_clip.y < 0) {
+			sdl_clip.h = std::max(0, sdl_clip.h + sdl_clip.y);
+			sdl_clip.y = 0;
+		}
+	}
 	SDL_SetRenderClipRect(renderer(), &sdl_clip);
 }
 
@@ -883,8 +900,26 @@ draw::render_target_setter::~render_target_setter()
 	SDL_GetRenderViewport(renderer(), &actual);
 	current_viewport = {SDL_GetRenderTarget(renderer()), actual, requested_viewport_};
 
-	if(clip_ == sdl::empty_rect) return;
-	SDL_SetRenderClipRect(renderer(), &clip_);
+	if (clip_ == sdl::empty_rect) {
+		SDL_SetRenderClipRect(renderer(), nullptr);
+		return;
+	}
+
+	// Workaround for https://github.com/libsdl-org/SDL/issues/16827
+	::rect safe_clip = clip_;
+	if (safe_clip.w < 0 || safe_clip.h < 0) {
+		safe_clip = {0, 0, 0, 0};
+	} else {
+		if (safe_clip.x < 0) {
+			safe_clip.w = std::max(0, safe_clip.w + safe_clip.x);
+			safe_clip.x = 0;
+		}
+		if (safe_clip.y < 0) {
+			safe_clip.h = std::max(0, safe_clip.h + safe_clip.y);
+			safe_clip.y = 0;
+		}
+	}
+	SDL_SetRenderClipRect(renderer(), &safe_clip);
 }
 
 draw::render_target_setter draw::set_render_target(const texture& t)
