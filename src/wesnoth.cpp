@@ -37,6 +37,7 @@
 #include "gui/dialogs/title_screen.hpp" // for title_screen, etc
 #include "gui/gui.hpp"                  // for init
 #include "log.hpp"                      // for LOG_STREAM, general, logger, etc
+#include "platform.hpp"
 #include "preferences/preferences.hpp"
 #include "scripting/application_lua_kernel.hpp"
 #include "scripting/plugins/context.hpp"
@@ -991,7 +992,7 @@ static int do_gameloop(commandline_options& cmdline_opts)
 #define error_exit(res) return res
 #endif
 
-#if defined(__APPLE__) && !defined(__IPHONEOS__)
+#if WESNOTH_PLATFORM(MACOS)
 extern "C" int wesnoth_main(int argc, char** argv);
 int wesnoth_main(int argc, char** argv)
 #else
@@ -1044,7 +1045,7 @@ int main(int argc, char** argv)
 
 		// Mac's touchpad generates touch events too.
 		// Ignore them until Macs have a touchscreen: https://forums.libsdl.org/viewtopic.php?p=45758
-#if defined(__APPLE__) && !defined(__IPHONEOS__)
+#if WESNOTH_PLATFORM(MACOS)
 		SDL_SetEventEnabled(SDL_EVENT_FINGER_MOTION, false);
 		SDL_SetEventEnabled(SDL_EVENT_FINGER_DOWN, false);
 		SDL_SetEventEnabled(SDL_EVENT_FINGER_UP, false);
