@@ -20,6 +20,7 @@
 #include "floating_label.hpp"
 #include "font/standard_colors.hpp"
 #include "game_display.hpp"
+#include "platform.hpp"
 #include "preferences/preferences.hpp"
 #include "video.hpp"
 #include "log.hpp"
@@ -55,7 +56,7 @@ void floating_textbox::close()
 	font::remove_floating_label(label_);
 	mode_ = TEXTBOX_NONE;
 
-#if defined(__ANDROID__) || defined(__IPHONEOS__)
+#if WESNOTH_PLATFORM(MOBILE)
 	// Hide onscreen keyboard
 	SDL_StopTextInput(video::get_window());
 #endif
@@ -144,7 +145,7 @@ void floating_textbox::show(
 
 	update_location(gui);
 
-#if defined(__ANDROID__) || defined(__IPHONEOS__)
+#if WESNOTH_PLATFORM(MOBILE)
 	// Show onscreen keyboard
 	SDL_StartTextInput(video::get_window());
 #endif

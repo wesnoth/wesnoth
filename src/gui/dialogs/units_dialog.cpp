@@ -34,6 +34,7 @@
 #include "help/help.hpp"
 #include "log.hpp"
 #include "replay_helper.hpp"
+#include "platform.hpp"
 #include "play_controller.hpp"
 #include "resources.hpp"
 #include "serialization/markup.hpp"
@@ -153,7 +154,7 @@ void units_dialog::pre_show()
 		find_widget<button>("show_help"),
 		std::bind(&units_dialog::show_help, this));
 
-#ifdef __IPHONEOS__
+#if WESNOTH_PLATFORM(IOS)
 	// On iOS, opening these dialogs should not immediately summon the software
 	// keyboard just because the optional filter box exists.
 	keyboard_capture(&list);

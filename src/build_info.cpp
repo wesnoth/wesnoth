@@ -21,6 +21,7 @@
 #include "filesystem.hpp"
 #include "formatter.hpp"
 #include "gettext.hpp"
+#include "platform.hpp"
 #include "serialization/string_utils.hpp"
 #include "serialization/unicode.hpp"
 #include "game_version.hpp"
@@ -43,16 +44,12 @@
 #include <boost/predef.h>
 #include <boost/version.hpp>
 
-#if defined(__APPLE__)
-#include <TargetConditionals.h>
-#endif
-
 #ifndef __APPLE__
 #include <openssl/crypto.h>
 #include <openssl/opensslv.h>
 #endif
 
-#if !(defined(__APPLE__) && TARGET_OS_IPHONE)
+#if !WESNOTH_PLATFORM(IOS)
 #include <curl/curl.h>
 #endif
 
@@ -240,7 +237,7 @@ version_table_manager::version_table_manager()
 	// libcurl
 	//
 
-#if defined(__APPLE__) && TARGET_OS_IPHONE
+#if WESNOTH_PLATFORM(IOS)
 	compiled[LIB_CURL] = "unavailable";
 	linked[LIB_CURL] = "unavailable";
 	names[LIB_CURL] = "libcurl";
