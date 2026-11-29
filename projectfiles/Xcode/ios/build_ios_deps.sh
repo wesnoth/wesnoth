@@ -22,7 +22,6 @@ glib_port_patch_patch="$manifest_root/patches/glib-fix-ios-frexpl.patch"
 
 sim_prefix="$ios_deps_base/${ios_sim_triplet}"
 device_prefix="$ios_deps_base/${ios_device_triplet}"
-ios_activate_xcode_links=${IOS_ACTIVATE_XCODE_LINKS:-1}
 
 need_cmd() {
 	if ! command -v "$1" >/dev/null 2>&1; then
@@ -244,25 +243,14 @@ fi
 
 if [ "$ios_build_simulator_deps" = "1" ]; then
 	echo "==> Linking convenience simulator include/lib symlinks"
-	ln -sfn "temp/iOSCompileStuff-${ios_tag}/${ios_sim_triplet}/include" "$root_dir/projectfiles/Xcode/Headers.sim"
-	ln -sfn "temp/iOSCompileStuff-${ios_tag}/${ios_sim_triplet}/lib" "$root_dir/projectfiles/Xcode/lib.sim"
+	ln -sfn "temp/iOSCompileStuff-${ios_tag}/${ios_sim_triplet}/include" "$root_dir/projectfiles/Xcode/Headers.iphonesimulator"
+	ln -sfn "temp/iOSCompileStuff-${ios_tag}/${ios_sim_triplet}/lib" "$root_dir/projectfiles/Xcode/lib.iphonesimulator"
 fi
 
 if [ "$ios_build_device_deps" = "1" ]; then
 	echo "==> Linking convenience device include/lib symlinks"
-	ln -sfn "temp/iOSCompileStuff-${ios_tag}/${ios_device_triplet}/include" "$root_dir/projectfiles/Xcode/Headers.device"
-	ln -sfn "temp/iOSCompileStuff-${ios_tag}/${ios_device_triplet}/lib" "$root_dir/projectfiles/Xcode/lib.device"
-fi
-
-if [ "$ios_activate_xcode_links" = "1" ]; then
-	echo "==> Activating iOS dependency symlinks for the Xcode project"
-	if [ "$ios_build_device_deps" = "1" ]; then
-		ln -sfnv Headers.device "$root_dir/projectfiles/Xcode/Headers"
-		ln -sfnv lib.device "$root_dir/projectfiles/Xcode/lib"
-	elif [ "$ios_build_simulator_deps" = "1" ]; then
-		ln -sfnv Headers.sim "$root_dir/projectfiles/Xcode/Headers"
-		ln -sfnv lib.sim "$root_dir/projectfiles/Xcode/lib"
-	fi
+	ln -sfn "temp/iOSCompileStuff-${ios_tag}/${ios_device_triplet}/include" "$root_dir/projectfiles/Xcode/Headers.iphoneos"
+	ln -sfn "temp/iOSCompileStuff-${ios_tag}/${ios_device_triplet}/lib" "$root_dir/projectfiles/Xcode/lib.iphoneos"
 fi
 
 echo "==> Done. Built triplets:"

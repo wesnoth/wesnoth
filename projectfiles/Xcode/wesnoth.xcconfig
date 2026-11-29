@@ -1,5 +1,23 @@
 // Shared Xcode build configuration for Wesnoth.
 APP_BUNDLE_ID = org.wesnoth.Wesnoth
 
+// Dependency paths by platform (macOS uses unsuffixed Headers/lib; iOS uses .iphoneos / .iphonesimulator)
+WESNOTH_HEADERS_DIR = $(PROJECT_DIR)/Headers
+WESNOTH_LIB_DIR = $(PROJECT_DIR)/lib
+
+WESNOTH_HEADERS_DIR[sdk=iphoneos*] = $(PROJECT_DIR)/Headers.iphoneos
+WESNOTH_LIB_DIR[sdk=iphoneos*] = $(PROJECT_DIR)/lib.iphoneos
+
+WESNOTH_HEADERS_DIR[sdk=iphonesimulator*] = $(PROJECT_DIR)/Headers.iphonesimulator
+WESNOTH_LIB_DIR[sdk=iphonesimulator*] = $(PROJECT_DIR)/lib.iphonesimulator
+
+// Unified search paths
+SYSTEM_HEADER_SEARCH_PATHS = $(WESNOTH_HEADERS_DIR)
+LIBRARY_SEARCH_PATHS = $(BUILT_PRODUCTS_DIR) $(WESNOTH_LIB_DIR)
+FRAMEWORK_SEARCH_PATHS = $(WESNOTH_LIB_DIR)
+
+HEADER_SEARCH_PATHS = $(PROJECT_DIR)/../../src $(WESNOTH_HEADERS_DIR)/cairo $(WESNOTH_HEADERS_DIR)/glib-2.0 $(WESNOTH_HEADERS_DIR)/pango-1.0 $(WESNOTH_HEADERS_DIR)/sdl3 $(WESNOTH_HEADERS_DIR)/harfbuzz
+HEADER_SEARCH_PATHS[sdk=iphone*] = $(PROJECT_DIR)/../../src $(WESNOTH_HEADERS_DIR)/cairo $(WESNOTH_HEADERS_DIR)/glib-2.0 $(WESNOTH_LIB_DIR)/glib-2.0/include $(WESNOTH_HEADERS_DIR)/pango-1.0 $(WESNOTH_HEADERS_DIR)/sdl3 $(WESNOTH_HEADERS_DIR)/harfbuzz
+
 // Optionally includes local.xcconfig (gitignored) for local developer build setting overrides.
 #include? "local.xcconfig"
