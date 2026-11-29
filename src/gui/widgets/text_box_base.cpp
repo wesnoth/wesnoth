@@ -24,6 +24,7 @@
 #include "gui/core/log.hpp"
 #include "gui/core/timer.hpp"
 #include "gui/widgets/window.hpp"
+#include "platform.hpp"
 #include "serialization/unicode.hpp"
 #include "video.hpp"
 
@@ -686,7 +687,7 @@ void text_box_base::signal_handler_sdl_key_down(const event::ui_event event,
 void text_box_base::signal_handler_receive_keyboard_focus(const event::ui_event event)
 {
 	DBG_GUI_E << LOG_HEADER << ' ' << event << ".";
-#if defined(__ANDROID__) || defined(__IPHONEOS__)
+#if WESNOTH_PLATFORM(MOBILE)
 	SDL_StartTextInput(video::get_window());
 #endif
 	set_state(FOCUSED);
@@ -695,7 +696,7 @@ void text_box_base::signal_handler_receive_keyboard_focus(const event::ui_event 
 void text_box_base::signal_handler_lose_keyboard_focus(const event::ui_event event)
 {
 	DBG_GUI_E << LOG_HEADER << ' ' << event << ".";
-#if defined(__ANDROID__) || defined(__IPHONEOS__)
+#if WESNOTH_PLATFORM(MOBILE)
 	SDL_StopTextInput(video::get_window());
 #endif
 	set_state(ENABLED);

@@ -36,6 +36,7 @@
 #include "gui/widgets/drawing.hpp"
 #include "gui/widgets/text_box.hpp"
 #include "gui/widgets/window.hpp"
+#include "platform.hpp"
 #include "preferences/preferences.hpp"
 #include "serialization/chrono.hpp"
 #include "serialization/string_utils.hpp"
@@ -565,7 +566,7 @@ void addon_manager::pre_show()
 
 	set_enter_disabled(true);
 
-#ifdef __IPHONEOS__
+#if WESNOTH_PLATFORM(IOS)
 	// On iOS, opening the add-ons manager should not immediately summon the
 	// software keyboard just because the optional filter field exists.
 	keyboard_capture(&list);

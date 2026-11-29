@@ -22,6 +22,7 @@
 #include "gui/widgets/button.hpp"
 #include "gui/widgets/listbox.hpp"
 #include "gui/widgets/text_box.hpp"
+#include "platform.hpp"
 #include "preferences/preferences.hpp"
 
 namespace gui2::dialogs
@@ -40,7 +41,7 @@ void mp_method_selection::pre_show()
 
 	listbox* list = find_widget<listbox>("method_list", false, true);
 	list->select_row(prefs::get().mp_connect_type());
-#if defined(__IPHONEOS__)
+#if WESNOTH_PLATFORM(IOS)
 	if(prefs::get().mp_connect_type() == static_cast<int>(choice::HOST)) {
 		list->select_row(static_cast<unsigned>(choice::LOCAL));
 	}
