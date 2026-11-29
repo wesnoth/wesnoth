@@ -37,16 +37,15 @@ buildlog.txt
 
 # XCode
 projectfiles/Xcode/local.xcconfig
-projectfiles/Xcode/**/build
-projectfiles/Xcode/**/DerivedData
-projectfiles/Xcode/**/Headers
-projectfiles/Xcode/**/temp
-projectfiles/Xcode/**/Index
-projectfiles/Xcode/**/Wesnoth.dmgCanvas
-projectfiles/Xcode/**/*.mode1v3
-projectfiles/Xcode/**/*.pbxuser
+projectfiles/Xcode/Headers
+projectfiles/Xcode/lib
+projectfiles/Xcode/Headers.iphoneos
+projectfiles/Xcode/lib.iphoneos
+projectfiles/Xcode/Headers.iphonesimulator
+projectfiles/Xcode/lib.iphonesimulator
+projectfiles/Xcode/build
+projectfiles/Xcode/temp
 projectfiles/Xcode/**/xcuserdata
-projectfiles/Xcode/**/*.xcworkspace
 !projectfiles/Xcode/**/project.pbxproj
 
 # CodeBlocks
@@ -154,12 +153,6 @@ userdata
 src/test
 error*.log
 boost_test_result.xml
-*build*.sh
-!projectfiles/Xcode/ios/build_ios_deps.sh
-projectfiles/Xcode/Headers.iOS
-projectfiles/Xcode/lib.iOS
-projectfiles/Xcode/Headers.device
-projectfiles/Xcode/lib.device
 boost_tests.log
 
 # translations
