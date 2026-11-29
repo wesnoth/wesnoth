@@ -53,6 +53,8 @@
 #include <TargetConditionals.h>
 #endif
 
+// Subprocess creation isn't supported on iOS
+#if !TARGET_OS_IPHONE
 #if BOOST_VERSION >= 108600
 
 // boost::asio (via boost::process) complains about winsock.h otherwise
@@ -70,6 +72,7 @@
 #include <boost/process/child.hpp>
 
 #endif
+#endif // !TARGET_OS_IPHONE
 
 #include <algorithm> // for copy, max, min, stable_sort
 #include <new>

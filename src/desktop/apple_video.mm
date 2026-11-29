@@ -14,10 +14,12 @@
 */
 
 #ifdef __APPLE__
-#include <TargetConditionals.h>
-#if TARGET_OS_OSX
 
 #include "apple_video.hpp"
+
+#include <TargetConditionals.h>
+
+#if TARGET_OS_OSX
 
 #import <AppKit/AppKit.h>
 #import <Foundation/Foundation.h>
@@ -45,7 +47,7 @@ namespace apple {
 
 #elif TARGET_OS_IOS
 
-#include "apple_video.hpp"
+#include "video.hpp"
 
 #include <SDL3/SDL_keyboard.h>
 
@@ -155,7 +157,7 @@ static __weak UIResponder* first_responder = nil;
 - (void)on_dismiss_keyboard:(id)sender
 {
 	(void)sender;
-	SDL_StopTextInput();
+	SDL_StopTextInput(video::get_window());
 }
 
 @end
