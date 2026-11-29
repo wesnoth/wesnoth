@@ -17,7 +17,7 @@ function mathx.random_choice(possible_values, random_func)
 
 	if type(possible_values) == "string" then
 		-- split on commas
-		for _,word in ipairs(possible_values:quoted_split()) do
+		for _,word in ipairs(possible_values:split(",", {remove_empty = false, strip_spaces = false})) do
 			-- does the word contain two dots? If yes, that's a range
 			local dots_start, dots_end = word:find("%.%.")
 			if dots_start then
