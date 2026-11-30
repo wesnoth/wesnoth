@@ -16,10 +16,12 @@
 #include "floating_textbox.hpp"
 
 #include "gui/core/event/handler.hpp"
+#include "gui/widgets/button.hpp"
 #include "gui/widgets/label.hpp"
 #include "gui/widgets/text_box.hpp"
 #include "gui/widgets/toggle_button.hpp"
 #include "gui/dialogs/modal_dialog.hpp"
+#include "video.hpp"
 
 #include "log.hpp"
 
@@ -43,6 +45,8 @@ floating_textbox::floating_textbox(MODE mode, const std::string& label, const st
 {
 	active_ = true;
 	set_properties(mode_, label_string_, check_label_, initially_checked_);
+
+	connect_signal_mouse_left_click(find_widget<button>("cancel"), std::bind(&floating_textbox::on_exit, this));
 
 	box_->connect_signal<event::SDL_KEY_DOWN>(std::bind(
 		&floating_textbox::key_down, this, std::placeholders::_2, std::placeholders::_3, std::placeholders::_5, std::placeholders::_6));
@@ -159,7 +163,7 @@ void floating_textbox::key_down(const event::ui_event /*event*/,
 			[[fallthrough]];
 		case SDLK_ESCAPE:
 			handled = true;
-			hide();
+			on_exit();
 			break;
 
 		case SDLK_RETURN:
@@ -169,7 +173,7 @@ void floating_textbox::key_down(const event::ui_event /*event*/,
 				handled = true;
 				do_enter_(get_value());
 				set_value("");
-				hide();
+				on_exit();
 			}
 			break;
 
@@ -190,6 +194,13 @@ void floating_textbox::key_down(const event::ui_event /*event*/,
 			handled = true;
 			break;
 	}
+}
+
+bool floating_textbox::on_exit()
+{
+	SDL_StopTextInput(video::get_window());
+	window::hide();
+	return true;
 }
 
 }
