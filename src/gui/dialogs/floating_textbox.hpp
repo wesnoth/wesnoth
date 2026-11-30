@@ -71,5 +71,7 @@ namespace gui2::dialogs {
 
 		std::function<void(const std::string&)> do_enter_;
 		std::function<void(void)> do_tab_;
+
+		bool on_exit();
 	};
 }
