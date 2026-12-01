@@ -450,7 +450,9 @@ int game_lua_kernel::intf_gamestate_inspector(lua_State *L)
 int game_lua_kernel::intf_get_unit(lua_State *L)
 {
 	map_location loc;
-	if(lua_isstring(L, 1) && !lua_isnumber(L, 1)) {
+	// Check the actual Lua type rather than lua_isstring/lua_isnumber, which both accept
+	// numeric strings: a unit id such as "1234" must not be mistaken for a location.
+	if(lua_type(L, 1) == LUA_TSTRING) {
 		std::string id = luaL_checkstring(L, 1);
 		for(const unit& u : units()) {
 			if(u.id() == id) {
