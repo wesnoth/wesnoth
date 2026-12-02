@@ -468,25 +468,22 @@ void sdl_event_handler::handle_event(const SDL_Event& event)
 
 		case SDL_EVENT_FINGER_MOTION:
 			{
-				point c = video::game_canvas_size();
 				touch_motion(
-					point(event.tfinger.x * c.x, event.tfinger.y * c.y),
-					point(event.tfinger.dx * c.x, event.tfinger.dy * c.y)
+					point(event.tfinger.x, event.tfinger.y),
+					point(event.tfinger.dx, event.tfinger.dy)
 				);
 			}
 			break;
 
 		case SDL_EVENT_FINGER_UP:
 			{
-				point c = video::game_canvas_size();
-				touch_up(point(event.tfinger.x * c.x, event.tfinger.y * c.y));
+				touch_up(point(event.tfinger.x, event.tfinger.y));
 			}
 			break;
 
 		case SDL_EVENT_FINGER_DOWN:
 			{
-				point c = video::game_canvas_size();
-				touch_down(point(event.tfinger.x * c.x, event.tfinger.y * c.y));
+				touch_down(point(event.tfinger.x, event.tfinger.y));
 			}
 			break;
 
