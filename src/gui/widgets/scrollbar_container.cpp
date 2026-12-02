@@ -1210,10 +1210,9 @@ void scrollbar_container::signal_handler_sdl_wheel_right(const event::ui_event e
 void
 scrollbar_container::signal_handler_sdl_touch_motion(const event::ui_event event,
 													 bool& handled,
-													 const point& position,
+													 const point& /*position*/,
 													 const point& distance)
 {
-	(void) position;
 	DBG_GUI_E << LOG_HEADER << event << ".";
 
 	bool is_scrollbar_moved = false;
