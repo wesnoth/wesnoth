@@ -37,6 +37,7 @@
 #include "gui/widgets/window.hpp"
 #include "language.hpp"
 #include "picture.hpp"
+#include "platform.hpp"
 #include "preferences/preferences.hpp"
 #include "serialization/string_utils.hpp"
 #include "serialization/markup.hpp"
@@ -106,7 +107,7 @@ void game_load::pre_show()
 
 	connect_signal_notify_modified(list, std::bind(&game_load::display_savegame, this));
 
-#ifdef __IPHONEOS__
+#if WESNOTH_PLATFORM(IOS)
 	// On iOS, opening the load dialog should not immediately summon the
 	// software keyboard just because the optional filter field exists.
 	keyboard_capture(&list);

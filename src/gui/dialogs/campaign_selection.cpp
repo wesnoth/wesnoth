@@ -28,6 +28,7 @@
 #include "gui/widgets/tree_view.hpp"
 #include "gui/widgets/tree_view_node.hpp"
 #include "gui/widgets/window.hpp"
+#include "platform.hpp"
 #include "preferences/preferences.hpp"
 #include "serialization/markup.hpp"
 #include "utils/irdya_datetime.hpp"
@@ -374,7 +375,7 @@ void campaign_selection::pre_show()
 	connect_signal_notify_modified(sort_time,
 		std::bind(&campaign_selection::toggle_sorting_selection, this, DATE));
 
-#ifdef __IPHONEOS__
+#if WESNOTH_PLATFORM(IOS)
 	// On iOS, opening the campaign browser should not immediately summon the
 	// software keyboard just because the optional filter field exists.
 	keyboard_capture(&tree);

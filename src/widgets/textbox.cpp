@@ -22,10 +22,11 @@
 #include "draw.hpp"
 #include "font/sdl_ttf_compat.hpp"
 #include "log.hpp"
+#include "platform.hpp"
 #include "sdl/rect.hpp"
 #include "serialization/string_utils.hpp"
 #include "sdl/input.hpp" // get_mouse_state
-#if defined(__ANDROID__) || defined(__IPHONEOS__)
+#if WESNOTH_PLATFORM(MOBILE)
 #include "video.hpp"
 #endif
 
@@ -649,7 +650,7 @@ void textbox::handle_event(const SDL_Event& event, bool was_forwarded)
 
 	const bool mouse_inside = loc.contains(mousex, mousey);
 
-#if defined(__ANDROID__) || defined(__IPHONEOS__)
+#if WESNOTH_PLATFORM(MOBILE)
 	if(mouse_inside) {
 		// Show onscreen keyboard
 		SDL_StartTextInput(video::get_window());

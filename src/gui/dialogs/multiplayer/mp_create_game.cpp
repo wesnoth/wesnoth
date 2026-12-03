@@ -38,6 +38,7 @@
 #include "gui/widgets/toggle_panel.hpp"
 #include "log.hpp"
 #include "map_settings.hpp"
+#include "platform.hpp"
 #include "preferences/preferences.hpp"
 #include "save_index.hpp"
 #include "savegame.hpp"
@@ -436,7 +437,7 @@ void mp_create_game::pre_show()
 	connect_signal_notify_modified(list,
 		std::bind(&mp_create_game::on_game_select, this));
 
-#ifdef __IPHONEOS__
+#if WESNOTH_PLATFORM(IOS)
 	// On iOS, opening this browser-style dialog should not immediately summon
 	// the software keyboard just because the optional filter field exists.
 	keyboard_capture(&list);

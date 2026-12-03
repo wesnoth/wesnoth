@@ -24,6 +24,7 @@
 #include "language.hpp"
 #include "log.hpp"
 #include "game_version.hpp"
+#include "platform.hpp"
 
 #include "tests/utils/game_config_manager_tests.hpp"
 
@@ -41,8 +42,7 @@ static preproc_map setup_test_preproc_map()
 	target.try_emplace("ANDROID");
 #endif
 
-// apparently defined now with the macos-15 github actions CI runner
-#if defined(MOUSE_TOUCH_EMULATION) || defined(TARGET_OS_IPHONE)
+#if WESNOTH_PLATFORM(IOS)
 	target.try_emplace("IPHONEOS");
 #endif
 
