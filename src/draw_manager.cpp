@@ -166,10 +166,17 @@ void sparkle()
 		drew_something |= draw_manager::expose();
 	}
 
-	if (drew_something) {
-		// We only need to flip the screen if something was drawn.
-		video::render_screen();
-	} else {
+	// Previously we presented a new screen only if something was drawn. However,
+	// external tools like the Steam overlay hook into the present call and can only
+	// draw or respond to input when it occurs, so they appeared frozen in this case.
+	// Now we always present even if nothing was drawn, which on a static screen
+	// costs a redundant full-screen copy and present for each frame.
+	// Refer GitHub #9152
+	video::render_screen();
+
+	// Rendering may not be vsync-limited, so continue to sleep the rest of the frame
+	// when idle to avoid spinning needlessly.
+	if (!drew_something) {
 		wait_for_vsync();
 	}
 
