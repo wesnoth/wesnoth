@@ -120,6 +120,8 @@ private:
 
 	void update_queue_list();
 
+	void update_queue_buttons();
+
 	void open_match_history();
 
 	void tab_switch_callback();
