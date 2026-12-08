@@ -1,4 +1,4 @@
-#!/bin/sh
+#!/usr/bin/env bash
 
 root_dir=$(cd "$(dirname "$0")/../../.." && pwd)
 ios_tag=${IOS_TAG:-v0.0.1}
@@ -12,8 +12,10 @@ ios_build_device_deps=${IOS_BUILD_DEVICE_DEPS:-1}
 manifest_root="$root_dir/projectfiles/Xcode/ios/vcpkg"
 ios_deps_base="$root_dir/projectfiles/Xcode/temp/iOSCompileStuff-${ios_tag}"
 vcpkg_install_base="$ios_deps_base/vcpkg_installed"
-vcpkg_root=${VCPKG_ROOT:-$root_dir/projectfiles/Xcode/temp/vcpkg-ios}
-overlay_ports_root="$ios_deps_base/overlay-ports"
+vcpkg_baseline=$(sed -n 's/.*"builtin-baseline": "\([^"]*\)".*/\1/p' "$manifest_root/vcpkg.json")
+vcpkg_root=${VCPKG_ROOT:-$root_dir/projectfiles/Xcode/temp/vcpkg}
+
+overlay_ports_root="$root_dir/projectfiles/Xcode/temp/overlay-ports"
 gettext_overlay_port="$overlay_ports_root/gettext-libintl"
 gettext_port_patch="$manifest_root/patches/gettext-libintl-ios.patch"
 glib_overlay_port="$overlay_ports_root/glib"
@@ -23,28 +25,15 @@ glib_port_patch_patch="$manifest_root/patches/glib-fix-ios-frexpl.patch"
 sim_prefix="$ios_deps_base/${ios_sim_triplet}"
 device_prefix="$ios_deps_base/${ios_device_triplet}"
 
-need_cmd() {
-	if ! command -v "$1" >/dev/null 2>&1; then
-		echo "Error: missing required command: $1" >&2
-		exit 1
-	fi
-}
+source "$root_dir/projectfiles/Xcode/vcpkg_common.bash"
 
 prepare_gettext_overlay() {
-	echo "==> Preparing gettext-libintl overlay from the current vcpkg port"
-	rm -rf "$gettext_overlay_port"
-	mkdir -p "$overlay_ports_root"
-	rsync -a "$vcpkg_root/ports/gettext-libintl/" "$gettext_overlay_port/"
-	git -C "$gettext_overlay_port" apply "$gettext_port_patch"
+	prepare_overlay_port "gettext-libintl" "${gettext_overlay_port}" "${gettext_port_patch}"
 }
 
 prepare_glib_overlay() {
-	echo "==> Preparing glib overlay from the current vcpkg port"
-	rm -rf "$glib_overlay_port"
-	mkdir -p "$overlay_ports_root"
-	rsync -a "$vcpkg_root/ports/glib/" "$glib_overlay_port/"
-	git -C "$glib_overlay_port" apply "$glib_port_patch"
-	rsync -a "$glib_port_patch_patch" "$glib_overlay_port/"
+	prepare_overlay_port "glib" "${glib_overlay_port}" "${glib_port_patch}"
+	cp "${glib_port_patch_patch}" "${glib_overlay_port}/" || die "Failed to copy ${glib_port_patch_patch}."
 }
 
 install_triplet() {
@@ -86,23 +75,19 @@ build_prefix() {
 need_cmd git
 need_cmd cmake
 need_cmd rsync
+need_cmd patch
+need_cmd tar
 need_cmd ar
 need_cmd xcrun
 
 mkdir -p "$ios_deps_base"
 
-if [ ! -x "$vcpkg_root/vcpkg" ]; then
-	echo "==> Bootstrapping vcpkg at $vcpkg_root"
-	rm -rf "$vcpkg_root"
-	git clone https://github.com/microsoft/vcpkg "$vcpkg_root"
-	"$vcpkg_root/bootstrap-vcpkg.sh" -disableMetrics
-fi
+ensure_vcpkg_checkout || die "Could not update ${vcpkg_root} so HEAD contains the vcpkg baseline ${vcpkg_baseline}."
+"${vcpkg_root}/bootstrap-vcpkg.sh" -disableMetrics || die "Failed to bootstrap vcpkg under ${vcpkg_root}."
 
-if [ ! -f "$gettext_port_patch" ]; then
-	echo "Error: gettext overlay patch not found at: $gettext_port_patch" >&2
-	exit 1
-fi
-
+echo "==> Preparing overlay ports ..."
+rm -rf "${overlay_ports_root}" || die "Failed to clean ${overlay_ports_root}."
+mkdir -p "${overlay_ports_root}" || die "Failed to create ${overlay_ports_root}."
 prepare_gettext_overlay || exit
 prepare_glib_overlay || exit
 
