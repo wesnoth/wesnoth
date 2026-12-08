@@ -19,20 +19,23 @@ script_dir=$(cd "$(dirname "$0")" && pwd) || exit 1
 xcode_dir=$(cd "${script_dir}/.." && pwd) || exit 1
 root_dir=$(cd "${xcode_dir}/../.." && pwd) || exit 1
 
+# shellcheck source=../vcpkg_common.bash
+source "${xcode_dir}/vcpkg_common.bash" || exit 1
+
 # Static configuration for the generated macOS dependency bundle.
 bundle_version="v0.0.1"
-vcpkg_repo_url="https://github.com/microsoft/vcpkg"
-vcpkg_repo_name="vcpkg-macos"
+vcpkg_repo_name="vcpkg"
 x64_triplet="x64-osx-wesnoth"
 arm64_triplet="arm64-osx-wesnoth"
 
 # Derived paths used throughout the build/staging flow.
-vcpkg_root="${xcode_dir}/temp/${vcpkg_repo_name}"
+vcpkg_root=${VCPKG_ROOT:-"${xcode_dir}/temp/${vcpkg_repo_name}"}
 headers_dir="${xcode_dir}/temp/MacCompileStuff-vcpkg-${bundle_version}/Headers"
 lib_dir="${xcode_dir}/temp/MacCompileStuff-vcpkg-${bundle_version}/lib"
 x64_install_dir="${xcode_dir}/temp/vcpkg-installed-macos/${x64_triplet}-root/${x64_triplet}"
 arm64_install_dir="${xcode_dir}/temp/vcpkg-installed-macos/${arm64_triplet}-root/${arm64_triplet}"
 vcpkg_baseline=$(sed -n 's/.*"builtin-baseline": "\([^"]*\)".*/\1/p' "${root_dir}/vcpkg.json")
+overlay_ports_root="$xcode_dir/temp/overlay-ports"
 
 # Stable dylib names copied by the macOS Xcode target. vcpkg may produce
 # versioned real files behind these names, but the Xcode project should not need
@@ -126,45 +129,6 @@ time_interval_to_string() {
 	fi
 }
 
-die() {
-	printf 'Error: %s\n' "$*" >&2
-	exit 1
-}
-
-need_cmd() {
-	command -v "$1" >/dev/null || die "$1 is not installed or not on PATH."
-}
-
-vcpkg_checkout_has_baseline() {
-	# We archive the pango overlay directly from ${vcpkg_baseline}, so a reused
-	# temp checkout has to contain that commit before we can proceed.
-	git -C "${vcpkg_root}" merge-base --is-ancestor "${vcpkg_baseline}" HEAD
-}
-
-clone_vcpkg_checkout() {
-	git clone --filter=blob:none "${vcpkg_repo_url}" "${vcpkg_root}"
-}
-
-refresh_vcpkg_checkout() {
-	git -C "${vcpkg_root}" fetch --filter=blob:none || return
-	git -C "${vcpkg_root}" merge --ff-only @{u}
-}
-
-reclone_vcpkg_checkout() {
-	rm -rf "${vcpkg_root}" || die "Failed to remove ${vcpkg_root}."
-	clone_vcpkg_checkout || return
-}
-
-ensure_vcpkg_checkout() {
-	if [[ ! -e "${vcpkg_root}" ]]; then
-		clone_vcpkg_checkout || return
-	elif ! vcpkg_checkout_has_baseline && ! refresh_vcpkg_checkout; then
-		reclone_vcpkg_checkout || return
-	fi
-
-	vcpkg_checkout_has_baseline
-}
-
 vcpkg_install_log_has_retryable_network_error() {
 	local log_path=$1
 
@@ -178,21 +142,18 @@ vcpkg_install_log_has_retryable_network_error() {
 install_triplet() {
 	local triplet_name=$1
 	local install_root=$2
-	local buildtrees_root=$3
-	local log_path="${buildtrees_root}/vcpkg-install.log"
+	local log_path="${xcode_dir}/temp/${triplet_name}-vcpkg-install.log"
 	local max_attempts=3
 	local attempt=1
 	local command_status retry_delay_seconds
 
-	mkdir -p "${buildtrees_root}" || die "Failed to create ${buildtrees_root}."
+	mkdir -p "${xcode_dir}/temp" || die "Failed to create ${xcode_dir}/temp."
 
 	while (( attempt <= max_attempts )); do
 		: > "${log_path}" || die "Failed to reset ${log_path}."
 		"${vcpkg_root}/vcpkg" install \
 			"--x-manifest-root=${root_dir}" \
 			"--x-install-root=${install_root}" \
-			"--x-buildtrees-root=${buildtrees_root}" \
-			"--downloads-root=${xcode_dir}/temp/vcpkg-downloads" \
 			"--overlay-ports=${xcode_dir}/temp/overlay-ports" \
 			"--overlay-triplets=${script_dir}/triplets" \
 			"--triplet=${triplet_name}" \
@@ -203,7 +164,7 @@ install_triplet() {
 		fi
 
 		if (( attempt == max_attempts )) || ! vcpkg_install_log_has_retryable_network_error "${log_path}"; then
-			die "vcpkg install failed for ${triplet_name}. See logs under ${buildtrees_root} and ${log_path}."
+			die "vcpkg install failed for ${triplet_name}. See logs under ${vcpkg_root}/buildtrees and ${log_path}."
 		fi
 
 		retry_delay_seconds=$((attempt * 15))
@@ -215,27 +176,7 @@ install_triplet() {
 }
 
 prepare_pango_overlay() {
-	local overlay_extract_root overlay_archive_path pango_overlay_relative
-
-	overlay_extract_root="${xcode_dir}/temp/overlay-ports/.pango-baseline"
-	overlay_archive_path="${overlay_extract_root}/pango-port.tar"
-	rm -rf "${xcode_dir}/temp/overlay-ports/pango" || die "Failed to remove ${xcode_dir}/temp/overlay-ports/pango."
-	rm -rf "${overlay_extract_root}" || die "Failed to remove ${overlay_extract_root}."
-	mkdir -p "${xcode_dir}/temp/overlay-ports" || die "Failed to create ${xcode_dir}/temp/overlay-ports."
-	mkdir -p "${overlay_extract_root}" || die "Failed to create ${overlay_extract_root}."
-	# This script reuses one temp vcpkg checkout across runs. Overlay ports bypass
-	# builtin-baseline resolution, so copying ports/pango from checkout HEAD could
-	# drift away from the port revision pinned by vcpkg.json. Archive the port
-	# from ${vcpkg_baseline} instead, then apply the local patch on top of that
-	# exact baseline revision.
-	git -C "${vcpkg_root}" archive --format=tar "${vcpkg_baseline}" "ports/pango" > "${overlay_archive_path}" \
-		|| die "Failed to archive pango from vcpkg baseline ${vcpkg_baseline}. Remove ${vcpkg_root} and rerun the script."
-	tar -xf "${overlay_archive_path}" -C "${overlay_extract_root}" || die "Failed to extract ${overlay_archive_path}."
-	mv "${overlay_extract_root}/ports/pango" "${xcode_dir}/temp/overlay-ports/pango" || die "Failed to move the extracted pango overlay into ${xcode_dir}/temp/overlay-ports/pango."
-	rm -rf "${overlay_extract_root}" || die "Failed to remove ${overlay_extract_root}."
-	pango_overlay_relative="${xcode_dir#"${root_dir}"/}/temp/overlay-ports/pango"
-	git -C "${root_dir}" apply --directory="${pango_overlay_relative}" "${script_dir}/patches/pango-objc.patch" \
-		|| die "Failed to apply ${script_dir}/patches/pango-objc.patch to ${pango_overlay_relative}."
+	prepare_overlay_port "pango" "${xcode_dir}/temp/overlay-ports/pango" "${script_dir}/patches/pango-objc.patch"
 }
 
 write_arch_wrapper() {
@@ -457,6 +398,7 @@ SECONDS=0
 need_cmd git
 need_cmd cmake
 need_cmd rsync
+need_cmd patch
 need_cmd tar
 need_cmd lipo
 need_cmd install_name_tool
@@ -471,14 +413,16 @@ ensure_vcpkg_checkout \
 echo "==> Bootstrapping vcpkg ..."
 "${vcpkg_root}/bootstrap-vcpkg.sh" -disableMetrics || die "Failed to bootstrap vcpkg under ${vcpkg_root}."
 
-echo "==> Preparing pango overlay port ..."
+echo "==> Preparing overlay ports ..."
+rm -rf "${overlay_ports_root}" || die "Failed to clean ${overlay_ports_root}."
+mkdir -p "${overlay_ports_root}" || die "Failed to create ${overlay_ports_root}."
 prepare_pango_overlay
 
 echo "==> Installing macOS Xcode dependencies for ${x64_triplet} ..."
-install_triplet "${x64_triplet}" "${xcode_dir}/temp/vcpkg-installed-macos/${x64_triplet}-root" "${xcode_dir}/temp/vcpkg-buildtrees-macos/${x64_triplet}"
+install_triplet "${x64_triplet}" "${xcode_dir}/temp/vcpkg-installed-macos/${x64_triplet}-root"
 
 echo "==> Installing macOS Xcode dependencies for ${arm64_triplet} ..."
-install_triplet "${arm64_triplet}" "${xcode_dir}/temp/vcpkg-installed-macos/${arm64_triplet}-root" "${xcode_dir}/temp/vcpkg-buildtrees-macos/${arm64_triplet}"
+install_triplet "${arm64_triplet}" "${xcode_dir}/temp/vcpkg-installed-macos/${arm64_triplet}-root"
 
 echo "==> Staging headers ..."
 rm -rf "${headers_dir}" || die "Failed to remove ${headers_dir}."
