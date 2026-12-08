@@ -86,11 +86,11 @@
 		463896712034180900075E54 /* deprecation.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 463896702034180900075E54 /* deprecation.cpp */; };
 		463896722034180900075E54 /* deprecation.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 463896702034180900075E54 /* deprecation.cpp */; };
 		46406DE9230DA7030069492E /* libogg.dylib in Copy Frameworks */ = {isa = PBXBuildFile; fileRef = 464C0363228361B6007D2741 /* libogg.dylib */; platformFilters = (macos, ); settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
-		46406DEA230DA7180069492E /* libSDL3_image.dylib in Copy Frameworks */ = {isa = PBXBuildFile; fileRef = 464C0362228361B5007D2741 /* libSDL3_image.dylib */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
-		46406DEB230DA7180069492E /* libSDL3_mixer.dylib in Copy Frameworks */ = {isa = PBXBuildFile; fileRef = 464C0368228361B7007D2741 /* libSDL3_mixer.dylib */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
-		46406DEE230DA7180069492E /* libSDL3.dylib in Copy Frameworks */ = {isa = PBXBuildFile; fileRef = 464C0367228361B6007D2741 /* libSDL3.dylib */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		46406DEA230DA7180069492E /* libSDL3_image.dylib in Copy Frameworks */ = {isa = PBXBuildFile; fileRef = 464C0362228361B5007D2741 /* libSDL3_image.dylib */; platformFilters = (macos, ); settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		46406DEB230DA7180069492E /* libSDL3_mixer.dylib in Copy Frameworks */ = {isa = PBXBuildFile; fileRef = 464C0368228361B7007D2741 /* libSDL3_mixer.dylib */; platformFilters = (macos, ); settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		46406DEE230DA7180069492E /* libSDL3.dylib in Copy Frameworks */ = {isa = PBXBuildFile; fileRef = 464C0367228361B6007D2741 /* libSDL3.dylib */; platformFilters = (macos, ); settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
 		46406DEF230DA7190069492E /* libvorbis.dylib in Copy Frameworks */ = {isa = PBXBuildFile; fileRef = 464C0364228361B6007D2741 /* libvorbis.dylib */; platformFilters = (macos, ); settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
-		46406DF0230DA7190069492E /* libvorbisfile.dylib in Copy Frameworks */ = {isa = PBXBuildFile; fileRef = 464C0369228361B7007D2741 /* libvorbisfile.dylib */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		46406DF0230DA7190069492E /* libvorbisfile.dylib in Copy Frameworks */ = {isa = PBXBuildFile; fileRef = 464C0369228361B7007D2741 /* libvorbisfile.dylib */; platformFilters = (macos, ); settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
 		46406DF1230DA73E0069492E /* Security.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1C58BBDF21822A930078D25A /* Security.framework */; platformFilters = (macos, ); };
 		4649B87A202886F000827CFB /* test_irdya_date.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 4649B879202886F000827CFB /* test_irdya_date.cpp */; };
 		4649B87B20288CBB00827CFB /* manager.cpp in Sources */ = {isa = PBXBuildFile; fileRef = ECA556251E7B5DA5006E907D /* manager.cpp */; };
@@ -106,12 +106,12 @@
 		4649B8902028909500827CFB /* gui.cpp in Sources */ = {isa = PBXBuildFile; fileRef = ECD26C931FE573D100E663E1 /* gui.cpp */; };
 		4649B8D52028923500827CFB /* variant_value.cpp in Sources */ = {isa = PBXBuildFile; fileRef = EC179B871E91475300B4178C /* variant_value.cpp */; };
 		4649B8D62028927A00827CFB /* function_gamestate.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 468C1B951F09245E002DF652 /* function_gamestate.cpp */; };
-		464C036A228361B7007D2741 /* libSDL3_image.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 464C0362228361B5007D2741 /* libSDL3_image.dylib */; };
+		464C036A228361B7007D2741 /* libSDL3_image.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 464C0362228361B5007D2741 /* libSDL3_image.dylib */; platformFilters = (macos, ); };
 		464C036B228361B7007D2741 /* libogg.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 464C0363228361B6007D2741 /* libogg.dylib */; platformFilters = (macos, ); };
 		464C036C228361B7007D2741 /* libvorbis.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 464C0364228361B6007D2741 /* libvorbis.dylib */; platformFilters = (macos, ); };
-		464C036F228361B7007D2741 /* libSDL3.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 464C0367228361B6007D2741 /* libSDL3.dylib */; };
-		464C0370228361B7007D2741 /* libSDL3_mixer.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 464C0368228361B7007D2741 /* libSDL3_mixer.dylib */; };
-		464C0371228361B7007D2741 /* libvorbisfile.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 464C0369228361B7007D2741 /* libvorbisfile.dylib */; };
+		464C036F228361B7007D2741 /* libSDL3.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 464C0367228361B6007D2741 /* libSDL3.dylib */; platformFilters = (macos, ); };
+		464C0370228361B7007D2741 /* libSDL3_mixer.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 464C0368228361B7007D2741 /* libSDL3_mixer.dylib */; platformFilters = (macos, ); };
+		464C0371228361B7007D2741 /* libvorbisfile.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 464C0369228361B7007D2741 /* libvorbisfile.dylib */; platformFilters = (macos, ); };
 		464C03722283622A007D2741 /* libSDL3.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 464C0367228361B6007D2741 /* libSDL3.dylib */; };
 		464C037322836954007D2741 /* libvorbisfile.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 464C0369228361B7007D2741 /* libvorbisfile.dylib */; };
 		464C037422836957007D2741 /* libSDL3.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 464C0367228361B6007D2741 /* libSDL3.dylib */; };
@@ -600,10 +600,6 @@
 		4A1D4916A16C7C6E07D0BAB2 /* spritesheet_generator.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 492144E3AE22C0C7A2D5F27C /* spritesheet_generator.cpp */; };
 		4E19429E82899A42A73BBE91 /* choose_addon.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 20E644DC98F26C756364EC2C /* choose_addon.cpp */; };
 		4E4A4DBC9F44444A5867EC2B /* migrate_version_selection.cpp in Sources */ = {isa = PBXBuildFile; fileRef = F7B1444E9B79504502208B82 /* migrate_version_selection.cpp */; };
-		4F8A5D1130B1A10000A1D001 /* libbz2.1.0.dylib in Copy Frameworks */ = {isa = PBXBuildFile; fileRef = 4F8A5D0130B1A10000A1D001 /* libbz2.1.0.dylib */; platformFilter = ios; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
-		4F8A5D1230B1A10000A1D001 /* libexpat.1.dylib in Copy Frameworks */ = {isa = PBXBuildFile; fileRef = 4F8A5D0230B1A10000A1D001 /* libexpat.1.dylib */; platformFilter = ios; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
-		4F8A5D1330B1A10000A1D001 /* libiconv.2.dylib in Copy Frameworks */ = {isa = PBXBuildFile; fileRef = 4F8A5D0330B1A10000A1D001 /* libiconv.2.dylib */; platformFilter = ios; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
-		4F8A5D1430B1A10000A1D001 /* libz.1.dylib in Copy Frameworks */ = {isa = PBXBuildFile; fileRef = 4F8A5D0430B1A10000A1D001 /* libz.1.dylib */; platformFilter = ios; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
 		4FD94DA284B825C931FF52C7 /* utils_simd.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 86A64A4ABB2987095E97AAF4 /* utils_simd.cpp */; };
 		508C40A885166B2E3F4245F4 /* general.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 84234C54BB84519421FD4136 /* general.cpp */; };
 		52074B55B6C7AC8A1AE8BEA8 /* addon_server_info.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 39A1469A99EFCB311DF640CB /* addon_server_info.cpp */; };
@@ -1142,6 +1138,7 @@
 		9577DD522C1E39F20031135F /* scroll_text.hpp in Headers */ = {isa = PBXBuildFile; fileRef = 9577DD512C1E39F20031135F /* scroll_text.hpp */; };
 		9577DD542C1E3A030031135F /* spinner.hpp in Headers */ = {isa = PBXBuildFile; fileRef = 9577DD532C1E3A030031135F /* spinner.hpp */; };
 		9577DD562C1E3CDD0031135F /* enum_base.hpp in Headers */ = {isa = PBXBuildFile; fileRef = 9577DD552C1E3CDD0031135F /* enum_base.hpp */; };
+		95DC482830CB689A00052F8A /* CoreMedia.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 95DC482730CB689A00052F8A /* CoreMedia.framework */; platformFilter = ios; };
 		95EB8A52287A02B900B09F95 /* draw_manager.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 95EB8A50287A02B800B09F95 /* draw_manager.cpp */; };
 		95EB8A55287A02EC00B09F95 /* top_level_drawable.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 95EB8A54287A02EC00B09F95 /* top_level_drawable.cpp */; };
 		95EB8A58287B138700B09F95 /* draw_manager.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 95EB8A50287A02B800B09F95 /* draw_manager.cpp */; };
@@ -1560,13 +1557,11 @@
 				7A300002B6C0000100000001 /* libbrotlidec.dylib in Copy Frameworks */,
 				7A200001B5C0000100000001 /* libbz2.dylib in Copy Frameworks */,
 				91B6220A1B76C0A600B00E0F /* libcairo.dylib in Copy Frameworks */,
-				4F8A5D1130B1A10000A1D001 /* libbz2.1.0.dylib in Copy Frameworks */,
 				91B6220C1B76C0A600B00E0F /* libffi.dylib in Copy Frameworks */,
 				91B6220D1B76C0A600B00E0F /* libfontconfig.dylib in Copy Frameworks */,
 				46081FF22B2F1046006ACAD7 /* libwebpdemux.dylib in Copy Frameworks */,
 				468A5BC6258CD8D3004A80EF /* libboost_thread.dylib in Copy Frameworks */,
 				91B6220E1B76C0A600B00E0F /* libfreetype.dylib in Copy Frameworks */,
-				4F8A5D1230B1A10000A1D001 /* libexpat.1.dylib in Copy Frameworks */,
 				46515C402569CE2900084CE2 /* libssl.dylib in Copy Frameworks */,
 				91B6220F1B76C0A600B00E0F /* libglib-2.0.dylib in Copy Frameworks */,
 				7A200002B5C0000100000001 /* libexpat.dylib in Copy Frameworks */,
@@ -1589,7 +1584,6 @@
 				468A5BBF258CD8C9004A80EF /* libboost_filesystem.dylib in Copy Frameworks */,
 				468A5BC0258CD8CB004A80EF /* libboost_iostreams.dylib in Copy Frameworks */,
 				462311AC2D047D8300DAE465 /* libboost_charconv.dylib in Copy Frameworks */,
-				4F8A5D1330B1A10000A1D001 /* libiconv.2.dylib in Copy Frameworks */,
 				7A100002B4C0000100000001 /* libboost_process.dylib in Copy Frameworks */,
 				915C68F51DF1F90F00594B07 /* libintl.dylib in Copy Frameworks */,
 				7A300006B6C0000100000001 /* libjpeg.dylib in Copy Frameworks */,
@@ -1609,7 +1603,6 @@
 				46081FEF2B2F0FFD006ACAD7 /* libpcre2-8.dylib in Copy Frameworks */,
 				4674EE9D24CD1E64007C18CE /* libfribidi.dylib in Copy Frameworks */,
 				91A41F901CA22A98008B10D5 /* libreadline.dylib in Copy Frameworks */,
-				4F8A5D1430B1A10000A1D001 /* libz.1.dylib in Copy Frameworks */,
 				7A200003B5C0000100000001 /* libz.dylib in Copy Frameworks */,
 				7A300009B6C0000100000001 /* libzstd.dylib in Copy Frameworks */,
 			);
@@ -2493,6 +2486,7 @@
 		957ED2432C1DD6E800AF20C1 /* conditional_type.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = conditional_type.hpp; sourceTree = "<group>"; };
 		957ED2442C1DD70E00AF20C1 /* unit_alignments.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = unit_alignments.hpp; sourceTree = "<group>"; };
 		957ED2452C1DDB9800AF20C1 /* strike_result.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = strike_result.hpp; sourceTree = "<group>"; };
+		95DC482730CB689A00052F8A /* CoreMedia.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreMedia.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.2.sdk/System/Library/Frameworks/CoreMedia.framework; sourceTree = DEVELOPER_DIR; };
 		95EB8A50287A02B800B09F95 /* draw_manager.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = draw_manager.cpp; sourceTree = "<group>"; };
 		95EB8A51287A02B800B09F95 /* draw_manager.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; path = draw_manager.hpp; sourceTree = "<group>"; };
 		95EB8A53287A02EC00B09F95 /* top_level_drawable.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; name = top_level_drawable.hpp; path = gui/core/top_level_drawable.hpp; sourceTree = "<group>"; };
@@ -3069,6 +3063,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				95DC482830CB689A00052F8A /* CoreMedia.framework in Frameworks */,
 				46F1280130AF6D4F00B5AC11 /* liblua.a in Frameworks */,
 				468A5BAF258CD3F8004A80EF /* libboost_random.dylib in Frameworks */,
 				46406DF1230DA73E0069492E /* Security.framework in Frameworks */,
@@ -3590,6 +3585,7 @@
 		29B97323FDCFA39411CA2CEA /* Frameworks */ = {
 			isa = PBXGroup;
 			children = (
+				95DC482730CB689A00052F8A /* CoreMedia.framework */,
 				955700D72FC0E81B004DDC03 /* libwebpmux.dylib */,
 				46CAC4CB29BD07C0004763BE /* libcurl.tbd */,
 				4690FBC42884726900986A47 /* libboost_atomic.dylib */,
