@@ -1,0 +1,92 @@
+name: Map Diff
+
+on:
+  pull_request_target:
+    paths:
+    - '**.map'
+
+jobs:
+  comment-map-diff:
+    permissions:
+      contents: write
+      pull-requests: write
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: utils/wesnoth-map-diff
+    steps:
+    - uses: actions/checkout@HEAD
+
+    - { uses: actions/setup-node@HEAD, with: { node-version: '24' } }
+    - name: Package install
+      run: npm install
+    - name: Package build
+      run: npm run build:prod
+
+    - name: Get maps diff
+      env:
+        BASE_SHA: ${{ github.event.pull_request.base.sha }} # latest commit on the target branch (when this workflow was triggered)
+        HEAD_SHA: ${{ github.event.pull_request.head.sha }} # latest commit on the PR branch
+        GH_TOKEN: ${{ secrets.MAP_DIFF_PAT }}
+        PR_NUMBER: ${{ github.event.pull_request.number }}
+      run: |
+        sudo apt-get -y -q install pngquant
+
+        log() { printf '\e[1m%s\e[m\n' "$*"; } # write log message in bold
+        err() { printf '\e[1;31m%s\e[m\n' "$*"; exit 1; } # write error message in bold red and exit
+        dim() { tr -cd ',\n' < "$1" | awk 'p {if (p!=length) f=1} {p=length} END {if (f) print "not a rectangle!"; w=p-1; h=NR-2; printf "%dx%d\n", w, h}'; }
+        # https://github.github.com/gfm/#backslash-escapes
+        escape_gfm_text() {
+          local LC_ALL=C input=$1 output= char i
+          for ((i = 0; i < ${#input}; i++)); do
+            char=${input:i:1}
+            case $char in
+              [[:punct:]]) output+="\\$char" ;;
+              *)           output+="$char" ;;
+            esac
+          done
+          printf %s "$output"
+        }
+
+        # find the merge base to compare to
+        merge_base=$(gh api "repos/$GITHUB_REPOSITORY/compare/$BASE_SHA...$HEAD_SHA" --jq '.merge_base_commit.sha') || err "Could not get merge base from GitHub"
+        git fetch --no-tags --depth=1 origin "$merge_base" "$HEAD_SHA" || err "Could not fetch the commits to get the map data from"
+
+        # Get changed maps (not only in this working-directory)
+        #gh api --paginate "repos/$GITHUB_REPOSITORY/pulls/$pr_number/files" --jq '.[] | select(.status == "modified") | .filename' | grep '\.map$'
+        #mapfile -t map_paths < <(git diff --name-only --diff-filter=M "$merge_base" "$HEAD_SHA" -- ':(top,glob)**/*.map')
+        mapfile -t map_paths < <(git -C "$GITHUB_WORKSPACE" diff --name-only --diff-filter=M "$merge_base" "$HEAD_SHA" -- '*.map')
+
+        comment_body=
+        attach_args=()
+        image_index=0
+
+        for map_path in "${map_paths[@]}"
+        do
+          # Get map versions
+          log "Check out $map_path from $merge_base and $HEAD_SHA..."
+          old_map="$RUNNER_TEMP/old-${image_index}.map"
+          new_map="$RUNNER_TEMP/new-${image_index}.map"
+          git show "$merge_base:$map_path" > "$old_map"
+          git show "$HEAD_SHA:$map_path" > "$new_map"
+          old_dim=$(dim "$old_map")
+          new_dim=$(dim "$new_map")
+
+          log "Generate map diff image for $map_path..."
+          node build/index.js "$old_map" "$new_map" diff_image.png
+
+          log 'Compress image...'
+          image_index=$((image_index + 1))
+          image_path="$RUNNER_TEMP/map-diff-${image_index}.png"
+          pngquant --verbose --output "$image_path" diff_image.png
+
+          safe_map_path=$(escape_gfm_text "$map_path")
+          comment_body+="### $safe_map_path"$'\n\n'
+          comment_body+="dimensions: $old_dim ➔ $new_dim"$'\n'
+          comment_body+="![Map diff: $safe_map_path]($image_path)"$'\n\n'
+          attach_args+=(--attach "$image_path")
+        done
+
+        if ((${#attach_args[@]})); then
+          gh pr comment "$PR_NUMBER" --edit-last --create-if-none --body "$comment_body" "${attach_args[@]}"
+        fi
