@@ -270,7 +270,7 @@ def list_contents():
 
     info = search(batchlist, "mainline")
     info["version"] = "mainline"
-    info["parsed"] = "false"
+    info["parsed"] = False
 
     parse("{core}{multiplayer/eras.cfg}", "__WMLUNITS__,SKIP_CORE")
     info["eras"] = list_eras(batchlist, "mainline")
@@ -310,8 +310,6 @@ def list_contents():
             mem = dict([x.split("\t", 1) for x in open("/proc/self/status").read().split("\n") if x])["VmRSS:"]
         except:
             pass
-        sys.stdout.write("%4d/%4d " % (1 + i, len(addons)) + addon + " [" + mem + "] ... ")
-        sys.stdout.flush()
         printtime("%4d/%4d " % (1 + i, len(addons)) + addon + " [" + mem + "] ... ")
         d = os.path.join(options.output, addon)
         logname = os.path.join(d, "error.log")
@@ -327,7 +325,7 @@ def list_contents():
         try:
             info = search(batchlist, addon)
             if info.get("version", "") == version and info.get("parsed", False) is True:
-                sys.stdout.write("up to date\n")
+                printtime("already parsed " + addon + " " + str(all_dependencies))
                 continue
             info["parsed"] = False
             info["dependencies"] = all_dependencies
