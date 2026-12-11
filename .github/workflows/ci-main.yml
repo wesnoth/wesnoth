@@ -28,6 +28,9 @@ jobs:
         run: |
           ./utils/CI/check_utf8.sh
           ./utils/CI/utf8_bom_dog.sh
+      - name: Python WML parser test
+        if: success() || failure()
+        run: data/tools/wesnoth/wmlparser3.py --test
       - name: Run wmllint
         if: success() || failure()
         shell: bash
@@ -141,6 +144,9 @@ jobs:
             if [ "$output" = "" ]; then printf 'option --%s-path prints nothing to stdout!\n' "$opt" >&2; exit 1; fi
             printf '%s-path: %s\n' "$opt" "$output"
           done
+      - name: Python WML parser test with preprocessing
+        if: success() || steps.build.outcome == 'success'
+        run: data/tools/wesnoth/wmlparser3.py -w ./wesnoth --test
       - name: WML validation
         # only run on release builds (takes ~10 times as long on debug); since there are multiple release builds
         # but running the following tests multiple times doesn't make much sense use cc==clang as the check
