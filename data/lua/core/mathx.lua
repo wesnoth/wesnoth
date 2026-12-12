@@ -34,12 +34,12 @@ function mathx.random_choice(possible_values, random_func)
 
 		if differs and not warned_random_choice_values[possible_values] then
 			warned_random_choice_values[possible_values] = true
-			wesnoth.interface.add_chat_message(string.format(
-				"Warning: the value '%s' is interpreted differently than before. " ..
+			wesnoth.log("warning", string.format(
+				"The value '%s' is interpreted differently than before. " ..
 				"The previous behavior was undocumented: it ignored empty elements, trimmed spaces, " ..
-				"and treated some quoted commas differently.",
+				"and treated commas inside parentheses differently.",
 				possible_values
-			))
+			), false)
 		end
 
 		for _, word in ipairs(words) do
@@ -51,7 +51,7 @@ function mathx.random_choice(possible_values, random_func)
 				local high = tonumber(word:sub(dots_end+1))
 				-- perhaps someone passed a string as part of the range, intercept the issue
 				if not (low and high) then
-					wesnoth.interface.add_chat_message("Malformed range: " .. word)
+					wesnoth.log("error", "Malformed range: " .. word, true)
 					table.insert(items, word)
 					num_choices = num_choices + 1
 				else
