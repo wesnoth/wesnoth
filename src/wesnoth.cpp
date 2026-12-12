@@ -361,6 +361,9 @@ static int process_command_args(commandline_options& cmdline_opts)
 		|| (!cmdline_opts.no_log_to_file
 			&& !getenv("WESNOTH_NO_LOG_FILE")
 			// command line options that imply not redirecting output to a log file
+			&& !cmdline_opts.help
+			&& !cmdline_opts.version
+			&& !cmdline_opts.simple_version
 			&& !cmdline_opts.print_data_path
 			&& !cmdline_opts.print_userdata_path
 			&& !cmdline_opts.print_usercache_path
@@ -368,6 +371,7 @@ static int process_command_args(commandline_options& cmdline_opts)
 			&& !cmdline_opts.do_diff
 			&& !cmdline_opts.do_patch
 			&& !cmdline_opts.preprocess
+			&& !cmdline_opts.preprocess_source_string
 			&& !cmdline_opts.render_image
 			&& !cmdline_opts.screenshot
 			&& !cmdline_opts.nogui
