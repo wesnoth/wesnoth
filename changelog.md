@@ -8,7 +8,7 @@
 ### Packaging
 ### Terrain
 ### Translations
-   * Updated translations: Bengali, Czech, Galician, Hungarian, Serbian
+   * Updated translations: Bengali, Czech, Finnish, Galician, Hungarian, Serbian
 ### Units
 ### User interface
 ### WML Engine
