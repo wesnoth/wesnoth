@@ -233,7 +233,7 @@ static bool expose()
 	// widget's own draw call last left it as (eg a stale, narrower size
 	// from before a pixel-scale change). Force it to cover the whole
 	// target for the duration of exposure.
-	auto viewport_setter = draw::set_viewport(video::output_area());
+	auto viewport_setter = draw::set_viewport(video::window_output_area());
 
 	// For now just send all regions to all TLDs in the correct order.
 	bool drawn = false;
