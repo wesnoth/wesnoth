@@ -435,7 +435,7 @@ void unit_drawer::redraw_unit(const unit& u) const
 		ac.unit_halo_ = halo_man.add(
 			halo_x, halo_y,
 			u.image_halo() + u.TC_image_mods(),
-			map_location(-1, -1)
+			map_location::null_location()
 		);
 	}
 	if(has_halo && u.image_halo().empty()) {
@@ -452,7 +452,7 @@ void unit_drawer::redraw_unit(const unit& u) const
 			halo::handle abil_halo = halo_man.add(
 				halo_x, halo_y,
 				halo_ab + u.TC_image_mods(),
-				map_location(-1, -1)
+				map_location::null_location()
 			);
 			if(abil_halo->valid()){
 				ac.abil_halos_.push_back(abil_halo);
@@ -469,7 +469,7 @@ void unit_drawer::redraw_unit(const unit& u) const
 				halo::handle abil_halo = halo_man.add(
 					halo_x, halo_y,
 					halo_ab + u.TC_image_mods(),
-					map_location(-1, -1)
+					map_location::null_location()
 				);
 				if(abil_halo->valid()){
 					ac.abil_halos_.push_back(abil_halo);

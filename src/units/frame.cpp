@@ -784,7 +784,7 @@ void unit_frame::redraw(const std::chrono::milliseconds& frame_time, bool on_sta
 			static_cast<int>(x + current_data.halo_x * disp_zoom),
 			static_cast<int>(y + current_data.halo_y * disp_zoom),
 			current_data.halo  + current_data.halo_mod,
-			map_location(-1, -1),
+			map_location::null_location(),
 			orientation
 		);
 	} else {
@@ -792,7 +792,7 @@ void unit_frame::redraw(const std::chrono::milliseconds& frame_time, bool on_sta
 			static_cast<int>(x - current_data.halo_x * disp_zoom),
 			static_cast<int>(y + current_data.halo_y * disp_zoom),
 			current_data.halo  + current_data.halo_mod,
-			map_location(-1, -1),
+			map_location::null_location(),
 			orientation
 		);
 	}
