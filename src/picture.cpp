@@ -1069,14 +1069,18 @@ save_result save_image(const surface& surf, const std::string& filename)
 
 	if(boost::algorithm::ends_with(filename, ".jpeg") || boost::algorithm::ends_with(filename, ".jpg") || boost::algorithm::ends_with(filename, ".jpe")) {
 		LOG_IMG << "Writing a JPG image to " << filename;
-		const int err = IMG_SaveJPG(surf, filename.c_str(), 75);
-		return err == 0 ? save_result::success : save_result::save_failed;
+		if(IMG_SaveJPG(surf, filename.c_str(), 75)) {
+			return save_result::success;
+		}
+		return save_result::save_failed;
 	}
 
 	if(boost::algorithm::ends_with(filename, ".png")) {
 		LOG_IMG << "Writing a PNG image to " << filename;
-		const int err = IMG_SavePNG(surf, filename.c_str());
-		return err == 0 ? save_result::success : save_result::save_failed;
+		if(IMG_SavePNG(surf, filename.c_str())) {
+			return save_result::success;
+		}
+		return save_result::save_failed;
 	}
 
 	return save_result::unsupported_format;
