@@ -48,7 +48,7 @@ public:
 	 *
 	 * If the halo is attached to an item, it needs to be hidden if the
 	 * shroud is active.  (Note it will be shown with the fog active.)
-	 * If it is not attached to an item, the location should be set to -1, -1
+	 * For unattached halos, use map_location::null_location(). The map border includes (-1, -1).
 	 */
 	handle add(int x, int y, const std::string& image, const map_location& loc,
 			halo::ORIENTATION orientation=NORMAL, bool infinite=true);
