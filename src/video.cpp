@@ -444,11 +444,11 @@ rect draw_area()
 point draw_offset()
 {
 	// As we are using SDL_RenderSetIntegerScale, there may be a slight
-	// offset of the drawable area on the render target if the target size
-	// is not perfectly divisble by the scale.
+	// offset of the drawable area on the current render target if the
+	// target size is not perfectly divisble by the scale.
 	// SDL doesn't provide any way of retrieving this offset,
 	// so we just have to base our calculation on the known behaviour.
-	point osize = output_size();
+	point osize = current_render_target_.get_raw_size();
 	point dsize = draw_size();
 	point scale = osize / dsize;
 	return (osize - (scale * dsize)) / 2;
