@@ -1131,9 +1131,15 @@ void mp_create_game::post_show()
 		params.use_map_settings = use_map_settings_->get_widget_value();
 
 		if(!create_engine_.current_level().data()["force_lock_settings"].to_bool(!create_engine_.get_state().classification().is_normal_mp_game())) {
-			// Max slider value (in this case, 100) means 'unlimited turns', so pass the value -1
-			const int num_turns = turns_->get_widget_value();
-			params.num_turns = num_turns < ::settings::turns_max ? num_turns : - 1;
+			if(params.use_map_settings) {
+				// The turns slider stops at turns_max, so read the scenario's own
+				// turn limit, which can be higher. A missing value or -1 means unlimited.
+				params.num_turns = create_engine_.current_level().data()["turns"].to_int(-1);
+			} else {
+				// Max slider value (in this case, 100) means 'unlimited turns', so pass the value -1
+				const int num_turns = turns_->get_widget_value();
+				params.num_turns = num_turns < ::settings::turns_max ? num_turns : - 1;
+			}
 			params.village_gold = gold_->get_widget_value();
 			params.village_support = support_->get_widget_value();
 			params.xp_modifier = experience_->get_widget_value();
