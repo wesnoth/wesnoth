@@ -404,7 +404,7 @@ bool has_window()
 	return bool(window);
 }
 
-point output_size()
+point window_output_size()
 {
 	if (testing_) {
 		return test_resolution_;
@@ -454,9 +454,9 @@ point draw_offset()
 	return (osize - (scale * dsize)) / 2;
 }
 
-rect output_area()
+rect window_output_area()
 {
-	return {point{}, output_size()};
+	return {point{}, window_output_size()};
 }
 
 rect to_output(const rect& r)
