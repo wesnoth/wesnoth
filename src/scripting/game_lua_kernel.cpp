@@ -3692,7 +3692,7 @@ int game_lua_kernel::intf_is_skipping_messages(lua_State *L)
 int game_lua_kernel::intf_skip_messages(lua_State *L)
 {
 	bool skip = true;
-	if (!lua_isnone(L, 1)) {
+	if (!lua_isnoneornil(L, 1)) {
 		skip = luaW_toboolean(L, 1);
 	}
 	game_state_.events_manager_->pump().context_skip_messages(skip);
@@ -4086,7 +4086,7 @@ static int intf_add_modification(lua_State *L)
 		return luaL_argerror(L, 2, "unknown modification type");
 	}
 	bool write_to_mods = true;
-	if (!lua_isnone(L, 4)) {
+	if (!lua_isnoneornil(L, 4)) {
 		write_to_mods = luaW_toboolean(L, 4);
 	}
 	if(sm.empty()) {
