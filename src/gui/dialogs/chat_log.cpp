@@ -26,6 +26,7 @@
 #include "font/pango/escape.hpp"
 #include "desktop/clipboard.hpp"
 #include "serialization/unicode.hpp"
+#include "platform.hpp"
 #include "preferences/preferences.hpp"
 #include "log.hpp"
 #include "replay.hpp"
@@ -382,7 +383,7 @@ public:
 
 		model_.filter = window.find_widget<text_box>("filter", false, true);
 		model_.filter->on_modified([this](const auto&) { filter(); });
-#ifdef __IPHONEOS__
+#if WESNOTH_PLATFORM(IOS)
 		// On iOS, opening the chat log should not immediately summon the
 		// software keyboard just because the optional filter field exists.
 		window.keyboard_capture(model_.page_number);

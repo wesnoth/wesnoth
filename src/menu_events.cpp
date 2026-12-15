@@ -847,9 +847,13 @@ void menu_handler::label_terrain(mouse_handler& mousehandler, bool team_only)
 		} else {
 			color = team::get_side_color(gui_->viewing_team().side());
 		}
+		const terrain_label* old_team_label = gui_->labels().get_label(loc, team_name);
 		const terrain_label* res = gui_->labels().set_label(loc, label, gui_->viewing_team_index(), team_name, color);
 		if(res) {
 			resources::recorder->add_label(res);
+		} else if(old_team_label && label.empty()) {
+			terrain_label removed_label(gui_->labels(), label, gui_->viewing_team_index(), team_name, loc, color);
+			resources::recorder->add_label(&removed_label);
 		}
 	}
 }

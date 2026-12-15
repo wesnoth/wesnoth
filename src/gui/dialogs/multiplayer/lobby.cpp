@@ -687,6 +687,7 @@ void mp_lobby::pre_show()
 	connect_signal_mouse_left_click(*queue_leave_button, std::bind(&mp_lobby::leave_queue, this));
 
 	// server-side queues list
+	connect_signal_notify_modified(find_widget<listbox>("queue_list"), std::bind(&mp_lobby::update_queue_buttons, this));
 	update_queue_list();
 
 	// Set up Lua plugin context
@@ -845,6 +846,18 @@ void mp_lobby::update_queue_list()
 
 		queues_listbox->add_row(data);
 	}
+
+	update_queue_buttons();
+}
+
+void mp_lobby::update_queue_buttons()
+{
+	const std::vector<mp::queue_info>& queues = mp::get_server_queues();
+	const int selected_row = find_widget<listbox>("queue_list").get_selected_row();
+	const bool valid_selection = selected_row >= 0 && static_cast<std::size_t>(selected_row) < queues.size();
+	const bool in_selected_queue = valid_selection && queues[selected_row].current_players.count(prefs::get().login()) > 0;
+	find_widget<button>("join_queue").set_active(valid_selection && !in_selected_queue);
+	find_widget<button>("leave_queue").set_active(in_selected_queue);
 }
 
 void mp_lobby::process_network_data(const config& data)

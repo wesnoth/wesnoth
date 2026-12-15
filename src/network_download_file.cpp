@@ -18,16 +18,13 @@
 #include "gettext.hpp"
 #include "gui/dialogs/message.hpp"
 #include "log.hpp"
-
-#if defined(__APPLE__)
-#include <TargetConditionals.h>
-#endif
+#include "platform.hpp"
 
 #ifdef __ANDROID__
 #include <SDL3/SDL_system.h>
 #endif
 
-#if !(defined(__APPLE__) && TARGET_OS_IPHONE)
+#if !WESNOTH_PLATFORM(IOS)
 #include <curl/curl.h>
 #endif
 
@@ -46,7 +43,7 @@ namespace network
 	}
 
 	void gui_download([[maybe_unused]] const std::string& url, [[maybe_unused]] const std::string& local_path) {
-#if defined(__APPLE__) && TARGET_OS_IPHONE
+#if WESNOTH_PLATFORM(IOS)
 		gui2::show_message(_("Download unavailable"), _("Standalone file downloads are not currently supported on iOS."), gui2::dialogs::message::button_style::auto_close);
 		return;
 #endif
@@ -66,7 +63,7 @@ namespace network
 
 	bool download([[maybe_unused]] const std::string& url, [[maybe_unused]] const std::string& local_path)
 	{
-#if defined(__APPLE__) && TARGET_OS_IPHONE
+#if WESNOTH_PLATFORM(IOS)
 		ERR_NW << "Standalone file downloads are currently disabled for iOS builds.";
 		return false;
 #else

@@ -20,6 +20,7 @@
 #include "gettext.hpp"
 #include "log.hpp"
 #include "hash.hpp"
+#include "platform.hpp"
 #include "serialization/binary_or_text.hpp"
 #include "serialization/parser.hpp"
 #include "serialization/string_utils.hpp"
@@ -49,7 +50,7 @@ void add_builtin_defines(preproc_map& target)
 	target.try_emplace("ANDROID");
 #endif
 
-#if defined(MOUSE_TOUCH_EMULATION) || defined(TARGET_OS_IPHONE)
+#if WESNOTH_PLATFORM(IOS)
 	target.try_emplace("IPHONEOS");
 #endif
 

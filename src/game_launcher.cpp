@@ -39,6 +39,7 @@
 #include "language.hpp"                      // for language_def, etc
 #include "log.hpp"                           // for LOG_STREAM, logger, general, etc
 #include "map/exception.hpp"
+#include "platform.hpp"
 #include "preferences/preferences.hpp"
 #include "save_index.hpp"
 #include "scripting/application_lua_kernel.hpp"
@@ -49,10 +50,8 @@
 #include "wesnothd_connection_error.hpp"
 #include "wml_exception.hpp" // for wml_exception
 
-#ifdef __APPLE__
-#include <TargetConditionals.h>
-#endif
-
+// Subprocess creation isn't supported on iOS
+#if !WESNOTH_PLATFORM(IOS)
 #if BOOST_VERSION >= 108600
 
 // boost::asio (via boost::process) complains about winsock.h otherwise
@@ -70,6 +69,7 @@
 #include <boost/process/child.hpp>
 
 #endif
+#endif // !WESNOTH_PLATFORM(IOS)
 
 #include <algorithm> // for copy, max, min, stable_sort
 #include <new>
@@ -296,12 +296,14 @@ bool game_launcher::init_video()
 	// Handle special commandline launch flags
 	if(cmdline_opts_.nogui
 		|| cmdline_opts_.screenshot
+		|| cmdline_opts_.list_wml_tests
 		|| cmdline_opts_.headless_unit_test
 		|| cmdline_opts_.render_image)
 	{
 		if(!(cmdline_opts_.multiplayer
 			|| cmdline_opts_.screenshot
 			|| cmdline_opts_.plugin_file
+			|| cmdline_opts_.list_wml_tests
 			|| cmdline_opts_.headless_unit_test
 			|| cmdline_opts_.render_image))
 		{
@@ -332,7 +334,7 @@ bool game_launcher::init_video()
 	}
 #endif
 
-#ifndef __ANDROID__
+#if !WESNOTH_PLATFORM(MOBILE)
 	SDL_StartTextInput(video::get_window());
 #endif
 
@@ -560,10 +562,10 @@ game_launcher::unit_test_result game_launcher::single_unit_test()
 
 #ifdef __cpp_aggregate_paren_init
 	load_data_.emplace(
-		savegame::save_index_class::default_saves_dir(), save.filename(), "", true, true, false);
+		savegame::save_index_class::default_saves_dir(), save.filename(), "", true, true);
 #else
 	load_data_ = savegame::load_game_metadata{
-		savegame::save_index_class::default_saves_dir(), save.filename(), "", true, true, false};
+		savegame::save_index_class::default_saves_dir(), save.filename(), "", true, true};
 #endif
 	load_data_->read_file();
 
@@ -797,7 +799,7 @@ bool game_launcher::goto_editor()
 
 void game_launcher::start_wesnothd()
 {
-#if defined(__APPLE__) && TARGET_OS_IPHONE
+#if WESNOTH_PLATFORM(IOS)
 	throw game::mp_server_error("Starting MP server is not supported on iOS builds.");
 #else
 	std::string wesnothd_program = "";

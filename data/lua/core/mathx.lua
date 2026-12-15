@@ -1,6 +1,8 @@
 --[========[Additional mathematical functions]========]
 print("Loading mathx module...")
 
+local warned_random_choice_values = {}
+
 ---Pick a random choice from a list of values
 ---@param possible_values string|table Either a comma-separated list of values (which can contain integer ranges like 2-7)
 ---or an array of possible values (which can also contain integer ranges as subtables with {lo, hi} elements)
@@ -16,8 +18,31 @@ function mathx.random_choice(possible_values, random_func)
 	local num_choices = 0
 
 	if type(possible_values) == "string" then
-		-- split on commas
-		for _,word in ipairs(possible_values:quoted_split()) do
+		-- Compare to the previous quoted_split behavior.
+		local old_words = possible_values:quoted_split()
+		local words = possible_values:split(",", { remove_empty = false, strip_spaces = false })
+
+		local differs = #old_words ~= #words
+		if not differs then
+			for i, word in ipairs(words) do
+				if old_words[i] ~= word then
+					differs = true
+					break
+				end
+			end
+		end
+
+		if differs and not warned_random_choice_values[possible_values] then
+			warned_random_choice_values[possible_values] = true
+			wesnoth.log("warning", string.format(
+				"The value '%s' is interpreted differently than before. " ..
+				"The previous behavior was undocumented: it ignored empty elements, trimmed spaces, " ..
+				"and treated commas inside parentheses differently.",
+				possible_values
+			), false)
+		end
+
+		for _, word in ipairs(words) do
 			-- does the word contain two dots? If yes, that's a range
 			local dots_start, dots_end = word:find("%.%.")
 			if dots_start then
@@ -26,7 +51,7 @@ function mathx.random_choice(possible_values, random_func)
 				local high = tonumber(word:sub(dots_end+1))
 				-- perhaps someone passed a string as part of the range, intercept the issue
 				if not (low and high) then
-					wesnoth.interface.add_chat_message("Malformed range: " .. word)
+					wesnoth.log("error", "Malformed range: " .. word, true)
 					table.insert(items, word)
 					num_choices = num_choices + 1
 				else

@@ -19,6 +19,7 @@
 #include "font/text.hpp"
 #include "log.hpp"
 #include "picture.hpp"
+#include "platform.hpp"
 #include "preferences/preferences.hpp"
 #include "sdl/point.hpp"
 #include "sdl/texture.hpp"
@@ -27,11 +28,7 @@
 #include "utils/general.hpp"
 
 #ifdef __APPLE__
-#include <TargetConditionals.h>
 #include "desktop/apple_video.hpp"
-#if TARGET_OS_OSX
-#include "game_version.hpp"
-#endif
 #endif
 
 #include <SDL3/SDL_init.h>
@@ -351,11 +348,11 @@ void init_test_window()
 
 void init_window(bool hidden)
 {
-#ifdef __ANDROID__
+#if WESNOTH_PLATFORM(MOBILE)
 	prefs::get().set_fullscreen(true);
-#endif
-#if defined(__APPLE__) && TARGET_OS_IPHONE
+#if WESNOTH_PLATFORM(IOS)
 	desktop::apple::install_keyboard_dismiss_toolbar();
+#endif
 #endif
 	// Dimensions
 	const point res = prefs::get().resolution();
