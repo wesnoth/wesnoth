@@ -603,7 +603,7 @@ template<class SocketPtr> void server_base::async_send_doc_queued(const SocketPt
 template<class SocketPtr> void server_base::async_send_error(SocketPtr socket, const std::string& msg, const char* error_code, const info_table& info)
 {
 	simple_wml::document doc;
-	doc.root().add_child("error").set_attr_dup("message", msg.c_str());
+	doc.root().add_child("error").set_attr_esc("message", msg);
 	if(*error_code != '\0') {
 		doc.child("error")->set_attr("error_code", error_code);
 	}
@@ -617,7 +617,7 @@ template void server_base::async_send_error<tls_socket_ptr>(tls_socket_ptr socke
 template<class SocketPtr> void server_base::async_send_warning(const SocketPtr& socket, const std::string& msg, const char* warning_code, const info_table& info)
 {
 	simple_wml::document doc;
-	doc.root().add_child("warning").set_attr_dup("message", msg.c_str());
+	doc.root().add_child("warning").set_attr_esc("message", msg);
 	if(*warning_code != '\0') {
 		doc.child("warning")->set_attr("warning_code", warning_code);
 	}
