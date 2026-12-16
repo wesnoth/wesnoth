@@ -366,8 +366,14 @@ public class InitActivity extends Activity {
 		updateMinSizeWarning();
 	}
 
-	/** Shows a warning when the window is smaller than the game's minimum size. */
+	/** Whether the too-small-window dialog has been shown by this activity. */
+	private boolean minSizeWarned = false;
+
+	/** Warns once when the window is smaller than the game's minimum size. */
 	private void updateMinSizeWarning() {
+		if (minSizeWarned) {
+			return;
+		}
 		int w, h;
 		if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.R) {
 			Rect bounds = getWindowManager().getCurrentWindowMetrics().getBounds();
@@ -379,14 +385,16 @@ public class InitActivity extends Activity {
 			w = metrics.widthPixels;
 			h = metrics.heightPixels;
 		}
-		TextView warning = findViewById(R.id.min_size_warning);
 		if (w >= BuildConfig.MIN_WINDOW_WIDTH && h >= BuildConfig.MIN_WINDOW_HEIGHT) {
-			warning.setVisibility(View.GONE);
 			return;
 		}
-		warning.setText("Minimum resolution is " + BuildConfig.MIN_WINDOW_WIDTH + "\u00d7" + BuildConfig.MIN_WINDOW_HEIGHT
-			+ " (current " + w + "\u00d7" + h + "), you may encounter issues");
-		warning.setVisibility(View.VISIBLE);
+		minSizeWarned = true;
+		new AlertDialog.Builder(this)
+			.setTitle("Small window (" + w + "\u00d7" + h + ")")
+			.setMessage("Wesnoth needs at least " + BuildConfig.MIN_WINDOW_WIDTH + "\u00d7" + BuildConfig.MIN_WINDOW_HEIGHT
+				+ ". Some screens may not fit.")
+			.setPositiveButton("OK", null)
+			.show();
 	}
 
 	private void launchWesnoth() {
