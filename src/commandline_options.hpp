@@ -205,6 +205,8 @@ public:
 	std::vector<std::string> unit_test;
 	/** True if --unit is used and --showgui is not present. */
 	bool headless_unit_test;
+	/** True if --keep-wml-test-replays was given on the command line. */
+	bool keep_wml_test_replays;
 	/** True if --noreplaycheck was given on the command line. Dependent on --unit. */
 	bool noreplaycheck;
 	/** True if --mp-test was given on the command line. */

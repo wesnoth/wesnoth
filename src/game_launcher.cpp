@@ -558,7 +558,7 @@ game_launcher::unit_test_result game_launcher::single_unit_test()
 	}
 
 	savegame::replay_savegame save(state_, compression::format::none);
-	save.save_game_automatic(false, "unit_test_replay");
+	save.save_game_automatic();
 
 #ifdef __cpp_aggregate_paren_init
 	load_data_.emplace(
@@ -585,6 +585,10 @@ game_launcher::unit_test_result game_launcher::single_unit_test()
 	} catch(const wml_exception& e) {
 		PLAIN_LOG << "WML Exception while playing replay: " << e.dev_message;
 		return unit_test_result::TEST_FAIL_PLAYING_REPLAY;
+	}
+
+	if(!cmdline_opts_.keep_wml_test_replays) {
+		savegame::save_index_class::default_saves_dir()->delete_game(save.filename());
 	}
 
 	return pass_victory_or_defeat(game_res);

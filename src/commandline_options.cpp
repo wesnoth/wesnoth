@@ -141,6 +141,7 @@ commandline_options::commandline_options(const std::vector<std::string>& args)
 	, list_wml_tests(false)
 	, unit_test()
 	, headless_unit_test(false)
+	, keep_wml_test_replays(false)
 	, noreplaycheck(false)
 	, mptest(false)
 	, print_usercache_path(false)
@@ -292,6 +293,7 @@ commandline_options::commandline_options(const std::vector<std::string>& args)
 		("log-strict", po::value<std::string>(), "sets the strict level of the logger. any messages sent to log domains of this level or more severe will cause the unit test to fail regardless of the victory result.")
 		("nobanner", "suppress startup banner.")
 		("noreplaycheck", "don't try to validate replay of unit test.")
+		("keep-wml-test-replays", "do not delete WML test replays.")
 		("mp-test", "load the test mp scenarios.")
 		;
 
@@ -502,6 +504,7 @@ commandline_options::commandline_options(const std::vector<std::string>& args)
 	}
 	if(vm.count("showgui"))
 		headless_unit_test = false;
+	if(vm.count("keep-wml-test-replays")) keep_wml_test_replays = true;
 	if(vm.count("noreplaycheck"))
 		noreplaycheck = true;
 	if(vm.count("turns"))
