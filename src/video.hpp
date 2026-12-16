@@ -200,10 +200,10 @@ rect draw_area();
  * Returns the size of the final render target. This is irrelevant
  * for most purposes. Use game_canvas_size() in stead.
  */
-point output_size();
+point window_output_size();
 
-/** {0, 0, output_size().x, output_size().y} */
-rect output_area();
+/** {0, 0, window_output_size().x, window_output_size().y} */
+rect window_output_area();
 
 /**
  * Returns the size of the window in display units / screen coordinates.
@@ -228,7 +228,7 @@ rect input_area();
 
 /**
  * Get the current active pixel scale multiplier.
- * This is equal to output_size() / game_canvas_size().
+ * This is equal to window_output_size() / game_canvas_size().
  * Currently it is always integer, and the same in both dimensions.
  *
  * This may differ from prefs::get().pixel_scale() in some cases,

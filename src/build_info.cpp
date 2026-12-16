@@ -578,7 +578,7 @@ list_formatter video_settings_report_internal(const std::string& heading = "")
 	fmt.insert("SDL video drivers", format_sdl_driver_list(drivers, current_driver));
 	fmt.insert("Window size", geometry_to_string(video::current_resolution()));
 	fmt.insert("Game canvas size", geometry_to_string(video::game_canvas_size()));
-	fmt.insert("Final render target size", geometry_to_string(video::output_size()));
+	fmt.insert("Final render target size", geometry_to_string(video::window_output_size()));
 	fmt.insert("Render refresh rate", std::to_string(video::current_refresh_rate()));
 	fmt.insert("Screen refresh rate", std::to_string(video::native_refresh_rate()));
 	fmt.insert("Content scaling", utils::charconv_buffer(video::content_scaling()).to_string());
