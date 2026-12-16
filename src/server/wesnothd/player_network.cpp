@@ -31,11 +31,12 @@ void truncate_message(const simple_wml::string_span& str, simple_wml::node& mess
 	// testing for msg.size() is not sufficient but we're not getting false negatives
 	// and it's cheaper than always converting to std::u32string.
 	if(str.size() > static_cast<int>(chat_message::max_message_length)) {
-		std::string tmp(str.begin(), str.end());
+		// Truncate the real content: cutting the raw text could split an escaped double quote.
+		std::string tmp = str.to_unescaped_string();
 		// The string can contain utf-8 characters so truncate as std::u32string otherwise
 		// a corrupted utf-8 string can be returned.
 		utf8::truncate_as_ucs4(tmp, max_message_length);
-		message.set_attr_dup("message", tmp.c_str());
+		message.set_attr_esc("message", tmp);
 	}
 }
 
