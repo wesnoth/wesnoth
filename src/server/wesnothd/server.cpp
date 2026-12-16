@@ -385,7 +385,7 @@ void server::setup_handlers()
 	SETUP_HANDLER("pm", &server::pm_handler);
 	SETUP_HANDLER("privatemsg", &server::pm_handler);
 	SETUP_HANDLER("msg", &server::msg_handler);
-	SETUP_HANDLER("lobbymsg", &server::msg_handler);
+	SETUP_HANDLER("lobbymsg", &server::lobbymsg_handler);
 	SETUP_HANDLER("status", &server::status_handler);
 	SETUP_HANDLER("clones", &server::clones_handler);
 	SETUP_HANDLER("bans", &server::bans_handler);
