@@ -142,7 +142,6 @@ commandline_options::commandline_options(const std::vector<std::string>& args)
 	, unit_test()
 	, headless_unit_test(false)
 	, noreplaycheck(false)
-	, mptest(false)
 	, print_usercache_path(false)
 	, usercache_dir()
 	, print_userdata_path(false)
@@ -292,7 +291,6 @@ commandline_options::commandline_options(const std::vector<std::string>& args)
 		("log-strict", po::value<std::string>(), "sets the strict level of the logger. any messages sent to log domains of this level or more severe will cause the unit test to fail regardless of the victory result.")
 		("nobanner", "suppress startup banner.")
 		("noreplaycheck", "don't try to validate replay of unit test.")
-		("mp-test", "load the test mp scenarios.")
 		;
 
 	po::options_description parsing_opts("WML parsing options");
@@ -305,9 +303,9 @@ commandline_options::commandline_options(const std::vector<std::string>& args)
 		("diff,D", po::value<two_strings>()->multitoken(), "diff two preprocessed WML documents." IMPLY_TERMINAL)
 		("output,o", po::value<std::string>(), "output to specified file")
 		("patch,P", po::value<two_strings>()->multitoken(), "apply a patch to a preprocessed WML document." IMPLY_TERMINAL)
-		("preprocess,p", po::value<two_strings>()->multitoken(), "requires two arguments: <file/folder> <target directory>. Preprocesses a specified file/folder. The preprocessed file(s) will be written in the specified target directory: a plain cfg file and a processed cfg file." IMPLY_TERMINAL)
+		("preprocess,p", po::value<two_strings>()->multitoken(), "requires two arguments: <file/folder> <target directory>. Preprocesses a specified file/folder. The preprocessed file(s) will be written in the specified target directory: a plain cfg file and a processed cfg file. The common macros from the 'data/core/macros' directory will be preprocessed before the specified resources, unless '--preprocess-defines=SKIP_CORE' is used as well." IMPLY_TERMINAL)
 		("preprocess-string", po::value<std::string>(), "preprocesses the given string." IMPLY_TERMINAL)
-		("preprocess-defines", po::value<std::string>(), "comma separated list of defines to be used by '--preprocess' command. If 'SKIP_CORE' is in the define list the data/core won't be preprocessed. Example: --preprocess-defines=FOO,BAR")
+		("preprocess-defines", po::value<std::string>(), "comma separated list of defines to be used by the preprocessor. Example: --preprocess-defines=FOO,BAR")
 		("preprocess-input-macros", po::value<std::string>(), "used only by the '--preprocess' command. Specifies source file <arg> that contains [preproc_define]s to be included before preprocessing.")
 		("preprocess-output-macros", po::value<std::string>()->implicit_value(std::string()), "used only by the '--preprocess' command. Will output all preprocessed macros in the target file <arg>. If the file is not specified the output will be file '_MACROS_.cfg' in the target directory of preprocess's command.")
 		;
@@ -401,8 +399,6 @@ commandline_options::commandline_options(const std::vector<std::string>& args)
 		parse_log_strictness(vm["log-strict"].as<std::string>());
 	if(vm.count("max-fps"))
 		max_fps = vm["max-fps"].as<int>();
-	if(vm.count("mp-test"))
-		mptest = true;
 	if(vm.count("multiplayer"))
 		multiplayer = true;
 	if(vm.count("multiplayer-repeat"))

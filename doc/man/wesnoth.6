@@ -191,9 +191,6 @@ together with
 .B --multiplayer
 as explained below.
 .TP
-.B --mp-test
-load the test mp scenarios.
-.TP
 .B --new-widgets
 there is a new WIP widget toolkit, this option enables it. This is very experimental, don't fill bug reports since most are known. Parts of the library are deemed stable and will work without this switch.
 .TP
@@ -243,12 +240,17 @@ Outputs the patched WML to standard output or to the file indicated by
 .IR --output .
 .TP
 .BI -p,\ --preprocess \ source-file/folder \  target-directory
-preprocesses a specified file/folder. For each file(s) a plain .cfg file and a processed .cfg
-file will be written in specified target directory. If a folder is specified, it will
-be preprocessed recursively based on the known preprocessor rules. The common macros
-from the "data/core/macros" directory will be preprocessed before the specified resources.
-Example:
-.B -p ~/wesnoth/data/campaigns/tutorial ~/result.
+preprocesses a specified file or folder. For each file, a plain .cfg file and a
+processed .cfg file will be written in the specified target directory. If a
+folder is specified, it will be preprocessed recursively based on the known
+preprocessor rules.
+.IP
+The common macros from the
+.B "data/core/macros"
+directory will be preprocessed before the specified resources, unless
+.B --preprocess-defines=SKIP_CORE
+is used as well.
+.IP
 For details regarding the preprocessor visit:
 https://wiki.wesnoth.org/PreprocessorRef#Command-line_preprocessor.
 .TP
@@ -256,13 +258,12 @@ https://wiki.wesnoth.org/PreprocessorRef#Command-line_preprocessor.
 preprocesses a given string and writes the output to stdout.
 .TP
 .BI --preprocess-defines= DEFINE1 , DEFINE2 , ...
-comma separated list of defines to be used by the
-.B --preprocess
-or
-.B --preprocess-string
-command. If
-.B SKIP_CORE
-is in the define list the "data/core" directory won't be preprocessed.
+comma separated list of names which will be defined during the preprocessing.
+This means that
+.EX
+#ifdef DEFINE1
+.EE
+will treat the condition as true.
 .TP
 .BI --preprocess-input-macros \ source-file
 used only by the
