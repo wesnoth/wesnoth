@@ -232,29 +232,23 @@ void unit_preview_pane::print_attack_details(
 		std::string r_type = all_damage_types.first;
 		std::set<std::string> alt_types = all_damage_types.second;
 		const std::string type_png = std::string("icons/profiles/") + r_type + ".png~SCALE_INTO(16,16)";
-		//define alt_type string and icons if one and no more [damage_type]alternative_type= active in preview.
-		std::string alt_type;
-		std::string alt_type_png;
-		if(alt_types.size() == 1) {
-			alt_type = *alt_types.begin();
-			alt_type_png = std::string("icons/profiles/") + alt_type + ".png~SCALE_INTO(16,16)";
-			alt_type = string_table["type_" + alt_type];
-		}
-		const bool range_png_exists = ::image::exists(range_png);
-		bool type_png_exists = ::image::exists(type_png);
-		//don't check existence of second damage type icon if alt_types empty.
-		if(!alt_types.empty()) {
-			type_png_exists &= ::image::exists(alt_type_png);
-		}
+		bool type_png_exists = false;
+		t_string type = string_table["type_" + r_type];
 
-		const t_string& range = string_table["range_" + a.range()];
-		r_type = string_table["type_" + r_type];
-		t_string type = r_type;
-		// Because type and other variable used for tooltips used only if range or type(s) don't have icons'
-		// all type can be added here.
-		for(auto alt_t : alt_types){
+		std::vector<std::string> pngs{ type_png };
+		for(const auto& alt_t : alt_types) {
+			pngs.push_back("icons/profiles/" + alt_t + ".png~SCALE_INTO(16,16)");
 			type += ", " + string_table["type_" + alt_t];
 		}
+		const int width = 16 * pngs.size() + 2 * (pngs.size() - 1); // 2px gap
+		std::string type_img = "misc/blank.png~CROP(0,0," + std::to_string(width) + ",16)";
+		for(std::size_t i = 0; i < pngs.size(); ++i) {
+			type_img += "~BLIT(" + pngs[i] + "," + std::to_string(18 * i) + ",0)";
+			type_png_exists &= ::image::exists(pngs[i]);
+		}
+
+		const bool range_png_exists = ::image::exists(range_png);
+		const t_string& range = string_table["range_" + a.range()];
 
 		const std::string dmg_label = markup::span_color(
 			font::unit_type_color, a.damage(), font::weapon_numbers_sep, a.num_attacks(), " ", a.name());
@@ -263,15 +257,13 @@ void unit_preview_pane::print_attack_details(
 			"item_image",
 			{
 				{ "image_range", { { "label", range_png } } },
-				{ "image_type", { { "label", type_png } } },
-				{ "image_second_type", { { "label", alt_type_png } } },
+				{ "image_type", { { "label", type_img } } },
 				{ "name", { { "label", dmg_label }, { "use_markup", "true" } } },
 			}
 		);
 
 		subsection.find_widget<styled_widget>("image_range", true).set_tooltip(range);
-		subsection.find_widget<styled_widget>("image_type", true).set_tooltip(r_type);
-		subsection.find_widget<styled_widget>("image_second_type", true).set_tooltip(alt_type);
+		subsection.find_widget<styled_widget>("image_type", true).set_tooltip(type);
 
 		if(!range_png_exists || !type_png_exists) {
 			add_name_tree_node(
