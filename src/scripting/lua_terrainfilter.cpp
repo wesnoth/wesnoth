@@ -686,7 +686,7 @@ int intf_mg_get_locations(lua_State* L)
 	const auto f = luaW_check_mgfilter(L, 2, true);
 	location_set res;
 	LOG_LMG <<  "map:get_locations vaidargs";
-	if(!lua_isnone(L, 3)) {
+	if(!lua_isnoneornil(L, 3)) {
 		LOG_LMG <<  "map:get_locations some locations";
 		location_set s = luaW_to_locationset(L, 3);
 		LOG_LMG <<  "map:get_locations #args = " << s.size();
