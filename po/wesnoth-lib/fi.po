@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: Battle for Wesnoth 0.8.2-CVS\n"
 "Report-Msgid-Bugs-To: https://bugs.wesnoth.org/\n"
 "POT-Creation-Date: 2026-11-19 18:47-0600\n"
-"PO-Revision-Date: 2025-10-29 00:04+0200\n"
+"PO-Revision-Date: 2026-12-16 00:36+0200\n"
 "Last-Translator: Jaakko Saarikko <jaakko.saarikko@protonmail.com>\n"
 "Language-Team: Finnish <http://wiki.wesnoth.org/FinnishTranslation>\n"
 "Language: fi\n"
@@ -19,7 +19,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Poedit 3.7\n"
+"X-Generator: Poedit 3.10\n"
 
 #. [ai]: id=ai_default_rca
 #: data/ai/ais/ai_default_rca.cfg:9
@@ -3081,7 +3081,7 @@ msgstr "Puolustaja"
 #. This one is the page title, shown in bold.
 #: data/gui/themes/default/dialogs/campaign_dialog.cfg:208
 msgid "campaign_landing^Welcome to Wesnoth v1.20"
-msgstr ""
+msgstr "Tervetuloa Wesnothin versioon 1.20"
 
 #. [label]
 #: data/gui/themes/default/dialogs/campaign_dialog.cfg:210
@@ -3093,6 +3093,12 @@ msgid ""
 "style='italic'>Heir to the Throne</span>. The intended way to learn both the "
 "story and the game mechanics is to play the campaigns in that order."
 msgstr ""
+"<b>Jos olet uusi Wesnothin pelaaja</b>, ensimmäinen juonikaari alkaa <span "
+"color='#e1e119' style='italic'>Etelän vartiosto</span> kampanjasta ja etenee "
+"vasemmalla listatussa järjestyksessä päättyen puoli vuosisataa myöhemmin "
+"kampanjaan <span color='#e1e119' style='italic'>Valtaistuimen perillinen</"
+"span>. Sekä tarinan että pelimekaniikan oppimiseksi kampanjat on tarkoitettu "
+"pelattavaksi tässä järjestyksessä."
 
 #. [label]
 #: data/gui/themes/default/dialogs/campaign_dialog.cfg:212
@@ -3100,6 +3106,7 @@ msgid ""
 "campaign_landing^<b>If you’re a returning player</b>, you’ll notice a number "
 "of changes since v1.18:"
 msgstr ""
+"<b>Jos olet palaava pelaaja</b>, huomaat useita muutoksia versiosta 1.18:"
 
 #. [label]
 #: data/gui/themes/default/dialogs/campaign_dialog.cfg:214
@@ -3109,6 +3116,11 @@ msgid ""
 "Konrad unique recruits, companions, or items. The original campaign is still "
 "available as <i>Heir to the Throne, Classic</i>."
 msgstr ""
+"<span color='#e1e119' style='italic'>Valtaistuimen perillinen</span> "
+"sisältää nyt avoimen maailman ja 33 haarautuvaa skenaariota, joista jokainen "
+"palkitsee Konradin ainutlaatuisilla värvättävillä joukoilla, kumppaneilla "
+"tai esineillä. Alkuperäinen kampanja on edelleen pelattavissa nimellä "
+"<i>Valtaistuimen perillinen, klassinen</i>."
 
 #. [label]
 #: data/gui/themes/default/dialogs/campaign_dialog.cfg:216
@@ -3119,6 +3131,10 @@ msgid ""
 "orcs of the north. Choose between 23 magic spells as you bear witness to the "
 "rise of a tyrant."
 msgstr ""
+"<span color='#e1e119' style='italic'>Kavaltajan uhkapeli</span> korvaa "
+"kampanjan <i>Delfadorin muistelmat</i>. Seuraa nuorta maagia Alduinin "
+"rannoilta kuninkaan saleihin hänen sotiessaan pohjoisen raivokkaita örkkejä "
+"vastaan. Valitse 23 taian väliltä todistaessasi tyrannin nousua."
 
 #. [label]
 #: data/gui/themes/default/dialogs/campaign_dialog.cfg:218
@@ -3127,6 +3143,9 @@ msgid ""
 "our first troll campaign. Lead the Golden Flame Tribe out from the bowels of "
 "Irdya and up to the surface world — but beware what awaits you there."
 msgstr ""
+"<span color='#e1e119' style='italic'>Hämärän aamunkoitto</span> on "
+"ensimmäinen peikkokampanjamme. Johdata Kultaisen liekin heimo ulos Irdyan "
+"syvyyksistä maan pinnalle, mutta varo mitä siellä odottaa."
 
 #. [label]
 #: data/gui/themes/default/dialogs/campaign_dialog.cfg:220
@@ -3136,6 +3155,10 @@ msgid ""
 "the Bay of Pearls. When corsairs strike, the villagers must join forces with "
 "the local merfolk and take the fight to the pirates."
 msgstr ""
+"<span color='#e1e119' style='italic'>Helmiä ja merirosvoja</span> on uusi "
+"aloittelijaystävällinen kampanja, joka sijoittuu hiljaiseen kalastajakylään "
+"Helmienlahdella. Kun merirosvot hyökkäävät, kyläläisten on yhdistettävä "
+"voimansa paikallisen merenväen kanssa ja vietävä taistelu merirosvojen luo."
 
 #. [label]
 #: data/gui/themes/default/dialogs/campaign_dialog.cfg:222
@@ -3146,6 +3169,11 @@ msgid ""
 "original tutorial is still available as part of <i>Heir to the Throne, "
 "Classic</i>."
 msgstr ""
+"<span color='#e1e119' style='italic'>Etelän vartiosto</span> kampanjaa on "
+"uudistettu merkittävästi, ja se korvaa nyt perinteisen <i>Taistelukoulutus</"
+"i> tutoriaalin. Delfadorin opetusta kaipaaville pelaajille alkuperäinen "
+"opetusosio on edelleen saatavilla osana kampanjaa <i>Valtaistuimen "
+"perillinen, klassinen</i>."
 
 #. [label]
 #: data/gui/themes/default/dialogs/campaign_dialog.cfg:224
@@ -3155,6 +3183,11 @@ msgid ""
 "AI, a new Thunderer advancement, a redesign of <i>High Pass</i>, and the re-"
 "addition of the formerly removed <i>Mages and Drakes</i>."
 msgstr ""
+"<span color='#e1e119' style='italic'>Thursaganin vasara</span > kampanja on "
+"saanut parannuksia, kuten tarinamuutoksia, kehittyneemmän vihollistekoälyn, "
+"uuden ylenemistason ukkoskääpiölle, <i>Korkiasola</i> skenaarion "
+"uudelleensuunnittelun sekä aiemmin poistetun <i>Maagit ja draakit</i> "
+"-skenaarion paluun."
 
 #. [label]
 #: data/gui/themes/default/dialogs/campaign_dialog.cfg:226
@@ -3165,6 +3198,12 @@ msgid ""
 "and dialogue sequences were changed for better continuity with other "
 "campaigns."
 msgstr ""
+"<span color='#e1e119' style='italic'>Kohtalon tuulet</span> kampanjaa on "
+"tasapainotettu uudelleen huomattavasti pienemmillä kutsuntakustannuksilla, "
+"uudistetuilla villieläinten luontipisteillä ja tekoälyllä sekä paljon "
+"suuremmalla kampanjan puolivälin taistelulla. Useita hahmoja ja "
+"dialogikohtauksia on muutettu yhtenäisyyden parantamiseksi muiden "
+"kampanjoiden kanssa."
 
 #. [label]
 #: data/gui/themes/default/dialogs/campaign_dialog.cfg:228
@@ -3172,6 +3211,8 @@ msgid ""
 "campaign_landing^For a full list of changes, consult our official changelog "
 "at https://www.wesnoth.org/start/1.20/"
 msgstr ""
+"Täydellinen luettelo muutoksista löytyy virallisesta muutoslokistamme "
+"osoitteessa https://www.wesnoth.org/start/1.20/"
 
 #. [label]
 #: data/gui/themes/default/dialogs/campaign_dialog.cfg:249
@@ -4457,7 +4498,7 @@ msgstr "Poistaa nykyisen kirjanmerkin"
 #. [button]: id=open_ext
 #: data/gui/themes/default/dialogs/file_dialog.cfg:319
 msgid "Open External"
-msgstr ""
+msgstr "Avaa ulkoinen"
 
 #. [button]: id=open_ext
 #: data/gui/themes/default/dialogs/file_dialog.cfg:320
@@ -5078,10 +5119,8 @@ msgstr "Näytä merkit"
 
 #. [toggle_button]: id=contents
 #: data/gui/themes/default/dialogs/help_browser.cfg:125
-#, fuzzy
-#| msgid "Show Credits"
 msgid "Show Topics"
-msgstr "Näytä pelin tekijät"
+msgstr "Näytä aiheet"
 
 #. [text_box]: id=filter_box
 #: data/gui/themes/default/dialogs/help_browser.cfg:163
@@ -5160,10 +5199,8 @@ msgstr "Pelinhaku"
 #. saved settings to start a game with, such as era, map, fog, etc
 #: data/gui/themes/default/dialogs/lobby_main.cfg:102
 #: src/gui/dialogs/multiplayer/mp_create_game.cpp:129
-#, fuzzy
-#| msgid "Reset"
 msgid "Presets"
-msgstr "Palauta"
+msgstr "Esiasetukset"
 
 #. [label]: id=map
 #: data/gui/themes/default/dialogs/lobby_main.cfg:153
@@ -5177,10 +5214,8 @@ msgstr "Liittyminen vaatii salasanan"
 
 #. [button]: id=delete_preset
 #: data/gui/themes/default/dialogs/lobby_main.cfg:305
-#, fuzzy
-#| msgid "Delete Unit"
 msgid "Delete this preset"
-msgstr "Poista yksikkö"
+msgstr "Poista tämä esiasetus."
 
 #. [toggle_button]: id=filter_vacant_slots
 #: data/gui/themes/default/dialogs/lobby_main.cfg:477
@@ -5888,10 +5923,8 @@ msgstr "Kartan koko:"
 #: data/gui/themes/default/dialogs/mp_create_game/default_resolution.cfg:460
 #: data/gui/themes/default/dialogs/mp_create_game/small_resolution.cfg:378
 #: data/gui/themes/default/dialogs/mp_create_game/tiny_resolution.cfg:335
-#, fuzzy
-#| msgid "Saved Games"
 msgid "Save Preset"
-msgstr "Tallennetut pelit"
+msgstr "Tallenna esiasetus."
 
 #. [row]
 #: data/gui/themes/default/dialogs/mp_faction_select.cfg:210
@@ -6216,14 +6249,12 @@ msgstr "Älä salli automaattisia liikkeitä vuoron alussa"
 #. [toggle_button]: id=show_turn_dialog
 #: data/gui/themes/default/dialogs/preferences/01_general.cfg:114
 msgid "Turn prompt"
-msgstr ""
+msgstr "Vuoroilmoitus"
 
 #. [toggle_button]: id=show_turn_dialog
 #: data/gui/themes/default/dialogs/preferences/01_general.cfg:115
-#, fuzzy
-#| msgid "Display a dialog at the beginning of your turn"
 msgid "Display a prompt at the beginning of your turn"
-msgstr "Näytä ilmoitus vuorosi alussa"
+msgstr "Näytä ilmoitus oman vuorosi alussa"
 
 #. [toggle_button]: id=whiteboard_on_start
 #: data/gui/themes/default/dialogs/preferences/01_general.cfg:128
@@ -6536,7 +6567,7 @@ msgstr "Hyväksy"
 #. [button]: id=custom_orb_color
 #: data/gui/themes/default/dialogs/preferences/03_display.cfg:375
 msgid "Customize orb colors"
-msgstr ""
+msgstr "Muokkaa pallojen värejä"
 
 #. [button]: id=custom_orb_color
 #: data/gui/themes/default/dialogs/preferences/03_display.cfg:377
@@ -6545,10 +6576,8 @@ msgstr ""
 
 #. [button]: id=custom_reach_map
 #: data/gui/themes/default/dialogs/preferences/03_display.cfg:391
-#, fuzzy
-#| msgid "Custom Maps"
 msgid "Customize reach map"
-msgstr "Kustomoidut kartat"
+msgstr "Mukauta liikkuma-aluetta"
 
 #. [button]: id=custom_reach_map
 #: data/gui/themes/default/dialogs/preferences/03_display.cfg:392
@@ -7384,10 +7413,8 @@ msgid "$title ($count/$total)"
 msgstr ""
 
 #: src/gui/dialogs/achievements_dialog.cpp:138
-#, fuzzy
-#| msgid "Completed: Gold"
 msgid "Completed $count/$total"
-msgstr "Läpäisty: Kulta"
+msgstr "Läpäisty: $count/$total"
 
 #: src/gui/dialogs/addon/addon_server_info.cpp:95
 #: src/gui/dialogs/addon/addon_server_info.cpp:120
@@ -7801,10 +7828,8 @@ msgstr ""
 
 #: src/gui/dialogs/editor/custom_tod.cpp:171
 #: src/gui/dialogs/editor/edit_unit.cpp:295
-#, fuzzy
-#| msgid "Choose Player"
 msgid "Choose File"
-msgstr "Valitse pelaaja"
+msgstr "Valitse tiedosto"
 
 #: src/gui/dialogs/editor/custom_tod.cpp:182
 #: src/gui/dialogs/editor/edit_unit.cpp:306
@@ -7927,10 +7952,8 @@ msgid "healer"
 msgstr "parantaja"
 
 #: src/gui/dialogs/editor/edit_unit.cpp:927
-#, fuzzy
-#| msgid "Save already exists. Do you want to overwrite it?"
 msgid "Unsaved changes will be lost. Do you want to leave?"
-msgstr "Tallennus on jo olemassa. Haluatko korvata sen?"
+msgstr "Tallentamattomat muutokset menetetään. Haluatko poistua?"
 
 #: src/gui/dialogs/editor/edit_unit.cpp:946
 msgid "Unit type saved."
@@ -7959,10 +7982,8 @@ msgid "Find File"
 msgstr "Etsi tiedosto"
 
 #: src/gui/dialogs/file_dialog.cpp:191
-#, fuzzy
-#| msgid "Generate name"
 msgid "enter filename"
-msgstr "Generoi nimi"
+msgstr "syötä tiedostonimi"
 
 #: src/gui/dialogs/file_dialog.cpp:201
 msgid "invalid extension (use $extensions)"
@@ -8623,7 +8644,7 @@ msgstr ""
 
 #: src/gui/dialogs/statistics_dialog.cpp:340
 msgid "stats^Recruits"
-msgstr "stats^Värvätyt"
+msgstr "Värvätyt"
 
 #: src/gui/dialogs/statistics_dialog.cpp:341
 msgid "Recalls"
