@@ -371,7 +371,9 @@ std::shared_ptr<sound::music_track> choose_track()
 
 	std::shared_ptr next_track = playlist[next_index];
 	DBG_AUDIO << "Next track will be " << next_track->file_path();
-	played_before.push_back(current_track->file_path());
+	if(current_track) {
+		played_before.push_back(current_track->file_path());
+	}
 	return next_track;
 }
 
