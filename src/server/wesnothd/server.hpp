@@ -82,6 +82,17 @@ public:
 		);
 	}
 	void send_to_lobby(simple_wml::document& data, utils::optional<player_iterator> exclude = {});
+
+	/** @return The connected player with the given name, if there is one. */
+	utils::optional<player_iterator> find_player(const std::string& name) const
+	{
+		const auto player = players_by_name().find(name);
+		if(player == players_by_name().end()) {
+			return utils::nullopt;
+		}
+		return player_connections_.project<0>(player);
+	}
+
 	void send_to_player(player_iterator player, simple_wml::document& data) {
 		utils::visit(
 			[this, &data](auto&& socket) { async_send_doc_queued(socket, data); },

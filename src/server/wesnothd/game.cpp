@@ -76,7 +76,7 @@ namespace wesnothd
 int game::id_num = 1;
 int game::db_id_num = 1;
 
-game::game(wesnothd::server& server, player_connections& player_connections,
+game::game(wesnothd::server& server,
 		player_iterator host,
 		queue_type::type queue_type,
 		int queue_id,
@@ -84,7 +84,6 @@ game::game(wesnothd::server& server, player_connections& player_connections,
 		bool save_replays,
 		const std::string& replay_save_path)
 	: server(server)
-	, player_connections_(player_connections)
 	, id_(id_num++)
 	, db_id_(db_id_num++)
 	, name_(name)
@@ -1963,12 +1962,7 @@ std::string game::debug_sides_info() const
 
 utils::optional<player_iterator> game::find_user(const simple_wml::string_span& name)
 {
-	auto player { player_connections_.get<name_t>().find(name.to_string()) };
-	if(player != player_connections_.get<name_t>().end()) {
-		return player_connections_.project<0>(player);
-	} else {
-		return {};
-	}
+	return server.find_player(name.to_string());
 }
 
 void game::send_and_record_server_message(const char* message, utils::optional<player_iterator> exclude)

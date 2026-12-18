@@ -36,7 +36,7 @@ class server;
 class game
 {
 public:
-	game(wesnothd::server& server, player_connections& player_connections,
+	game(wesnothd::server& server,
 			player_iterator host,
 			queue_type::type queue_type,
 			int queue_id,
@@ -868,7 +868,6 @@ private:
 
 	/** The wesnothd server instance this game exists on. */
 	wesnothd::server& server;
-	player_connections& player_connections_;
 
 	/**
 	 * Incremented to retrieve a unique ID for game instances within wesnothd.

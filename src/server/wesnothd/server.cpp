@@ -1305,14 +1305,14 @@ void server::handle_whisper(player_iterator player, simple_wml::node& whisper)
 
 	whisper.set_attr_dup("sender", player->name().c_str());
 
-	auto receiver_iter = players_by_name().find(whisper["receiver"].to_string());
-	if(receiver_iter == players_by_name().end()) {
+	const auto receiver = find_player(whisper["receiver"].to_string());
+	if(!receiver) {
 		send_server_message(player, "Can't find '" + whisper["receiver"].to_string() + "'.", "error");
 		return;
 	}
 
 	auto g = player->get_game();
-	if(g && g->started() && g->is_player(player_connections_.project<0>(receiver_iter))) {
+	if(g && g->started() && g->is_player(*receiver)) {
 		send_server_message(player, "You cannot send private messages to players in a running game you observe.", "error");
 		return;
 	}
@@ -1325,7 +1325,7 @@ void server::handle_whisper(player_iterator player, simple_wml::node& whisper)
 	const simple_wml::string_span& msg = trunc_whisper["message"];
 	chat_message::truncate_message(msg, trunc_whisper);
 
-	send_to_player(player_connections_.project<0>(receiver_iter), cwhisper);
+	send_to_player(*receiver, cwhisper);
 }
 
 void server::handle_query(player_iterator iter, simple_wml::node& query)
@@ -1514,7 +1514,7 @@ void server::handle_create_game(player_iterator player, simple_wml::node& create
 	// and set the player as the host/owner.
 	player_connections_.modify(player, [this, player, &game_name, queue_type, queue_id](player_record& host_record) {
 		host_record.get_game().reset(
-			new wesnothd::game(*this, player_connections_, player, queue_type, queue_id, game_name, save_replays_, replay_save_path_),
+			new wesnothd::game(*this, player, queue_type, queue_id, game_name, save_replays_, replay_save_path_),
 			std::bind(&server::cleanup_game, this, std::placeholders::_1)
 		);
 	});
@@ -2590,14 +2590,14 @@ void server::roll_handler(const std::string& issuer_name,
 
 	*out << "You rolled a die [1 - " + parameters + "] and got a " + value + ".";
 
-	auto player_ptr = players_by_name().find(issuer_name);
-	if(player_ptr == players_by_name().end()) {
+	const auto player = find_player(issuer_name);
+	if(!player) {
 		return;
 	}
 
-	auto g_ptr = player_ptr->get_game();
+	auto g_ptr = (*player)->get_game();
 	if(g_ptr) {
-		g_ptr->send_server_message_to_all(issuer_name + " rolled a die [1 - " + parameters + "] and got a " + value + ".", player_connections_.project<0>(player_ptr));
+		g_ptr->send_server_message_to_all(issuer_name + " rolled a die [1 - " + parameters + "] and got a " + value + ".", *player);
 	} else {
 		*out << " (The result is shown to others only in a game.)";
 	}
