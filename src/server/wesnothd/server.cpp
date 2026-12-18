@@ -2291,7 +2291,7 @@ void server::remove_player(player_iterator iter)
 	const std::shared_ptr<game> g = iter->get_game();
 	bool game_ended = false;
 	if(g) {
-		game_ended = g->remove_player(iter, true, false);
+		game_ended = g->remove_player(iter, true);
 	}
 
 	const simple_wml::node::child_list& users = games_and_users_list_.root().children("user");
