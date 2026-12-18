@@ -35,6 +35,10 @@ namespace game_config
  * Used to set and unset scoped defines to preproc_map
  *
  * This is preferred form to set defines that aren't global
+ *
+ * Movable but not copyable, on the assumption that there will be at most
+ * one instance of this with add_ == true per name, thus it can simply
+ * remove the define when it goes out of scope.
  **/
 template<typename T>
 class scoped_preproc_define_internal
@@ -42,6 +46,7 @@ class scoped_preproc_define_internal
 public:
 	scoped_preproc_define_internal(const scoped_preproc_define_internal&) = delete;
 	scoped_preproc_define_internal& operator=(const scoped_preproc_define_internal&) = delete;
+	scoped_preproc_define_internal& operator=(scoped_preproc_define_internal&&) = delete;
 
 	/**
 	 * Adds normal preproc define.
@@ -54,6 +59,16 @@ public:
 		if(add_) {
 			T::instance().add_define(name_);
 		}
+	}
+
+	/**
+	 * Move constructor, so that a std::vector of these can be used as a function return type.
+	 */
+	scoped_preproc_define_internal(scoped_preproc_define_internal&& other)
+	: scoped_preproc_define_internal(std::move(other.name_), other.add_)
+	{
+		// this object will now do the cleanup that other would have done, if any
+		other.add_ = false;
 	}
 
 	/**
