@@ -100,12 +100,12 @@ using index_by_socket = bmi::ordered_unique<bmi::tag<socket_t>, extract_by_socke
 using index_by_name   = bmi::hashed_unique<bmi::tag<name_t>, extract_by_name>;
 using index_by_game   = bmi::ordered_non_unique<bmi::tag<game_t>, extract_by_game>;
 
-using player_connections = boost::multi_index_container<player_record, bmi::indexed_by<index_by_socket, index_by_name, index_by_game>>;
+using player_connections = bmi::multi_index_container<player_record, bmi::indexed_by<index_by_socket, index_by_name, index_by_game>>;
 
-typedef player_connections::index<socket_t>::type player_by_socket;
-typedef player_connections::index<name_t>  ::type player_by_name;
-typedef player_connections::index<game_t>  ::type player_by_game;
+using player_by_socket = player_connections::index<socket_t>::type;
+using player_by_name   = player_connections::index<name_t>::type;
+using player_by_game   = player_connections::index<game_t>::type;
 
-typedef player_connections::const_iterator player_iterator;
+using player_iterator = player_connections::const_iterator;
 
 } // namespace wesnothd
