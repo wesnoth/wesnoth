@@ -207,7 +207,8 @@ void unit_preview_pane::print_attack_details(
 	T attacks,
 	const int attacks_left,
 	const int max_attacks,
-	tree_view_node& parent_node)
+	tree_view_node& parent_node,
+	const unit* u)
 {
 	if(attacks.empty()) {
 		return;
@@ -225,6 +226,7 @@ void unit_preview_pane::print_attack_details(
 
 	for(const auto& a : attacks) {
 		const std::string range_png = std::string("icons/profiles/") + a.range() + "_attack.png~SCALE_INTO(16,16)";
+		const auto ctx = specials_context_t::make({ u ? u->shared_from_this() : nullptr, u ? u->get_location() : map_location(), a.shared_from_this() }, {}, true);
 		std::pair<std::string, std::set<std::string>> all_damage_types = a.damage_types();
 		// if not [damage_type]replacement_type=  then all_damage_types.first = a.type().
 		std::string r_type = all_damage_types.first;
@@ -577,7 +579,7 @@ void unit_preview_pane::set_display_data(const unit& u)
 				);
 			}
 		}
-		print_attack_details(u.attacks(), u.attacks_left(), u.type().max_attacks(), tree_details_->get_root_node());
+		print_attack_details(u.attacks(), u.attacks_left(), u.type().max_attacks(), tree_details_->get_root_node(), &u);
 	}
 }
 
