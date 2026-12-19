@@ -42,6 +42,9 @@ jobs:
     steps:
     - { name: Checkout repository, uses: actions/checkout@v6, with: { submodules: "recursive" } }
 
+    - name: Mark workspace as safe for git
+      run: git config --global --add safe.directory "$GITHUB_WORKSPACE"
+
     - name: Install node for analyzing javascript
       uses: actions/setup-node@HEAD
       with:
