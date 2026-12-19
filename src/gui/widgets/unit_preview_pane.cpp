@@ -235,6 +235,8 @@ void unit_preview_pane::print_attack_details(
 		bool type_png_exists = false;
 		t_string type = string_table["type_" + r_type];
 
+		// type_png and elements of alt_types edited to images path and added to pngs vector, then all images will merged in same type_img image
+		// who will be used in "image_type" label. If an image of pngs vector don't exist, then type_png_exists will be false, and range and type will be displayed like text.
 		std::vector<std::string> pngs{ type_png };
 		for(const auto& alt_t : alt_types) {
 			pngs.push_back("icons/profiles/" + alt_t + ".png~SCALE_INTO(16,16)");
