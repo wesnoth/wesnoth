@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: wesnoth-lib\n"
 "Report-Msgid-Bugs-To: https://bugs.wesnoth.org/\n"
 "POT-Creation-Date: 2026-10-20 21:43-0500\n"
-"PO-Revision-Date: 2026-11-22 00:33+0000\n"
+"PO-Revision-Date: 2026-12-05 12:20+0000\n"
 "Last-Translator: Вуја <Byja@protonmail.com>\n"
 "Language-Team: Serbian\n"
 "Language: sr\n"
@@ -1386,13 +1386,13 @@ msgid ""
 "Merfolk and nagas have 60% defense in submerged villages, whereas land based "
 "units usually have a low defense."
 msgstr ""
-"<italic>text='Потопљена села'</italic> су домови водењака и змијског народа. "
-"Водена бића су ту „као код куће“, док се копнена тешко крећу и бране у "
-"таквим селима. Ипак, као и у сваком селу, сва бића ту могу да превију ране. "
-"Свака јединица смештена у селу може да поврати осам животних бодова сваког "
-"потеза или да се излечи од отрова.\n"
+"<italic>text='Потопљена села'</italic> су домови водењака и змијака. Водена "
+"бића су ту „као код куће“, док се копнена тешко крећу и бране у таквим "
+"селима. Ипак, као и у сваком селу, сва бића ту могу да превију ране. Свака "
+"јединица смештена у селу може да се излечи за осам животних бодова сваког "
+"потеза или да се прочисти од отрова.\n"
 "\n"
-"Водењаци и змије у потопљеним селима имају 60% одбране, а копнене јединице "
+"Водењаци и змијаци у потопљеним селима имају 60% одбране, а копнене јединице "
 "обично мање."
 
 #. [terrain_type]: id=village_overlay
@@ -1977,7 +1977,7 @@ msgstr ""
 "него гажење кроз плићак, а већини водених народа дају изузетно високу "
 "одбрану.\n"
 "\n"
-"Водењаци и змије на спрудовима имају 70% одбране."
+"Водењаци и змијаци на спрудовима имају 70% одбране."
 
 #. [terrain_type]: id=hills
 #: data/core/terrain.cfg:3308
@@ -2020,7 +2020,7 @@ msgstr ""
 "добијају додатак у одбрани. И они који живе у мочварама вешто користе овај "
 "терен као заклон.\n"
 "\n"
-"Већина јединица у мочварама има тек 30% одбране. Водењаци, змије и гуштери "
+"Већина јединица у мочварама има тек 30% одбране. Водењаци, змијаци и саури "
 "углавном имају 60%."
 
 #. [terrain_type]: id=shallow_water
@@ -2043,7 +2043,8 @@ msgstr ""
 "Изузетак су народи чија су тела створена за пливање: они добијају знатан "
 "додатак у одбрани и крећу се пуном брзином.\n"
 "\n"
-"Већина јединица у плићаку има тек 20 до 30% одбране, а змије и водењаци 60%."
+"Већина јединица у плићаку има тек 20 до 30% одбране, а змијаци и водењаци "
+"60%."
 
 #. [terrain_type]: id=castle
 #: data/core/terrain.cfg:3350
@@ -2088,8 +2089,8 @@ msgstr ""
 "пролаз. Јединице оптерећене тешким оклопом, као што су веснотска коњица и "
 "тешка пешадија, не могу ни да уђу у њих. Ни водени народи и бића попут "
 "водењака, са својим рибљим телима, не могу да се пењу уз стрме падине. "
-"Змијски народ је изузетак захваљујући снажним рукама и чврстим крљуштима. "
-"Патуљци и тролови потичу из планинских крајева и лако се крећу кроз њих.\n"
+"Змијаци су изузетак захваљујући снажним рукама и чврстим крљуштима. Патуљци "
+"и тролови потичу из планинских крајева и лако се крећу кроз њих.\n"
 "\n"
 "Већина јединица у планинама има око 60% одбране, а патуљци 70%."
 
@@ -2108,7 +2109,7 @@ msgstr ""
 "Већина јединица не може да уђе у дубоку воду: она припада јединицама које "
 "лете или изузетно добро пливају.\n"
 "\n"
-"Водењаци и змије у дубокој води имају 50% одбране и крећу се пуном брзином."
+"Водењаци и змијаци у дубокој води имају 50% одбране и крећу се пуном брзином."
 
 #. [terrain_type]: id=flat
 #: data/core/terrain.cfg:3387 data/core/terrain.cfg:3388
@@ -2206,8 +2207,8 @@ msgstr ""
 "<italic>text='Села'</italic> су свака група грађевина, људских или других.\n"
 "Готово све јединице, чак и коњица, лако се крећу кроз села, а већина у селу "
 "добија додатак у одбрани. У селу јединице имају све што им треба да очисте и "
-"превију ране, па свака јединица у њему може да поврати осам животних бодова "
-"сваког потеза или да се излечи од отрова.\n"
+"превију ране, па свака јединица у њему може да се излечи за осам животних "
+"бодова сваког потеза или да се прочисти од отрова.\n"
 "\n"
 "Већина јединица у селима има 50 до 60% одбране, а коњица само 40%."
 
@@ -3128,7 +3129,7 @@ msgid ""
 "the local merfolk and take the fight to the pirates."
 msgstr ""
 "<span color='#e1e119' style='italic'>Бисери и гусари</span> је нови поход за "
-"почетнике, смештен у мирно рибарско место на Бисерном заливу. Када нападну "
+"почетнике, смештен у мирно рибарско место у Бисерном заливу. Када нападну "
 "гусари, сељани морају да удруже снаге са тамошњим водењацима и понесу борбу "
 "гусарима."
 
@@ -3534,7 +3535,7 @@ msgstr "Разгледај"
 #: data/gui/themes/default/dialogs/game_cache_options.cfg:127
 #: data/gui/themes/default/dialogs/game_version.cfg:73
 msgid "Browse this location using a file manager"
-msgstr "Разгледај ову фасциклу у управљачу датотека"
+msgstr "Разгледај овај директоријум у управљачу датотека"
 
 #. [button]: id=preview_
 #: data/gui/themes/default/dialogs/custom_tod.cfg:98
@@ -3831,8 +3832,8 @@ msgid ""
 "manager, not the add-on’s name."
 msgstr ""
 "Зарезима раздвојен списак ИД-ова других додатака од којих овај додатак "
-"зависи. ИД додатка је име фасцикле у управљачу датотека твог оперативног "
-"система, а не име додатка."
+"зависи. ИД додатка је име директоријума у управљачу датотека твог "
+"оперативног система, а не име додатка."
 
 #. [grid]
 #: data/gui/themes/default/dialogs/editor_edit_pbl.cfg:211
@@ -4293,7 +4294,7 @@ msgstr "Одбрана:"
 #. [label]: id=resistance_label
 #: data/gui/themes/default/dialogs/editor_edit_unit.cfg:1022
 msgid "Resistances:"
-msgstr "Отпорност:"
+msgstr "Отпорности:"
 
 #. [label]: id=usage_label
 #: data/gui/themes/default/dialogs/editor_edit_unit.cfg:1075
@@ -4440,7 +4441,7 @@ msgstr "Места"
 #. [button]: id=add_bookmark
 #: data/gui/themes/default/dialogs/file_dialog.cfg:280
 msgid "Bookmarks the current folder"
-msgstr "Додај тренутну фасциклу у омиљене"
+msgstr "Додај тренутни директоријум у омиљене"
 
 #. [button]: id=remove_bookmark
 #: data/gui/themes/default/dialogs/file_dialog.cfg:292
@@ -4462,7 +4463,7 @@ msgstr "Отвори изабрано подразумеваним програ�
 #: data/gui/themes/default/dialogs/file_dialog.cfg:334
 #: data/gui/themes/default/dialogs/folder_create.cfg:43
 msgid "New Folder"
-msgstr "Нова фасцикла"
+msgstr "Нови директоријум"
 
 #. [label]
 #: data/gui/themes/default/dialogs/formula_debugger.cfg:36
@@ -4593,7 +4594,7 @@ msgstr "Учитај игру"
 #. [button]: id=browse_saves_folder
 #: data/gui/themes/default/dialogs/game_load.cfg:349
 msgid "Open saves folder"
-msgstr "Отвори фасциклу сачуваних игара"
+msgstr "Отвори директоријум сачуваних игара"
 
 #. [menu_button]: id=dirList
 #: data/gui/themes/default/dialogs/game_load.cfg:361
@@ -5136,7 +5137,7 @@ msgstr "Прикажи преводе у изради или напуштене 
 #. [label]: id=status
 #: data/gui/themes/default/dialogs/loadscreen.cfg:185
 msgid "Loading..."
-msgstr "Учитавање..."
+msgstr "Учитавам..."
 
 #. [widget]: id=tab_label
 #: data/gui/themes/default/dialogs/lobby_main.cfg:75
@@ -5950,7 +5951,7 @@ msgstr "Војска:"
 #: data/gui/themes/default/dialogs/mp_staging.cfg:671
 #: src/gui/dialogs/multiplayer/mp_staging.cpp:515
 msgid "Waiting for players to join..."
-msgstr "Чека се да се играчи придруже..."
+msgstr "Чекам да се играчи придруже..."
 
 #. [button]: id=cancel
 #: data/gui/themes/default/dialogs/mp_join_game.cfg:385
@@ -6824,7 +6825,7 @@ msgstr "Отвори ову датотеку у другом програму"
 #. [button]: id=browse_dir
 #: data/gui/themes/default/dialogs/screenshot_notification.cfg:187
 msgid "Browse the screenshots folder using a file manager"
-msgstr "Разгледај фасциклу снимака екрана у управљачу датотека"
+msgstr "Разгледај директоријум снимака екрана у управљачу датотека"
 
 #. [label]
 #: data/gui/themes/default/dialogs/select_orb_colors.cfg:140
@@ -6854,7 +6855,7 @@ msgstr ""
 #. [grid]
 #: data/gui/themes/default/dialogs/select_orb_colors.cfg:148
 msgid "Use a two-color orb for disengaged units"
-msgstr "Двобојни кружић за јединице ван борбе"
+msgstr "Двобојни кружић за јединице које узмичу"
 
 # кућица
 #. [grid]
@@ -6990,12 +6991,12 @@ msgstr "Предај се и изађи"
 #. [label]: id=lblTitle
 #: data/gui/themes/default/dialogs/synced_choice_wait.cfg:40
 msgid "Waiting..."
-msgstr "Чекање..."
+msgstr "Чекам..."
 
 #. [label]: id=lblMessage
 #: data/gui/themes/default/dialogs/synced_choice_wait.cfg:60
 msgid "Waiting for remote input"
-msgstr "Чека се удаљени играч"
+msgstr "Чекам удаљеног играча"
 
 #. [button]: id=btn_quit_game
 #: data/gui/themes/default/dialogs/synced_choice_wait.cfg:96
@@ -7268,7 +7269,7 @@ msgstr "Мапе уређивача"
 
 #: src/desktop/paths.cpp:235
 msgid "filesystem_path_system^Home"
-msgstr "Лична фасцикла"
+msgstr "Кућни директоријум"
 
 #: src/desktop/paths.cpp:244
 msgid "filesystem_path_system^Root"
@@ -7660,7 +7661,7 @@ msgstr ""
 
 #: src/gui/dialogs/addon/manager.cpp:898
 msgid "The following add-on could not be deleted properly:"
-msgstr "Следећи додатак није могао исправно да се обрише:"
+msgstr "Не могу у потпуности да обришем следећи додатак:"
 
 #: src/gui/dialogs/addon/manager.cpp:978
 msgid "Warning"
@@ -7798,8 +7799,8 @@ msgid ""
 "This file is outside Wesnoth’s data dirs. Do you wish to copy it into your "
 "add-on?"
 msgstr ""
-"Ова датотека је ван фасцикли са подацима Веснота. Да ли желиш да је копираш "
-"у свој додатак?"
+"Ова датотека је ван директоријума са подацима Веснота. Да ли желиш да је "
+"копираш у свој додатак?"
 
 #: src/gui/dialogs/editor/edit_pbl.cpp:178
 msgid "Core"
@@ -7910,7 +7911,7 @@ msgstr "мешовити борац"
 
 #: src/gui/dialogs/editor/edit_unit.cpp:184
 msgid "healer"
-msgstr "исцелитељ"
+msgstr "видар"
 
 #: src/gui/dialogs/editor/edit_unit.cpp:927
 msgid "Unsaved changes will be lost. Do you want to leave?"
@@ -7968,23 +7969,23 @@ msgstr "Датотека под овим именом већ постоји. Д�
 
 #: src/gui/dialogs/file_dialog.cpp:395
 msgid "The file or folder $path cannot be created."
-msgstr "Датотека или фасцикла $path не може да се направи."
+msgstr "Не могу да направим датотеку или директоријум $path|."
 
 #: src/gui/dialogs/file_dialog.cpp:401
 msgid "The file or folder $path does not exist."
-msgstr "Датотека или фасцикла $path не постоји."
+msgstr "Датотека или директоријум $path не постоји."
 
 #: src/gui/dialogs/file_dialog.cpp:777
 msgid ""
 "Could not create a new folder at $path|. Make sure you have the appropriate "
 "permissions to write to this location."
 msgstr ""
-"Није могла да се направи нова фасцикла у $path|. Провери да ли имаш дозволу "
+"Не могу да направим нови директоријум у $path|. Провери да ли имаш дозволу "
 "за упис на то место."
 
 #: src/gui/dialogs/file_dialog.cpp:795
 msgid "The following folder and its contents will be permanently deleted:"
-msgstr "Следећа фасцикла и њен садржај биће трајно обрисани:"
+msgstr "Следећи директоријум и његов садржај биће трајно обрисани:"
 
 #: src/gui/dialogs/file_dialog.cpp:796
 msgid "The following file will be permanently deleted:"
@@ -7999,11 +8000,11 @@ msgid ""
 "Could not delete $path|. Make sure you have the appropriate permissions to "
 "write to this location."
 msgstr ""
-"Није могуће обрисати $path|. Провери да ли имаш дозволу за упис на то место."
+"Не могу да обришем $path|. Провери да ли имаш дозволу за упис на то место."
 
 #: src/gui/dialogs/folder_create.cpp:39
 msgid "New Bookmark"
-msgstr "Нова омиљена фасцикла"
+msgstr "Нови омиљени директоријум"
 
 #: src/gui/dialogs/game_cache_options.cpp:95
 msgid "dir_size^Unknown"
@@ -8026,7 +8027,7 @@ msgstr "Кеш игре је очишћен."
 
 #: src/gui/dialogs/game_cache_options.cpp:123
 msgid "The game data cache could not be completely cleaned."
-msgstr "Кеш игре није могао потпуно да се очисти."
+msgstr "Не могу потпуно да очистим кеш игре."
 
 #: src/gui/dialogs/game_cache_options.cpp:139
 msgid "Cache Purged"
@@ -8038,7 +8039,7 @@ msgstr "Кеш игре је испражњен."
 
 #: src/gui/dialogs/game_cache_options.cpp:142
 msgid "The game data cache could not be purged."
-msgstr "Кеш игре није могао да се испразни."
+msgstr "Не могу да испразним кеш игре."
 
 #: src/gui/dialogs/game_load.cpp:73
 msgid "No Saved Games"
@@ -8149,15 +8150,15 @@ msgstr "Страна $side_number ($name)"
 
 #: src/gui/dialogs/loading_screen.cpp:46
 msgid "Building terrain rules"
-msgstr "Прављење правила терена"
+msgstr "Правим правила терена"
 
 #: src/gui/dialogs/loading_screen.cpp:47
 msgid "Reading files and creating cache"
-msgstr "Читање датотека и прављење кеша"
+msgstr "Читам датотеке и правим кеш"
 
 #: src/gui/dialogs/loading_screen.cpp:48 src/gui/dialogs/loading_screen.cpp:51
 msgid "Initializing display"
-msgstr "Покретање приказа"
+msgstr "Покрећем приказ"
 
 #: src/gui/dialogs/loading_screen.cpp:49
 msgid "Reinitialize fonts for the current language"
@@ -8165,77 +8166,77 @@ msgstr "Поновно учитавање слова за тренутни је�
 
 #: src/gui/dialogs/loading_screen.cpp:50
 msgid "Initializing teams"
-msgstr "Припрема страна"
+msgstr "Припремам стране"
 
 #: src/gui/dialogs/loading_screen.cpp:52
 msgid "Loading game configuration"
-msgstr "Учитавање подешавања игре"
+msgstr "Учитавам подешавања игре"
 
 #: src/gui/dialogs/loading_screen.cpp:53
 msgid "Loading data files"
-msgstr "Учитавање датотека са подацима"
+msgstr "Учитавам датотеке са подацима"
 
 #: src/gui/dialogs/loading_screen.cpp:54
 msgid "Loading level"
-msgstr "Учитавање битке"
+msgstr "Учитавам битку"
 
 #: src/gui/dialogs/loading_screen.cpp:55
 msgid "Initializing scripting engine"
-msgstr "Покретање скриптног језгра"
+msgstr "Покрећем скриптно језгро"
 
 # кућица
 #: src/gui/dialogs/loading_screen.cpp:56
 msgid "Initializing planning mode"
-msgstr "Покретање режима планирања"
+msgstr "Покрећем режим планирања"
 
 #: src/gui/dialogs/loading_screen.cpp:57
 msgid "Reading unit files"
-msgstr "Читање датотека јединица"
+msgstr "Читам датотеке јединица"
 
 #: src/gui/dialogs/loading_screen.cpp:58
 msgid "Loading units"
-msgstr "Учитавање јединица"
+msgstr "Учитавам јединице"
 
 # >> @title:window
 #: src/gui/dialogs/loading_screen.cpp:59
 msgid "Searching for installed add-ons"
-msgstr "Тражење инсталираних додатака"
+msgstr "Тражим инсталиране додатке"
 
 #: src/gui/dialogs/loading_screen.cpp:60
 msgid "Starting game"
-msgstr "Покретање игре"
+msgstr "Покрећем игру"
 
 #: src/gui/dialogs/loading_screen.cpp:61
 msgid "Verifying cache"
-msgstr "Провера кеша"
+msgstr "Проверавам кеш"
 
 #: src/gui/dialogs/loading_screen.cpp:62
 msgid "Connecting to server"
-msgstr "Повезивање са сервером"
+msgstr "Повезујем се са сервером"
 
 #: src/gui/dialogs/loading_screen.cpp:63
 msgid "Logging in"
-msgstr "Пријављивање"
+msgstr "Пријављујем се"
 
 #: src/gui/dialogs/loading_screen.cpp:64
 msgid "Waiting for server"
-msgstr "Чека се сервер"
+msgstr "Чекам сервер"
 
 #: src/gui/dialogs/loading_screen.cpp:65
 msgid "Connecting to redirected server"
-msgstr "Повезивање са преусмереним сервером"
+msgstr "Повезујем се са преусмереним сервером"
 
 #: src/gui/dialogs/loading_screen.cpp:66
 msgid "Waiting for next scenario"
-msgstr "Чека се следећа битка"
+msgstr "Чекам следећу битку"
 
 #: src/gui/dialogs/loading_screen.cpp:67
 msgid "Getting game data"
-msgstr "Преузимање података игре"
+msgstr "Преузимам податке игре"
 
 #: src/gui/dialogs/loading_screen.cpp:68
 msgid "Downloading lobby data"
-msgstr "Преузимање података чекаонице"
+msgstr "Преузимам податке чекаонице"
 
 #: src/gui/dialogs/lua_interpreter.cpp:628
 msgid "The lua console can only be used in debug mode! (Run ‘:debug’ first)"
@@ -8409,12 +8410,12 @@ msgstr "Насумичне мапе"
 
 #: src/gui/dialogs/multiplayer/mp_create_game.cpp:167
 msgid "Scenario not found: "
-msgstr "Битка није пронађена: "
+msgstr "Не могу да нађем битку: "
 
 # >> @title:window
 #: src/gui/dialogs/multiplayer/mp_create_game.cpp:237
 msgid "Modification(s) not found: "
-msgstr "Модификације нису пронађене: "
+msgstr "Не могу да нађем модификације: "
 
 #: src/gui/dialogs/multiplayer/mp_create_game.cpp:294
 #: src/gui/dialogs/multiplayer/mp_create_game.cpp:295
@@ -8444,7 +8445,7 @@ msgstr "Изабрана игра нема ниједну страну!"
 #. TRANSLATORS: This sentence will be followed by some details of the error, most likely the "Map could not be loaded" message from create_engine.cpp
 #: src/gui/dialogs/multiplayer/mp_create_game.cpp:1046
 msgid "The selected game cannot be created."
-msgstr "Изабрана игра не може да се направи."
+msgstr "Не могу да направим изабрану игру."
 
 #: src/gui/dialogs/multiplayer/mp_create_game.cpp:1119
 msgid "Choose Starting Scenario"
@@ -8498,7 +8499,7 @@ msgstr "Неисправна боја"
 
 #: src/gui/dialogs/multiplayer/mp_staging.cpp:516
 msgid "Waiting for players to choose factions..."
-msgstr "Чека се да играчи изаберу војске..."
+msgstr "Чекам да играчи изаберу војске..."
 
 #: src/gui/dialogs/outro.cpp:55
 msgid "The End"
@@ -8854,7 +8855,7 @@ msgstr "Непознат ИД градитеља за чвор приказа с
 
 #: src/gui/widgets/unit_preview_pane.cpp:134
 msgid "Resistances: "
-msgstr "Отпорност: "
+msgstr "Отпорности: "
 
 #: src/gui/widgets/unit_preview_pane.cpp:136
 msgid "(Att / Def)"
@@ -8924,7 +8925,7 @@ msgstr "За затварање кликом потребно је дугме �
 
 #: src/gui/widgets/window.cpp:909 src/gui/widgets/window.cpp:945
 msgid "Failed to show a dialog, which doesn’t fit on the screen."
-msgstr "Прозор није могао да се прикаже јер не стаје на екран."
+msgstr "Не могу да прикажем прозор јер не стаје на екран."
 
 #: src/hotkey/hotkey_command.cpp:52
 msgid "Saved Games"
@@ -9076,7 +9077,7 @@ msgstr "Опис терена"
 
 #: src/hotkey/hotkey_command.cpp:102
 msgid "Unit Type Description"
-msgstr "Опис врсте јединице"
+msgstr "Опис јединице"
 
 #: src/hotkey/hotkey_command.cpp:104
 msgid "Delete Unit"
@@ -9109,7 +9110,7 @@ msgstr "Заврши потез"
 
 #: src/hotkey/hotkey_command.cpp:117
 msgid "Toggle Ellipses"
-msgstr "Кругови боје стране (укљ/искљ)"
+msgstr "Елипсе (укљ/искљ)"
 
 #: src/hotkey/hotkey_command.cpp:118
 msgid "Toggle Grid"
@@ -9659,7 +9660,7 @@ msgstr "Изабери активни додатак"
 
 #: src/hotkey/hotkey_command.cpp:280
 msgid "Open Add-on folder"
-msgstr "Отвори фасциклу додатка"
+msgstr "Отвори директоријум додатка"
 
 #: src/hotkey/hotkey_command.cpp:283
 msgid "Edit Side"
@@ -9675,7 +9676,7 @@ msgstr "Одложи ажурирање покрова"
 
 #: src/hotkey/hotkey_command.cpp:287
 msgid "Update Shroud Now"
-msgstr "Ажурирај покров одмах"
+msgstr "Ажурирај покров"
 
 #: src/hotkey/hotkey_command.cpp:288
 msgid "Continue Interrupted Move"
@@ -9785,7 +9786,7 @@ msgid ""
 msgstr ""
 "Серверски програм <b>$filename</b> пружа функције сервера за више играча и "
 "потребан је да будеш домаћин игара у локалној мрежи. Обично се налази у "
-"истој фасцикли као и извршна датотека игре."
+"истом директоријуму као и извршна датотека игре."
 
 #: src/preferences/preferences.cpp:1334
 msgid "Find Server Application"
