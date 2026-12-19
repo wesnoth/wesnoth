@@ -82,6 +82,17 @@ public:
 		);
 	}
 	void send_to_lobby(simple_wml::document& data, utils::optional<player_iterator> exclude = {});
+
+	/** @return The connected player with the given name, if there is one. */
+	utils::optional<player_iterator> find_player(const std::string& name) const
+	{
+		const auto player = players_by_name().find(name);
+		if(player == players_by_name().end()) {
+			return utils::nullopt;
+		}
+		return player_connections_.project<0>(player);
+	}
+
 	void send_to_player(player_iterator player, simple_wml::document& data) {
 		utils::visit(
 			[this, &data](auto&& socket) { async_send_doc_queued(socket, data); },
@@ -89,7 +100,8 @@ public:
 		);
 	}
 	void send_to_player(any_socket_ptr socket, simple_wml::document& data) {
-		if(player_connections_.get<socket_t>().find(socket) != player_connections_.end())
+		const player_by_socket& players_by_socket = player_connections_.get<socket_t>();
+		if(players_by_socket.find(socket) != players_by_socket.end())
 		{
 			utils::visit(
 				[this, &data](auto&& socket) { async_send_doc_queued(socket, data); },
@@ -218,6 +230,11 @@ private:
 	metrics metrics_;
 
 	player_connections player_connections_;
+
+	const player_by_name& players_by_name() const
+	{
+		return player_connections_.get<name_t>();
+	}
 
 	std::deque<std::shared_ptr<game>> games() const
 	{
