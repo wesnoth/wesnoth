@@ -308,8 +308,13 @@ void map_dispatcher::key_down(const event::ui_event /*event*/,
 										 SDL_Keymod /*modifier*/)
 {
 	if(key == SDLK_ESCAPE || key == SDLK_AC_BACK) {
-		controller_.get_hotkey_command_executor()->execute_quit_command();
-		handled = true;
+		auto* cmd_exec = controller_.get_hotkey_command_executor();
+		if(cmd_exec) {
+			cmd_exec->execute_quit_command();
+			handled = true;
+		} else {
+			handled = false;
+		}
 	} else if(key == SDLK_TAB) {
 		controller_.get_whiteboard()->set_invert_behavior(true);
 		handled = true;
