@@ -175,6 +175,9 @@ void floating_textbox::key_down(const event::ui_event /*event*/,
 				do_enter_(get_value());
 				set_value("");
 				on_exit();
+			} else if(get_value().empty()) {
+				handled = true;
+				on_exit();
 			}
 			break;
 
