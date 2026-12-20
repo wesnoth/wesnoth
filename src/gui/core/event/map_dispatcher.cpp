@@ -14,13 +14,16 @@
 */
 
 #include "gui/core/event/map_dispatcher.hpp"
+#include "SDL3/SDL_keycode.h"
 #include "gui/core/event/handler.hpp"
 #include "gui/widgets/settings.hpp"
 #include "hotkey/hotkey_command.hpp"
 #include "play_controller.hpp"
 #include "resources.hpp"
 #include "sdl/input.hpp"
+#include "units/unit.hpp"
 #include "video.hpp"
+#include "whiteboard/manager.hpp"
 
 namespace gui2
 {
@@ -110,7 +113,7 @@ map_dispatcher::map_dispatcher(play_controller& controller)
 		return false;
 	});
 
-	// Keyboard special keys (ESC)
+	// Keyboard special keys
 	connect_signal<event::SDL_KEY_DOWN>(std::bind(
 		&map_dispatcher::key_down, this, std::placeholders::_2, std::placeholders::_3, std::placeholders::_5, std::placeholders::_6));
 }
@@ -311,8 +314,53 @@ void map_dispatcher::key_down(const event::ui_event /*event*/,
 										 const SDL_Keycode key,
 										 SDL_Keymod /*modifier*/)
 {
-	if (key == SDLK_ESCAPE || key == SDLK_AC_BACK) {
+	if(key == SDLK_ESCAPE || key == SDLK_AC_BACK) {
 		controller_.get_hotkey_command_executor()->execute_quit_command();
+		handled = true;
+	} else if(key == SDLK_TAB) {
+		controller_.get_whiteboard()->set_invert_behavior(true);
+		handled = true;
+	}
+}
+
+void map_dispatcher::key_up(const event::ui_event /*event*/,
+										 bool& handled,
+										 const SDL_Keycode key,
+										 SDL_Keymod /*modifier*/)
+{
+	// TODO this depends on SDLK_1 to SDLK_9 being consecutive unsigned ints.
+	// same for SDLK_KP_*. If SDL ever changes this, this will need update.
+	if((key >= SDLK_1 && key <= SDLK_9) || (key >= SDLK_KP_1 && key <= SDLK_KP_9)) {
+		const int new_path_turns = key <= SDLK_9 ? key - SDLK_1 : key - SDLK_KP_1;
+
+		auto& mhandler = controller_.get_mouse_handler_base();
+
+		if(new_path_turns != mhandler.get_path_turns()) {
+			mhandler.set_path_turns(new_path_turns);
+			const unit_map::iterator u = mhandler.selected_unit();
+
+			if(u.valid()) {
+				// if it's not the unit's turn, we reset its moves
+				unit_movement_resetter move_reset(*u, u->side() != controller_.current_side());
+
+				game_display& gui = controller_.get_display();
+
+				mhandler.set_current_paths(pathfind::paths(
+					*u, false, true, gui.viewing_team(), mhandler.get_path_turns()));
+
+				gui.highlight_reach(mhandler.current_paths());
+			} else {
+				mhandler.select_hex(mhandler.get_selected_hex(), false, false, false);
+			}
+		}
+
+		handled = true;
+	} else if(key == SDLK_TAB) {
+		CKey keys;
+		if(!keys[SDLK_TAB]) {
+			controller_.get_whiteboard()->set_invert_behavior(false);
+		}
+
 		handled = true;
 	}
 }
