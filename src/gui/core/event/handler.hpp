@@ -167,6 +167,7 @@ enum ui_event : uint32_t {
 	SDL_LONG_TOUCH                 = encode_category(63, event_category::mouse),
 
 	SDL_KEY_DOWN                   = encode_category(34, event_category::keyboard),
+	SDL_KEY_UP                     = encode_category(61, event_category::keyboard),
 
 	SDL_TEXT_INPUT                 = encode_category(35, event_category::text_input), /**< An SDL text input (commit) event. */
 	SDL_TEXT_EDITING               = encode_category(36, event_category::text_input), /**< An SDL text editing (IME) event. */

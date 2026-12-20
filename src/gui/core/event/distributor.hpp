@@ -273,6 +273,9 @@ private:
 	 * widget. These functions are called by the SDL event handling functions.
 	 */
 
+	void signal_handler_sdl_key_up(const SDL_Keycode key,
+									 const SDL_Keymod modifier,
+									 const std::string& unicode);
 	void signal_handler_sdl_key_down(const SDL_Keycode key,
 									 const SDL_Keymod modifier,
 									 const std::string& unicode);

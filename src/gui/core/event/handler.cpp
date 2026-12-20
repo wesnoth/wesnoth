@@ -317,6 +317,17 @@ private:
 	bool hotkey_pressed_mouse(const hotkey::hotkey_ptr& key, const point& position, const bool down);
 
 	/**
+	 * Fires a key up event.
+	 *
+	 * @param key                    The SDL key code of the key released.
+	 * @param modifier               The SDL key modifiers used.
+	 * @param unicode                The unicode value for the key released.
+	 */
+	void key_up(const SDL_Keycode key,
+				  const SDL_Keymod modifier,
+				  const std::string& unicode);
+
+	/**
 	 * Fires a key down event.
 	 *
 	 * @param key                    The SDL key code of the key pressed.
@@ -553,7 +564,6 @@ void sdl_event_handler::handle_event(const SDL_Event& event)
 			}
 			break;
 
-		// Silently ignored events.
 		case SDL_EVENT_KEY_UP:
 			key_up(event);
 			break;
@@ -897,7 +907,7 @@ void sdl_event_handler::key_up(const SDL_Event& event)
 		done = hotkey_pressed(hk, false);
 	}
 	if(!done) {
-		// TODO unimplemented, since only hotkeys need it
+		key_up(event.key.key, static_cast<SDL_Keymod>(event.key.mod), "");
 	}
 }
 
@@ -955,6 +965,21 @@ bool sdl_event_handler::hotkey_pressed(const hotkey::hotkey_ptr& key, const bool
 	}
 
 	return false;
+}
+
+void sdl_event_handler::key_up(const SDL_Keycode key,
+						const SDL_Keymod modifier,
+						const std::string& unicode)
+{
+	DBG_GUI_E << "Firing: " << SDL_KEY_UP << ".";
+
+	if(dispatcher* dispatcher = keyboard_dispatcher()) {
+		dispatcher->fire(SDL_KEY_UP,
+						 dynamic_cast<widget&>(*dispatcher),
+						 key,
+						 modifier,
+						 unicode);
+	}
 }
 
 void sdl_event_handler::key_down(const SDL_Keycode key,
@@ -1204,6 +1229,9 @@ std::ostream& operator<<(std::ostream& stream, const ui_event event)
 			break;
 		case SDL_KEY_DOWN:
 			stream << "SDL key down";
+			break;
+		case SDL_KEY_UP:
+			stream << "SDL key up";
 			break;
 		case SDL_TEXT_INPUT:
 			stream << "SDL text input";
