@@ -61,6 +61,10 @@ map_dispatcher::map_dispatcher(play_controller& controller)
 		&map_dispatcher::mouse_wheel, this, std::placeholders::_3, std::placeholders::_5, std::placeholders::_6));
 	connect_signal<SDL_WHEEL_DOWN>(std::bind(
 		&map_dispatcher::mouse_wheel, this, std::placeholders::_3, std::placeholders::_5, std::placeholders::_6));
+	connect_signal<SDL_WHEEL_LEFT>(std::bind(
+		&map_dispatcher::mouse_wheel, this, std::placeholders::_3, std::placeholders::_5, std::placeholders::_6));
+	connect_signal<SDL_WHEEL_RIGHT>(std::bind(
+		&map_dispatcher::mouse_wheel, this, std::placeholders::_3, std::placeholders::_5, std::placeholders::_6));
 
 	connect_signal<SDL_LONG_TOUCH>(std::bind(
 		&map_dispatcher::long_touch, this, std::placeholders::_3, std::placeholders::_5));
