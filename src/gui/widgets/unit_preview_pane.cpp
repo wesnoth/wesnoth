@@ -243,7 +243,7 @@ void unit_preview_pane::print_attack_details(
 		}
 		const int width = 16 * pngs.size() + 2 * (pngs.size() - 1); // 2px gap
 		std::string type_img = "misc/blank.png~CROP(0,0," + std::to_string(width) + ",16)";
-		bool type_png_exists = ::image::exists(type_png);
+		bool type_png_exists = true;
 		for(std::size_t i = 0; i < pngs.size(); ++i) {
 			type_img += "~BLIT(" + pngs[i] + "," + std::to_string(18 * i) + ",0)";
 			type_png_exists &= ::image::exists(pngs[i]);
