@@ -232,7 +232,6 @@ void unit_preview_pane::print_attack_details(
 		std::string r_type = all_damage_types.first;
 		std::set<std::string> alt_types = all_damage_types.second;
 		const std::string type_png = std::string("icons/profiles/") + r_type + ".png~SCALE_INTO(16,16)";
-		bool type_png_exists = false;
 		t_string type = string_table["type_" + r_type];
 
 		// type_png and elements of alt_types edited to images path and added to pngs vector, then all images will merged in same type_img image
@@ -244,6 +243,7 @@ void unit_preview_pane::print_attack_details(
 		}
 		const int width = 16 * pngs.size() + 2 * (pngs.size() - 1); // 2px gap
 		std::string type_img = "misc/blank.png~CROP(0,0," + std::to_string(width) + ",16)";
+		bool type_png_exists = ::image::exists(type_png);
 		for(std::size_t i = 0; i < pngs.size(); ++i) {
 			type_img += "~BLIT(" + pngs[i] + "," + std::to_string(18 * i) + ",0)";
 			type_png_exists &= ::image::exists(pngs[i]);
