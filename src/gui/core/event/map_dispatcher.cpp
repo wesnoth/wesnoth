@@ -138,14 +138,7 @@ bool map_dispatcher::execute_hotkey(const hotkey::hotkey_command& cmd, const boo
 		return false;
 	}
 
-	hotkey::ui_command ui_cmd(cmd);
-	if(cmd_exec->can_execute_command(ui_cmd)) {
-		// we are assuming when the key is not pressed, it's released
-		// this suffices for the present usecase, ie., scroll by arrow keys
-		return cmd_exec->do_execute_command(ui_cmd, down, !down);
-	} else {
-		return false;
-	}
+	return cmd_exec->execute_command(cmd, 0, down, !down);
 }
 
 void map_dispatcher::mouse_motion(

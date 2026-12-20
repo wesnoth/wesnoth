@@ -185,6 +185,7 @@ public:
 	virtual bool can_execute_command(const hotkey::ui_command& command) const = 0;
 	virtual bool do_execute_command(const hotkey::ui_command& command, bool press = true, bool release = false);
 
+	bool execute_command(const hotkey_command& cmd, int index, bool press, bool release);
 protected:
 
 	// Does the action control a toggle switch? If so, return the state of the action (on or off).
