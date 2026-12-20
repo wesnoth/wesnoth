@@ -28,7 +28,6 @@ class game_board;
 class game_config_view;
 class game_display;
 class play_controller;
-class tfloating_textbox;
 class t_string;
 
 namespace events
