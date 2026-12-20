@@ -239,6 +239,9 @@ void menu_handler::speak()
 	textbox_info_->on_execute([this](const std::string& str) {
 		if (do_speak()) {
 			textbox_info_->memorize_command(str);
+			return true;
+		} else {
+			return false;
 		}
  	});
 	textbox_info_->on_completion([this]() {
@@ -1122,6 +1125,7 @@ void menu_handler::search()
 	textbox_info_->on_execute([this](const std::string& str) {
 		do_search(str);
 		textbox_info_->memorize_command(str);
+		return true;
 	});
 	textbox_info_->on_completion([this]() {
 		std::set<std::string> dictionary;
@@ -2203,6 +2207,7 @@ void menu_handler::user_command()
 	textbox_info_->on_execute([this](const std::string& str) {
 		textbox_info_->memorize_command(str);
 		do_command(str);
+		return true;
 	});
 	textbox_info_->on_completion([this]() {
 		std::set<std::string> dictionary;
@@ -2272,6 +2277,7 @@ void menu_handler::ai_formula()
 				str,
 				resources::controller->current_side(),
 				resources::controller->get_mouse_handler_base());
+			return true;
 		});
 		textbox_info_->show(true);
 	}

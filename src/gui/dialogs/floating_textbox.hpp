@@ -43,7 +43,7 @@ namespace gui2::dialogs {
 		void memorize_command(const std::string& command);
 
 		// called when enter pressed
-		void on_execute(std::function<void(const std::string&)> f)
+		void on_execute(std::function<bool(const std::string&)> f)
 		{
 			do_enter_ = std::move(f);
 		}
@@ -70,7 +70,7 @@ namespace gui2::dialogs {
 		bool initially_checked_, active_;
 		std::vector<std::string> command_history_;
 
-		std::function<void(const std::string&)> do_enter_;
+		std::function<bool(const std::string&)> do_enter_;
 		std::function<void(void)> do_tab_;
 
 		bool on_exit();
