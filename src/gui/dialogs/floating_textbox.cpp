@@ -22,6 +22,7 @@
 #include "gui/widgets/text_box.hpp"
 #include "gui/widgets/toggle_button.hpp"
 #include "gui/dialogs/modal_dialog.hpp"
+#include "preferences/preferences.hpp"
 #include "video.hpp"
 
 #include "log.hpp"
@@ -203,6 +204,10 @@ void floating_textbox::key_down(const event::ui_event /*event*/,
 
 bool floating_textbox::on_exit()
 {
+	if(check_ != nullptr && mode_ == MESSAGE) {
+		prefs::get().set_message_private(check_->get_value_bool());
+	}
+
 	window::hide();
 	return true;
 }
