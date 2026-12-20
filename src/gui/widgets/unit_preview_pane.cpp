@@ -207,7 +207,8 @@ void unit_preview_pane::print_attack_details(
 	T attacks,
 	const int attacks_left,
 	const int max_attacks,
-	tree_view_node& parent_node)
+	tree_view_node& parent_node,
+	const unit* u)
 {
 	if(attacks.empty()) {
 		return;
@@ -225,12 +226,31 @@ void unit_preview_pane::print_attack_details(
 
 	for(const auto& a : attacks) {
 		const std::string range_png = std::string("icons/profiles/") + a.range() + "_attack.png~SCALE_INTO(16,16)";
-		const std::string type_png = std::string("icons/profiles/") + a.type() + ".png~SCALE_INTO(16,16)";
-		const bool range_png_exists = ::image::exists(range_png);
-		const bool type_png_exists = ::image::exists(type_png);
+		const auto ctx = specials_context_t::make({ u ? u->shared_from_this() : nullptr, u ? u->get_location() : map_location(), a.shared_from_this() }, {}, true);
+		std::pair<std::string, std::set<std::string>> all_damage_types = a.damage_types();
+		// if not [damage_type]replacement_type=  then all_damage_types.first = a.type().
+		std::string r_type = all_damage_types.first;
+		std::set<std::string> alt_types = all_damage_types.second;
+		const std::string type_png = std::string("icons/profiles/") + r_type + ".png~SCALE_INTO(16,16)";
+		t_string type = string_table["type_" + r_type];
 
+		// Merge the main and alternative type icons into one image;
+		// if any is missing, fall back to text.
+		std::vector<std::string> pngs{ type_png };
+		for(const auto& alt_t : alt_types) {
+			pngs.push_back("icons/profiles/" + alt_t + ".png~SCALE_INTO(16,16)");
+			type += ", " + string_table["type_" + alt_t];
+		}
+		const int width = 16 * pngs.size() + 2 * (pngs.size() - 1); // 2px gap
+		std::string type_img = "misc/blank.png~CROP(0,0," + std::to_string(width) + ",16)";
+		bool type_png_exists = true;
+		for(std::size_t i = 0; i < pngs.size(); ++i) {
+			type_img += "~BLIT(" + pngs[i] + "," + std::to_string(18 * i) + ",0)";
+			type_png_exists &= ::image::exists(pngs[i]);
+		}
+
+		const bool range_png_exists = ::image::exists(range_png);
 		const t_string& range = string_table["range_" + a.range()];
-		const t_string& type = string_table["type_" + a.type()];
 
 		const std::string dmg_label = markup::span_color(
 			font::unit_type_color, a.damage(), font::weapon_numbers_sep, a.num_attacks(), " ", a.name());
@@ -239,7 +259,7 @@ void unit_preview_pane::print_attack_details(
 			"item_image",
 			{
 				{ "image_range", { { "label", range_png } } },
-				{ "image_type", { { "label", type_png } } },
+				{ "image_type", { { "label", type_img } } },
 				{ "name", { { "label", dmg_label }, { "use_markup", "true" } } },
 			}
 		);
@@ -553,7 +573,7 @@ void unit_preview_pane::set_display_data(const unit& u)
 				);
 			}
 		}
-		print_attack_details(u.attacks(), u.attacks_left(), u.type().max_attacks(), tree_details_->get_root_node());
+		print_attack_details(u.attacks(), u.attacks_left(), u.type().max_attacks(), tree_details_->get_root_node(), &u);
 	}
 }
 
