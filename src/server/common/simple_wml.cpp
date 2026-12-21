@@ -186,6 +186,19 @@ std::string string_span::to_string() const
 	return std::string(begin(), end());
 }
 
+std::string string_span::to_unescaped_string() const
+{
+	std::string res;
+	res.reserve(size());
+	for(const char* c = begin(); c != end(); ++c) {
+		res.push_back(*c);
+		if(*c == '"' && c + 1 != end() && c[1] == '"') {
+			++c;
+		}
+	}
+	return res;
+}
+
 char* string_span::duplicate() const
 {
 	char* buf = new char[size() + 1];

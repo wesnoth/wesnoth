@@ -103,7 +103,14 @@ public:
 
 	bool to_bool(bool default_value=false) const;
 	int to_int() const;
+	/** Returns the raw attribute text. Any double quotes are still doubled, as in the WML source. */
 	std::string to_string() const;
+	/**
+	 * Returns the attribute's real content, with doubled double quotes collapsed.
+	 * Use this when the value is compared, hashed or stored outside of WML,
+	 * and write such strings back with @ref node::set_attr_esc.
+	 */
+	std::string to_unescaped_string() const;
 
 	//returns a duplicate of the string span in a new[] allocated buffer
 	char* duplicate() const;

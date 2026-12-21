@@ -49,6 +49,29 @@ d="\"""
 	BOOST_CHECK((*test_node)["e"] == "f");
 }
 
+BOOST_AUTO_TEST_CASE( simple_wml_quote_escaping )
+{
+	// content: say "hi", two adjacent quotes: "", trailing quote: "
+	const char* doctext = "[test]\na=\"say \"\"hi\"\", two: \"\"\"\", end: \"\"\"\nb=\"plain\"\nc=\"\"\n[/test]\n";
+	const std::string content = "say \"hi\", two: \"\", end: \"";
+
+	simple_wml::document doc(doctext, simple_wml::INIT_STATIC);
+	const simple_wml::node& node = *doc.child("test");
+
+	BOOST_CHECK_EQUAL(node["a"].to_string(), "say \"\"hi\"\", two: \"\"\"\", end: \"\"");
+	BOOST_CHECK_EQUAL(node["a"].to_unescaped_string(), content);
+	BOOST_CHECK_EQUAL(node["b"].to_unescaped_string(), "plain");
+	BOOST_CHECK_EQUAL(node["c"].to_unescaped_string(), "");
+
+	// set_attr_esc is the inverse of to_unescaped_string, also after writing and parsing again
+	simple_wml::document out;
+	out.root().set_attr_esc("a", content);
+	BOOST_CHECK_EQUAL(out.root()["a"].to_unescaped_string(), content);
+	const std::string text = out.output();
+	simple_wml::document reparsed(text.c_str(), simple_wml::INIT_STATIC);
+	BOOST_CHECK_EQUAL(reparsed.root()["a"].to_unescaped_string(), content);
+}
+
 BOOST_AUTO_TEST_CASE( simple_wml_child_limits )
 {
 	constexpr std::size_t max_children = std::numeric_limits<unsigned short>::max() + 1;

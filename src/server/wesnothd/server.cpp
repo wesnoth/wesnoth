@@ -490,7 +490,7 @@ void server::load_config(bool reload)
 				simple_wml::node& update = queue_update.root().add_child("queue_update");
 				update.set_attr_int("queue_id", info.id);
 				update.set_attr_dup("action", "add");
-				update.set_attr_dup("display_name", info.display_name.c_str());
+				update.set_attr_esc("display_name", info.display_name);
 				update.set_attr_int("players_required", info.players_required);
 				update.set_attr_dup("addons", info.required_addons);
 
@@ -506,7 +506,7 @@ void server::load_config(bool reload)
 				simple_wml::node& update = queue_update.root().add_child("queue_update");
 				update.set_attr_int("queue_id", info.id);
 				update.set_attr_dup("action", "update");
-				update.set_attr_dup("display_name", info.display_name.c_str());
+				update.set_attr_esc("display_name", info.display_name);
 				update.set_attr_int("players_required", info.players_required);
 				update.set_attr_dup("addons", info.required_addons);
 
@@ -837,7 +837,7 @@ void server::login_client(boost::asio::yield_context yield, SocketPtr socket)
 		if(!login_response) return;
 
 		if(const simple_wml::node* const login = login_response->child("login")) {
-			username = (*login)["username"].to_string();
+			username = (*login)["username"].to_unescaped_string();
 
 			if(is_login_allowed(yield, socket, login, username, registered, is_moderator)) {
 				break;
@@ -875,7 +875,7 @@ void server::login_client(boost::asio::yield_context yield, SocketPtr socket)
 	for(const auto& [id, queue] : queue_info_) {
 		simple_wml::node& queue_node = queues_node.add_child("queue");
 		queue_node.set_attr_int("id", queue.id);
-		queue_node.set_attr_dup("display_name", queue.display_name.c_str());
+		queue_node.set_attr_esc("display_name", queue.display_name);
 		queue_node.set_attr_int("players_required", queue.players_required);
 		queue_node.set_attr_dup("current_players", utils::join(queue.players_in_queue).c_str());
 		queue_node.set_attr_dup("addons", queue.required_addons.c_str());
@@ -953,7 +953,7 @@ template<class SocketPtr> bool server::is_login_allowed(boost::asio::yield_conte
 
 	// Check for password
 
-	if(!authenticate(socket, username, (*login)["password"].to_string(), name_taken, registered))
+	if(!authenticate(socket, username, (*login)["password"].to_unescaped_string(), name_taken, registered))
 		return false;
 
 	// If we disallow unregistered users and this user is not registered send an error
@@ -1305,9 +1305,9 @@ void server::handle_whisper(player_iterator player, simple_wml::node& whisper)
 
 	whisper.set_attr_dup("sender", player->name().c_str());
 
-	auto receiver_iter = player_connections_.get<name_t>().find(whisper["receiver"].to_string());
+	auto receiver_iter = player_connections_.get<name_t>().find(whisper["receiver"].to_unescaped_string());
 	if(receiver_iter == player_connections_.get<name_t>().end()) {
-		send_server_message(player, "Can't find '" + whisper["receiver"].to_string() + "'.", "error");
+		send_server_message(player, "Can't find '" + whisper["receiver"].to_unescaped_string() + "'.", "error");
 		return;
 	}
 
@@ -1332,7 +1332,7 @@ void server::handle_query(player_iterator iter, simple_wml::node& query)
 {
 	wesnothd::player& player = iter->info();
 
-	const std::string command(query["type"].to_string());
+	const std::string command(query["type"].to_unescaped_string());
 	std::ostringstream response;
 
 	const std::string& query_help_msg =
@@ -1417,12 +1417,12 @@ void server::handle_nickserv(player_iterator player, simple_wml::node& nickserv)
 	// A user requested a list of which details can be set
 	if(nickserv.child("info")) {
 		try {
-			std::string res = user_handler_->user_info((*nickserv.child("info"))["name"].to_string());
+			std::string res = user_handler_->user_info((*nickserv.child("info"))["name"].to_unescaped_string());
 			send_server_message(player, res, "info");
 		} catch(const user_handler::error& e) {
 			send_server_message(player,
 				"There was an error looking up the details of the user '"
-				+ (*nickserv.child("info"))["name"].to_string() + "'. "
+				+ (*nickserv.child("info"))["name"].to_unescaped_string() + "'. "
 				+ " The error message was: " + e.message, "error"
 			);
 		}
@@ -2639,7 +2639,7 @@ void server::adminmsg_handler(
 	simple_wml::document data;
 	simple_wml::node& msg = data.root().add_child("whisper");
 	msg.set_attr_dup("sender", ("admin message from " + sender).c_str());
-	msg.set_attr_dup("message", message.c_str());
+	msg.set_attr_esc("message", message);
 
 	int n = 0;
 	for(const auto& player : player_connections_) {
@@ -2693,7 +2693,7 @@ void server::pm_handler(
 
 	// This string is parsed by the client!
 	msg.set_attr_dup("sender", ("server message from " + sender).c_str());
-	msg.set_attr_dup("message", message.c_str());
+	msg.set_attr_esc("message", message);
 
 	for(const auto& player : player_connections_) {
 		if(receiver != player.info().name().c_str()) {
@@ -3331,7 +3331,7 @@ void server::delete_game(int gameid, const std::string& reason)
 		player_iterator p { player_connections_.project<0>(it) };
 		if(reason != "") {
 			simple_wml::document leave_game_doc_reason("[leave_game]\n[/leave_game]\n", simple_wml::INIT_STATIC);
-			leave_game_doc_reason.child("leave_game")->set_attr_dup("reason", reason.c_str());
+			leave_game_doc_reason.child("leave_game")->set_attr_esc("reason", reason);
 			send_to_player(p, leave_game_doc_reason);
 		} else {
 			send_to_player(p, leave_game_doc);
