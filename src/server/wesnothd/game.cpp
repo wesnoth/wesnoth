@@ -76,7 +76,7 @@ namespace wesnothd
 int game::id_num = 1;
 int game::db_id_num = 1;
 
-game::game(wesnothd::server& server, player_connections& player_connections,
+game::game(wesnothd::server& server,
 		player_iterator host,
 		queue_type::type queue_type,
 		int queue_id,
@@ -84,7 +84,6 @@ game::game(wesnothd::server& server, player_connections& player_connections,
 		bool save_replays,
 		const std::string& replay_save_path)
 	: server(server)
-	, player_connections_(player_connections)
 	, id_(id_num++)
 	, db_id_(db_id_num++)
 	, name_(name)
@@ -130,8 +129,12 @@ game::~game()
 	try {
 		save_replay();
 
-		for(player_iterator user_ptr : all_game_users()) {
-			remove_player(user_ptr, false, true);
+		// If no user's removal ended the game, log the end here, once for everyone still in it.
+		if(!end_logged_ && !all_game_users().empty()) {
+			LOG_GAME
+				<< (started_ ? "ended" : "aborted") << " game:\t\"" << name_ << "\" (" << id_ << ", " << db_id_ << ")"
+				<< (started_ ? " at turn: " + std::to_string(current_turn()) + " with reason: '" + termination_reason() + "'" : "")
+				<< remaining_users_for_log();
 		}
 
 		clear_history();
@@ -1445,7 +1448,7 @@ bool game::add_player(player_iterator player, bool observer)
 	return true;
 }
 
-bool game::remove_player(player_iterator player, const bool disconnect, const bool destruct)
+bool game::remove_player(player_iterator player, const bool disconnect)
 {
 	if(!is_member(player)) {
 		ERR_GAME << "ERROR: User is not in this game.";
@@ -1467,23 +1470,21 @@ bool game::remove_player(player_iterator player, const bool disconnect, const bo
 	auto user = player;
 
 	LOG_GAME
-		<< user->client_ip()
-		<< "\t" << user->info().name()
-		<< ((game_ended && !(observer && destruct)) ? (started_ ? "\tended" : "\taborted") : "\thas left")
-		<< " game:\t\"" << name_ << "\" (" << id_ << ", " << db_id_ << ")"
-		<< (game_ended && started_ && !(observer && destruct)
-			? " at turn: " + lexical_cast_default<std::string, std::size_t>(current_turn())
-				+ " with reason: '" + termination_reason() + "'"
-			: "")
-		<< (observer ? " as an observer" : "") << (disconnect ? " and disconnected" : "") << ".";
+		<< user->client_ip() << "\t" << user->info().name()
+		<< (game_ended ? (started_ ? "\tended" : "\taborted") : "\thas left") << " game:\t\"" << name_ << "\" (" << id_ << ", " << db_id_ << ")"
+		<< (game_ended && started_ ? " at turn: " + std::to_string(current_turn()) + " with reason: '" + termination_reason() + "'" : "")
+		<< (observer ? " as an observer" : "") << (disconnect ? " and disconnected" : "") << (game_ended ? remaining_users_for_log() : "");
 
-	if(game_ended && started_ && !(observer && destruct)) {
+	if(game_ended) {
+		end_logged_ = true;
+	}
+
+	if(game_ended && started_) {
 		send_server_message_to_all(user->info().name() + " ended the game.", player);
 	}
 
-	if(game_ended || destruct) {
-		owner_ = player_connections_.end();
-		return game_ended;
+	if(game_ended) {
+		return true;
 	}
 
 	// Don't mark_available() since the player got already removed from the
@@ -1905,6 +1906,21 @@ const user_vector game::all_game_users() const
 	return res;
 }
 
+std::string game::remaining_users_for_log() const
+{
+	const user_vector users = all_game_users();
+	if(users.empty()) {
+		return "";
+	}
+
+	std::vector<std::string> names;
+	for(player_iterator user_ptr : users) {
+		names.push_back(user_ptr->info().name());
+	}
+
+	return ", returning to the lobby: " + utils::join(names, ", ");
+}
+
 std::string game::debug_player_info() const
 {
 	std::stringstream result;
@@ -1946,12 +1962,7 @@ std::string game::debug_sides_info() const
 
 utils::optional<player_iterator> game::find_user(const simple_wml::string_span& name)
 {
-	auto player { player_connections_.get<name_t>().find(name.to_string()) };
-	if(player != player_connections_.get<name_t>().end()) {
-		return player_connections_.project<0>(player);
-	} else {
-		return {};
-	}
+	return server.find_player(name.to_string());
 }
 
 void game::send_and_record_server_message(const char* message, utils::optional<player_iterator> exclude)

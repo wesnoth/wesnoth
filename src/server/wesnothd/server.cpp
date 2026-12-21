@@ -948,8 +948,8 @@ template<class SocketPtr> bool server::is_login_allowed(boost::asio::yield_conte
 	}
 
 	// Check the username isn't already taken
-	auto p = player_connections_.get<name_t>().find(username);
-	bool name_taken = p != player_connections_.get<name_t>().end();
+	auto p = players_by_name().find(username);
+	bool name_taken = p != players_by_name().end();
 
 	// Check for password
 
@@ -1025,7 +1025,7 @@ template<class SocketPtr> bool server::is_login_allowed(boost::asio::yield_conte
 			// If there is already a client using this username kick it
 			process_command("kick " + username + " autokick by registered user", username);
 			// need to wait for it to process
-			while(player_connections_.get<name_t>().count(username) > 0) {
+			while(players_by_name().count(username) > 0) {
 				boost::asio::post(yield);
 			}
 		} else {
@@ -1269,8 +1269,8 @@ void server::handle_player_in_lobby(player_iterator player, simple_wml::document
 			// if search_for attribute for online player -> get the forum id from wesnothd's player info
 			if(request->has_attr("search_player") && request->attr("search_player").to_string() != "") {
 				std::string player_name = request->attr("search_player").to_string();
-				auto player_ptr = player_connections_.get<name_t>().find(player_name);
-				if(player_ptr == player_connections_.get<name_t>().end()) {
+				auto player_ptr = players_by_name().find(player_name);
+				if(player_ptr == players_by_name().end()) {
 					player_id = user_handler_->get_forum_id(player_name);
 				} else {
 					player_id = player_ptr->info().config_address()->attr("forum_id").to_int();
@@ -1305,14 +1305,14 @@ void server::handle_whisper(player_iterator player, simple_wml::node& whisper)
 
 	whisper.set_attr_dup("sender", player->name().c_str());
 
-	auto receiver_iter = player_connections_.get<name_t>().find(whisper["receiver"].to_string());
-	if(receiver_iter == player_connections_.get<name_t>().end()) {
+	const auto receiver = find_player(whisper["receiver"].to_string());
+	if(!receiver) {
 		send_server_message(player, "Can't find '" + whisper["receiver"].to_string() + "'.", "error");
 		return;
 	}
 
 	auto g = player->get_game();
-	if(g && g->started() && g->is_player(player_connections_.project<0>(receiver_iter))) {
+	if(g && g->started() && g->is_player(*receiver)) {
 		send_server_message(player, "You cannot send private messages to players in a running game you observe.", "error");
 		return;
 	}
@@ -1325,7 +1325,7 @@ void server::handle_whisper(player_iterator player, simple_wml::node& whisper)
 	const simple_wml::string_span& msg = trunc_whisper["message"];
 	chat_message::truncate_message(msg, trunc_whisper);
 
-	send_to_player(player_connections_.project<0>(receiver_iter), cwhisper);
+	send_to_player(*receiver, cwhisper);
 }
 
 void server::handle_query(player_iterator iter, simple_wml::node& query)
@@ -1514,7 +1514,7 @@ void server::handle_create_game(player_iterator player, simple_wml::node& create
 	// and set the player as the host/owner.
 	player_connections_.modify(player, [this, player, &game_name, queue_type, queue_id](player_record& host_record) {
 		host_record.get_game().reset(
-			new wesnothd::game(*this, player_connections_, player, queue_type, queue_id, game_name, save_replays_, replay_save_path_),
+			new wesnothd::game(*this, player, queue_type, queue_id, game_name, save_replays_, replay_save_path_),
 			std::bind(&server::cleanup_game, this, std::placeholders::_1)
 		);
 	});
@@ -1902,8 +1902,8 @@ void server::handle_player_in_game(player_iterator p, simple_wml::document& data
 			std::size_t joined_count = 1;
 			DBG_SERVER << p->client_ip() << " queue " << queue_id << " players in queue: " << utils::join(info.players_in_queue);
 			for(const std::string& name : info.players_in_queue) {
-				auto player_ptr = player_connections_.get<name_t>().find(name);
-				if(player_ptr == player_connections_.get<name_t>().end()) {
+				auto player_ptr = players_by_name().find(name);
+				if(player_ptr == players_by_name().end()) {
 					continue;
 				}
 
@@ -2051,12 +2051,12 @@ void server::handle_player_in_game(player_iterator p, simple_wml::document& data
 			const simple_wml::node::child_list& sides = g.get_sides_list();
 			for(unsigned side_index = 0; side_index < sides.size(); ++side_index) {
 				const simple_wml::node& side = *sides[side_index];
-				const auto player = player_connections_.get<name_t>().find(side["player_id"].to_string());
+				const auto player = players_by_name().find(side["player_id"].to_string());
 				std::string version;
 				std::string source;
 
 				// if "Nobody" is chosen for a side, for example
-				if(player == player_connections_.get<name_t>().end()){
+				if(player == players_by_name().end()){
 					version = "";
 					source = "";
 				} else {
@@ -2291,7 +2291,7 @@ void server::remove_player(player_iterator iter)
 	const std::shared_ptr<game> g = iter->get_game();
 	bool game_ended = false;
 	if(g) {
-		game_ended = g->remove_player(iter, true, false);
+		game_ended = g->remove_player(iter, true);
 	}
 
 	const simple_wml::node::child_list& users = games_and_users_list_.root().children("user");
@@ -2590,14 +2590,14 @@ void server::roll_handler(const std::string& issuer_name,
 
 	*out << "You rolled a die [1 - " + parameters + "] and got a " + value + ".";
 
-	auto player_ptr = player_connections_.get<name_t>().find(issuer_name);
-	if(player_ptr == player_connections_.get<name_t>().end()) {
+	const auto player = find_player(issuer_name);
+	if(!player) {
 		return;
 	}
 
-	auto g_ptr = player_ptr->get_game();
+	auto g_ptr = (*player)->get_game();
 	if(g_ptr) {
-		g_ptr->send_server_message_to_all(issuer_name + " rolled a die [1 - " + parameters + "] and got a " + value + ".", player_connections_.project<0>(player_ptr));
+		g_ptr->send_server_message_to_all(issuer_name + " rolled a die [1 - " + parameters + "] and got a " + value + ".", *player);
 	} else {
 		*out << " (The result is shown to others only in a game.)";
 	}
@@ -3209,9 +3209,9 @@ void server::searchlog_handler(const std::string& /*issuer_name*/,
 			(!match_ip && utils::wildcard_string_match(utf8::lowercase(username), utf8::lowercase(parameters)))
 			) {
 				found_something = true;
-				auto player = player_connections_.get<name_t>().find(username);
+				auto player = players_by_name().find(username);
 
-				if(player != player_connections_.get<name_t>().end() && player->client_ip() == ip) {
+				if(player != players_by_name().end() && player->client_ip() == ip) {
 					*out << std::endl << player_status(*player);
 				} else {
 					*out << "\n'" << username << "' @ " << ip
@@ -3262,9 +3262,9 @@ void server::stopgame_handler(const std::string& /*issuer_name*/,
 
 	const std::string nick = parameters.substr(0, parameters.find(' '));
 	const std::string reason = parameters.length() > nick.length()+1 ? parameters.substr(nick.length()+1) : "";
-	auto player = player_connections_.get<name_t>().find(nick);
+	auto player = players_by_name().find(nick);
 
-	if(player != player_connections_.get<name_t>().end()){
+	if(player != players_by_name().end()){
 		std::shared_ptr<game> g = player->get_game();
 		if(g){
 			*out << "Player '" << nick << "' is in game with id '" << g->id() << ", " << g->db_id() << "' named '" << g->name() << "'.  Ending game for reason: '" << reason << "'...";
@@ -3298,12 +3298,13 @@ void server::reset_queues_handler(const std::string& /*issuer_name*/,
 
 void server::delete_game(int gameid, const std::string& reason)
 {
+	player_by_game& players_by_game = player_connections_.get<game_t>();
+
 	// Set the availability status for all quitting users.
-	auto range_pair = player_connections_.get<game_t>().equal_range(gameid);
+	auto range_pair = players_by_game.equal_range(gameid);
 
 	// Make a copy of the iterators so that we can change them while iterating over them.
-	// We can use pair::first_type since equal_range returns a pair of iterators.
-	std::vector<decltype(range_pair)::first_type> range_vctor;
+	std::vector<player_by_game::iterator> range_vctor;
 
 	for(auto it = range_pair.first; it != range_pair.second; ++it) {
 		range_vctor.push_back(it);
@@ -3321,7 +3322,7 @@ void server::delete_game(int gameid, const std::string& reason)
 	// This will call cleanup_game() deleter since there won't
 	// be any references to that game from player_connections_ anymore
 	for(const auto& it : range_vctor) {
-		player_connections_.get<game_t>().modify(it, std::bind(&player_record::enter_lobby, std::placeholders::_1));
+		players_by_game.modify(it, std::bind(&player_record::enter_lobby, std::placeholders::_1));
 	}
 
 	// send users in the game a notification to leave the game since it has ended

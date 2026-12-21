@@ -36,7 +36,7 @@ class server;
 class game
 {
 public:
-	game(wesnothd::server& server, player_connections& player_connections,
+	game(wesnothd::server& server,
 			player_iterator host,
 			queue_type::type queue_type,
 			int queue_id,
@@ -294,10 +294,9 @@ public:
 	 *
 	 * @param player The player to remove.
 	 * @param disconnect If the player disconnected from the server entirely.
-	 * @param destruct If the game is ending as well.
 	 * @return True if the player's removal ends the game. That is, if there are no more players or the host left on a not yet started game.
 	 */
-	bool remove_player(player_iterator player, const bool disconnect = false, const bool destruct = false);
+	bool remove_player(player_iterator player, const bool disconnect = false);
 
 	/**
 	 * @return A vector containing all players and observers currently in this game.
@@ -848,6 +847,12 @@ private:
 	std::string debug_player_info() const;
 
 	/**
+	 * @return ", returning to the lobby: " followed by the names of the users still in the game,
+	 *         or an empty string if there are none.
+	 */
+	std::string remaining_users_for_log() const;
+
+	/**
 	 * Helps debugging controller tweaks.
 	 *
 	 * @return A string listing the game IDs and side information.
@@ -863,7 +868,6 @@ private:
 
 	/** The wesnothd server instance this game exists on. */
 	wesnothd::server& server;
-	player_connections& player_connections_;
 
 	/**
 	 * Incremented to retrieve a unique ID for game instances within wesnothd.
@@ -888,7 +892,10 @@ private:
 	/** The password needed to join the game. */
 	std::string password_;
 
-	/** The game host or later owner (if the host left). */
+	/**
+	 * The game host or later owner (if the host left).
+	 * Once the game has ended this may refer to a player that no longer exists, so it must not be used then.
+	 */
 	player_iterator owner_;
 
 	/** A vector of players (members owning a side). */
@@ -988,6 +995,9 @@ private:
 
 	/** Which server-side queue this game came from */
 	int queue_id_;
+
+	/** Whether a user's removal ended the game and its end has already been logged. */
+	bool end_logged_ = false;
 };
 
 } // namespace wesnothd
