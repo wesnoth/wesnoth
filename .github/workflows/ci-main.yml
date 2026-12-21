@@ -155,7 +155,7 @@ jobs:
       - name: Run WML tests
         # only run on release builds (takes ~6 times as long on debug)
         if: matrix.cc == 'clang' && (success() || steps.build.outcome == 'success')
-        run: ./run_wml_tests -v -v -g -c -t 20 -bt 1000 -a=--userdata-dir=ud
+        run: ./run_wml_tests -v -v -g -c -t 20 -bt 1000 -a=--keep-wml-test-replays -a=--userdata-dir=ud
       - name: Upload userdata files from WML unit tests (logs, replays)
         if: matrix.cc == 'clang' && (success() || failure())
         uses: actions/upload-artifact@v7
@@ -320,7 +320,7 @@ jobs:
         if: matrix.cfg == 'Release'
         run: |
           "projectfiles/Xcode/build/$CFG/The Battle for Wesnoth.app/Contents/MacOS/The Battle for Wesnoth" --userdata-dir="$PWD/ud" -u test_return
-          ./run_wml_tests -g -c -t 30 -bt 350 -p "projectfiles/Xcode/build/$CFG/The Battle for Wesnoth.app/Contents/MacOS/The Battle for Wesnoth" -a=--userdata-dir="$PWD/ud"
+          ./run_wml_tests -g -c -t 30 -bt 350 -p "projectfiles/Xcode/build/$CFG/The Battle for Wesnoth.app/Contents/MacOS/The Battle for Wesnoth" -a=--keep-wml-test-replays -a=--userdata-dir="$PWD/ud"
       - name: Upload userdata files from WML unit tests (logs, replays)
         if: matrix.cfg == 'Release' && (success() || failure())
         uses: actions/upload-artifact@v7
@@ -373,7 +373,7 @@ jobs:
 
       - name: Run WML unit tests
         if: matrix.cfg == 'Release'
-        run: python run_wml_tests -v -g -c -t 20 -p %CFG%/wesnoth.exe -a=--userdata-dir=ud
+        run: python run_wml_tests -v -g -c -t 20 -p %CFG%/wesnoth.exe -a=--keep-wml-test-replays -a=--userdata-dir=ud
 
       - name: Upload userdata files from WML unit tests (logs, replays)
         if: matrix.cfg == 'Release' && (success() || failure())
