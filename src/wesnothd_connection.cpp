@@ -24,7 +24,6 @@
 #include "serialization/parser.hpp"
 #include "tls_root_store.hpp"
 
-#include <boost/asio/connect.hpp>
 #include <boost/asio/read.hpp>
 
 #include <cstdint>
@@ -143,8 +142,15 @@ void wesnothd_connection::handle_resolve(const error_code& ec, const results_typ
 		throw system_error(ec);
 	}
 
-	boost::asio::async_connect(*utils::get<raw_socket>(socket_), results,
-		std::bind(&wesnothd_connection::handle_connect, this, std::placeholders::_1, std::placeholders::_2));
+	connect_race_ = std::make_shared<network_asio::connect_race>(io_context_, results,
+		[this](const boost::system::error_code& ec, raw_socket socket, endpoint endpoint) {
+			if(!ec) {
+				socket_ = std::move(socket);
+			}
+			connect_race_.reset();
+			handle_connect(ec, endpoint);
+		});
+	connect_race_->start();
 }
 
 // worker thread
@@ -343,6 +349,14 @@ void wesnothd_connection::send_data(const configr_of& request)
 void wesnothd_connection::cancel()
 {
 	MPTEST_LOG;
+
+	// The race belongs to the worker thread.
+	boost::asio::post(io_context_, [this]() {
+		if(connect_race_) {
+			connect_race_->cancel();
+		}
+	});
+
 	utils::visit([](auto&& socket) {
 		if(socket->lowest_layer().is_open()) {
 			boost::system::error_code ec;

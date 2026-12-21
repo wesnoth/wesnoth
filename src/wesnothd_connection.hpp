@@ -32,6 +32,7 @@
 #endif // endif _WIN32
 
 #include "configr_assign.hpp"
+#include "network_connect_race.hpp"
 #include "wesnothd_connection_error.hpp"
 
 #include <boost/asio/io_context.hpp>
@@ -149,6 +150,9 @@ private:
 	typedef utils::variant<raw_socket, tls_socket> any_socket;
 	bool use_tls_;
 	any_socket socket_;
+
+	/** Only set while connecting. Must only be accessed from the worker thread. */
+	std::shared_ptr<network_asio::connect_race> connect_race_;
 
 	boost::system::error_code last_error_;
 
