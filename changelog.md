@@ -1,19 +1,19 @@
-## Version 1.19.30+dev
-### Add-ons client
-### Add-ons server
+## Version 1.19.31
 ### Campaigns
-### Editor
+   * Heir to the Throne
+     * S01 "The Elves Besieged": replaced the northern loyalists with orcs.
+     * S50 "The Battle for Wesnoth": Asheviere now recruits a small number of human Assassins. Fixed her bodyguard AI sometimes triggering late.
+   * The Deceiver's Gambit
+     * Added Asheviere portrait.
 ### Multiplayer
-### Lua API
-### Packaging
-### Terrain
+   * Clearing a map label now also clears the label on other players' map.
 ### Translations
    * Updated translations: Bengali, Chinese (Simplified), Czech, Finnish, Galician, Hungarian, Serbian
 ### Units
-### User interface
-### WML Engine
+   * Added/updated sprites for the Dunefolk Herbalist line.
 ### Miscellaneous and Bug Fixes
-### Android
+   * Fixed a music-related crash when using the `--load` command-line option.
+   * Fixed a crash when too much text is placed in the lua console.
 
 ## Version 1.19.30
 ### Campaigns
