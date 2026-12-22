@@ -22,8 +22,8 @@
 .
 .SH NOME
 .
-wesnothd — Servizo de rede para partidas con varios xogadores de A batalla
-polo \fBNoroeste\fP.
+noroeste — Servizo de rede para partidas con varios xogadores de A batalla
+polo \fBNoroeste\fP
 .
 .SH SINOPSE
 .
@@ -41,15 +41,15 @@ que acepta o servidor a través do cliente wesnoth (/query […]) ou do fifo.
 .
 .TP 
 \fB\-c\ \fP\fIpath\fP\fB,\ \-\-config\fP\fI\ camiño\fP
-Indícalle a wesnothd onde atopar o ficheiro de configuración a usar. Véxase
-a sintaxe máis adiante na sección de \fBSERVER CONFIG\fP. Pódese recargar a
-configuración enviando SIGHUP ao proceso do servidor.
+indícalle ao xogo noroeste onde atopar o ficheiro de configuración a
+usar. Véxase a sintaxe máis adiante na sección de \fBSERVER CONFIG\fP. Pódese
+recargar a configuración enviando SIGHUP ao proceso do servidor.
 .TP 
 \fB\-d, \-\-daemon\fP
-Executa wesnothd coma un servizo.
+executa o noroeste coma un servizo.
 .TP 
 \fB\-h, \-\-help\fP
-Indica as funcións das opcións de liña de ordes.
+indica as funcións das opcións de liña de ordes.
 .TP 
 \fB\-\-log\-\fP\fIlevel\fP\fB=\fP\fIdomain1\fP\fB,\fP\fIdomain2\fP\fB,\fP\fI...\fP
 define o nivel de gravidade dos dominios de rexistro.  Pódese usar \fBall\fP
@@ -58,14 +58,14 @@ para coincidir con calquera dominio de rexistro. Niveis dispoñibles:
 \fBerror\fP e o nivel \fBinfo\fP para o dominio \fBserver\fP.
 .TP 
 \fB\-p\ \fP\fIporto\fP\fB,\ \-\-port\fP\fI\ porto\fP
-Asocia o servidor ao porto especificado. O porto predeterminado é o
+asocia o servidor ao porto especificado. O porto predeterminado é o
 \fB15000\fP.
 .TP 
 \fB\-V, \-\-version\fP
 mostra o número de versión e sae.
 .TP 
 \fB\-v, \-\-verbose\fP
-Activa o rexistro da depuración.
+activa o rexistro da depuración.
 .
 .SH "CONFIGURACIÓN DO SERVIDOR"
 .

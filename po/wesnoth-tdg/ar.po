@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.wesnoth.org/\n"
-"POT-Creation-Date: 2026-11-20 00:47 UTC\n"
+"POT-Creation-Date: 2026-12-22 05:46 UTC\n"
 "PO-Revision-Date: 2025-04-25 20:34+0100\n"
 "Last-Translator: Mejri Ziad <nouveau.dep@gmail.com>\n"
 "Language-Team: none\n"
@@ -596,7 +596,7 @@ msgstr ""
 
 #. [floating_text]
 #: data/campaigns/The_Deceivers_Gambit/lua/skill_set.lua:208
-#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:475
+#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:476
 #: data/campaigns/The_Deceivers_Gambit/utils/spellcasting.cfg:1823
 msgid "Contingency"
 msgstr ""
@@ -732,9 +732,9 @@ msgstr "التخرج"
 #. [leader]: type=Delfador L1
 #. [event]
 #: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:20
-#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:208
-#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:210
-#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:213
+#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:209
+#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:211
+#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:214
 msgid "Apprentice"
 msgstr "المتدرب"
 
@@ -758,7 +758,7 @@ msgstr "استدعاء الوحوش"
 
 #. [message]
 #. an informational plaque on a statue of a female arch-mage
-#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:84
+#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:85
 #, fuzzy
 msgid ""
 "<i>In honor of master Heryera, who gave her life in defense of Elensefar "
@@ -769,25 +769,25 @@ msgstr ""
 
 #. [unit]: id=Leollyn
 #. [event]
-#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:182
-#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:249
+#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:183
+#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:250
 msgid "Leollyn"
 msgstr "ليوللين"
 
 #. [unit]: id=Saegwylyn, gender=female
-#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:200
+#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:201
 #, fuzzy
 msgid "Saegwylyn"
 msgstr "Seegwylyn"
 
 #. [event]
-#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:234
+#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:235
 msgid "The Author"
 msgstr "المؤلف"
 
 #. [message]
 #. notice that appears at the beginning of the scenario if you select Deadly difficulty
-#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:239
+#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:240
 #, fuzzy
 msgid ""
 "NOTE: ‘Deadly’ difficulty is intended to be a frighteningly difficult "
@@ -799,7 +799,7 @@ msgstr ""
 
 #. [message]
 #. notice that appears at the beginning of the scenario if you select Hard difficulty
-#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:246
+#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:247
 #, fuzzy
 msgid ""
 "NOTE: ‘Hard’ difficulty is intended to be a serious challenge even for "
@@ -811,14 +811,14 @@ msgstr ""
 
 #. [message]: speaker=Methor
 #. the fire wraiths are not visible yet. Delfador is about to appear on the left edge of the map
-#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:255
+#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:256
 #, fuzzy
 msgid "Faster, faster! The wraiths will soon be upon you!"
 msgstr "أسرع ، أسرع! "
 
 #. [message]: speaker=Delfador
 #. referencing events that happened minutes before the beginning of the campaign
-#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:270
+#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:271
 #, fuzzy
 msgid ""
 "Hey, how was I supposed to know the halfway cave was warded! All I did was "
@@ -827,27 +827,27 @@ msgstr "مهلا ، كيف كان من المفترض أن أعرف أن كهف 
 
 #. [message]: speaker=Methor
 #. there's a blue orb at the east edge of the map, which will dispel the fire guardians that will soon appear to chase Delfador
-#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:275
+#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:276
 #, fuzzy
 msgid "Just hurry and get to the dispel orb!"
 msgstr "فقط أسرع وانتقل إلى الجرم السماوي!"
 
 #. [objective]: condition=win
-#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:283
+#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:284
 #, fuzzy
 msgid "Reach the blue orb at the east edge of the map"
 msgstr "الوصول إلى الجرم السماوي الأزرق عند الحافة الشرقية للخريطة"
 
 #. [objective]: condition=lose
 #. Delfador is currently just named "apprentice". He doesn't get his name until scenario 2
-#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:288
+#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:289
 #, fuzzy
 msgid "Death of the Apprentice"
 msgstr "وفاة المتدرب"
 
 #. [message]: speaker=Methor
 #. this tells the player that 1) Delfador is Methor's apprentice, and 2) Delfador is very reckless
-#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:306
+#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:307
 #, fuzzy
 msgid ""
 "Out of all the masters in Alduin, why did the sages curse me with the most "
@@ -858,21 +858,21 @@ msgstr ""
 
 #. [message]: speaker=Methor
 #. this line is spoken as soon as the fire guardians enter the map
-#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:324
+#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:325
 #, fuzzy
 msgid "The wraiths are catching up! Keep moving!"
 msgstr "The Wraiths يلحقون بالركب! "
 
 #. [message]: speaker=Saegwylyn
 #. another of Delfador's instructors; implying Delfador has attempted to firebolt the fire guardians before, and it ended badly
-#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:329
+#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:330
 #, fuzzy
 msgid "10 copper says he tries to firebolt them again..."
 msgstr "10 يقول النحاس إنه يحاول إطفاءهم مرة أخرى ..."
 
 #. [message]: speaker=Methor
 #. Levitate is one of many spells that Delfador will have access to throughout this scenario. It grants him flight and skirmisher, which
-#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:334
+#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:335
 #, fuzzy
 msgid ""
 "Ignore her. You’re making good time so far — now cast Levitate and slip past "
@@ -881,12 +881,12 @@ msgid ""
 msgstr "تجاهلها. "
 
 #. [message]: speaker=Delfador
-#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:338
+#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:339
 msgid "Levitate? Master, are you sure?"
 msgstr ""
 
 #. [message]: speaker=Methor
-#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:342
+#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:343
 #, fuzzy
 msgid ""
 "Oh for the love of— remember what happened last time you tried to fight? "
@@ -894,32 +894,32 @@ msgid ""
 msgstr "أوه من أجل حب - تذكر ما حدث آخر مرة حاولت القتال فيها؟ "
 
 #. [object]
-#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:347
+#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:348
 #, fuzzy
 msgid "Casting Spells:"
 msgstr "نوبات الصب:"
 
 #. [object]
-#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:348
+#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:349
 #, fuzzy
 msgid "Double- or right-click on the apprentice to cast spells."
 msgstr "انقر بزر الماوس المزدوج أو الأيمن على المتدرب لإلقاء تعويذات."
 
 #. [message]: speaker=Methor
 #. spoken after Delfador attacks the fire guardians, referencing the "10 copper" bet from earlier. Since there are 3 guardians and they have 50% fire resistance, this is not a wise move by Delfador.
-#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:365
+#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:366
 #, fuzzy
 msgid "All right, all right! It’s just as you said."
 msgstr "حسنًا ، حسنًا! "
 
 #. [message]: speaker=Saegwylyn
-#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:370
+#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:371
 #, fuzzy
 msgid "10 more copper for me!"
 msgstr "10 المزيد من النحاس بالنسبة لي!"
 
 #. [message]: speaker=Saegwylyn
-#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:383
+#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:384
 #, fuzzy
 msgid ""
 "So he does know proper magic after all. It only took four failed exams..."
@@ -927,7 +927,7 @@ msgstr "لذلك يعرف السحر المناسب بعد كل شيء. "
 
 #. [message]: speaker=Methor
 #. if the levitate spell ends over impassable terrain (like lava), Delfador dies
-#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:397
+#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:398
 #, fuzzy
 msgid ""
 "Almost there! Just fly across the chasm and touch the orb — and make sure "
@@ -935,77 +935,77 @@ msgid ""
 msgstr "هناك تقريبا! "
 
 #. [message]: speaker=Delfador
-#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:411
+#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:412
 #, fuzzy
 msgid "Hello, my adoring fans!"
 msgstr "مرحبًا ، معجبي العاشق!"
 
 #. [message]: speaker=Mirya
-#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:415
+#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:416
 #, fuzzy
 msgid "Hey, what’re you doing! This isn’t the normal route!"
 msgstr "مهلا ، ماذا تفعل! "
 
 #. [message]: speaker=Rolyn
-#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:419
+#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:420
 #, fuzzy
 msgid "We’d better get out of here. Remember what happened on his last exam?"
 msgstr "من الأفضل أن نخرج من هنا. "
 
 #. [message]: speaker=Delfador
 #. Delfador has just reached the end of the obstacle course / final exam (and the end of the scenario0
-#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:539
+#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:540
 msgid "Yes! I’ve made it! This time has to be good enough."
 msgstr ""
 
 #. [message]: speaker=Leollyn
-#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:544
+#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:545
 msgid "Well, what do you think?"
 msgstr ""
 
 #. [message]: speaker=Saegwylyn
-#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:550
+#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:551
 msgid ""
 "I say no. A mage needs wisdom; this apprentice cares only for his own "
 "amusement. This one is a petty magician, not a wise sage or advisor of kings."
 msgstr ""
 
 #. [message]: speaker=Methor
-#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:554
+#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:555
 msgid ""
 "I say yes. I admit my apprentice enjoys the spotlight more than most, but "
 "with this much magical aptitude who wouldn’t want to show off?"
 msgstr ""
 
 #. [message]: speaker=Methor
-#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:558
+#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:559
 msgid ""
 "I think it’s obvious this is one of the most gifted magi we’ve trained in "
 "years. The skill is innate; the wisdom will come with time."
 msgstr ""
 
 #. [message]: speaker=Leollyn
-#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:563
+#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:564
 msgid "So mine is the deciding vote. Very well, I’ve made up my mind."
 msgstr ""
 
 #. [message]: speaker=narrator
 #. non sequitur. The screen has faded to black, and Delfador is hearing a voice with no apparent origin. In scenario 4, this is later revealed to be the elvish seer Elende, prophesying about Delfador's future.
-#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:590
+#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:591
 msgid ""
 "<i>The Deceiver weaves the twine encircling the puppets in the court of "
 "royals.</i>"
 msgstr ""
 
 #. [message]: speaker=narrator
-#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:594
+#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:595
 msgid ""
 "<i>Fatherless prince and sovereignless king, the balance of man hangs upon "
 "this thread.</i>"
 msgstr ""
 
 #. [message]: speaker=narrator
-#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:598
+#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:599
 #, fuzzy
 msgid ""
 "<i>Should force and fire brandish themselves where wisdom and pity are left "
@@ -1016,19 +1016,19 @@ msgstr ""
 
 #. [message]: speaker=Leollyn
 #. the screen has faded back to normal, and master Leollyn is annoyed that Delfador wasn't paying attention
-#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:611
+#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:612
 #, fuzzy
 msgid "Apprentice! Are you listening? I’m trying to congratulate you!"
 msgstr "المتدرب! "
 
 #. [message]: speaker=Delfador
-#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:615
+#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:616
 #, fuzzy
 msgid "But who— what— um, yes, I must have drifted off."
 msgstr "لكن من - ماذا - أم ، نعم ، يجب أن يكون قد انجرفت."
 
 #. [message]: speaker=Leollyn
-#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:619
+#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:620
 #, fuzzy
 msgid ""
 "...as I was saying... apprentice, congratulations on your successful "
@@ -1040,20 +1040,20 @@ msgstr ""
 
 #. [message]: speaker=Delfador
 #. Delfador has just taken lethal damage
-#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:639
+#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:640
 #, fuzzy
 msgid "Oh no! Master, help!"
 msgstr "أوه لا! "
 
 #. [message]: speaker=Methor
 #. Methor casts a spell to save Delfador
-#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:644
+#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:645
 #, fuzzy
 msgid "I’ll save you!"
 msgstr "سوف أنقذك!"
 
 #. [message]: speaker=Methor
-#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:659
+#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:660
 #, fuzzy
 msgid ""
 "(sigh) Not again! I suppose you’ll have to retry the exam next year... for "
@@ -1843,7 +1843,7 @@ msgstr "ديلفادور ، افتح عينيك. "
 #: data/campaigns/The_Deceivers_Gambit/scenarios/04_The_Sylvan_Seer.cfg:1819
 #: data/campaigns/The_Deceivers_Gambit/scenarios/07_The_Great_River.cfg:339
 #: data/campaigns/The_Deceivers_Gambit/scenarios/10_Houses_of_the_Dead.cfg:23
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:1031
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:1032
 #: data/campaigns/The_Deceivers_Gambit/scenarios/12_The_Traitor.cfg:373
 #: data/campaigns/The_Deceivers_Gambit/utils/spellcasting.cfg:1210
 #: data/campaigns/The_Deceivers_Gambit/utils/unified_characters.cfg:15
@@ -2031,7 +2031,7 @@ msgstr "هزيمة خافور ، زعيم عفريت"
 #: data/campaigns/The_Deceivers_Gambit/scenarios/08_Ruins_of_Saurgrath.cfg:609
 #: data/campaigns/The_Deceivers_Gambit/scenarios/08_Ruins_of_Saurgrath.cfg:665
 #: data/campaigns/The_Deceivers_Gambit/scenarios/09_Omaranth.cfg:183
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:497
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:498
 #: data/campaigns/The_Deceivers_Gambit/scenarios/12_The_Traitor.cfg:438
 #: data/campaigns/The_Deceivers_Gambit/scenarios/14_Long_Live_the_Queen.cfg:498
 #: data/campaigns/The_Deceivers_Gambit/scenarios/14_Long_Live_the_Queen.cfg:863
@@ -3052,7 +3052,7 @@ msgstr "هزيمة خوفاك ، أمير الحرب أوريش"
 #. [objective]: condition=lose
 #: data/campaigns/The_Deceivers_Gambit/scenarios/05_The_Deceiver.cfg:424
 #: data/campaigns/The_Deceivers_Gambit/scenarios/06_Ring_of_Swords.cfg:583
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:504
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:505
 #, fuzzy
 msgid "Death of Delfador or Deoran"
 msgstr "موت دلفيدور أو ديوران"
@@ -3745,7 +3745,7 @@ msgstr ""
 #: data/campaigns/The_Deceivers_Gambit/scenarios/07_The_Great_River.cfg:102
 #: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:111
 #: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:176
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:615
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:616
 #: data/campaigns/The_Deceivers_Gambit/scenarios/13_Revelry_Revisited.cfg:107
 #: data/campaigns/The_Deceivers_Gambit/scenarios/13_Revelry_Revisited.cfg:114
 #, fuzzy
@@ -4911,9 +4911,9 @@ msgstr "وسيكون ذلك لصالح الملك! "
 #: data/campaigns/The_Deceivers_Gambit/scenarios/10_Houses_of_the_Dead.cfg:136
 #: data/campaigns/The_Deceivers_Gambit/scenarios/10_Houses_of_the_Dead.cfg:311
 #: data/campaigns/The_Deceivers_Gambit/scenarios/10_Houses_of_the_Dead.cfg:762
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:282
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:338
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:406
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:283
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:339
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:407
 #: data/campaigns/The_Deceivers_Gambit/scenarios/13_Revelry_Revisited.cfg:287
 #: data/campaigns/The_Deceivers_Gambit/scenarios/13_Revelry_Revisited.cfg:857
 #: data/campaigns/The_Deceivers_Gambit/scenarios/13_Revelry_Revisited.cfg:1471
@@ -4933,8 +4933,8 @@ msgstr "أنا مخلص ، الميثور. "
 #. [event]
 #: data/campaigns/The_Deceivers_Gambit/scenarios/09_Omaranth.cfg:13
 #: data/campaigns/The_Deceivers_Gambit/scenarios/10_Houses_of_the_Dead.cfg:822
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:332
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:419
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:333
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:420
 #: data/campaigns/The_Deceivers_Gambit/utils/unified_characters.cfg:197
 #, fuzzy
 msgid "Omaranth"
@@ -5936,7 +5936,7 @@ msgid "Elensefar Outskirts"
 msgstr "ضواحي elensefar"
 
 #. [message]: speaker=Maddock
-#: data/campaigns/The_Deceivers_Gambit/scenarios/10x_Elensefar_Outskirts.cfg:99
+#: data/campaigns/The_Deceivers_Gambit/scenarios/10x_Elensefar_Outskirts.cfg:100
 #, fuzzy
 msgid ""
 "The answer is no. Garard, Elensefar has no interest in joining your little "
@@ -5945,7 +5945,7 @@ msgid ""
 msgstr "الجواب هو لا. "
 
 #. [message]: speaker=Garard
-#: data/campaigns/The_Deceivers_Gambit/scenarios/10x_Elensefar_Outskirts.cfg:103
+#: data/campaigns/The_Deceivers_Gambit/scenarios/10x_Elensefar_Outskirts.cfg:104
 #, fuzzy
 msgid ""
 "All the more reason to join forces and wipe the orcs out! Think how much "
@@ -5954,7 +5954,7 @@ msgid ""
 msgstr "سبب إضافي لربط القوس ومسح العفاريت! "
 
 #. [message]: speaker=Maddock
-#: data/campaigns/The_Deceivers_Gambit/scenarios/10x_Elensefar_Outskirts.cfg:107
+#: data/campaigns/The_Deceivers_Gambit/scenarios/10x_Elensefar_Outskirts.cfg:108
 #, fuzzy
 msgid ""
 "If you were <i>winning</i>, certainly, but then we wouldn’t be speaking "
@@ -5964,37 +5964,37 @@ msgstr ""
 "كذلك؟ "
 
 #. [message]: speaker=Maddock
-#: data/campaigns/The_Deceivers_Gambit/scenarios/10x_Elensefar_Outskirts.cfg:111
+#: data/campaigns/The_Deceivers_Gambit/scenarios/10x_Elensefar_Outskirts.cfg:112
 #, fuzzy
 msgid "Now if you’ll excuse me, warmonger, I have a city to govern."
 msgstr "الآن إذا كنت ستعذرني ، دافئ ، لدي مدينة للحكم."
 
 #. [message]: speaker=Garard
-#: data/campaigns/The_Deceivers_Gambit/scenarios/10x_Elensefar_Outskirts.cfg:124
+#: data/campaigns/The_Deceivers_Gambit/scenarios/10x_Elensefar_Outskirts.cfg:125
 #, fuzzy
 msgid "Damn his cowardice! Still no word from Lionel?"
 msgstr "لعنة جبنه! "
 
 #. [message]: speaker=Eldred
-#: data/campaigns/The_Deceivers_Gambit/scenarios/10x_Elensefar_Outskirts.cfg:128
+#: data/campaigns/The_Deceivers_Gambit/scenarios/10x_Elensefar_Outskirts.cfg:129
 #, fuzzy
 msgid "(stares)"
 msgstr "(يحدق)"
 
 #. [message]: speaker=Garard
-#: data/campaigns/The_Deceivers_Gambit/scenarios/10x_Elensefar_Outskirts.cfg:132
+#: data/campaigns/The_Deceivers_Gambit/scenarios/10x_Elensefar_Outskirts.cfg:133
 #, fuzzy
 msgid "Speak UP, boy! I raised you to be a killer, not a coward!"
 msgstr "تحدث يا فتى! "
 
 #. [message]: speaker=Eldred
-#: data/campaigns/The_Deceivers_Gambit/scenarios/10x_Elensefar_Outskirts.cfg:136
+#: data/campaigns/The_Deceivers_Gambit/scenarios/10x_Elensefar_Outskirts.cfg:137
 #, fuzzy
 msgid "You hardly raised me at all..."
 msgstr "<span size = 'x-small'> بالكاد رفعتني على الإطلاق ... </span>"
 
 #. [message]: speaker=Garard
-#: data/campaigns/The_Deceivers_Gambit/scenarios/10x_Elensefar_Outskirts.cfg:140
+#: data/campaigns/The_Deceivers_Gambit/scenarios/10x_Elensefar_Outskirts.cfg:141
 #, fuzzy
 msgid ""
 "Oh, confound it. Why did I let those infernal rumors convince me to send "
@@ -6006,7 +6006,7 @@ msgid ""
 msgstr "أوه ، إرباكها. "
 
 #. [message]: speaker=Garard
-#: data/campaigns/The_Deceivers_Gambit/scenarios/10x_Elensefar_Outskirts.cfg:146
+#: data/campaigns/The_Deceivers_Gambit/scenarios/10x_Elensefar_Outskirts.cfg:147
 #, fuzzy
 msgid ""
 "Even reliable Delfador took off months ago on some wild goose chase in the "
@@ -6016,7 +6016,7 @@ msgstr ""
 "حتى Delfador الموثوق به أقلع منذ أشهر على بعض المطاردة البرية في Northlands. "
 
 #. [message]: speaker=Garard
-#: data/campaigns/The_Deceivers_Gambit/scenarios/10x_Elensefar_Outskirts.cfg:153
+#: data/campaigns/The_Deceivers_Gambit/scenarios/10x_Elensefar_Outskirts.cfg:154
 #, fuzzy
 msgid ""
 "The coward’s option once more rears its ugly head. Negotiate, capitulate; "
@@ -6024,7 +6024,7 @@ msgid ""
 msgstr "خيار الجبان مرة أخرى يعيد رأسه القبيح. "
 
 #. [message]: speaker=Garard
-#: data/campaigns/The_Deceivers_Gambit/scenarios/10x_Elensefar_Outskirts.cfg:157
+#: data/campaigns/The_Deceivers_Gambit/scenarios/10x_Elensefar_Outskirts.cfg:158
 #, fuzzy
 msgid ""
 "How many would die? How many have already died to this problem of my own "
@@ -6033,7 +6033,7 @@ msgid ""
 msgstr "خيار الجبان مرة أخرى يعيد رأسه القبيح. "
 
 #. [message]: speaker=Garard
-#: data/campaigns/The_Deceivers_Gambit/scenarios/10x_Elensefar_Outskirts.cfg:162
+#: data/campaigns/The_Deceivers_Gambit/scenarios/10x_Elensefar_Outskirts.cfg:163
 #, fuzzy
 msgid ""
 "No. I will not go down in history as a failed king; a weakling, a coward "
@@ -6042,7 +6042,7 @@ msgid ""
 msgstr "لا. "
 
 #. [message]: speaker=Garard
-#: data/campaigns/The_Deceivers_Gambit/scenarios/10x_Elensefar_Outskirts.cfg:167
+#: data/campaigns/The_Deceivers_Gambit/scenarios/10x_Elensefar_Outskirts.cfg:168
 #, fuzzy
 msgid ""
 "Riders, summon the reserves. Empty Halstead! Empty Weldyn! I want every "
@@ -6073,7 +6073,7 @@ msgid "Chief Ghuvog"
 msgstr "رئيس غوفوج"
 
 #. [message]: speaker=Drakefador
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:338
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:339
 #, fuzzy
 msgid ""
 "Saurians of Saurgrath! It is I, your Great One, bringing an even greater "
@@ -6081,7 +6081,7 @@ msgid ""
 msgstr "Saurians of Saurgrath! "
 
 #. [message]: speaker=Drakefador
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:342
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:343
 #, fuzzy
 msgid ""
 "These orcs have, umm, conspired to betray you! You must strike first and "
@@ -6089,7 +6089,7 @@ msgid ""
 msgstr "هذه العفاريت لديها ، أم ، تآمر لخيانتك! "
 
 #. [message]: speaker=defector4
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:347
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:348
 #, fuzzy
 msgid ""
 "Can it be? The Great One ssspeaksss to usss! I am not worthy! I am blessed "
@@ -6097,7 +6097,7 @@ msgid ""
 msgstr "هل يمكن أن يكون؟ "
 
 #. [message]: speaker=defector3
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:355
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:356
 #, fuzzy
 msgid ""
 "Yesss, the great fiery one has sssaved usss! If the orcsss will betray us, "
@@ -6105,7 +6105,7 @@ msgid ""
 msgstr "Yesss ، The Great Fiery One لديه SSSaved USSS! "
 
 #. [message]: speaker=defector2
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:359
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:360
 #, fuzzy
 msgid ""
 "...caution, caution, ssomething isss not right! Where are the ssseven "
@@ -6113,7 +6113,7 @@ msgid ""
 msgstr ".. الحذر ، الحذر ، ssomething isss ليس صحيحا! "
 
 #. [message]: speaker=defector3
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:364
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:365
 #, fuzzy
 msgid ""
 "Do you not sssee her majesssty? It isss not our place to quessstion the "
@@ -6121,7 +6121,7 @@ msgid ""
 msgstr "ألا تقم بجائزة majesssty؟ "
 
 #. [message]: speaker=Ghuvog
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:368
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:369
 #, fuzzy
 msgid ""
 "Shut it, all of you! I don’t know why any of youse care what some off-brand "
@@ -6133,7 +6133,7 @@ msgid ""
 msgstr "أغلقه ، كلهم! "
 
 #. [message]: speaker=defector1
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:378
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:379
 #, fuzzy
 msgid ""
 "You insssult usss! Worssse, you dare insssult the Great One! Curssses upon "
@@ -6141,13 +6141,13 @@ msgid ""
 msgstr "أنت inssult USSS! "
 
 #. [message]: speaker=defector3
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:386
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:387
 #, fuzzy
 msgid "Yesss, we mussst fight! Fight the orcsss!"
 msgstr "Yesss ، نقاتلنا! "
 
 #. [message]: speaker=Ghuvog
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:390
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:391
 #, fuzzy
 msgid ""
 "Oh yeah? Try me, you filthy sacks of lizard slime; I’ll teach youse your "
@@ -6155,14 +6155,14 @@ msgid ""
 msgstr "أوه نعم؟ "
 
 #. [message]: speaker=Delfador
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:462
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:463
 msgid ""
 "Wesnoth’s foes are thrown into chaos! Iliah-Malal’s illusion magic has done "
 "much harm. In my hands, perhaps it can do some good."
 msgstr ""
 
 #. [message]: speaker=Delfador
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:466
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:467
 #, fuzzy
 msgid ""
 "This is the great western horde — these tents have been a staging ground for "
@@ -6171,7 +6171,7 @@ msgid ""
 msgstr "لقد بدأنا بداية جيدة ، لكن معركتنا لم تتم بعد. "
 
 #. [message]: speaker=Delfador
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:470
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:471
 #, fuzzy
 msgid ""
 "Every time I tried to lead soldiers across the river, it was these "
@@ -6182,7 +6182,7 @@ msgstr ""
 "دفعتني إلى الخلف. "
 
 #. [message]: speaker=Delfador
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:474
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:475
 #, fuzzy
 msgid ""
 "But more importantly, this is where the Blackcrest war-chief commands his "
@@ -6191,7 +6191,7 @@ msgstr ""
 "ولكن أكثر من ذلك ، هذا هو المكان الذي يقود فيه شيف حرب Blackcrest عشيرته."
 
 #. [message]: speaker=Delfador
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:480
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:481
 #, fuzzy
 msgid ""
 "With most of the saurians defecting, this is our chance to kill the "
@@ -6202,27 +6202,27 @@ msgstr ""
 "Abez مرة واحدة وإلى الأبد. "
 
 #. [message]: speaker=Delfador
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:484
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:485
 #, fuzzy
 msgid ""
 "For the sake of all Wesnoth, for the sake of King Garard, we cannot fail."
 msgstr "من أجل Wesnoth ، لا يمكننا أن نفشل."
 
 #. [objective]: condition=win
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:493
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:494
 #, fuzzy
 msgid "Defeat Ghuvog, the Blackcrest war-chief"
 msgstr "هزيمة Ghuvog ، رئيس حرب Blackcrest"
 
 #. [objective]: condition=lose
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:511
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:512
 #, fuzzy
 msgid "Death of Garard"
 msgstr "موت غارارد"
 
 #. [message]: speaker=Delfador
 #. in this string, $companion_name is female (probably "Lynyan")
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:538
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:539
 #, fuzzy
 msgid ""
 "female^Are you certain you’re prepared for this fight, $companion_name? "
@@ -6233,7 +6233,7 @@ msgstr "أنثى^أنت متأكد من أنك على هذا النحو ، $ com
 
 #. [message]: speaker=Delfador
 #. in this string, $companion_name is male
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:544
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:545
 #, fuzzy
 msgid ""
 "Are you certain you’re prepared for this fight, $companion_name? You’re an "
@@ -6243,7 +6243,7 @@ msgid ""
 msgstr "أنت متأكد من أنك على هذا النحو ، $ companion_name؟ "
 
 #. [message]: speaker=$companion_id
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:549
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:550
 #, fuzzy
 msgid ""
 "...fighting a whole orcish army is a bit more than I signed on for, but you "
@@ -6253,7 +6253,7 @@ msgstr ""
 "وأنا أثق بك. "
 
 #. [message]: speaker=$companion_id
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:550
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:551
 #, fuzzy
 msgid ""
 "female^...fighting a whole orcish army is a bit more than I signed on for, "
@@ -6263,7 +6263,7 @@ msgstr ""
 "أمر مهم وأنا أثق بك. "
 
 #. [message]: speaker=$companion_id
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:556
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:557
 #, fuzzy
 msgid ""
 "And hey, if nothing else, at least I’ve got to admit that adventuring with "
@@ -6273,7 +6273,7 @@ msgstr ""
 "من Skulkin 'حول اختيار جيوب."
 
 #. [message]: speaker=$companion_id
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:557
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:558
 #, fuzzy
 msgid ""
 "female^And hey, if nothing else, at least I’ve got to admit that adventuring "
@@ -6283,7 +6283,7 @@ msgstr ""
 "بكثير من Skulkin حول اختيار الجيوب."
 
 #. [message]: speaker=$companion_id
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:563
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:564
 #, fuzzy
 msgid ""
 "And hey, if nothing else, at least I’ve got to admit that adventuring with "
@@ -6293,7 +6293,7 @@ msgstr ""
 "من المهمات الراكية لبعض البلطجة."
 
 #. [message]: speaker=$companion_id
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:564
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:565
 #, fuzzy
 msgid ""
 "female^And hey, if nothing else, at least I’ve got to admit that adventuring "
@@ -6303,7 +6303,7 @@ msgstr ""
 "بكثير من المهمات الراكية لبعض البلطجية."
 
 #. [message]: speaker=$companion_id
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:570
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:571
 #, fuzzy
 msgid ""
 "And hey, if nothing else, at least I’ve got to admit that adventuring with "
@@ -6313,7 +6313,7 @@ msgstr ""
 "من Castin 'Cantrips لبعض البلطجة."
 
 #. [message]: speaker=$companion_id
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:571
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:572
 #, fuzzy
 msgid ""
 "female^And hey, if nothing else, at least I’ve got to admit that adventuring "
@@ -6323,7 +6323,7 @@ msgstr ""
 "بكثير من Castin 'Cantrips لبعض البلطجية."
 
 #. [message]: speaker=$companion_id
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:577
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:578
 #, fuzzy
 msgid ""
 "And hey, if nothing else, at least I’ve got to admit that adventuring with "
@@ -6333,7 +6333,7 @@ msgstr ""
 "من Muckin في المستنقعات طوال الليل."
 
 #. [message]: speaker=$companion_id
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:578
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:579
 #, fuzzy
 msgid ""
 "female^And hey, if nothing else, at least I’ve got to admit that adventuring "
@@ -6343,7 +6343,7 @@ msgstr ""
 "بكثير من Muckin 'في المستنقعات طوال الليل."
 
 #. [message]: speaker=narrator
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:591
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:592
 #, fuzzy
 msgid ""
 "Welcome to the Ford of Abez\n"
@@ -6354,7 +6354,7 @@ msgstr ""
 "'true'> dwarven doors </span>"
 
 #. [message]: speaker=$unit.id
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:609
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:610
 #, fuzzy
 msgid ""
 "I sssurrender, I sssurrender! Chief Ghuvog is the true Great One; my "
@@ -6362,39 +6362,39 @@ msgid ""
 msgstr "أنا sssurrender ، أنا sssurrender! "
 
 #. [message]: speaker=Ghuvog
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:619
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:620
 #, fuzzy
 msgid "Now that’s more like it! Fall into line and get ready to fight."
 msgstr "الآن هذا يشبه ذلك! "
 
 #. [message]: speaker=$unit.id
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:633
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:634
 #, fuzzy
 msgid "You betray the Great One... the stars shall bring your doom..."
 msgstr "أنت تخون واحد عظيم ... يجب أن تجلب النجوم عذابك ..."
 
 #. [message]: speaker=Ghuvog
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:646
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:647
 #, fuzzy
 msgid ""
 "Graahh!! Get out of here, you stinking pink-skins! Now is not a good time!"
 msgstr "Graahh !! "
 
 #. [message]: speaker=Ghuvog
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:659
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:660
 msgid ""
 "Hey, lay off my Shamans! Do you have any idea how hard it is to find those!?"
 msgstr ""
 
 #. [message]: speaker=Ghuvog
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:671
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:672
 #, fuzzy
 msgid "Out of my face, worms!"
 msgstr "من وجهي ، الديدان!"
 
 #. [message]: speaker=Garard
 #. yes yes, Delfador probably hasn't attacked any orcs by now (and he might not be using fire). But it's a cool line.
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:736
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:737
 #, fuzzy
 msgid ""
 "Ah-ha! I’d recognize that smell of burning orc-flesh anywhere – Delfador has "
@@ -6402,7 +6402,7 @@ msgid ""
 msgstr "آه ها! "
 
 #. [message]: speaker=Garard
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:745
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:746
 #, fuzzy
 msgid ""
 "This is the chance I’ve been waiting for; my golden, desperate opportunity "
@@ -6411,19 +6411,19 @@ msgid ""
 msgstr "هذه هي الفرصة التي كنت أنتظرها ؛ "
 
 #. [message]: speaker=Deoran
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:819
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:820
 #, fuzzy
 msgid "You heard the king; form up, and prepare to storm the front!"
 msgstr "سمعت الملك. "
 
 #. [object]
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:914
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:915
 msgid ""
 "Deoran has rejoined Delfador’s party, and you have gained 100 extra gold!"
 msgstr ""
 
 #. [object]
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:916
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:917
 #, fuzzy
 msgid ""
 "For the remainder of this campaign, Deoran is a leader — he can recruit "
@@ -6433,7 +6433,7 @@ msgstr ""
 "وقدامى المحاربين (إن وجد) من الجزء 1 من 'Gambit’s Gambit'!"
 
 #. [message]: speaker=Garard
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:945
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:946
 #, fuzzy
 msgid ""
 "For Wesnoth! For victory! By battle and blood, for fury and flame, and the "
@@ -6441,7 +6441,7 @@ msgid ""
 msgstr "ل Wesnoth! "
 
 #. [message]: speaker=Ghuvog
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:963
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:964
 #, fuzzy
 msgid ""
 "All right, all right, I know when I’m beat! Let’s not be hasty, there’s no "
@@ -6450,7 +6450,7 @@ msgid ""
 msgstr "حسنًا ، حسنًا ، أعرف عندما أتعرض للضرب! "
 
 #. [message]: speaker=Garard
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:974
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:975
 #, fuzzy
 msgid ""
 "Watch your tongue, vermin! I am no ’whelp’, but King Garard of Wesnoth, "
@@ -6462,7 +6462,7 @@ msgid ""
 msgstr "شاهد لسانك ، فيرمين! "
 
 #. [message]: speaker=Garard
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:980
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:981
 #, fuzzy
 msgid ""
 "...but I am no fool. Wesnoth is tired of war, and your lord Garard is "
@@ -6475,7 +6475,7 @@ msgid ""
 msgstr ".. لكنني لست أحمق. "
 
 #. [message]: speaker=Ghuvog
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:986
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:987
 #, fuzzy
 msgid ""
 "Yeah yeah yeah, whatever you say. We was just leaving; isn’t that right, "
@@ -6483,7 +6483,7 @@ msgid ""
 msgstr "نعم نعم ، مهما تقول. "
 
 #. [message]: speaker=Delfador
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:1003
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:1004
 #, fuzzy
 msgid ""
 "After all this time... Wesnoth is finally at peace. It is as if a veil of "
@@ -6491,7 +6491,7 @@ msgid ""
 msgstr "بعد كل هذا الوقت ... Wesnoth هو أخيرًا في سلام. "
 
 #. [message]: speaker=Garard
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:1007
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:1008
 #, fuzzy
 msgid ""
 "Delfador, you rascal, you’ve truly outdone yourself this time. They tell me "
@@ -6500,7 +6500,7 @@ msgid ""
 msgstr "Delfador ، أنت Rascal ، لقد تفوقت حقًا على نفسك هذه المرة. "
 
 #. [message]: speaker=Garard
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:1011
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:1012
 #, fuzzy
 msgid ""
 "Delfador the “Great One”, hah! Now that’s the stuff legends are made of. So "
@@ -6508,7 +6508,7 @@ msgid ""
 msgstr "Delfador 'واحد عظيم' ، ههه! "
 
 #. [message]: speaker=Garard
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:1021
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:1022
 #, fuzzy
 msgid ""
 "“The Great” you were called by the enemy, and “The Great” you shall be "
@@ -6519,7 +6519,7 @@ msgstr ""
 "نهاية أيامك. "
 
 #. [message]: speaker=Garard
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:1039
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:1040
 #, fuzzy
 msgid ""
 "Now come, let us celebrate my— our— ...all right, <i><b>your</b></i> "
@@ -6527,19 +6527,19 @@ msgid ""
 msgstr "لكن هذا حديث لاحقًا. "
 
 #. [message]: speaker=Delfador
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:1066
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:1067
 #, fuzzy
 msgid "Huh."
 msgstr "هاه."
 
 #. [message]: speaker=$companion_id
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:1071
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:1072
 #, fuzzy
 msgid "Whaddid you say, boss?"
 msgstr "Whaddid تقول ، رئيس؟"
 
 #. [message]: speaker=Delfador
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:1075
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:1076
 #, fuzzy
 msgid ""
 "Oh, nothing. I feel like something bad normally happens if we take this long "
@@ -6547,7 +6547,7 @@ msgid ""
 msgstr "أوه ، لا شيء. "
 
 #. [message]: speaker=Delfador
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:1079
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:1080
 #, fuzzy
 msgid ""
 "We’re <i>definitely not</i> missing out on significant events happening "
@@ -6568,37 +6568,37 @@ msgid "Moreth"
 msgstr "مورث"
 
 #. [message]: speaker=Deoran
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:124
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:125
 #, fuzzy
 msgid "Three cheers for Delfador, hero of the Abez!"
 msgstr "ثلاثة هتافات ل Delfador ، بطل Abez!"
 
 #. [message]: speaker=Garard
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:128
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:129
 #, fuzzy
 msgid "Three cheers— three cheers for Delfador the Great! Hurrah!"
 msgstr "ثلاثة هتافات - ثلاثة هتافات ل Delfador العظيم! "
 
 #. [message]
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:134
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:135
 #, fuzzy
 msgid "Hurrah for Delfador!"
 msgstr "يا هلا للفلفادور!"
 
 #. [message]
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:141
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:142
 #, fuzzy
 msgid "Hooray for Delfador!"
 msgstr "الصيحة ل Delfador!"
 
 #. [message]
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:148
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:149
 #, fuzzy
 msgid "Hurrah for Del— *hic* Delfador!"
 msgstr "Hurray for del— * hic * delfador!"
 
 #. [message]: speaker=Garard
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:157
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:158
 #, fuzzy
 msgid ""
 "Oh ho, someone fetch me more wine! The night’s still young; I’m ready for a "
@@ -6606,7 +6606,7 @@ msgid ""
 msgstr "أوه هو ، شخص ما يجلب لي المزيد من النبيذ! "
 
 #. [message]: speaker=Delfador
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:161
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:162
 #, fuzzy
 msgid ""
 "I started as an inglorious apprentice, without even a name to call my own. "
@@ -6615,13 +6615,13 @@ msgid ""
 msgstr "بدأت كمتدرب inglorious ، دون حتى اسم للاتصال به. "
 
 #. [message]: speaker=Delfador
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:165
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:166
 #, fuzzy
 msgid "I’m giddy with joy... or perhaps ’tis also the wine, heh."
 msgstr "أنا متشوق بفرح ... أو ربما 'هذا النبيذ ، هيه."
 
 #. [message]: speaker=Deoran
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:169
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:170
 #, fuzzy
 msgid ""
 "My friend, you deserve it. Without their saurian allies Clan Blackcrest is "
@@ -6629,7 +6629,7 @@ msgid ""
 msgstr "صديقي ، أنت تستحق ذلك. "
 
 #. [message]: speaker=Deoran
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:173
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:174
 #, fuzzy
 msgid ""
 "At long last lift the shadows of war; the realm is finally at peace. "
@@ -6638,19 +6638,19 @@ msgid ""
 msgstr "في النهاية ، ارفع ظلال الحرب ؛ "
 
 #. [message]: speaker=Delfador
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:177
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:178
 #, fuzzy
 msgid "For the first time in a long time, all is finally well with the world."
 msgstr "لأول مرة منذ فترة طويلة ، كل شيء على ما يرام مع العالم."
 
 #. [message]: speaker=Delfador
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:223
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:224
 #, fuzzy
 msgid "(<i>Yawn</i>)"
 msgstr "(<i> تثاؤب </i>)"
 
 #. [message]: speaker=Delfador
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:227
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:228
 #, fuzzy
 msgid ""
 "Ugh, what a headache. I shouldn’t have drunk so much... now nature calls."
@@ -6658,7 +6658,7 @@ msgstr "آه ، يا له من صداع. "
 
 #. [message]: speaker=Delfador
 #. Delfador's woken up in the middle of the night to go use the latrines
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:243
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:244
 #, fuzzy
 msgid ""
 "Disgusting. Alduin really needs to invent a spell for cleaning latrines.\n"
@@ -6668,13 +6668,13 @@ msgid ""
 msgstr "مثير للاشمئزاز. "
 
 #. [message]: speaker=Delfador
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:265
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:266
 #, fuzzy
 msgid "Oh!"
 msgstr "أوه!"
 
 #. [message]: speaker=Delfador
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:269
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:270
 #, fuzzy
 msgid ""
 "You have startled me, Your Majesty. The darkest hour of night is hardly a "
@@ -6683,13 +6683,13 @@ msgid ""
 msgstr "لقد أذهلتني يا صاحب الجلالة. "
 
 #. [message]: speaker=Asheviere
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:274
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:275
 #, fuzzy
 msgid "Hello Delfador — or should I say, “Delfador the Great.”"
 msgstr "مرحبًا Delfador - أو يجب أن أقول ، 'Delfador العظيم'."
 
 #. [message]: speaker=Asheviere
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:278
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:279
 #, fuzzy
 msgid ""
 "Such pleasure to once more speak with my husband’s famous right hand. I "
@@ -6698,7 +6698,7 @@ msgid ""
 msgstr "من دواعي سروري أن أتحدث مرة أخرى مع يد زوجي الشهيرة. "
 
 #. [message]: speaker=Asheviere
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:286
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:287
 #, fuzzy
 msgid ""
 "You’re a powerful man, a <i>dangerous</i> man, Delfador. I pity the fool who "
@@ -6707,20 +6707,20 @@ msgid ""
 msgstr "أنت رجل قوي ، <i> خطير </i> رجل ، دلفادور. "
 
 #. [message]: speaker=Delfador
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:291
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:292
 #, fuzzy
 msgid "Err... I’m not sure I follow, Your Highness—"
 msgstr "خطأ ... لست متأكدًا من أنني أتابع ، صاحب السمو -"
 
 #. [message]: speaker=Garard
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:304
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:305
 #, fuzzy
 msgid ""
 "What’s going on here? Careful, Delfador — don’t believe a word she says."
 msgstr "ما الذي يحدث هنا؟ "
 
 #. [message]: speaker=Garard
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:308
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:309
 #, fuzzy
 msgid ""
 "Woman, are you not satisfied with my son; you must have my wizard too!? Away "
@@ -6728,14 +6728,14 @@ msgid ""
 msgstr "امرأة ، هل أنت غير راضٍ عن ابني ؛ "
 
 #. [message]: speaker=Delfador
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:312
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:313
 #, fuzzy
 msgid ""
 "Peace, peace! Wesnoth stands triumphant; there’s no need for quarreling!"
 msgstr "السلام ، السلام! "
 
 #. [message]: speaker=Asheviere
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:316
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:317
 #, fuzzy
 msgid ""
 "It’s quite all right, Delfador; I take no offense at my husband’s cruel "
@@ -6744,7 +6744,7 @@ msgid ""
 msgstr "كل شيء على ما يرام يا ديلفادور. "
 
 #. [message]: speaker=Delfador
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:329
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:330
 #, fuzzy
 msgid ""
 "That seemed a little extreme, m’lord! Surely a little politeness would not "
@@ -6753,7 +6753,7 @@ msgid ""
 msgstr "بدا ذلك متطرفًا بعض الشيء ، M'lord! "
 
 #. [message]: speaker=Garard
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:333
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:334
 #, fuzzy
 msgid ""
 "They don’t know her. You don’t know her. All is not well with my family, "
@@ -6761,7 +6761,7 @@ msgid ""
 msgstr "إنهم لا يعرفونها. "
 
 #. [message]: speaker=Garard
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:342
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:343
 msgid ""
 "My ancestors — the first king and the first queen — led the entire race of "
 "men across the ocean to found Wesnoth. Those two understood each other. They "
@@ -6770,7 +6770,7 @@ msgid ""
 msgstr ""
 
 #. [message]: speaker=Garard
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:346
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:347
 msgid ""
 "And what of I? This ruinous war, just to satisfy my own ambition? All was "
 "nearly lost. Without your magic, all might have been. I’ve made so many "
@@ -6778,7 +6778,7 @@ msgid ""
 msgstr ""
 
 #. [message]: speaker=Delfador
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:354
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:355
 msgid ""
 "No man is without flaws, Your Highness. Certainly not you and I. But I’ve "
 "followed you through thick and thin, and together we have always emerged "
@@ -6786,13 +6786,13 @@ msgid ""
 msgstr ""
 
 #. [message]: speaker=Eldred
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:383
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:384
 #: data/campaigns/The_Deceivers_Gambit/scenarios/13_Revelry_Revisited.cfg:336
 msgid "Father."
 msgstr ""
 
 #. [message]: speaker=Garard
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:388
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:389
 #, fuzzy
 msgid ""
 "Boy? This is a pleasant surprise; I thought you were with your uncle, "
@@ -6801,7 +6801,7 @@ msgid ""
 msgstr "فتى؟ "
 
 #. [message]: speaker=Garard
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:394
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:395
 #, fuzzy
 msgid ""
 "Hold on, what’s the matter with— you’re <b><i>injured</i></b>!? What "
@@ -6809,19 +6809,19 @@ msgid ""
 msgstr "انتظر ، ما الأمر - أنت <b> <i> مصاب </i> </b>!؟ "
 
 #. [message]: speaker=Eldred
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:402
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:403
 msgid "It’s about your—"
 msgstr ""
 
 #. [message]: speaker=Eldred
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:410
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:411
 #, fuzzy
 msgid "...Father, it’s Uncle. Prince Arand."
 msgstr ".. الأب ، إنه عم. "
 
 #. [message]: speaker=Eldred
 #. Eldred doesn’t show a lot of emotion here. He's lying, and not very good at it
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:416
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:417
 #, fuzzy
 msgid ""
 "He’s found the Sceptre of Fire. He declared his claim to the throne, and "
@@ -6830,31 +6830,31 @@ msgid ""
 msgstr "أعلن مطالبته بالعرش. "
 
 #. [message]: speaker=Eldred
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:420
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:421
 #, fuzzy
 msgid "Arand tried to kill me, Father. He’s coming for you next."
 msgstr "حاول آراند قتلي ، أيها الأب. "
 
 #. [message]: speaker=Eldred
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:426
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:427
 #, fuzzy
 msgid "Garard—?"
 msgstr "غارارد -؟"
 
 #. [message]: speaker=Garard
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:430
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:431
 msgid "WHAT!?"
 msgstr ""
 
 #. [message]: speaker=Garard
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:440
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:441
 #, fuzzy
 msgid ""
 "That TREASONOUS son-of-a, son-of— I knew something felt suspicious lately."
 msgstr "كان هذا ابنه الخرساني ، وهو ابن-عرفت-يعلم أنه يتصرف المراوغة مؤخرًا."
 
 #. [message]: speaker=Garard
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:444
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:445
 msgid ""
 "It all makes sense now. Arand is my spymaster — of course the spies told me "
 "nothing. And Arand warned me that others were searching for the Sceptre... "
@@ -6862,7 +6862,7 @@ msgid ""
 msgstr ""
 
 #. [message]: speaker=Garard
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:449
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:450
 #, fuzzy
 msgid ""
 "How DARE he threaten me? How dare he lay a FINGER on my son? I’ll see him "
@@ -6870,7 +6870,7 @@ msgid ""
 msgstr "كيف يجرؤ على تهديدني؟ "
 
 #. [message]: speaker=Garard
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:453
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:454
 #, fuzzy
 msgid ""
 "Delfador, take command of the cavalry; my personal royal cavalry — they’re "
@@ -6878,7 +6878,7 @@ msgid ""
 msgstr "Delfador! "
 
 #. [message]: speaker=Garard
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:457
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:458
 #, fuzzy
 msgid ""
 "I want every one of those traitors dead! Return with Arand’s head— his HEAD! "
@@ -6886,20 +6886,20 @@ msgid ""
 msgstr "أريد كل واحد من هؤلاء الخونة ميتا! "
 
 #. [message]: speaker=Delfador
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:461
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:462
 #, fuzzy
 msgid "Yes, Your Majesty!"
 msgstr "نعم! "
 
 #. [message]: speaker=Deoran
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:477
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:478
 msgid ""
 "Delfador, I couldn’t help but overhear. Prince Arand, the king’s brother?? "
 "That can’t be."
 msgstr ""
 
 #. [message]: speaker=Delfador
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:481
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:482
 msgid ""
 "The young Prince Eldred’s wounds are clear as day, Deoran. Will you ride "
 "with us? Every moment we delay is another chance for Arand to rally more "
@@ -6907,7 +6907,7 @@ msgid ""
 msgstr ""
 
 #. [message]: speaker=Deoran
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:485
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:486
 msgid ""
 "But a sentence of death, without even trial? Arand is thoughtful and quiet, "
 "and not known to be ambitious."
@@ -6915,7 +6915,7 @@ msgstr ""
 
 #. [message]: speaker=Deoran
 #. this mirrors Methor's request to Lionel in S10x
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:490
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:491
 msgid ""
 "The king has commanded his death, yes. But you are the one sent to carry it "
 "out. You don’t... <b><i>have</i></b> to go, you know. At least not so "
@@ -6923,7 +6923,7 @@ msgid ""
 msgstr ""
 
 #. [message]: speaker=Deoran
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:494
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:495
 msgid ""
 "Refuse Garard’s order. Hold back, dispatch scouts, and gather more "
 "information before committing so much of the army to this attack. Wesnoth "
@@ -6931,20 +6931,20 @@ msgid ""
 msgstr ""
 
 #. [message]: speaker=Delfador
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:498
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:499
 msgid ""
 "Are you mad?! It’s neither your place nor mine to second-guess His Majesty. "
 "Especially not now, when he needs loyalty more than ever."
 msgstr ""
 
 #. [message]: speaker=Deoran
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:502
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:503
 #, fuzzy
 msgid "Delfador, I really worry—"
 msgstr "Delfador ، إذا كنت تريد فقط"
 
 #. [message]: speaker=Delfador
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:506
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:507
 msgid ""
 "And... besides, I’ve lived half my life fighting alongside the king, "
 "fighting to gain his favor. Today I’m “The Great”, but I didn’t even have a "
@@ -6952,20 +6952,20 @@ msgid ""
 msgstr ""
 
 #. [message]: speaker=Delfador
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:510
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:511
 msgid "Without that, who am I? I don’t want to end up exiled, like you were..."
 msgstr ""
 
 #. [unit]: type=Knight, id=Kaylan
 #. [event]: id=Kaylan
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:523
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:524
 #: data/campaigns/The_Deceivers_Gambit/scenarios/12_The_Traitor.cfg:408
 #, fuzzy
 msgid "Sir Kaylan"
 msgstr "السير كايلان"
 
 #. [message]: speaker=Delfador
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:542
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:543
 msgid "Royal cavalry, form up on me! We go at once!"
 msgstr ""
 

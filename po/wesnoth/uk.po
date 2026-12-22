@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: 1.11\n"
 "Report-Msgid-Bugs-To: https://bugs.wesnoth.org/\n"
-"POT-Creation-Date: 2026-11-19 18:47-0600\n"
+"POT-Creation-Date: 2026-12-21 23:46-0600\n"
 "PO-Revision-Date: 2024-09-11 15:05+0300\n"
 "Last-Translator: Oleksii Okhrimenko(lexa04) <e-mail: ohrimale@gmail.com "
 "discord: amakri>\n"
@@ -282,7 +282,7 @@ msgstr "штормовий тризуб"
 
 #. [objectives]
 #. [lua]: generate_objectives
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/15_A_New_Land.cfg:236
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/15_A_New_Land.cfg:237
 #: data/lua/wml/objectives.lua:38
 msgid "Gold carryover:"
 msgstr "Золота переноситься:"
@@ -290,7 +290,7 @@ msgstr "Золота переноситься:"
 #. #-#-#-#-#  wesnoth.wml.pot (PACKAGE VERSION)  #-#-#-#-#
 #. [note]
 #. [lua]: generate_objectives
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/15_A_New_Land.cfg:248
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/15_A_New_Land.cfg:249
 #: data/lua/wml/objectives.lua:39 src/map_command_handler.hpp:390
 msgid "Notes:"
 msgstr "Нотатки:"
@@ -638,53 +638,53 @@ msgid "Serbian Translation"
 msgstr "Сербський переклад"
 
 #. [about]
-#: data/core/about_i18n.cfg:1704
+#: data/core/about_i18n.cfg:1708
 msgid "Slovak Translation"
 msgstr "Словацький переклад"
 
 #. [about]
-#: data/core/about_i18n.cfg:1739
+#: data/core/about_i18n.cfg:1743
 msgid "Slovenian Translation"
 msgstr "Словенський переклад"
 
 #. [about]
-#: data/core/about_i18n.cfg:1755
+#: data/core/about_i18n.cfg:1759
 msgid "Spanish Translation"
 msgstr "Іспанський переклад"
 
 #. [about]
-#: data/core/about_i18n.cfg:1849
+#: data/core/about_i18n.cfg:1853
 msgid "Swedish Translation"
 msgstr "Швецький переклад"
 
 #. [about]
-#: data/core/about_i18n.cfg:1894
+#: data/core/about_i18n.cfg:1898
 msgid "Turkish Translation"
 msgstr "Турецький переклад"
 
 #. [about]
-#: data/core/about_i18n.cfg:1919
+#: data/core/about_i18n.cfg:1923
 msgid "Ukrainian Translation"
 msgstr "Український переклад"
 
 #. [about]
-#: data/core/about_i18n.cfg:1953
+#: data/core/about_i18n.cfg:1957
 msgid "Valencian (southern Catalan) Translation"
 msgstr "Валенсійська (Південно-Каталонский діалект)"
 
 #. [about]
-#: data/core/about_i18n.cfg:1966
+#: data/core/about_i18n.cfg:1970
 msgid "Vietnamese Translation"
 msgstr "В'єтнамський переклад"
 
 #. [about]
-#: data/core/about_i18n.cfg:1985
+#: data/core/about_i18n.cfg:1989
 msgid "Welsh Translation"
 msgstr "Валлійський переклад"
 
 #. [about]
 #. Real Acadèmia de Cultura Valenciana
-#: data/core/about_i18n.cfg:1994
+#: data/core/about_i18n.cfg:1998
 msgid "RACV’s Translation"
 msgstr "Переклад RACV"
 
@@ -1534,11 +1534,11 @@ msgstr "Зосередитися на атаці..."
 #. [focus_on_enemy]
 #: data/core/macros/ai_controller.cfg:180
 msgid ""
-"focusing on defeating $ai_controller.side_$ally_side|_current_settings."
-"focus_on_enemy.side_description|."
+"focusing on defeating $ai_controller.side_$ally_side|"
+"_current_settings.focus_on_enemy.side_description|."
 msgstr ""
-"зосередитись на атаці $ai_controller.side_$ally_side|_current_settings."
-"focus_on_enemy.side_description|."
+"зосередитись на атаці $ai_controller.side_$ally_side|"
+"_current_settings.focus_on_enemy.side_description|."
 
 #. [then]
 #. [else]
@@ -1577,11 +1577,11 @@ msgstr "Зосередитись на обороні..."
 #. [protect]
 #: data/core/macros/ai_controller.cfg:316
 msgid ""
-"focusing on protecting $ai_controller.side_$ally_side|_current_settings."
-"protect.side_description|."
+"focusing on protecting $ai_controller.side_$ally_side|"
+"_current_settings.protect.side_description|."
 msgstr ""
-"зосередитись на обороні $ai_controller.side_$ally_side|_current_settings."
-"protect.side_description|."
+"зосередитись на обороні $ai_controller.side_$ally_side|"
+"_current_settings.protect.side_description|."
 
 #. [option]
 #: data/core/macros/ai_controller.cfg:473
@@ -1636,15 +1636,15 @@ msgstr "Скасувати всі накази"
 #. [do]
 #: data/core/macros/ai_controller.cfg:765
 msgid ""
-"Objective: $ai_controller.side_$ally_side|_current_settings."
-"currently_doing_objective_description\n"
-"Behavior: $ai_controller.side_$ally_side|_current_settings."
-"currently_doing_behavior_description"
+"Objective: $ai_controller.side_$ally_side|"
+"_current_settings.currently_doing_objective_description\n"
+"Behavior: $ai_controller.side_$ally_side|"
+"_current_settings.currently_doing_behavior_description"
 msgstr ""
-"Ціль: $ai_controller.side_$ally_side|_current_settings."
-"currently_doing_objective_description\n"
-"Поведінка: $ai_controller.side_$ally_side|_current_settings."
-"currently_doing_behaviour_description"
+"Ціль: $ai_controller.side_$ally_side|"
+"_current_settings.currently_doing_objective_description\n"
+"Поведінка: $ai_controller.side_$ally_side|"
+"_current_settings.currently_doing_behaviour_description"
 
 #. [literal]
 #: data/core/macros/ai_controller.cfg:781
@@ -1687,11 +1687,11 @@ msgstr "Скасувати спеціальні накази"
 
 #: data/core/macros/ai_controller.cfg:1120
 msgid ""
-"Special: $ai_controller.side_$ally_side|_current_settings."
-"currently_doing_special_description"
+"Special: $ai_controller.side_$ally_side|"
+"_current_settings.currently_doing_special_description"
 msgstr ""
-"Спеціальний: $ai_controller.side_$ally_side|_current_settings."
-"currently_doing_special_description"
+"Спеціальний: $ai_controller.side_$ally_side|"
+"_current_settings.currently_doing_special_description"
 
 #. [else]
 #: data/core/macros/deprecated-utils.cfg:34
@@ -1955,35 +1955,39 @@ msgstr "вогняний скіпетр"
 
 #: data/core/macros/names.cfg:19
 msgid ""
-"Egar,Elch,Ga’ash,Gadé Ihn,Gakré Ohm,Galeck,Galsh,Garadin,Garchin,Gark,Garlan,"
-"Garlin Ohn,Garrutin,Gart’lo,Garushi,Gashinar,Gashol,Gaushii,Gaustun,Gegchi,"
-"Gelka Kon,Gelknick,Gillan,Gisharri,Gost,Grada,Græt Ihn,Grashen,Gravlan,Grag,"
-"Grelnit,Grenn Ohn,Greth,Gribbel,Gridda,Grish,Gron Ihn,Ka,Kahn Ih,Karigan,"
-"Karri Kon,Karron,Kask,Kegrid,Kerath Ihn,Kerath Kor,Klash,Kon Garashé,Kraag,"
-"Krall Ohn,Kran Kor,Krash,Kraslar,Krenli,Kruggen,Kun,Mah Toa,Margian,"
-"Mar’Ildian,Markan,Markinos,Mar Ohn,Marra Di’lek,Marrito,Marritos,Merkush,"
-"Merritos Gark,Morusté,Murr,Omataké,Reshan,Vashitt,Velnick,Veralon,Veramo,"
-"Verath,Verditt,Verkon,Verlinn,Vermad,Vertick,Vladnir"
+"Egar,Elch,Ga’ash,Gadé Ihn,Gakré "
+"Ohm,Galeck,Galsh,Garadin,Garchin,Gark,Garlan,Garlin "
+"Ohn,Garrutin,Gart’lo,Garushi,Gashinar,Gashol,Gaushii,Gaustun,Gegchi,Gelka "
+"Kon,Gelknick,Gillan,Gisharri,Gost,Grada,Græt "
+"Ihn,Grashen,Gravlan,Grag,Grelnit,Grenn Ohn,Greth,Gribbel,Gridda,Grish,Gron "
+"Ihn,Ka,Kahn Ih,Karigan,Karri Kon,Karron,Kask,Kegrid,Kerath Ihn,Kerath "
+"Kor,Klash,Kon Garashé,Kraag,Krall Ohn,Kran "
+"Kor,Krash,Kraslar,Krenli,Kruggen,Kun,Mah "
+"Toa,Margian,Mar’Ildian,Markan,Markinos,Mar Ohn,Marra "
+"Di’lek,Marrito,Marritos,Merkush,Merritos "
+"Gark,Morusté,Murr,Omataké,Reshan,Vashitt,Velnick,Veralon,Veramo,Verath,Verditt,Verkon,Verlinn,Vermad,Vertick,Vladnir"
 msgstr ""
 "Егар,Елч,Гааш,Гаде Ін,Гакре Ом,Галек,Галш,Гарадін,Гарчін,Гарк,Гарлан,Гарлін "
-"Он,Гаррутін,Гарт'ло,Гаруші,Гашинар,Гашол,Гаушій,Гаустун,Гегчі,Гелка Кон,"
-"Гелкнік,Гіллан,Гішаррі,Гост,Града,Грет Ін,Грашен,Гравлан,Граг,Грелніт,Гренн "
-"Он,Грес,Гріббел,Грідда,Гриш,Грон Ін,Ка,Кан І,Каріган,Каррі Кон,Каррон,Каск,"
-"Кегрід,Керас Ін,Керас Кор,Клаш,Кон Гараш,Крааг,Кралл Он,Кран Кор,Краш,"
-"Краслар,Кренлі,Кругген,Кун,Ма Тоа,Маргіан,Мар'Ілдьян,Маркан,Маркінос,Мар Он,"
-"Марра Ді'лек,Марріто,Маррітос,Меркуш,Меррітос Гарк,Морусте,Мурр,Оматаке,"
-"Решан,Вашітт,Велнік,Вералон,Верамо,Верас,Вердітт,Веркон,Верлінн,Вермад,"
-"Вертік,Владнір"
+"Он,Гаррутін,Гарт'ло,Гаруші,Гашинар,Гашол,Гаушій,Гаустун,Гегчі,Гелка "
+"Кон,Гелкнік,Гіллан,Гішаррі,Гост,Града,Грет "
+"Ін,Грашен,Гравлан,Граг,Грелніт,Гренн Он,Грес,Гріббел,Грідда,Гриш,Грон "
+"Ін,Ка,Кан І,Каріган,Каррі Кон,Каррон,Каск,Кегрід,Керас Ін,Керас Кор,Клаш,Кон "
+"Гараш,Крааг,Кралл Он,Кран Кор,Краш,Краслар,Кренлі,Кругген,Кун,Ма "
+"Тоа,Маргіан,Мар'Ілдьян,Маркан,Маркінос,Мар Он,Марра "
+"Ді'лек,Марріто,Маррітос,Меркуш,Меррітос "
+"Гарк,Морусте,Мурр,Оматаке,Решан,Вашітт,Велнік,Вералон,Верамо,Верас,Вердітт,Веркон,Верлінн,Вермад,Вертік,Владнір"
 
 #: data/core/macros/names.cfg:20
 msgid ""
-"Alen Ka,Alinash Mal,Ashirt,Auginet Ka,Auuglann,Damell,Dell,Demla,Dinsill,"
-"Eshi,Olath,Omage,Omagrra,Orra Ka,Orridan,Orrida,Oshibi,Vallin,Valnirra,"
-"Valnitt,Velisk,Verra,Vellin Ka,Veshtar,Vushtin"
+"Alen Ka,Alinash Mal,Ashirt,Auginet "
+"Ka,Auuglann,Damell,Dell,Demla,Dinsill,Eshi,Olath,Omage,Omagrra,Orra "
+"Ka,Orridan,Orrida,Oshibi,Vallin,Valnirra,Valnitt,Velisk,Verra,Vellin "
+"Ka,Veshtar,Vushtin"
 msgstr ""
-"Ален Ка,Алінаш Мал,Ашот,Аугінет Ка,Ауугланн,Дамелл,Делл,Демла,Дінсілл,Еший,"
-"Олаф,Омаж,Омагрра,Орра Ка,Оррідан,Оррідай,Ошібі,Валлін,Валнірра,Валнітт,"
-"Веліск,Верра,Веллін Ка,Вештар,Вуштін"
+"Ален Ка,Алінаш Мал,Ашот,Аугінет "
+"Ка,Ауугланн,Дамелл,Делл,Демла,Дінсілл,Еший,Олаф,Омаж,Омагрра,Орра "
+"Ка,Оррідан,Оррідай,Ошібі,Валлін,Валнірра,Валнітт,Веліск,Верра,Веллін "
+"Ка,Вештар,Вуштін"
 
 #. Generator for male drake names; see <https://wiki.wesnoth.org/Context-free_grammar> for syntax
 #: data/core/macros/names.cfg:22
@@ -2020,112 +2024,8 @@ msgstr ""
 "short_name=Мал|Ка|Емз|Дар|Еші\n"
 
 #: data/core/macros/names.cfg:38
-msgid ""
-"Aigaithas,Aigaithil,Aigaithing,Aigaithol,Aigalas,Aigaling,Aigalis,Aigalol,"
-"Aigalsil,Aigatas,Aigatis,Aigatlos,Aigatsil,Aigatsol,Aigatus,Aigcatas,"
-"Aigcatil,Aigcating,Aigcatis,Aigcatsil,Aigcatsol,Aigcatus,Aigdring,Aigdris,"
-"Aigdrlos,Aigdrsil,Aigdrsol,Aigduras,Aigdurlos,Aigdursol,Aigthaing,Aigthais,"
-"Aigthasil,Aigthaus,Alaithas,Alaithis,Alaithlos,Alaithol,Alaithsol,Alaithus,"
-"Alalas,Alalil,Alalol,Alalsol,Alalus,Alatas,Alatil,Alating,Alatlos,Alatsil,"
-"Alcatil,Alcatis,Alcatlos,Alcatsil,Aldras,Aldril,Aldring,Aldris,Aldrlos,"
-"Aldrol,Aldrsol,Alduras,Aldurlos,Aldurol,Althaas,Althail,Althalos,Althaol,"
-"Althasil,Althasol,Althaus,Anaithas,Anaithil,Anaithing,Anaithis,Anaithsil,"
-"Anaithus,Analil,Anallos,Analol,Analsil,Analus,Anatas,Anating,Anatis,Anatol,"
-"Anatsol,Ancatas,Ancatil,Ancatol,Ancatus,Andril,Andris,Andrlos,Andrus,Anduril,"
-"Andurol,Andursol,Andurus,Anthaas,Anthaing,Anthais,Anthaol,Anthasil,Anthasol,"
-"Anthaus,Augaithas,Augaithing,Augaithsil,Augaithus,Augalas,Augaling,Augalol,"
-"Augating,Augatlos,Augatol,Augatsil,Augatsol,Augcatas,Augcatil,Augcatis,"
-"Augcatol,Augcatsil,Augcatus,Augdras,Augdris,Augdrsil,Augdrus,Augduras,"
-"Augduril,Augduring,Augdurol,Augdursol,Augdurus,Augthail,Augthais,Augthalos,"
-"Augthaol,Dulaithil,Dulaithing,Dulaithlos,Dulaithsil,Dulaithsol,Dulalas,"
-"Dulaling,Dulalis,Dulalsil,Dulatil,Dulating,Dulatol,Dulatsol,Dulatus,Dulcatil,"
-"Dulcating,Dulcatlos,Dulcatol,Dulcatsil,Dulcatsol,Duldril,Duldris,Duldrlos,"
-"Duldrol,Duldrsil,Duldrus,Dulduras,Dulduring,Duldursil,Duldurus,Dulthalos,"
-"Dulthasil,Dulthasol,Dulthaus,Glamaithil,Glamaithis,Glamaithol,Glamaithsol,"
-"Glamalil,Glamaling,Glamalis,Glamallos,Glamalsil,Glamalus,Glamatil,Glamatus,"
-"Glamcatas,Glamcatil,Glamcating,Glamcatsil,Glamcatus,Glamdras,Glamdril,"
-"Glamdrlos,Glamdrsol,Glamduras,Glamduril,Glamduring,Glamduris,Glamdursol,"
-"Glamthaas,Glamthaol,Glamthasil,Glamthasol,Glamthaus,Glomin,Gomaithas,"
-"Gomaithil,Gomaithol,Gomaithsol,Gomalil,Gomalis,Gomalus,Gomatas,Gomatil,"
-"Gomating,Gomatis,Gomatlos,Gomatol,Gomcatil,Gomcatis,Gomcatlos,Gomdras,"
-"Gomdril,Gomdring,Gomdris,Gomdrol,Gomdrsil,Gomduris,Gomdurlos,Gomdursil,"
-"Gomdursol,Gomdurus,Gomthaas,Gomthalos,Gomthasol,Naraithil,Naraithing,"
-"Naraithol,Naraithsil,Naraithsol,Naraithus,Naralas,Naralil,Naralsil,Naralus,"
-"Naratlos,Naratol,Naratsil,Narcating,Narcatis,Narcatol,Narcatsil,Narcatsol,"
-"Nardras,Nardril,Nardring,Nardris,Nardrol,Nardrsil,Nardrsol,Nardrus,Narduras,"
-"Narduril,Nardurol,Narthalos,Narthaol,Pelaithas,Pelaithil,Pelaithing,"
-"Pelaithis,Pelaithlos,Pelaithol,Pelaithsil,Pelaithsol,Pelalil,Pelaling,"
-"Pelalis,Pelalsil,Pelalsol,Pelalus,Pelatil,Pelating,Pelatis,Pelatol,Pelatsil,"
-"Pelatus,Pelcating,Pelcatlos,Pelcatol,Pelcatsil,Peldras,Peldril,Peldrsol,"
-"Peldrus,Pelduril,Pelduring,Pelduris,Peldurol,Peldursol,Peldurus,Pelthaas,"
-"Pelthail,Pelthasil,Trithaithas,Trithaithil,Trithaithis,Trithaithlos,"
-"Trithaithol,Trithaithsil,Trithaithsol,Trithaithus,Trithalis,Trithalol,"
-"Trithatas,Trithatil,Trithatlos,Trithatsol,Trithcatlos,Trithcatsol,Trithcatus,"
-"Trithdril,Trithdring,Trithdris,Trithdrlos,Trithdrol,Trithdrsol,Trithdrus,"
-"Trithduril,Trithduring,Trithdurlos,Trithdurol,Trithdursil,Trithdurus,"
-"Triththaas,Triththail,Triththaing,Triththasol,Triththaus"
-msgstr ""
-"Аігаітас,Аігаітас,Аігаітас,Аігаітіл,Аігаітінг,Аігаітол,Аігаітол,Аігаітол,"
-"Аігалас,Аігалінг,Аігаліс,Аігаліс,Аігалол,Аігалсіл,Аігатас,Аігатіс,Аігатлос,"
-"Аігатсіл,Аігатсіл,Аігатсіл,Аігатсол,Аігатус,Аігатус,Аігдрінг,Аігдріс,Аігдріс,"
-"Аігдріс,Аігдрлос,Аігдрсіл,Аігдрсол,Аігдурас,Аігдурлос,Аігдурсол,Аігтаінг,"
-"Аігтаінг,Аігтаіс,Аігтасіл,Аігтаус,Аігтаус,Аігцатас,Аігцатас,Аігцатіл,"
-"Аігцатінг,Аігцатінг,Аігцатінг,Аігцатіс,Аігцатіс,Аігцатсіл,Аігцатсол,Аігцатус,"
-"Алаітас,Алаітіс,Алаітлос,Алаітол,Алаітсол,Алаітус,Алалас,Алаліл,Алалол,"
-"Алалсол,Алалсол,Алалус,Алалус,Алатас,Алатіл,Алатінг,Алатінг,Алатлос,Алатлос,"
-"Алатсіл,Алдрас,Алдріл,Алдріл,Алдрінг,Алдріс,Алдрлос,Алдрол,Алдрсол,Алдрсол,"
-"Алдрсол,Алдурас,Алдурас,Алдурлос,Алдурол,Алтаас,Алтаіл,Алтаіл,Алталос,"
-"Алталос,Алталос,Алтаол,Алтасіл,Алтасол,Алтаус,Алцатіл,Алцатіс,Алцатіс,"
-"Алцатлос,Алцатсіл,Анаітас,Анаітіл,Анаітінг,Анаітіс,Анаітсіл,Анаітсіл,Анаітус,"
-"Анаітус,Аналіл,Аналіл,Аналлос,Аналлос,Аналол,Аналсіл,Аналус,Анатас,Анатінг,"
-"Анатінг,Анатіс,Анатол,Анатол,Анатсол,Анатсол,Андріл,Андріс,Андрлос,Андрус,"
-"Андрус,Андрус,Андуріл,Андуріл,Андурол,Андурсол,Андурус,Андурус,Андурус,"
-"Андурус,Антаас,Антаінг,Антаінг,Антаіс,Антаіс,Антаіс,Антаол,Антасіл,Антасол,"
-"Антасол,Антаус,Антаус,Анцатас,Анцатас,Анцатас,Анцатіл,Анцатол,Анцатус,"
-"Анцатус,Анцатус,Аугаітас,Аугаітінг,Аугаітінг,Аугаітсіл,Аугаітус,Аугалас,"
-"Аугалас,Аугалінг,Аугалол,Аугатінг,Аугатінг,Аугатлос,Аугатол,Аугатол,Аугатол,"
-"Аугатол,Аугатсіл,Аугатсол,Аугдрас,Аугдріс,Аугдріс,Аугдрсіл,Аугдрсіл,Аугдрсіл,"
-"Аугдрус,Аугдурас,Аугдурас,Аугдуріл,Аугдуріл,Аугдурінг,Аугдурол,Аугдурсол,"
-"Аугдурсол,Аугдурус,Аугдурус,Аугтаіл,Аугтаіс,Аугталос,Аугталос,Аугтаол,"
-"Аугцатас,Аугцатіл,Аугцатіс,Аугцатол,Аугцатол,Аугцатсіл,Аугцатсіл,Аугцатсіл,"
-"Аугцатсіл,Аугцатус,Гламаітіл,Гламаітіс,Гламаітол,Гламаітол,Гламаітол,"
-"Гламаітсол,Гламаліл,Гламаліл,Гламалінг,Гламалінг,Гламаліс,Гламаллос,"
-"Гламалсіл,Гламалсіл,Гламалус,Гламатіл,Гламатус,Гламатус,Гламдрас,Гламдріл,"
-"Гламдріл,Гламдрлос,Гламдрсол,Гламдрсол,Гламдурас,Гламдуріл,Гламдуріл,"
-"Гламдурінг,Гламдуріс,Гламдуріс,Гламдурсол,Гламтаас,Гламтаас,Гламтаас,"
-"Гламтаас,Гламтаол,Гламтаол,Гламтасіл,Гламтасол,Гламтаус,Гламцатас,Гламцатіл,"
-"Гламцатіл,Гламцатінг,Гламцатсіл,Гламцатус,Гламцатус,Гломін,Гомаітас,Гомаітіл,"
-"Гомаітіл,Гомаітол,Гомаітсол,Гомаітсол,Гомаітсол,Гомаліл,Гомаліс,Гомаліс,"
-"Гомалус,Гоматас,Гоматіл,Гоматіл,Гоматінг,Гоматіс,Гоматіс,Гоматіс,Гоматлос,"
-"Гоматол,Гомдрас,Гомдріл,Гомдріл,Гомдрінг,Гомдріс,Гомдріс,Гомдрол,Гомдрсіл,"
-"Гомдрсіл,Гомдуріс,Гомдурлос,Гомдурсіл,Гомдурсол,Гомдурсол,Гомдурус,Гомдурус,"
-"Гомдурус,Гомтаас,Гомталос,Гомталос,Гомтасол,Гомтасол,Гомцатіл,Гомцатіл,"
-"Гомцатіл,Гомцатіс,Гомцатлос,Гомцатлос,Гомцатлос,Дулаітіл,Дулаітінг,Дулаітлос,"
-"Дулаітлос,Дулаітсіл,Дулаітсол,Дулаітсол,Дулалас,Дулалас,Дулалінг,Дулалінг,"
-"Дулаліс,Дулалсіл,Дулатіл,Дулатіл,Дулатіл,Дулатінг,Дулатінг,Дулатол,Дулатол,"
-"Дулатсол,Дулатсол,Дулатус,Дулатус,Дулдріл,Дулдріл,Дулдріс,Дулдрлос,Дулдрол,"
-"Дулдрсіл,Дулдрус,Дулдурас,Дулдурінг,Дулдурсіл,Дулдурус,Дулталос,Дултасіл,"
-"Дултасол,Дултаус,Дулцатіл,Дулцатінг,Дулцатлос,Дулцатлос,Дулцатол,Дулцатсіл,"
-"Дулцатсіл,Дулцатсол,Нараітіл,Нараітінг,Нараітінг,Нараітол,Нараітол,Нараітол,"
-"Нараітол,Нараітсіл,Нараітсіл,Нараітсіл,Нараітсол,Нараітус,Наралас,Нараліл,"
-"Наралсіл,Наралус,Наралус,Наратлос,Наратлос,Наратлос,Наратол,Наратсіл,"
-"Наратсіл,Нардрас,Нардріл,Нардрінг,Нардріс,Нардрол,Нардрсіл,Нардрсол,Нардрус,"
-"Нардурас,Нардуріл,Нардуріл,Нардурол,Нарталос,Нартаол,Нарцатінг,Нарцатіс,"
-"Нарцатіс,Нарцатол,Нарцатол,Нарцатол,Нарцатсіл,Нарцатсол,Пелаітас,Пелаітіл,"
-"Пелаітінг,Пелаітіс,Пелаітлос,Пелаітол,Пелаітсіл,Пелаітсол,Пелаітсол,Пелаліл,"
-"Пелалінг,Пелалінг,Пелаліс,Пелалсіл,Пелалсол,Пелалсол,Пелалус,Пелалус,Пелатіл,"
-"Пелатіл,Пелатінг,Пелатінг,Пелатінг,Пелатіс,Пелатіс,Пелатол,Пелатсіл,Пелатус,"
-"Пелатус,Пелдрас,Пелдріл,Пелдріл,Пелдрсол,Пелдрус,Пелдрус,Пелдуріл,Пелдурінг,"
-"Пелдуріс,Пелдуріс,Пелдурол,Пелдурсол,Пелдурсол,Пелдурус,Пелтаас,Пелтаіл,"
-"Пелтасіл,Пелтасіл,Пелцатінг,Пелцатлос,Пелцатол,Пелцатол,Пелцатсіл,Трітаітас,"
-"Трітаітас,Трітаітіл,Трітаітіл,Трітаітіл,Трітаітіс,Трітаітіс,Трітаітлос,"
-"Трітаітол,Трітаітол,Трітаітсіл,Трітаітсол,Трітаітус,Трітаітус,Тріталіс,"
-"Тріталол,Трітатас,Трітатіл,Трітатіл,Трітатлос,Трітатсол,Трітатсол,Трітдріл,"
-"Трітдріл,Трітдріл,Трітдрінг,Трітдрінг,Трітдріс,Трітдрлос,Трітдрол,Трітдрсол,"
-"Трітдрус,Трітдрус,Трітдрус,Трітдуріл,Трітдуріл,Трітдуріл,Трітдуріл,Трітдуріл,"
-"Трітдурінг,Трітдурлос,Трітдурол,Трітдурол,Трітдурсіл,Трітдурус,Тріттаас,"
-"Тріттаас,Тріттаіл,Тріттаінг,Тріттасол,Тріттаус,Трітцатлос,Трітцатсол,"
-"Трітцатус"
+msgid "Aigaithas,Aigaithil,Aigaithing,Aigaithol,Aigalas,Aigaling,Aigalis,Aigalol,Aigalsil,Aigatas,Aigatis,Aigatlos,Aigatsil,Aigatsol,Aigatus,Aigcatas,Aigcatil,Aigcating,Aigcatis,Aigcatsil,Aigcatsol,Aigcatus,Aigdring,Aigdris,Aigdrlos,Aigdrsil,Aigdrsol,Aigduras,Aigdurlos,Aigdursol,Aigthaing,Aigthais,Aigthasil,Aigthaus,Alaithas,Alaithis,Alaithlos,Alaithol,Alaithsol,Alaithus,Alalas,Alalil,Alalol,Alalsol,Alalus,Alatas,Alatil,Alating,Alatlos,Alatsil,Alcatil,Alcatis,Alcatlos,Alcatsil,Aldras,Aldril,Aldring,Aldris,Aldrlos,Aldrol,Aldrsol,Alduras,Aldurlos,Aldurol,Althaas,Althail,Althalos,Althaol,Althasil,Althasol,Althaus,Anaithas,Anaithil,Anaithing,Anaithis,Anaithsil,Anaithus,Analil,Anallos,Analol,Analsil,Analus,Anatas,Anating,Anatis,Anatol,Anatsol,Ancatas,Ancatil,Ancatol,Ancatus,Andril,Andris,Andrlos,Andrus,Anduril,Andurol,Andursol,Andurus,Anthaas,Anthaing,Anthais,Anthaol,Anthasil,Anthasol,Anthaus,Augaithas,Augaithing,Augaithsil,Augaithus,Augalas,Augaling,Augalol,Augating,Augatlos,Augatol,Augatsil,Augatsol,Augcatas,Augcatil,Augcatis,Augcatol,Augcatsil,Augcatus,Augdras,Augdris,Augdrsil,Augdrus,Augduras,Augduril,Augduring,Augdurol,Augdursol,Augdurus,Augthail,Augthais,Augthalos,Augthaol,Dulaithil,Dulaithing,Dulaithlos,Dulaithsil,Dulaithsol,Dulalas,Dulaling,Dulalis,Dulalsil,Dulatil,Dulating,Dulatol,Dulatsol,Dulatus,Dulcatil,Dulcating,Dulcatlos,Dulcatol,Dulcatsil,Dulcatsol,Duldril,Duldris,Duldrlos,Duldrol,Duldrsil,Duldrus,Dulduras,Dulduring,Duldursil,Duldurus,Dulthalos,Dulthasil,Dulthasol,Dulthaus,Glamaithil,Glamaithis,Glamaithol,Glamaithsol,Glamalil,Glamaling,Glamalis,Glamallos,Glamalsil,Glamalus,Glamatil,Glamatus,Glamcatas,Glamcatil,Glamcating,Glamcatsil,Glamcatus,Glamdras,Glamdril,Glamdrlos,Glamdrsol,Glamduras,Glamduril,Glamduring,Glamduris,Glamdursol,Glamthaas,Glamthaol,Glamthasil,Glamthasol,Glamthaus,Glomin,Gomaithas,Gomaithil,Gomaithol,Gomaithsol,Gomalil,Gomalis,Gomalus,Gomatas,Gomatil,Gomating,Gomatis,Gomatlos,Gomatol,Gomcatil,Gomcatis,Gomcatlos,Gomdras,Gomdril,Gomdring,Gomdris,Gomdrol,Gomdrsil,Gomduris,Gomdurlos,Gomdursil,Gomdursol,Gomdurus,Gomthaas,Gomthalos,Gomthasol,Naraithil,Naraithing,Naraithol,Naraithsil,Naraithsol,Naraithus,Naralas,Naralil,Naralsil,Naralus,Naratlos,Naratol,Naratsil,Narcating,Narcatis,Narcatol,Narcatsil,Narcatsol,Nardras,Nardril,Nardring,Nardris,Nardrol,Nardrsil,Nardrsol,Nardrus,Narduras,Narduril,Nardurol,Narthalos,Narthaol,Pelaithas,Pelaithil,Pelaithing,Pelaithis,Pelaithlos,Pelaithol,Pelaithsil,Pelaithsol,Pelalil,Pelaling,Pelalis,Pelalsil,Pelalsol,Pelalus,Pelatil,Pelating,Pelatis,Pelatol,Pelatsil,Pelatus,Pelcating,Pelcatlos,Pelcatol,Pelcatsil,Peldras,Peldril,Peldrsol,Peldrus,Pelduril,Pelduring,Pelduris,Peldurol,Peldursol,Peldurus,Pelthaas,Pelthail,Pelthasil,Trithaithas,Trithaithil,Trithaithis,Trithaithlos,Trithaithol,Trithaithsil,Trithaithsol,Trithaithus,Trithalis,Trithalol,Trithatas,Trithatil,Trithatlos,Trithatsol,Trithcatlos,Trithcatsol,Trithcatus,Trithdril,Trithdring,Trithdris,Trithdrlos,Trithdrol,Trithdrsol,Trithdrus,Trithduril,Trithduring,Trithdurlos,Trithdurol,Trithdursil,Trithdurus,Triththaas,Triththail,Triththaing,Triththasol,Triththaus"
+msgstr "Аігаітас,Аігаітас,Аігаітас,Аігаітіл,Аігаітінг,Аігаітол,Аігаітол,Аігаітол,Аігалас,Аігалінг,Аігаліс,Аігаліс,Аігалол,Аігалсіл,Аігатас,Аігатіс,Аігатлос,Аігатсіл,Аігатсіл,Аігатсіл,Аігатсол,Аігатус,Аігатус,Аігдрінг,Аігдріс,Аігдріс,Аігдріс,Аігдрлос,Аігдрсіл,Аігдрсол,Аігдурас,Аігдурлос,Аігдурсол,Аігтаінг,Аігтаінг,Аігтаіс,Аігтасіл,Аігтаус,Аігтаус,Аігцатас,Аігцатас,Аігцатіл,Аігцатінг,Аігцатінг,Аігцатінг,Аігцатіс,Аігцатіс,Аігцатсіл,Аігцатсол,Аігцатус,Алаітас,Алаітіс,Алаітлос,Алаітол,Алаітсол,Алаітус,Алалас,Алаліл,Алалол,Алалсол,Алалсол,Алалус,Алалус,Алатас,Алатіл,Алатінг,Алатінг,Алатлос,Алатлос,Алатсіл,Алдрас,Алдріл,Алдріл,Алдрінг,Алдріс,Алдрлос,Алдрол,Алдрсол,Алдрсол,Алдрсол,Алдурас,Алдурас,Алдурлос,Алдурол,Алтаас,Алтаіл,Алтаіл,Алталос,Алталос,Алталос,Алтаол,Алтасіл,Алтасол,Алтаус,Алцатіл,Алцатіс,Алцатіс,Алцатлос,Алцатсіл,Анаітас,Анаітіл,Анаітінг,Анаітіс,Анаітсіл,Анаітсіл,Анаітус,Анаітус,Аналіл,Аналіл,Аналлос,Аналлос,Аналол,Аналсіл,Аналус,Анатас,Анатінг,Анатінг,Анатіс,Анатол,Анатол,Анатсол,Анатсол,Андріл,Андріс,Андрлос,Андрус,Андрус,Андрус,Андуріл,Андуріл,Андурол,Андурсол,Андурус,Андурус,Андурус,Андурус,Антаас,Антаінг,Антаінг,Антаіс,Антаіс,Антаіс,Антаол,Антасіл,Антасол,Антасол,Антаус,Антаус,Анцатас,Анцатас,Анцатас,Анцатіл,Анцатол,Анцатус,Анцатус,Анцатус,Аугаітас,Аугаітінг,Аугаітінг,Аугаітсіл,Аугаітус,Аугалас,Аугалас,Аугалінг,Аугалол,Аугатінг,Аугатінг,Аугатлос,Аугатол,Аугатол,Аугатол,Аугатол,Аугатсіл,Аугатсол,Аугдрас,Аугдріс,Аугдріс,Аугдрсіл,Аугдрсіл,Аугдрсіл,Аугдрус,Аугдурас,Аугдурас,Аугдуріл,Аугдуріл,Аугдурінг,Аугдурол,Аугдурсол,Аугдурсол,Аугдурус,Аугдурус,Аугтаіл,Аугтаіс,Аугталос,Аугталос,Аугтаол,Аугцатас,Аугцатіл,Аугцатіс,Аугцатол,Аугцатол,Аугцатсіл,Аугцатсіл,Аугцатсіл,Аугцатсіл,Аугцатус,Гламаітіл,Гламаітіс,Гламаітол,Гламаітол,Гламаітол,Гламаітсол,Гламаліл,Гламаліл,Гламалінг,Гламалінг,Гламаліс,Гламаллос,Гламалсіл,Гламалсіл,Гламалус,Гламатіл,Гламатус,Гламатус,Гламдрас,Гламдріл,Гламдріл,Гламдрлос,Гламдрсол,Гламдрсол,Гламдурас,Гламдуріл,Гламдуріл,Гламдурінг,Гламдуріс,Гламдуріс,Гламдурсол,Гламтаас,Гламтаас,Гламтаас,Гламтаас,Гламтаол,Гламтаол,Гламтасіл,Гламтасол,Гламтаус,Гламцатас,Гламцатіл,Гламцатіл,Гламцатінг,Гламцатсіл,Гламцатус,Гламцатус,Гломін,Гомаітас,Гомаітіл,Гомаітіл,Гомаітол,Гомаітсол,Гомаітсол,Гомаітсол,Гомаліл,Гомаліс,Гомаліс,Гомалус,Гоматас,Гоматіл,Гоматіл,Гоматінг,Гоматіс,Гоматіс,Гоматіс,Гоматлос,Гоматол,Гомдрас,Гомдріл,Гомдріл,Гомдрінг,Гомдріс,Гомдріс,Гомдрол,Гомдрсіл,Гомдрсіл,Гомдуріс,Гомдурлос,Гомдурсіл,Гомдурсол,Гомдурсол,Гомдурус,Гомдурус,Гомдурус,Гомтаас,Гомталос,Гомталос,Гомтасол,Гомтасол,Гомцатіл,Гомцатіл,Гомцатіл,Гомцатіс,Гомцатлос,Гомцатлос,Гомцатлос,Дулаітіл,Дулаітінг,Дулаітлос,Дулаітлос,Дулаітсіл,Дулаітсол,Дулаітсол,Дулалас,Дулалас,Дулалінг,Дулалінг,Дулаліс,Дулалсіл,Дулатіл,Дулатіл,Дулатіл,Дулатінг,Дулатінг,Дулатол,Дулатол,Дулатсол,Дулатсол,Дулатус,Дулатус,Дулдріл,Дулдріл,Дулдріс,Дулдрлос,Дулдрол,Дулдрсіл,Дулдрус,Дулдурас,Дулдурінг,Дулдурсіл,Дулдурус,Дулталос,Дултасіл,Дултасол,Дултаус,Дулцатіл,Дулцатінг,Дулцатлос,Дулцатлос,Дулцатол,Дулцатсіл,Дулцатсіл,Дулцатсол,Нараітіл,Нараітінг,Нараітінг,Нараітол,Нараітол,Нараітол,Нараітол,Нараітсіл,Нараітсіл,Нараітсіл,Нараітсол,Нараітус,Наралас,Нараліл,Наралсіл,Наралус,Наралус,Наратлос,Наратлос,Наратлос,Наратол,Наратсіл,Наратсіл,Нардрас,Нардріл,Нардрінг,Нардріс,Нардрол,Нардрсіл,Нардрсол,Нардрус,Нардурас,Нардуріл,Нардуріл,Нардурол,Нарталос,Нартаол,Нарцатінг,Нарцатіс,Нарцатіс,Нарцатол,Нарцатол,Нарцатол,Нарцатсіл,Нарцатсол,Пелаітас,Пелаітіл,Пелаітінг,Пелаітіс,Пелаітлос,Пелаітол,Пелаітсіл,Пелаітсол,Пелаітсол,Пелаліл,Пелалінг,Пелалінг,Пелаліс,Пелалсіл,Пелалсол,Пелалсол,Пелалус,Пелалус,Пелатіл,Пелатіл,Пелатінг,Пелатінг,Пелатінг,Пелатіс,Пелатіс,Пелатол,Пелатсіл,Пелатус,Пелатус,Пелдрас,Пелдріл,Пелдріл,Пелдрсол,Пелдрус,Пелдрус,Пелдуріл,Пелдурінг,Пелдуріс,Пелдуріс,Пелдурол,Пелдурсол,Пелдурсол,Пелдурус,Пелтаас,Пелтаіл,Пелтасіл,Пелтасіл,Пелцатінг,Пелцатлос,Пелцатол,Пелцатол,Пелцатсіл,Трітаітас,Трітаітас,Трітаітіл,Трітаітіл,Трітаітіл,Трітаітіс,Трітаітіс,Трітаітлос,Трітаітол,Трітаітол,Трітаітсіл,Трітаітсол,Трітаітус,Трітаітус,Тріталіс,Тріталол,Трітатас,Трітатіл,Трітатіл,Трітатлос,Трітатсол,Трітатсол,Трітдріл,Трітдріл,Трітдріл,Трітдрінг,Трітдрінг,Трітдріс,Трітдрлос,Трітдрол,Трітдрсол,Трітдрус,Трітдрус,Трітдрус,Трітдуріл,Трітдуріл,Трітдуріл,Трітдуріл,Трітдуріл,Трітдурінг,Трітдурлос,Трітдурол,Трітдурол,Трітдурсіл,Трітдурус,Тріттаас,Тріттаас,Тріттаіл,Тріттаінг,Тріттасол,Тріттаус,Трітцатлос,Трітцатсол,Трітцатус"
 
 #. Generator for male dwarf names; see <https://wiki.wesnoth.org/Context-free_grammar> for syntax
 #: data/core/macros/names.cfg:40
@@ -2152,253 +2052,105 @@ msgstr ""
 
 #: data/core/macros/names.cfg:51
 msgid ""
-"Amadrieriand,Amáril,Amelad,Ameldor,Amendel,Ameng,Amilmaldur,Amilmalith,"
-"Amilmandir,Amind,Amiol,Amiorion,Amithrarion,Amóldor,Amorfimir,Amorfir,Amowyn,"
-"Amulas,Amundil,Anán,Anebrin,Anebrir,Anémbor,Anénduil,Anerion,Anilad,Anil-"
-"Gawyn,Anilmambor,Anilmariand,Anior,Anithranduil,Anol,Anon,Anorfing,Anundil,"
-"Belán,Belandil,Belarandel,Belel,Belén,Belil-Gandil,Belilmand,Belilmang,"
-"Beliondil,Beliril,Belithraldor,Belithrawyn,Belólad,Belómir,Belondel,Belyrion,"
-"Cadriembor,Cadrieriand,Cálad,Caladrielas,Calándel,Caldur,Cáldur,Calebrindel,"
-"Calebrindir,Calénduil,Calil-Gandir,Calil-Gawyn,Calioriand,Caliril,Calónduil,"
-"Caloril,Cándir,Canduil,Caraldur,Carang,Célad,Celadrieriand,Celang,Celaral,"
-"Celarandil,Celáriand,Celebririon,Celelas,Celendel,Celér,Celilmalas,Celiondir,"
-"Celior,Celiorion,Celong,Celór,Celóril,Celorion,Celundir,Celuwyn,Celyndel,"
-"Cénduil,Cindil,Ciong,Cithralad,Cithraldur,Cithrand,Cithrandel,Cithraril,Col,"
-"Corfil,Corfildur,Cówyn,Cun,Cundir,Cylas,Delán,Delánd,Delandel,Delaraldur,"
-"Deláril,Delawyn,Deléng,Delilmaldor,Deliol,Delithrar,Deliwyn,Delóldor,"
-"Delorfilad,Delorfilith,Delorion,Delundil,Eäradriendel,Eäradrier,Eäránduil,"
-"Eäraralad,Eärebrindel,Eäréldor,Eäreng,Eärérion,Eärithrandil,Eäromir,"
-"Eärorfiriand,Eäryldur,Eäryriand,Eladrieng,Elálith,Elánd,Elándil,Elebrildor,"
-"Elebrindel,Elebriril,Elélas,Elémbor,Elemir,Elen,Elil-Garil,Elilmaldur,"
-"Eliomir,Eliondil,Elolas,Elólas,Elor,Elorfilad,Elradrien,Elralith,Elran,"
-"Elreldur,Elrilmand,Elrioldor,Elriolith,Elrithralith,Elrithranduil,Elrorfir,"
-"Elval,Elvandir,Elvaramir,Elváwyn,Elvebrind,Elvebrindel,Elvélith,Elvémir,"
-"Elverion,Elvil-Garion,Elvilmaldur,Elvilmaril,Elvioldur,Elvombor,Elvónduil,"
-"Elvorfimir,Elvorfiriand,Elvorfiril,Elvóriand,Elvund,Elyldor,Elyrion,Eowambor,"
-"Eowanduil,Eowar,Eowaraldor,Eowaran,Eowarar,Eowariand,Eowarion,Eowebrind,"
-"Eowémir,Eowil-Garion,Eowimbor,Eowiomir,Eowithrawyn,Eowóldur,Eoworfildor,"
-"Eowówyn,Eowylas,Fadriendel,Fandel,Farandir,Fáwyn,Fendel,Fer,Filman,Fioril,"
-"Fithraril,Forfilas,Fyrion,Gadriendil,Gadrieng,Galadrieldor,Galálad,Galálas,"
-"Galalith,Galar,Galelas,Galeldur,Galelith,Galémbor,Galithrariand,Galoldur,"
-"Galuldur,Galur,Galurion,Gambor,Gán,Ganduil,Garaldor,Gararil,Gelad,Géril,Gil-"
-"Gandel,Gil-Gang,Giombor,Githral,Githralad,Gladriendil,Glal,Glámbor,Glandil,"
-"Glarang,Glararil,Glilmal,Glimir,Glior,Glólas,Gloldor,Glómir,Glon,Glul,Golad,"
-"Gor,Gumbor,Gyl,Gymbor,Gyn,Harariand,Háriand,Hebril,Hemir,Hénduil,Hilas,Hil-"
-"Garion,Hilmariand,Hiong,Hirion,Hithrandel,Horfilad,Horfindel,Hundel,Hymir,"
-"Hyrion,Hywyn,Isadrieng,Isándir,Isarandel,Isarar,Iselas,Isér,Isilmandel,"
-"Isirion,Isithral,Isól,Isóndel,Isóng,Isorfilad,Isorfindir,Isuwyn,Isyndel,"
-"Legal,Legaran,Legémir,Legéril,Legilad,Legil-Gal,Legiondel,Legithralith,"
-"Legorfindil,Legorfirion,Legówyn,Legyl,Legyn,Linduilas,Lómadrieril,Lómarand,"
-"Lómariand,Lómebrilad,Lómebrind,Lómémbor,Lómilmaril,Lómiriand,Lómorfindil,"
-"Lómowyn,Madrieril,Maldur,Mánduil,Maraldur,Mebrin,Méng,Mérion,Miolith,Miomir,"
-"Mithrand,Mondir,Móndir,Morfilas,Morfin,Morfiriand,Mylith,Nadrieldor,Nalith,"
-"Nán,Nél,Nil-Galas,Nil-Galith,Nil-Gar,Nilmar,Nóndel,Norfildor,Norfilith,"
-"Norfindil,Norfindir,Numbor,Nyldur,Padrieriand,Padrieril,Pamir,Paraldor,"
-"Parariand,Pilmalad,Pindir,Pór,Porfildur,Pumbor,Pyldur,Rebrir,Réndir,"
-"Rilmandil,Rithrandil,Ról,Róldor,Roldur,Róldur,Rorfilad,Rorfindil,Rówyn,Ryn,"
-"Sadrielas,Sebrin,Sebriril,Sénd,Sil-Gal,Sólad,Sorfind,Sóriand,Tadriendir,"
-"Taral,Taraldur,Táriand,Tendel,Téwyn,Thradrieriand,Thrambor,Thraral,Threbring,"
-"Thrélad,Thréldur,Thril-Gamir,Thril-Gandir,Thril-Gar,Thrilmandel,Thrimir,"
-"Thrion,Thrithran,Throlas,Thrón,Thróng,Thrund,Thryriand,Til-Gan,Tilmalad,"
-"Tilmalas,Tinandir,Tinarambor,Tinarariand,Tinén,Tinil-Ganduil,Tinilmand,"
-"Tinilmawyn,Tinimir,Tinindil,Tinithrar,Tinoldor,Tinond,Tinorfind,Tinorfiriand,"
-"Tinóriand,Tinowyn,Tinun,Tinyl,Tion,Tolas,Torfildur,Tówyn,Tylad,Unadrieldor,"
-"Unadrier,Unál,Unalas,Unálas,Unaraldur,Unaril,Unárion,Unebrin,Unebrind,"
-"Uneldor,Unil,Unil-Gan,Uniolith,Unioril,Unólith,Unombor,Unóndel,Unondir,"
-"Unorfildor,Unorfiril,Unorfiwyn,Unulad,Uradrielas,Uradrierion,Urálas,Urálith,"
-"Urambor,Urér,Uril-Gambor,Urilmalith,Uróldor,Urorfildor,Urul,Urymir,Válad,Ván,"
-"Vándel,Vandir,Varalas,Vararion,Vebril,Vebrilas,Vebrinduil,Vel,Vilith,Vol,"
-"Vólas,Vóldur,Vondel,Vorfin,Vorfindil,Vulas,Vuldur,Vunduil,Vylas,Vyldor"
+"Amadrieriand,Amáril,Amelad,Ameldor,Amendel,Ameng,Amilmaldur,Amilmalith,Amilmandir,Amind,Amiol,Amiorion,Amithrarion,Amóldor,Amorfimir,Amorfir,Amowyn,Amulas,Amundil,Anán,Anebrin,Anebrir,Anémbor,Anénduil,Anerion,Anilad,Anil-"
+"Gawyn,Anilmambor,Anilmariand,Anior,Anithranduil,Anol,Anon,Anorfing,Anundil,Belán,Belandil,Belarandel,Belel,Belén,Belil-"
+"Gandil,Belilmand,Belilmang,Beliondil,Beliril,Belithraldor,Belithrawyn,Belólad,Belómir,Belondel,Belyrion,Cadriembor,Cadrieriand,Cálad,Caladrielas,Calándel,Caldur,Cáldur,Calebrindel,Calebrindir,Calénduil,Calil-"
+"Gandir,Calil-"
+"Gawyn,Calioriand,Caliril,Calónduil,Caloril,Cándir,Canduil,Caraldur,Carang,Célad,Celadrieriand,Celang,Celaral,Celarandil,Celáriand,Celebririon,Celelas,Celendel,Celér,Celilmalas,Celiondir,Celior,Celiorion,Celong,Celór,Celóril,Celorion,Celundir,Celuwyn,Celyndel,Cénduil,Cindil,Ciong,Cithralad,Cithraldur,Cithrand,Cithrandel,Cithraril,Col,Corfil,Corfildur,Cówyn,Cun,Cundir,Cylas,Delán,Delánd,Delandel,Delaraldur,Deláril,Delawyn,Deléng,Delilmaldor,Deliol,Delithrar,Deliwyn,Delóldor,Delorfilad,Delorfilith,Delorion,Delundil,Eäradriendel,Eäradrier,Eäránduil,Eäraralad,Eärebrindel,Eäréldor,Eäreng,Eärérion,Eärithrandil,Eäromir,Eärorfiriand,Eäryldur,Eäryriand,Eladrieng,Elálith,Elánd,Elándil,Elebrildor,Elebrindel,Elebriril,Elélas,Elémbor,Elemir,Elen,Elil-"
+"Garil,Elilmaldur,Eliomir,Eliondil,Elolas,Elólas,Elor,Elorfilad,Elradrien,Elralith,Elran,Elreldur,Elrilmand,Elrioldor,Elriolith,Elrithralith,Elrithranduil,Elrorfir,Elval,Elvandir,Elvaramir,Elváwyn,Elvebrind,Elvebrindel,Elvélith,Elvémir,Elverion,Elvil-"
+"Garion,Elvilmaldur,Elvilmaril,Elvioldur,Elvombor,Elvónduil,Elvorfimir,Elvorfiriand,Elvorfiril,Elvóriand,Elvund,Elyldor,Elyrion,Eowambor,Eowanduil,Eowar,Eowaraldor,Eowaran,Eowarar,Eowariand,Eowarion,Eowebrind,Eowémir,Eowil-"
+"Garion,Eowimbor,Eowiomir,Eowithrawyn,Eowóldur,Eoworfildor,Eowówyn,Eowylas,Fadriendel,Fandel,Farandir,Fáwyn,Fendel,Fer,Filman,Fioril,Fithraril,Forfilas,Fyrion,Gadriendil,Gadrieng,Galadrieldor,Galálad,Galálas,Galalith,Galar,Galelas,Galeldur,Galelith,Galémbor,Galithrariand,Galoldur,Galuldur,Galur,Galurion,Gambor,Gán,Ganduil,Garaldor,Gararil,Gelad,Géril,Gil-"
+"Gandel,Gil-"
+"Gang,Giombor,Githral,Githralad,Gladriendil,Glal,Glámbor,Glandil,Glarang,Glararil,Glilmal,Glimir,Glior,Glólas,Gloldor,Glómir,Glon,Glul,Golad,Gor,Gumbor,Gyl,Gymbor,Gyn,Harariand,Háriand,Hebril,Hemir,Hénduil,Hilas,Hil-"
+"Garion,Hilmariand,Hiong,Hirion,Hithrandel,Horfilad,Horfindel,Hundel,Hymir,Hyrion,Hywyn,Isadrieng,Isándir,Isarandel,Isarar,Iselas,Isér,Isilmandel,Isirion,Isithral,Isól,Isóndel,Isóng,Isorfilad,Isorfindir,Isuwyn,Isyndel,Legal,Legaran,Legémir,Legéril,Legilad,Legil-"
+"Gal,Legiondel,Legithralith,Legorfindil,Legorfirion,Legówyn,Legyl,Legyn,Linduilas,Lómadrieril,Lómarand,Lómariand,Lómebrilad,Lómebrind,Lómémbor,Lómilmaril,Lómiriand,Lómorfindil,Lómowyn,Madrieril,Maldur,Mánduil,Maraldur,Mebrin,Méng,Mérion,Miolith,Miomir,Mithrand,Mondir,Móndir,Morfilas,Morfin,Morfiriand,Mylith,Nadrieldor,Nalith,Nán,Nél,Nil-"
+"Galas,Nil-Galith,Nil-"
+"Gar,Nilmar,Nóndel,Norfildor,Norfilith,Norfindil,Norfindir,Numbor,Nyldur,Padrieriand,Padrieril,Pamir,Paraldor,Parariand,Pilmalad,Pindir,Pór,Porfildur,Pumbor,Pyldur,Rebrir,Réndir,Rilmandil,Rithrandil,Ról,Róldor,Roldur,Róldur,Rorfilad,Rorfindil,Rówyn,Ryn,Sadrielas,Sebrin,Sebriril,Sénd,Sil-"
+"Gal,Sólad,Sorfind,Sóriand,Tadriendir,Taral,Taraldur,Táriand,Tendel,Téwyn,Thradrieriand,Thrambor,Thraral,Threbring,Thrélad,Thréldur,Thril-"
+"Gamir,Thril-Gandir,Thril-"
+"Gar,Thrilmandel,Thrimir,Thrion,Thrithran,Throlas,Thrón,Thróng,Thrund,Thryriand,Til-"
+"Gan,Tilmalad,Tilmalas,Tinandir,Tinarambor,Tinarariand,Tinén,Tinil-"
+"Ganduil,Tinilmand,Tinilmawyn,Tinimir,Tinindil,Tinithrar,Tinoldor,Tinond,Tinorfind,Tinorfiriand,Tinóriand,Tinowyn,Tinun,Tinyl,Tion,Tolas,Torfildur,Tówyn,Tylad,Unadrieldor,Unadrier,Unál,Unalas,Unálas,Unaraldur,Unaril,Unárion,Unebrin,Unebrind,Uneldor,Unil,Unil-"
+"Gan,Uniolith,Unioril,Unólith,Unombor,Unóndel,Unondir,Unorfildor,Unorfiril,Unorfiwyn,Unulad,Uradrielas,Uradrierion,Urálas,Urálith,Urambor,Urér,Uril-"
+"Gambor,Urilmalith,Uróldor,Urorfildor,Urul,Urymir,Válad,Ván,Vándel,Vandir,Varalas,Vararion,Vebril,Vebrilas,Vebrinduil,Vel,Vilith,Vol,Vólas,Vóldur,Vondel,Vorfin,Vorfindil,Vulas,Vuldur,Vunduil,Vylas,Vyldor"
 msgstr ""
-"Амадріеріанд,Амаріл,Амелад,Амелдор,Амендел,Аменг,Амілмалдур,Амілмаліт,"
-"Амілмандір,Амінд,Аміол,Аміоріон,Амітраріон,Амолдор,Аморфімір,Аморфір,Амовін,"
-"Амулас,Амунділ,Анан,Анебрін,Анебрір,Анембор,Анендуіл,Анеріон,Анілад,Аніл-"
-"Гавін,Анілмамбор,Анілмаріанд,Аніор,Анітрандуіл,Анол,Анон,Анорфінг,Анунділ,"
-"Белан,Беланділ,Беларандель,Белель,Белен,Беліл-Ганділ,Белілманд,Белілманг,"
-"Беліонділ,Беліріл,Белітральдор,Белітравін,Белолад,Беломір,Белондель,Беліріон,"
-"Кадріембор,Кадріеріанд,Калад,Каладріелас,Каландель,Калдур,Кальдур,"
-"Калебріндель,Калебріндір,Календуіл,Каліл-Гандір,Каліл-Гавін,Каліоріанд,"
-"Каліріл,Калондуіл,Калоріл,Кандір,Кандуіл,Каральдур,Каранг,Селад,"
-"Селандріеріанд,Селанг,Селараль,Селаранділ,Селаріанд,Селебріріон,Селелас,"
-"Селендель,Селер,Селілмалас,Селіондір,Селіор,Селіоріон,Селонг,Селор,Селоріл,"
-"Селоріон,Селундір,Селувін,Селіндель,Сендуіл,Цінділ,Сіонг,Цітралад,Цітральдур,"
-"Цітранд,Цітрандель,Цітраріл,Кол,Корфіл,Корфільдур,Ковін,Кун,Кундір,Сілас,"
-"Делан,Деланд,Деландель,Деларальдур,Деларіл,Делавін,Деленг,Велілмальдор,"
-"Деліоль,Делітрар,Делівін,Делольдор,Делорфілад,Делорфіліт,Делоріон,Делунділ,"
-"Ерадріендель,Ерадріер,Ерандуіл,Ераралад,Еребріндель,Ерелдор,Еаренг,Ереріон,"
-"Ерітранділ,Еромір,Ерорфіріанд,Ерільдур,Еріріанд,Еладріенг,Елаліт,Еланд,"
-"Еланділ,Елебрілдор,Елебріндель,Елібріріл,Елелас,Елембор,Елемір,Елен,Еліл-"
-"Гаріл,Елімандур,Еліомір,Еліонділ,Елолас,Ельолас,Елор,Елорфілад,Елрадріен,"
-"Елраліт,Елран,Елрельдур,Елрільманд,Елріольдор,Елріоліт,Елріфраліт,"
-"Елріфрандуіл,Елрорфір,Ельвал,Ельвандір,Ельварамір,Ельвавін,Ельвебрінд,"
-"Ельвебріндель,Ельверіт,Ельвемір,Ельверіон,Ельвін-Гаріон,Ельвілмальдур,"
-"Ельвілмаріл,Ельвіольдур,Ельвомбор,Ельвондуіл,Ельворфімір,Ельворфіріанд,"
-"Ельворфіріл,Ельворіанд,Ельвунд,Елілдор,Еліріон,Еовамбор,Еовандуіл,Еовар,"
-"Еоваральдор,Еоваран,еоварар,Еоваріанд,Еоваріон,Еовебрінд,Еовемір,Еовіл-"
-"Гаріон,Еовімбор,Еовьомір,еовітравін,Еовольдур,Еововфільдор,Еововін,Еовілас,"
-"Фадріендель,Фандель,Фарандір,Фавін,Фендель,Фер,Фільман,Фіоріл,Фітраріл,"
-"Форфілас,Фіріон,Гадріенділ,Гадріенг,Галадріельдор,Галалд,Галалас,Галаліт,"
-"Галар,Галелас,Галелдур,Галеліт,Галембор,Галітраріанд,Галольдур,Галульдур,"
-"Галур,Галуріон,Гамбор,Ган,Гандуіл,Гаральдор,Гараріл,Гелад,Геріл,Гіл-Гандель,"
-"Гіл-Ганг,Гіомбор,Гітрал,Гітралад,Гладріенділ,Глал,Гламбор,Гланділ,Гларанг,"
-"Глараріл,Глільмал,Глімір,Гліор,Глолас,Глордор,Гломір,Глон,Глул,Голад,Гор,"
-"Гумбор,Гіл,Гімбор,Гін,Гараріанд,Гаріанд,Гебріл,Гемір,Гендуіл,Хілас,Хіл-"
-"Гаріон,Хільмаріанд,Хьонг,Хіріон,Хітрандель,Хорфілад,Хорфіндель,Гюндель,Гімір,"
-"Гіріон,Хівін,Ісадріенг,Ісандір,Ізарандель,Ізарар,Ізелас,Ізер,Ісільмандель,"
-"Ізіріон,Ізітраль,Ізол,Ізондель,Ізонг,Ізорфілад,Ізорфінділ,Ізувін,Ізіндель,"
-"Легаль,Легаран,Легемір,Легеріл,Легілад,Легіл-Галь,Легіондель,Легітраліф,"
-"Легорфінділ,Легорфіріон,Леговін,Легіл,Легін,Ліндуілас,Ломадріеріл,Ломаранд,"
-"Ломаріанд,Ломебрілад,Ломебрінд,Ломембор,Ломілмаріль,Ломіріанд,Ломорфінділ,"
-"Ломовін,Мадріеріл,Мальдур,Мандуіл,Маральдур,Мебрін,Менг,Меріон,Міоліт,Міомір,"
-"Мітранд,Мондір,Мендір,Морфілас,Морфін,Морфіріанд,Міліт,Надріельдор,Наліт,Нан,"
-"Нель,Ніл-Галас,Ніл-Галіт,Ніл-Гар,Нільмар,Нондель,Норфільдор,Норфіліт,"
-"Норфінділ,Норфіндір,Нумбор,Нільдур,Падріеріанд,Падріеріл,Памір,Паральдор,"
-"Параріанд,Пільмалад,Піндір,Пор,Порфільдур,Пумбор,Пільдур,Ребрір,Рендір,"
-"Рільманділ,Рітранділ,Рёль,Рольдор,Рольдур,Рёльдур,Рорфілад,Рорфінділ,Ровін,"
-"Рін,Садріелас,Себрін,Себріріл,Сенд,Сіл-Галь,Солад,Сорфінд,Соріанд,Тадріендір,"
-"Тараль,Таральдур,Таріанд,Тендель,Тевін,Традріеріанд,Трамбор,Трараль,Требрінг,"
-"Трелад,Трельдур,Тріль-Гамір,Тріль-Гандір,Тріль-Гар,Трільмандель,Трімір,Тріон,"
-"Трітран,Тролас,Трён,Трёнг,Трюнд,Тріріанд,Тіль-Ган,Тільмалад,Тільмалас,"
-"Тінандір,Тінарамбор,Тінараріанд,Тінен,Тініль-Гандуіл,Тінільманд,Тінільмавін,"
-"Тінімір,Тінінділ,Тінітрар,Тінольдор,Тінонд,Тінорфінд,Тінорфіріанд,Тіноріанд,"
-"Тіновін,Тінун,Тініл,Тіон,Толас,Торфільдур,Товін,Тілад,Унадріельдор,Унадріер,"
-"Унал,Уналас,Уньялас,Унаральдур,Унаріл,Унаріон,Унебрін,Унебрінд,Унельдор,Уніл,"
-"Уніл-Ган,Уніоліт,Уніоріл,Уноліт,Уномбор,Унондель,Унондір,Унорфільдор,"
-"Унорфіріл,Унорфівін,Унулад,Урадріелас,Урадріеріон,Уралас,Ураліт,Урамбор,Урер,"
-"Уріл-Гамбор,Урілмаліт,Урольдор,Урорфільдор,Урул,Урімір,Валад,Ван,Вандель,"
-"Вандір,Варалас,Вараріон,Вебріл,Вебрілас,Вебріндуіл,Вел,Віліт,Вол,Волас,"
-"Вольдур,Вондель,Ворфін,Ворфінділ,Вулас,Вульдур,Вундуіл,Вілас,Вільдор"
+"Амадріеріанд,Амаріл,Амелад,Амелдор,Амендел,Аменг,Амілмалдур,Амілмаліт,Амілмандір,Амінд,Аміол,Аміоріон,Амітраріон,Амолдор,Аморфімір,Аморфір,Амовін,Амулас,Амунділ,Анан,Анебрін,Анебрір,Анембор,Анендуіл,Анеріон,Анілад,Аніл-"
+"Гавін,Анілмамбор,Анілмаріанд,Аніор,Анітрандуіл,Анол,Анон,Анорфінг,Анунділ,Белан,Беланділ,Беларандель,Белель,Белен,Беліл-"
+"Ганділ,Белілманд,Белілманг,Беліонділ,Беліріл,Белітральдор,Белітравін,Белолад,Беломір,Белондель,Беліріон,Кадріембор,Кадріеріанд,Калад,Каладріелас,Каландель,Калдур,Кальдур,Калебріндель,Калебріндір,Календуіл,Каліл-"
+"Гандір,Каліл-"
+"Гавін,Каліоріанд,Каліріл,Калондуіл,Калоріл,Кандір,Кандуіл,Каральдур,Каранг,Селад,Селандріеріанд,Селанг,Селараль,Селаранділ,Селаріанд,Селебріріон,Селелас,Селендель,Селер,Селілмалас,Селіондір,Селіор,Селіоріон,Селонг,Селор,Селоріл,Селоріон,Селундір,Селувін,Селіндель,Сендуіл,Цінділ,Сіонг,Цітралад,Цітральдур,Цітранд,Цітрандель,Цітраріл,Кол,Корфіл,Корфільдур,Ковін,Кун,Кундір,Сілас,Делан,Деланд,Деландель,Деларальдур,Деларіл,Делавін,Деленг,Велілмальдор,Деліоль,Делітрар,Делівін,Делольдор,Делорфілад,Делорфіліт,Делоріон,Делунділ,Ерадріендель,Ерадріер,Ерандуіл,Ераралад,Еребріндель,Ерелдор,Еаренг,Ереріон,Ерітранділ,Еромір,Ерорфіріанд,Ерільдур,Еріріанд,Еладріенг,Елаліт,Еланд,Еланділ,Елебрілдор,Елебріндель,Елібріріл,Елелас,Елембор,Елемір,Елен,Еліл-"
+"Гаріл,Елімандур,Еліомір,Еліонділ,Елолас,Ельолас,Елор,Елорфілад,Елрадріен,Елраліт,Елран,Елрельдур,Елрільманд,Елріольдор,Елріоліт,Елріфраліт,Елріфрандуіл,Елрорфір,Ельвал,Ельвандір,Ельварамір,Ельвавін,Ельвебрінд,Ельвебріндель,Ельверіт,Ельвемір,Ельверіон,Ельвін-"
+"Гаріон,Ельвілмальдур,Ельвілмаріл,Ельвіольдур,Ельвомбор,Ельвондуіл,Ельворфімір,Ельворфіріанд,Ельворфіріл,Ельворіанд,Ельвунд,Елілдор,Еліріон,Еовамбор,Еовандуіл,Еовар,Еоваральдор,Еоваран,еоварар,Еоваріанд,Еоваріон,Еовебрінд,Еовемір,Еовіл-"
+"Гаріон,Еовімбор,Еовьомір,еовітравін,Еовольдур,Еововфільдор,Еововін,Еовілас,Фадріендель,Фандель,Фарандір,Фавін,Фендель,Фер,Фільман,Фіоріл,Фітраріл,Форфілас,Фіріон,Гадріенділ,Гадріенг,Галадріельдор,Галалд,Галалас,Галаліт,Галар,Галелас,Галелдур,Галеліт,Галембор,Галітраріанд,Галольдур,Галульдур,Галур,Галуріон,Гамбор,Ган,Гандуіл,Гаральдор,Гараріл,Гелад,Геріл,Гіл-"
+"Гандель,Гіл-"
+"Ганг,Гіомбор,Гітрал,Гітралад,Гладріенділ,Глал,Гламбор,Гланділ,Гларанг,Глараріл,Глільмал,Глімір,Гліор,Глолас,Глордор,Гломір,Глон,Глул,Голад,Гор,Гумбор,Гіл,Гімбор,Гін,Гараріанд,Гаріанд,Гебріл,Гемір,Гендуіл,Хілас,Хіл-"
+"Гаріон,Хільмаріанд,Хьонг,Хіріон,Хітрандель,Хорфілад,Хорфіндель,Гюндель,Гімір,Гіріон,Хівін,Ісадріенг,Ісандір,Ізарандель,Ізарар,Ізелас,Ізер,Ісільмандель,Ізіріон,Ізітраль,Ізол,Ізондель,Ізонг,Ізорфілад,Ізорфінділ,Ізувін,Ізіндель,Легаль,Легаран,Легемір,Легеріл,Легілад,Легіл-"
+"Галь,Легіондель,Легітраліф,Легорфінділ,Легорфіріон,Леговін,Легіл,Легін,Ліндуілас,Ломадріеріл,Ломаранд,Ломаріанд,Ломебрілад,Ломебрінд,Ломембор,Ломілмаріль,Ломіріанд,Ломорфінділ,Ломовін,Мадріеріл,Мальдур,Мандуіл,Маральдур,Мебрін,Менг,Меріон,Міоліт,Міомір,Мітранд,Мондір,Мендір,Морфілас,Морфін,Морфіріанд,Міліт,Надріельдор,Наліт,Нан,Нель,Ніл-"
+"Галас,Ніл-Галіт,Ніл-"
+"Гар,Нільмар,Нондель,Норфільдор,Норфіліт,Норфінділ,Норфіндір,Нумбор,Нільдур,Падріеріанд,Падріеріл,Памір,Паральдор,Параріанд,Пільмалад,Піндір,Пор,Порфільдур,Пумбор,Пільдур,Ребрір,Рендір,Рільманділ,Рітранділ,Рёль,Рольдор,Рольдур,Рёльдур,Рорфілад,Рорфінділ,Ровін,Рін,Садріелас,Себрін,Себріріл,Сенд,Сіл-"
+"Галь,Солад,Сорфінд,Соріанд,Тадріендір,Тараль,Таральдур,Таріанд,Тендель,Тевін,Традріеріанд,Трамбор,Трараль,Требрінг,Трелад,Трельдур,Тріль-"
+"Гамір,Тріль-Гандір,Тріль-"
+"Гар,Трільмандель,Трімір,Тріон,Трітран,Тролас,Трён,Трёнг,Трюнд,Тріріанд,Тіль-"
+"Ган,Тільмалад,Тільмалас,Тінандір,Тінарамбор,Тінараріанд,Тінен,Тініль-"
+"Гандуіл,Тінільманд,Тінільмавін,Тінімір,Тінінділ,Тінітрар,Тінольдор,Тінонд,Тінорфінд,Тінорфіріанд,Тіноріанд,Тіновін,Тінун,Тініл,Тіон,Толас,Торфільдур,Товін,Тілад,Унадріельдор,Унадріер,Унал,Уналас,Уньялас,Унаральдур,Унаріл,Унаріон,Унебрін,Унебрінд,Унельдор,Уніл,Уніл-"
+"Ган,Уніоліт,Уніоріл,Уноліт,Уномбор,Унондель,Унондір,Унорфільдор,Унорфіріл,Унорфівін,Унулад,Урадріелас,Урадріеріон,Уралас,Ураліт,Урамбор,Урер,Уріл-"
+"Гамбор,Урілмаліт,Урольдор,Урорфільдор,Урул,Урімір,Валад,Ван,Вандель,Вандір,Варалас,Вараріон,Вебріл,Вебрілас,Вебріндуіл,Вел,Віліт,Вол,Волас,Вольдур,Вондель,Ворфін,Ворфінділ,Вулас,Вульдур,Вундуіл,Вілас,Вільдор"
 
 #: data/core/macros/names.cfg:52
 msgid ""
-"Amadrielia,Amadrielindë,Amadriendra,Amadriewen,Amarang,Amebrilindë,Amedë,"
-"Améthien,Amewien,Amil-Gadith,Amil-Garith,Amilmadia,Amiolith,Amionia,"
-"Amithraniel,Amithrawien,Amiwen,Amodë,Amorfilith,Amorith,Amulia,Amuviel,"
-"Amuwen,Analia,Anang,Anaraclya,Anáthien,Anebriniel,Anilmarith,Aning,Aniorith,"
-"Anówien,Anundra,Anuthiel,Anuthien,Anylindë,Anythien,Anywien,Belaclya,"
-"Beladrielith,Beladriewen,Beladriewien,Belarania,Belaraviel,Belebrindra,"
-"Belendra,Beliolia,Belithraniel,Belithrawiel,Belithrawien,Belowen,Belulindë,"
-"Cádë,Cadriewen,Caladrieng,Calándra,Calang,Calánia,Calebriwien,Calewen,"
-"Calewiel,Calil-Galith,Calilmalith,Calithraclya,Calóniel,Calorfiniel,Calówien,"
-"Caluclya,Ceclya,Celadë,Celália,Celálindë,Celarandra,Celararith,Celárith,"
-"Celebriniel,Celebriviel,Celelith,Celéng,Celérith,Celidien,Celilith,Celindë,"
-"Celiodë,Celioniel,Celith,Celithradith,Celódith,Celorfilindë,Celorfing,"
-"Celorfiwien,Celówien,Celylia,Cethien,Cing,Cithralith,Cithrania,Cithrawen,"
-"Cólindë,Corfiviel,Cydia,Delararith,Delebrinia,Deléthien,Delil-Ganiel,"
-"Deliowen,Delithrathiel,Delóndra,Delorfilindë,Delorfithien,Deloviel,Delydien,"
-"Eäradriedien,Eärániel,Eärarawien,Eärélia,Eärenia,Eärewen,Eäréwiel,Eärilmadë,"
-"Eärilmathien,Eäriolith,Eärithrang,Eärorfiwien,Eärudë,Eladriedë,Eladrielia,"
-"Elarawiel,Elebrindra,Eledë,Elelith,Elil-Gang,Elilmalia,Elilmawien,"
-"Elithraclya,Elithradien,Elóndra,Elorfing,Elorfithien,Elradrierith,Elránia,"
-"Elrebridith,Elréthiel,Elrilindë,Elrilmandra,Elrilmathien,Elrithiel,"
-"Elrithradith,Elriwen,Elródith,Elrorfidia,Eluviel,Elvádia,Elvánia,Elvil-"
-"Gawien,Elvilmathiel,Elviniel,Elviondra,Elvithrang,Elvithrathien,Elvowien,"
-"Elvyniel,Elvyviel,Elynia,Elywen,Eowalia,Eowarawien,Eowathiel,Eowebridith,"
-"Eowedith,Eowidien,Eowil-Galindë,Eowilindë,Eowiowien,Eowylia,Eowyniel,"
-"Fadriedith,Fadrielia,Fadriendra,Fadrienia,Falindë,Fáthiel,Fathien,Fáwien,"
-"Feclya,Féthiel,Fil-Galia,Fil-Gathiel,Fil-Gawien,Filmaclya,Fioniel,Fódë,"
-"Fólindë,Fulindë,Gadrieclya,Gadrieviel,Galadriethien,Galándra,Galaraniel,"
-"Galebrilia,Galebrindra,Galédë,Galedien,Galéwiel,Galil-Gania,Galilmadia,"
-"Galiothiel,Galithrathien,Galólia,Galolindë,Galorfiwiel,Galothiel,Galowen,"
-"Galundra,Galyniel,Gathien,Gáviel,Gebririth,Gewen,Gil-Gawien,Gilia,Gioniel,"
-"Gioviel,Giowen,Githrania,Githrawiel,Glália,Glebrithien,Gléndra,Glilmadien,"
-"Glilmawiel,Glithiel,Gloclya,Glodith,Glorfilith,Gloviel,Glowiel,Goclya,Godien,"
-"Gólia,Golindë,Guviel,Harawiel,Haviel,Háwien,Héclya,Hedia,Helith,Hewen,Hil-"
-"Gania,Hiodë,Hiwien,Hodia,Hódia,Horfinia,Horfiwien,Hóthiel,Huclya,Hunia,"
-"Huthien,Hyclya,Hythiel,Hythien,Isadrieng,Isáwen,Isebridien,Isebrinia,Isendra,"
-"Iséng,Iseviel,Isil-Garith,Isilindë,Isithradë,Isithradien,Isithrarith,"
-"Isithrawiel,Isóthien,Legádë,Legadien,Legadrieclya,Legadriedë,Legadrieniel,"
-"Legaraclya,Legebrilia,Legelith,Legeng,Legéniel,Legethiel,Legidia,Legil-"
-"Galindë,Legilmadith,Legilmawiel,Legithralindë,Legithrandra,Legithrania,"
-"Legolith,Legondra,Legorfidë,Lómániel,Lómebriclya,Lómebriniel,Lómedia,"
-"Lómeniel,Lómiclya,Lómilindë,Lómilmathiel,Lómilmawiel,Lómithradë,Lómithrarith,"
-"Lómódë,Lómolith,Lómóndra,Lómorfing,Lómorith,Lómudia,Lómulindë,Lómuniel,"
-"Lómuthiel,Lómynia,Lómythien,Mádia,Madrieclya,Maraclya,Mebriwiel,Meclya,"
-"Medien,Mil-Gathiel,Mil-Gathien,Milindë,Milith,Miowen,Miowiel,Mithradë,"
-"Mithralindë,Módë,Módia,Moniel,Morfilindë,Munia,Myndra,Mywiel,Narania,"
-"Naraniel,Náviel,Nawen,Newen,Nil-Gang,Nilmadia,Niodien,Niolia,Niothien,"
-"Nithraniel,Nithrarith,Nowen,Nydith,Pádia,Padriedith,Paralindë,Parandra,Pawen,"
-"Pebridien,Pil-Gadia,Pil-Gadien,Pilindë,Pindra,Pong,Porfindra,Porfiwien,"
-"Póviel,Pulia,Puthien,Reniel,Réviel,Ril-Gawien,Rindra,Riothien,Róng,Rorfiviel,"
-"Sadrienia,Sadrierith,Sálindë,Sáng,Saradith,Sarandra,Sédith,Sendra,Sethien,"
-"Silmaclya,Silmathiel,Sioclya,Siorith,Sithrang,Sithrawen,Soniel,Sothiel,"
-"Sothien,Syniel,Tadrierith,Tang,Taradien,Tarathiel,Tathiel,Terith,Thradia,"
-"Thrália,Thraraviel,Threbriniel,Thredien,Thrérith,Thridith,Thrinia,"
-"Thrithradia,Thrithrandra,Thrithraniel,Throlith,Throng,Throthiel,Thrulith,"
-"Thruthien,Thryng,Til-Gandra,Tilmaclya,Tilmaviel,Tináclya,Tinadriethien,"
-"Tinálindë,Tinaraniel,Tinarathien,Tinawiel,Tinebrithiel,Tinerith,Tinil-Gania,"
-"Tinil-Gawiel,Tiniolith,Tinithrathiel,Tinóng,Tinorfilith,Tinorfithien,Tinudia,"
-"Tiorith,Tithrathien,Tówiel,Tuniel,Unadrieng,Unáthien,Unebridë,Unénia,Unil-"
-"Gadia,Unilmadia,Unindra,Uniodë,Uniolia,Uniong,Unionia,Unóndra,Unorfiwen,"
-"Unulindë,Unuviel,Unynia,Uraclya,Uradriedia,Uránia,Urárith,Urebriclya,Ureclya,"
-"Urilmadia,Urilmawiel,Uriolia,Urithralindë,Uruthien,Uryrith,Vadrierith,"
-"Vadrieviel,Vadriewen,Varawiel,Vebrithien,Vil-Gandra,Violindë,Viowiel,"
-"Vithrang,Vithraniel,Viwiel,Vódia,Vóng,Vorficlya,Vorfing,Vorfirith,Vorfiwiel,"
-"Vówien"
+"Amadrielia,Amadrielindë,Amadriendra,Amadriewen,Amarang,Amebrilindë,Amedë,Améthien,Amewien,Amil-"
+"Gadith,Amil-"
+"Garith,Amilmadia,Amiolith,Amionia,Amithraniel,Amithrawien,Amiwen,Amodë,Amorfilith,Amorith,Amulia,Amuviel,Amuwen,Analia,Anang,Anaraclya,Anáthien,Anebriniel,Anilmarith,Aning,Aniorith,Anówien,Anundra,Anuthiel,Anuthien,Anylindë,Anythien,Anywien,Belaclya,Beladrielith,Beladriewen,Beladriewien,Belarania,Belaraviel,Belebrindra,Belendra,Beliolia,Belithraniel,Belithrawiel,Belithrawien,Belowen,Belulindë,Cádë,Cadriewen,Caladrieng,Calándra,Calang,Calánia,Calebriwien,Calewen,Calewiel,Calil-"
+"Galith,Calilmalith,Calithraclya,Calóniel,Calorfiniel,Calówien,Caluclya,Ceclya,Celadë,Celália,Celálindë,Celarandra,Celararith,Celárith,Celebriniel,Celebriviel,Celelith,Celéng,Celérith,Celidien,Celilith,Celindë,Celiodë,Celioniel,Celith,Celithradith,Celódith,Celorfilindë,Celorfing,Celorfiwien,Celówien,Celylia,Cethien,Cing,Cithralith,Cithrania,Cithrawen,Cólindë,Corfiviel,Cydia,Delararith,Delebrinia,Deléthien,Delil-"
+"Ganiel,Deliowen,Delithrathiel,Delóndra,Delorfilindë,Delorfithien,Deloviel,Delydien,Eäradriedien,Eärániel,Eärarawien,Eärélia,Eärenia,Eärewen,Eäréwiel,Eärilmadë,Eärilmathien,Eäriolith,Eärithrang,Eärorfiwien,Eärudë,Eladriedë,Eladrielia,Elarawiel,Elebrindra,Eledë,Elelith,Elil-"
+"Gang,Elilmalia,Elilmawien,Elithraclya,Elithradien,Elóndra,Elorfing,Elorfithien,Elradrierith,Elránia,Elrebridith,Elréthiel,Elrilindë,Elrilmandra,Elrilmathien,Elrithiel,Elrithradith,Elriwen,Elródith,Elrorfidia,Eluviel,Elvádia,Elvánia,Elvil-"
+"Gawien,Elvilmathiel,Elviniel,Elviondra,Elvithrang,Elvithrathien,Elvowien,Elvyniel,Elvyviel,Elynia,Elywen,Eowalia,Eowarawien,Eowathiel,Eowebridith,Eowedith,Eowidien,Eowil-"
+"Galindë,Eowilindë,Eowiowien,Eowylia,Eowyniel,Fadriedith,Fadrielia,Fadriendra,Fadrienia,Falindë,Fáthiel,Fathien,Fáwien,Feclya,Féthiel,Fil-"
+"Galia,Fil-Gathiel,Fil-"
+"Gawien,Filmaclya,Fioniel,Fódë,Fólindë,Fulindë,Gadrieclya,Gadrieviel,Galadriethien,Galándra,Galaraniel,Galebrilia,Galebrindra,Galédë,Galedien,Galéwiel,Galil-"
+"Gania,Galilmadia,Galiothiel,Galithrathien,Galólia,Galolindë,Galorfiwiel,Galothiel,Galowen,Galundra,Galyniel,Gathien,Gáviel,Gebririth,Gewen,Gil-"
+"Gawien,Gilia,Gioniel,Gioviel,Giowen,Githrania,Githrawiel,Glália,Glebrithien,Gléndra,Glilmadien,Glilmawiel,Glithiel,Gloclya,Glodith,Glorfilith,Gloviel,Glowiel,Goclya,Godien,Gólia,Golindë,Guviel,Harawiel,Haviel,Háwien,Héclya,Hedia,Helith,Hewen,Hil-"
+"Gania,Hiodë,Hiwien,Hodia,Hódia,Horfinia,Horfiwien,Hóthiel,Huclya,Hunia,Huthien,Hyclya,Hythiel,Hythien,Isadrieng,Isáwen,Isebridien,Isebrinia,Isendra,Iséng,Iseviel,Isil-"
+"Garith,Isilindë,Isithradë,Isithradien,Isithrarith,Isithrawiel,Isóthien,Legádë,Legadien,Legadrieclya,Legadriedë,Legadrieniel,Legaraclya,Legebrilia,Legelith,Legeng,Legéniel,Legethiel,Legidia,Legil-"
+"Galindë,Legilmadith,Legilmawiel,Legithralindë,Legithrandra,Legithrania,Legolith,Legondra,Legorfidë,Lómániel,Lómebriclya,Lómebriniel,Lómedia,Lómeniel,Lómiclya,Lómilindë,Lómilmathiel,Lómilmawiel,Lómithradë,Lómithrarith,Lómódë,Lómolith,Lómóndra,Lómorfing,Lómorith,Lómudia,Lómulindë,Lómuniel,Lómuthiel,Lómynia,Lómythien,Mádia,Madrieclya,Maraclya,Mebriwiel,Meclya,Medien,Mil-"
+"Gathiel,Mil-"
+"Gathien,Milindë,Milith,Miowen,Miowiel,Mithradë,Mithralindë,Módë,Módia,Moniel,Morfilindë,Munia,Myndra,Mywiel,Narania,Naraniel,Náviel,Nawen,Newen,Nil-"
+"Gang,Nilmadia,Niodien,Niolia,Niothien,Nithraniel,Nithrarith,Nowen,Nydith,Pádia,Padriedith,Paralindë,Parandra,Pawen,Pebridien,Pil-"
+"Gadia,Pil-"
+"Gadien,Pilindë,Pindra,Pong,Porfindra,Porfiwien,Póviel,Pulia,Puthien,Reniel,Réviel,Ril-"
+"Gawien,Rindra,Riothien,Róng,Rorfiviel,Sadrienia,Sadrierith,Sálindë,Sáng,Saradith,Sarandra,Sédith,Sendra,Sethien,Silmaclya,Silmathiel,Sioclya,Siorith,Sithrang,Sithrawen,Soniel,Sothiel,Sothien,Syniel,Tadrierith,Tang,Taradien,Tarathiel,Tathiel,Terith,Thradia,Thrália,Thraraviel,Threbriniel,Thredien,Thrérith,Thridith,Thrinia,Thrithradia,Thrithrandra,Thrithraniel,Throlith,Throng,Throthiel,Thrulith,Thruthien,Thryng,Til-"
+"Gandra,Tilmaclya,Tilmaviel,Tináclya,Tinadriethien,Tinálindë,Tinaraniel,Tinarathien,Tinawiel,Tinebrithiel,Tinerith,Tinil-"
+"Gania,Tinil-"
+"Gawiel,Tiniolith,Tinithrathiel,Tinóng,Tinorfilith,Tinorfithien,Tinudia,Tiorith,Tithrathien,Tówiel,Tuniel,Unadrieng,Unáthien,Unebridë,Unénia,Unil-"
+"Gadia,Unilmadia,Unindra,Uniodë,Uniolia,Uniong,Unionia,Unóndra,Unorfiwen,Unulindë,Unuviel,Unynia,Uraclya,Uradriedia,Uránia,Urárith,Urebriclya,Ureclya,Urilmadia,Urilmawiel,Uriolia,Urithralindë,Uruthien,Uryrith,Vadrierith,Vadrieviel,Vadriewen,Varawiel,Vebrithien,Vil-"
+"Gandra,Violindë,Viowiel,Vithrang,Vithraniel,Viwiel,Vódia,Vóng,Vorficlya,Vorfing,Vorfirith,Vorfiwiel,Vówien"
 msgstr ""
-"Амадріелія,Амадріелінде,Амадріендра,Амадріевен,Амаранг,Амебрілінде,Амеде,"
-"Аметьен,Амевьен,Аміль-Гадіт,Аміль-Гаріт,Амільмадія,Аміоліт,Аміонія,"
-"Амітраніель,Амітравьен,Амівен,Амоде,Аморфіліт,Аморіт,Амулія,Амувіель,Амувен,"
-"Аналія,Ананг,Анараклія,Анатьен,Анебрініель,Анільмаріт,Анінг,Аніоріт,Ановьен,"
-"Анундра,Анутіель,Анутьен,Енілінде,Енітьен,Енівьен,Белаклія,Беладріеліт,"
-"Беладріевен,Беладріевьен,Беларанія,Беларавіель,Белебріндра,Белендра,Беліолія,"
-"Белітраніель,Белітравіель,Белітравьен,Беловен,Белулінде,Каде,Кадріевен,"
-"Каладріенг,Каландра,Каланг,Каланія,Калебрівьен,Калевен,Калевьель,Каліл-Галіт,"
-"Калілмаліт,Калітраклія,Калоніель,Калорфініель,Каловьен,Калуклія,Цеклія,"
-"Целаде,Целалія,Целалінде,Целарандра,Целараріт,Целаріт,Целебрініель,"
-"Целебрівіель,Целеліт,Целенг,Целеріт,Целідіен,Целіліт,Целінде,Целіоде,"
-"Целіоніель,Целіт,Целітрадіт,Целодіт,Целорфілінде,Целорфінг,Целорфівьен,"
-"Целовьен,Целілія,Цетьен,Цінг,Цітраліт,Цітранія,Цітравен,Солінде,Сорфівіель,"
-"Цідія,Делараріт,Делебрінія,Делетьен,Деліль-Ганьель,Деліовен,Делітратіель,"
-"Делондра,Делорфілінде,Делорфітьен,Деловіель,Делідьен,Ерадріедіен,Ераніель,"
-"Ераравьен,Ерелія,Еренія,Еревен,Еревьель,Ерільмаде,Ерільматьен,Еріоліт,"
-"Ерітранг,Ерорфівьен,Ерюде,Еладріеде,Еладріелія,Еларавьель,елебріндра,Еледе,"
-"Елеліт,Еліль-Ганг,Елільмалія,Елільмавьен,Елітраклія,Елітрадіен,Елондра,"
-"Елорфінг,Елорфітьен,Ельрадріеріт,Ельранія,Ельребрідіт,Ельретіель,Ельрілінде,"
-"Ельрільмандра,Ельрільматьен,Ельрітіель,Ельрітрадіт,Ельрівен,Ельродіт,"
-"Ельрорфідія,Елувьель,Ельвадія,Ельванія,Ельвіль-Гавьен,Ельвільматіель,"
-"Ельвініель,Ельвіондра,Ельвітранг,Ельвітратьен,Ельвовьен,Ельвініель,"
-"Ельвівіель,елінія,Елівен,Еовалія,Еоваравьен,Еоватіель,Еовебрідіт,Еоведіт,"
-"Еовідіен,Еовіль-Галінде,Еовілінде,Еовіовьен,Еовілія,Еовініель,Фадріедіт,"
-"Фадріелія,Фадріендра,Фадріенія,Фалінде,Фатіель,Фатьен,Фавьен,Феклія,Фетіель,"
-"Філь-Галія,Філь-Гатіель,Філь-Гавьен,Фільмаклія,Фініель,Фоде,Фолінде,Фулінде,"
-"Гадріеклія,Гадріевіель,Галадріетьен,Галандра,Галараніель,Галебрілія,"
-"Галебріндра,Галеде,Галедіен,Галевьель,Галіль-Ганія,Галільмадія,Галіотіель,"
-"Галітратьен,Галолія,Галолінде,Галорфівьель,Галотіель,Галовен,Галундра,"
-"Галініель,Гатьен,Гавіель,Гебріріт,Гевен,Гіль-Гавьен,Гілія,Гіоніель,Гіовіель,"
-"Гіовен,Гітранія,Гітравіель,Глалія,Глебрітьен,Глендра,Глільмадіен,"
-"Глільмавьель,Глітіель,Глоклія,Глодіт,Глорфіліт,Гловіель,Гловьель,Гоклія,"
-"Годіен,Голія,Голінде,Гювіель,Гаравьель,Хавіель,Гавьен,Геклія,Гедія,Геліт,"
-"Хевен,Хіль-Ганія,Гіоде,Гівьен,Ходія,Годія,Хорфінія,Хорфівьен,Хотіель,Гюклія,"
-"Гюнія,Гютьен,Хіклія,Хітіель,Хітьен,Ізадріенг,Ізавен,ізебрідіен,Ізебрінія,"
-"Ізендра,Ізенг,Ізевіель,Ізіль-Гаріт,Ізілінде,Ізітраде,Ізітрадіен,Ізітраріт,"
-"Ізітравіель,Ізотьен,Легаде,Легадіен,Легадріеклія,Легадріеде,Легадріеніель,"
-"Легараклія,Легебрілія,Легеліт,Легенг,Легеніель,Легетіель,Легідія,Легіль-"
-"Галінде,Легільмадіт,Легільмавьель,Легітралінде,Легітрандра,Легітранія,"
-"Леголіт,Легондра,Легорфіде,Ломаніель,Ломебріклія,Ломебрініель,Ломедія,"
-"Ломеніель,Ломіклія,Ломілінде,Ломільматіель,Ломільмавьель,Ломітраде,"
-"Ломітраріт,Ломоде,Ломоліт,Ломондра,Ломорфінг,Ломоріт,Ломюдія,Ломюлінде,"
-"Ломюніель,Ломютіель,Ломінія,Ломітьен,Мадія,Мадріеклія,Мараклія,Мебрівьель,"
-"Меклія,Медіен,Міль-Гатіель,Міль-Гатьен,Мілінде,Міліт,Міовен,Міовьель,Мітраде,"
-"Мітралінде,Моде,Модія,Моніель,Морфілінде,Мунія,Мундра,Мівьель,Наранія,"
-"Нараніель,Навіель,Навен,Невен,Ніль-Ганг,Нільмадія,Ніодіен,Ніолія,Ніотьен,"
-"Нітраніель,Нітраріт,Новен,Нідіт,Падія,Падріедіт,Паралінде,Парандра,Павен,"
-"Пебрідіен,Піль-Гадія,Піль-Гадіен,Пілінде,Піндра,Понг,Порфіндра,Порфівьен,"
-"Повіель,Пулія,Путьен,Реніель,Ревіель,Ріль-Гавьен,Ріндра,Ріотьен,Ронг,"
-"Рорфівіель,Садріенія,Садріеріт,Салінде,Санг,Сарадіт,Сарандра,Седіт,Сендра,"
-"Сетьен,Сільмаклія,Сільматіель,Сіоклія,Сіоріт,Сітранг,Сітравен,Соніель,"
-"Сотіель,Сотьен,Сініель,Тадріеріт,Танг,Тарадіен,Таратіель,Татіель,Теріт,"
-"Традія,Тралія,Траравіель,Требрініель,Тредіен,Треріт,Трідіт,Трінія,Трітрадія,"
-"Трітрандра,Трітраніель,Троліт,Тронг,Тротіель,Труліт,Трутьен,Трінг,Тіль-"
-"Гандра,Тільмаклія,Тільмавіель,Тінаклія,Тінадріетьен,Тіналінде,Тінараніель,"
-"Тінаратьен,Тінавьель,Тінебрітіель,Тінеріт,Тініль-Ганія,Тініль-Гавьель,"
-"Тініоліт,Тінітратіель,Тінонг,Тінорфіліт,Тінорфітьен,Тінудія,Тіоріт,Тітратьен,"
-"Товьель,Туніель,Унадріенг,Унатьен,Унебріде,Уненія,Уніль-Гадія,Унільмадія,"
-"Уніндра,Уніоде,Уніолія,Уніонг,Уніонія,Унондра,Унорфівен,Унулінде,Унувіель,"
-"Унінія,Ураклія,Урадріедія,Уранія,Ураріт,Уребріклія,Уреклія,Урільмадія,"
-"Урільмавьель,Уріолія,Урітралінде,Урутьен,Уріріт,Вадріеріт,Вадріевіель,"
-"Вадріевен,Варавьель,Вебрітьен,Віль-Гандра,Віолінде,Віовьель,Вітранг,"
-"Вітраніель,Вівьель,Водія,Вонг,Ворфіклія,Ворфінг,Ворфіріт,Ворфівьель,Вовьен"
+"Амадріелія,Амадріелінде,Амадріендра,Амадріевен,Амаранг,Амебрілінде,Амеде,Аметьен,Амевьен,Аміль-"
+"Гадіт,Аміль-"
+"Гаріт,Амільмадія,Аміоліт,Аміонія,Амітраніель,Амітравьен,Амівен,Амоде,Аморфіліт,Аморіт,Амулія,Амувіель,Амувен,Аналія,Ананг,Анараклія,Анатьен,Анебрініель,Анільмаріт,Анінг,Аніоріт,Ановьен,Анундра,Анутіель,Анутьен,Енілінде,Енітьен,Енівьен,Белаклія,Беладріеліт,Беладріевен,Беладріевьен,Беларанія,Беларавіель,Белебріндра,Белендра,Беліолія,Белітраніель,Белітравіель,Белітравьен,Беловен,Белулінде,Каде,Кадріевен,Каладріенг,Каландра,Каланг,Каланія,Калебрівьен,Калевен,Калевьель,Каліл-"
+"Галіт,Калілмаліт,Калітраклія,Калоніель,Калорфініель,Каловьен,Калуклія,Цеклія,Целаде,Целалія,Целалінде,Целарандра,Целараріт,Целаріт,Целебрініель,Целебрівіель,Целеліт,Целенг,Целеріт,Целідіен,Целіліт,Целінде,Целіоде,Целіоніель,Целіт,Целітрадіт,Целодіт,Целорфілінде,Целорфінг,Целорфівьен,Целовьен,Целілія,Цетьен,Цінг,Цітраліт,Цітранія,Цітравен,Солінде,Сорфівіель,Цідія,Делараріт,Делебрінія,Делетьен,Деліль-"
+"Ганьель,Деліовен,Делітратіель,Делондра,Делорфілінде,Делорфітьен,Деловіель,Делідьен,Ерадріедіен,Ераніель,Ераравьен,Ерелія,Еренія,Еревен,Еревьель,Ерільмаде,Ерільматьен,Еріоліт,Ерітранг,Ерорфівьен,Ерюде,Еладріеде,Еладріелія,Еларавьель,елебріндра,Еледе,Елеліт,Еліль-"
+"Ганг,Елільмалія,Елільмавьен,Елітраклія,Елітрадіен,Елондра,Елорфінг,Елорфітьен,Ельрадріеріт,Ельранія,Ельребрідіт,Ельретіель,Ельрілінде,Ельрільмандра,Ельрільматьен,Ельрітіель,Ельрітрадіт,Ельрівен,Ельродіт,Ельрорфідія,Елувьель,Ельвадія,Ельванія,Ельвіль-"
+"Гавьен,Ельвільматіель,Ельвініель,Ельвіондра,Ельвітранг,Ельвітратьен,Ельвовьен,Ельвініель,Ельвівіель,елінія,Елівен,Еовалія,Еоваравьен,Еоватіель,Еовебрідіт,Еоведіт,Еовідіен,Еовіль-"
+"Галінде,Еовілінде,Еовіовьен,Еовілія,Еовініель,Фадріедіт,Фадріелія,Фадріендра,Фадріенія,Фалінде,Фатіель,Фатьен,Фавьен,Феклія,Фетіель,Філь-"
+"Галія,Філь-Гатіель,Філь-"
+"Гавьен,Фільмаклія,Фініель,Фоде,Фолінде,Фулінде,Гадріеклія,Гадріевіель,Галадріетьен,Галандра,Галараніель,Галебрілія,Галебріндра,Галеде,Галедіен,Галевьель,Галіль-"
+"Ганія,Галільмадія,Галіотіель,Галітратьен,Галолія,Галолінде,Галорфівьель,Галотіель,Галовен,Галундра,Галініель,Гатьен,Гавіель,Гебріріт,Гевен,Гіль-"
+"Гавьен,Гілія,Гіоніель,Гіовіель,Гіовен,Гітранія,Гітравіель,Глалія,Глебрітьен,Глендра,Глільмадіен,Глільмавьель,Глітіель,Глоклія,Глодіт,Глорфіліт,Гловіель,Гловьель,Гоклія,Годіен,Голія,Голінде,Гювіель,Гаравьель,Хавіель,Гавьен,Геклія,Гедія,Геліт,Хевен,Хіль-"
+"Ганія,Гіоде,Гівьен,Ходія,Годія,Хорфінія,Хорфівьен,Хотіель,Гюклія,Гюнія,Гютьен,Хіклія,Хітіель,Хітьен,Ізадріенг,Ізавен,ізебрідіен,Ізебрінія,Ізендра,Ізенг,Ізевіель,Ізіль-"
+"Гаріт,Ізілінде,Ізітраде,Ізітрадіен,Ізітраріт,Ізітравіель,Ізотьен,Легаде,Легадіен,Легадріеклія,Легадріеде,Легадріеніель,Легараклія,Легебрілія,Легеліт,Легенг,Легеніель,Легетіель,Легідія,Легіль-"
+"Галінде,Легільмадіт,Легільмавьель,Легітралінде,Легітрандра,Легітранія,Леголіт,Легондра,Легорфіде,Ломаніель,Ломебріклія,Ломебрініель,Ломедія,Ломеніель,Ломіклія,Ломілінде,Ломільматіель,Ломільмавьель,Ломітраде,Ломітраріт,Ломоде,Ломоліт,Ломондра,Ломорфінг,Ломоріт,Ломюдія,Ломюлінде,Ломюніель,Ломютіель,Ломінія,Ломітьен,Мадія,Мадріеклія,Мараклія,Мебрівьель,Меклія,Медіен,Міль-"
+"Гатіель,Міль-"
+"Гатьен,Мілінде,Міліт,Міовен,Міовьель,Мітраде,Мітралінде,Моде,Модія,Моніель,Морфілінде,Мунія,Мундра,Мівьель,Наранія,Нараніель,Навіель,Навен,Невен,Ніль-"
+"Ганг,Нільмадія,Ніодіен,Ніолія,Ніотьен,Нітраніель,Нітраріт,Новен,Нідіт,Падія,Падріедіт,Паралінде,Парандра,Павен,Пебрідіен,Піль-"
+"Гадія,Піль-"
+"Гадіен,Пілінде,Піндра,Понг,Порфіндра,Порфівьен,Повіель,Пулія,Путьен,Реніель,Ревіель,Ріль-"
+"Гавьен,Ріндра,Ріотьен,Ронг,Рорфівіель,Садріенія,Садріеріт,Салінде,Санг,Сарадіт,Сарандра,Седіт,Сендра,Сетьен,Сільмаклія,Сільматіель,Сіоклія,Сіоріт,Сітранг,Сітравен,Соніель,Сотіель,Сотьен,Сініель,Тадріеріт,Танг,Тарадіен,Таратіель,Татіель,Теріт,Традія,Тралія,Траравіель,Требрініель,Тредіен,Треріт,Трідіт,Трінія,Трітрадія,Трітрандра,Трітраніель,Троліт,Тронг,Тротіель,Труліт,Трутьен,Трінг,Тіль-"
+"Гандра,Тільмаклія,Тільмавіель,Тінаклія,Тінадріетьен,Тіналінде,Тінараніель,Тінаратьен,Тінавьель,Тінебрітіель,Тінеріт,Тініль-"
+"Ганія,Тініль-"
+"Гавьель,Тініоліт,Тінітратіель,Тінонг,Тінорфіліт,Тінорфітьен,Тінудія,Тіоріт,Тітратьен,Товьель,Туніель,Унадріенг,Унатьен,Унебріде,Уненія,Уніль-"
+"Гадія,Унільмадія,Уніндра,Уніоде,Уніолія,Уніонг,Уніонія,Унондра,Унорфівен,Унулінде,Унувіель,Унінія,Ураклія,Урадріедія,Уранія,Ураріт,Уребріклія,Уреклія,Урільмадія,Урільмавьель,Уріолія,Урітралінде,Урутьен,Уріріт,Вадріеріт,Вадріевіель,Вадріевен,Варавьель,Вебрітьен,Віль-"
+"Гандра,Віолінде,Віовьель,Вітранг,Вітраніель,Вівьель,Водія,Вонг,Ворфіклія,Ворфінг,Ворфіріт,Ворфівьель,Вовьен"
 
 #. Generator for male elf names; see <https://wiki.wesnoth.org/Context-free_grammar> for syntax
 #: data/core/macros/names.cfg:54
@@ -2518,197 +2270,12 @@ msgstr ""
 "centre=ерр|ааш|еез|ааз\n"
 
 #: data/core/macros/names.cfg:107
-msgid ""
-"Addraecyn,Addraenvan,Addraer,Addraercyn,Addraryn,Addreddry,Addredry,"
-"Addregwyn,Addrenyc,Addreoddry,Addreoddyn,Addreonyc,Addreorcyn,Addreran,"
-"Addribryn,Addriddyn,Addrocyn,Addroryn,Addrunvan,Addrurcyn,Addryllyn,"
-"Addrynvan,Aethacyn,Aethadry,Aethaec,Aethaeran,Aethaeryn,Aethagwyn,Aethanry,"
-"Aetharcyn,Aethec,Aethellyn,Aethenvan,Aetheoc,Aetheollyn,Aetheonyc,Aetheorcyn,"
-"Aethercyn,Aetherraent,Aethibryn,Aethiddry,Aethircyn,Aethobryn,Aethoddyn,"
-"Aethonnyn,Aethuc,Aethudry,Aethugwyn,Aethun,Aethunry,Aethydry,Aethynyc,Blac,"
-"Bladoc,Blaec,Blaedry,Blanry,Blebryn,Bledoc,Blemyr,Blennyn,Blenvan,Bleollyn,"
-"Blercyn,Blidd,Bliddry,Blillyn,Blinvan,Blollyn,Blubryn,Blucyn,Bludry,Blullyn,"
-"Bluran,Blybryn,Blydd,Blygwyn,Blymyr,Blyr,Bucyn,Cac,Cadry,Caebryn,Caedry,"
-"Caeran,Caercyn,Car,Carac,Caraddry,Caradoc,Caraedry,Caraennyn,Cararyn,Caredd,"
-"Careddry,Caregwyn,Caren,Careobryn,Careogwyn,Careonvan,Careorraent,Careoryn,"
-"Carercyn,Caric,Cariddry,Carocyn,Caroddyn,Caror,Caroran,Carraent,Carudoc,"
-"Carullyn,Carygwyn,Caryn,Cebryn,Cemyr,Cennyn,Ceoc,Ceoddry,Ceoddyn,Ceomyr,"
-"Ceonnyn,Ceonry,Ceoryn,Cicyn,Cin,Cinry,Coc,Convan,Corcyn,Cubryn,Cunry,Curyn,"
-"Cynyc,Cyryn,Dac,Dadd,Dadoc,Daeddry,Daedoc,Daellyn,Demyr,Denvan,Deodd,Deollyn,"
-"Deonyc,Derraent,Dibryn,Dinnyn,Dircyn,Dycyn,Dyddyn,Gaddry,Gaebryn,Gaedry,"
-"Gaercyn,Gagwyn,Gan,Gannyn,Gar,Gecyn,Geddyn,Gegwyn,Geodry,Ginvan,Glacyn,"
-"Gladoc,Glaercyn,Glarraent,Gleddry,Gleoddyn,Gleran,Gliddyn,Glillyn,Glinry,"
-"Glircyn,Gloddry,Gloddyn,Glonry,Glonvan,Glumyr,Glun,Glunry,Glunvan,Glyc,Glydd,"
-"Glydoc,Glynry,Glynvan,Glyran,Goc,Gor,Gubryn,Gudd,Gullyn,Gumyr,Gur,Gwadoc,"
-"Gwaec,Gwaeddyn,Gwan,Gweddyn,Gwegwyn,Gwellyn,Gwennyn,Gwenyc,Gweocyn,Gweodd,"
-"Gweodoc,Gweodry,Gweogwyn,Gweoran,Gwidoc,Gwilam,Gwodd,Gwoddyn,Gwollyn,Gwor,"
-"Gwucyn,Gwudoc,Gwumyr,Gwuran,Gwybryn,Gwycyn,Gwyddry,Gwydoc,Gwymyr,Gwynnyn,"
-"Gydoc,Gyllyn,Gymyr,Haldar,Labryn,Ladoc,Laellyn,Lan,Lannyn,Laran,Lec,Lemyr,"
-"Lenvan,Leogwyn,Lercyn,Ligwyn,Lin,Liryn,Lonnyn,Lorraent,Luddry,Ludoc,Lunnyn,"
-"Lunvan,Lurraent,Mac,Maddyn,Maennyn,Manry,Manyc,Marcyn,Mec,Menvan,Meollyn,"
-"Meon,Meonnyn,Meorraent,Middry,Midry,Mimyr,Modd,Moddry,Monry,Moran,Morcyn,"
-"Mubryn,Mudoc,Mugwyn,Murcyn,Mydoc,Mygwyn,Myn,Myrraent,Owac,Owadd,Owaddyn,"
-"Owaecyn,Owaedry,Owain,Owarcyn,Owaryn,Owecyn,Owedry,Oweomyr,Oweor,Oweorcyn,"
-"Oweran,Owercyn,Owidry,Owinvan,Owinyc,Owodd,Owoddry,Owogwyn,Owollyn,Oworan,"
-"Oworcyn,Oworraent,Owuddry,Owuddyn,Owugwyn,Owur,Owyran,Rabryn,Radd,Ranvan,Rar,"
-"Reoddyn,Reodry,Rhaecyn,Rhaedoc,Rhaemyr,Rhaerraent,Rhanry,Rharcyn,Rhenry,"
-"Rhenvan,Rhenyc,Rheodd,Rheoddyn,Rheollyn,Rheor,Rheoran,Rheorraent,Rheran,"
-"Rherraent,Rhobryn,Rhodry,Rhollyn,Rhonvan,Rhubryn,Rhugwyn,Rhunyc,Rhur,Rhygwyn,"
-"Rhyllyn,Rhynyc,Rhyrcyn,Rhyrraent,Rocyn,Roddyn,Romyr,Ron,Ronry,Rubryn,Ruddry,"
-"Rumyr,Run,Rurcyn,Rybryn,Rycyn,Ryddry,Rygwyn,Rynnyn,Rynry,Saec,Saellyn,Saemyr,"
-"Saenvan,Saercyn,Sanyc,Saran,Sarraent,Secyn,Seddyn,Sedry,Sellyn,Sennyn,"
-"Seoddry,Seorcyn,Sercyn,Siddry,Simyr,Siryn,Sodd,Sodry,Soran,Suc,Sudd,Surcyn,"
-"Sydd,Syran,Syryn,Tabryn,Taec,Taedd,Taedoc,Taemyr,Taenvan,Taercyn,Tanry,"
-"Tarcyn,Teddyn,Tegwyn,Ten,Tennyn,Tenvan,Teobryn,Teoddyn,Teor,Teorcyn,Terraent,"
-"Tinry,Tinvan,Tiryn,Todd,Tudd,Tuddry,Tudoc,Tunvan,Turraent,Tyddyn,Vaddyn,"
-"Vaeddyn,Vaedry,Vaennyn,Varcyn,Ven,Vennyn,Veocyn,Veoddyn,Veodry,Veogwyn,"
-"Veomyr,Vinvan,Vinyc,Virraent,Vobryn,Vogwyn,Vonry,Vuddyn,Vugwyn,Vyc,Vygwyn,"
-"Vyrcyn,Yracyn,Yraec,Yran,Yrannyn,Yranvan,Yraryn,Yredd,Yreddyn,Yregwyn,Yreryn,"
-"Yrinvan,Yrirraent,Yroddry,Yrullyn,Yrumyr,Yrunnyn,Yrunvan,Yryllyn,Yrymyr,"
-"Yrynyc,Yryrcyn"
-msgstr ""
-"Аддраецін,Аддраенван,Аддраер,Аддраерцін,Аддрарін,Аддреддрі,Аддредрі,"
-"Аддрегвін,Аддренік,Аддреоддрі,Аддреоддін,Аддреонік,Аддреорцін,Аддреран,"
-"Аддрібрін,Аддріддін,Аддроцін,Аддрорін,Аддрунван,Аддрурцін,Аддріллін,"
-"Аддрінван,Етацін,Етадрі,Етек,Етеран,Етерін,Етагвін,Етанрі,Етарцін,Етек,"
-"Етеллін,Етенван,Етеок,Етеоллін,Етеонік,Етеорцін,Етерцін,Етерраент,Етібрін,"
-"Етіддрі,Етірцін,Етобрін,Етоддін,Етоннін,Етук,Етудрі,Етугвін,Етун,Етунрі,"
-"Етідрі,Етінік,Блак,Бладок,Блаек,Блаедрі,Бланрі,Блебрін,Бледок,Блемір,Бленнін,"
-"Бленван,Блеоллін,Блерцін,Блідд,Бліддрі,Бліллін,Блінван,Блоллін,Блюбрін,"
-"Блюцін,Блюдрі,Блюллін,Блюран,Блібрін,Блюдд,Блігвін,Блімір,Блір,Буцін,Цак,"
-"Цадрі,Цебрін,Цедрі,Церан,Церцін,Кар,Карак,Караддрі,Карадок,Каредрі,Кареннін,"
-"Карарін,Каредд,Кареддрі,Карегвін,Карен,Кареобрін,Кареогвін,Кареонван,"
-"Кареорраент,Кареорін,Карерцін,Карік,Каріддрі,Кароцін,Кароддін,Карор,Кароран,"
-"Карраент,Карудок,Каруллін,Карігвін,Карін,Себрін,Семір,Сеннін,Сеок,Сеоддрі,"
-"Сеоддін,Сеомір,Сеоннін,Сеонрі,Сеорін,Сіцін,Сін,Сінрі,Кок,Конван,Корцін,"
-"Кубрін,Кунрі,Курін,Сінік,Сірін,Дак,Дадд,Дадок,Деддрі,Дедок,Деллін,Демір,"
-"Денван,Деодд,Деоллін,Деонік,Дерраент,Дібрін,Діннін,Дірцін,Діцін,Діддін,"
-"Гаддрі,Гебрін,Гедрі,Герцін,Гагвін,Ган,Ганнін,Гар,Гецін,Геддін,Гегвін,Геодрі,"
-"Гінван,Глацін,Гладок,Глерцін,Гларраент,Гледдрі,Глеоддін,Глеран,Гліддін,"
-"Гліллін,Глінрі,Глірцін,Глоддрі,Глоддін,Глонрі,Глонван,Глумір,Глун,Глунрі,"
-"Глунван,Глік,Глідд,Глідок,Глюнрі,Глінван,Гліран,Гок,Гор,Губрін,Гудд,Гуллін,"
-"Гумір,Гур,Гвадок,Гваек,Гваеддін,Гван,Гведдін,Гвегвін,Гвеллін,Гвеннін,Гвенік,"
-"Гвеоцін,Гвеодд,Гвеодок,Гвеодрі,Гвеогвін,Гвеоран,Гвідок,Гвілам,Гводд,Гводдін,"
-"Гволлін,Гвор,Гвуцін,Гвудок,Гвумір,Гвуран,Гвібрін,Гвіцін,Гвіддрі,Гвідок,"
-"Гвімір,Гвіннін,Гідок,Гіллін,Гімір,Гальдар,Лабрін,Ладок,Леллін,Лан,Ланнін,"
-"Ларан,Лек,Лемір,Ленван,Леогвін,Лерцін,Лігвін,Лін,Лірін,Лоннін,Лорраент,"
-"Луддрі,Лудок,Луннін,Лунван,Лурраент,Мак,Маддін,Меннін,Манрі,Манік,Марцін,Мек,"
-"Менван,Меоллін,Меон,Меоннін,Меорраент,Міддрі,Мідрі,Мімір,Модд,Моддрі,Монрі,"
-"Моран,Морцін,Мубрін,Мудок,Мугвін,Мурцін,Мідок,Мігвін,Мін,Мірраент,Овак,Овадд,"
-"Оваддін,Оваецін,Оваедрі,Овайн,Оварцін,Оварін,Овецін,Оведрі,Овеомір,Овеор,"
-"Овеорцін,Оверан,Оверцін,Овідрі,Овінван,Овінік,Оводд,Оводдрі,Овогвін,Оволлін,"
-"Оворан,Оворцін,Оворраент,Овуддрі,Овуддін,Овугвін,Овур,Овуран,Рабрін,Радд,"
-"Ранван,Рар,Реоддін,Реодрі,Раецін,Редок,Ремір,Рерраент,Ранрі,Рарцін,Ренрі,"
-"Ренван,Ренік,Реодд,Рёддін,Реоллін,Реор,Реоран,Реорраент,Реран,Рерраент,"
-"Робрін,Родрі,Роллін,Ронван,Рюбрін,Ругвін,Рунік,Рур,Рігвін,Ріллін,Рінік,"
-"Рірцін,Рірраент,Роцін,Роддін,Ромір,Рон,Ронрі,Рубрін,Руддрі,Румір,Рун,Рурцін,"
-"Рібрін,Ріцін,Ріддрі,Рігвін,Ріннін,Рінрі,Сек,Селлін,Семір,Сенван,Серцін,Санік,"
-"Саран,Сарраент,Сецін,Седдін,Седрі,Селлін,Зеннін,Зеоддрі,Сеорцін,Серцін,"
-"Сіддрі,Сімір,Зірін,Содд,Содрі,Соран,Сук,Судд,Сурцін,Сідд,Сіран,Сірін,Табрін,"
-"Тек,Тедд,Тедок,Темір,Тенван,Терцін,Танрі,Тарцін,Теддін,Тегвін,Тен,Теннін,"
-"Тенван,Теобрін,Теоддін,Теор,Теорцін,Терраент,Тінрі,Тінван,Тірін,Тодд,Тудд,"
-"Туддрі,Тудок,Тунван,Турраент,Тіддін,Ваддін,Веддін,Ведрі,Веннін,Варцін,Вен,"
-"Веннін,Веоцін,Веоддін,Веодрі,Веогвін,Веомір,Вінван,Вінік,Вірраент,Вобрін,"
-"Вогвін,Вонрі,Вуддін,Вугвін,Вік,Вігвін,Вірцін,Ірацін,Ірек,Іран,Іраннін,"
-"Іранван,Ірарін,Іредд,Іреддін,Ірегвін,Ірерін,Ірінван,Ірірраент,Іроддрі,"
-"Іруллін,Ірумір,Іруннін,Ірунван,Іріллін,Ірімір,Ірінік,Ірірцін"
+msgid "Addraecyn,Addraenvan,Addraer,Addraercyn,Addraryn,Addreddry,Addredry,Addregwyn,Addrenyc,Addreoddry,Addreoddyn,Addreonyc,Addreorcyn,Addreran,Addribryn,Addriddyn,Addrocyn,Addroryn,Addrunvan,Addrurcyn,Addryllyn,Addrynvan,Aethacyn,Aethadry,Aethaec,Aethaeran,Aethaeryn,Aethagwyn,Aethanry,Aetharcyn,Aethec,Aethellyn,Aethenvan,Aetheoc,Aetheollyn,Aetheonyc,Aetheorcyn,Aethercyn,Aetherraent,Aethibryn,Aethiddry,Aethircyn,Aethobryn,Aethoddyn,Aethonnyn,Aethuc,Aethudry,Aethugwyn,Aethun,Aethunry,Aethydry,Aethynyc,Blac,Bladoc,Blaec,Blaedry,Blanry,Blebryn,Bledoc,Blemyr,Blennyn,Blenvan,Bleollyn,Blercyn,Blidd,Bliddry,Blillyn,Blinvan,Blollyn,Blubryn,Blucyn,Bludry,Blullyn,Bluran,Blybryn,Blydd,Blygwyn,Blymyr,Blyr,Bucyn,Cac,Cadry,Caebryn,Caedry,Caeran,Caercyn,Car,Carac,Caraddry,Caradoc,Caraedry,Caraennyn,Cararyn,Caredd,Careddry,Caregwyn,Caren,Careobryn,Careogwyn,Careonvan,Careorraent,Careoryn,Carercyn,Caric,Cariddry,Carocyn,Caroddyn,Caror,Caroran,Carraent,Carudoc,Carullyn,Carygwyn,Caryn,Cebryn,Cemyr,Cennyn,Ceoc,Ceoddry,Ceoddyn,Ceomyr,Ceonnyn,Ceonry,Ceoryn,Cicyn,Cin,Cinry,Coc,Convan,Corcyn,Cubryn,Cunry,Curyn,Cynyc,Cyryn,Dac,Dadd,Dadoc,Daeddry,Daedoc,Daellyn,Demyr,Denvan,Deodd,Deollyn,Deonyc,Derraent,Dibryn,Dinnyn,Dircyn,Dycyn,Dyddyn,Gaddry,Gaebryn,Gaedry,Gaercyn,Gagwyn,Gan,Gannyn,Gar,Gecyn,Geddyn,Gegwyn,Geodry,Ginvan,Glacyn,Gladoc,Glaercyn,Glarraent,Gleddry,Gleoddyn,Gleran,Gliddyn,Glillyn,Glinry,Glircyn,Gloddry,Gloddyn,Glonry,Glonvan,Glumyr,Glun,Glunry,Glunvan,Glyc,Glydd,Glydoc,Glynry,Glynvan,Glyran,Goc,Gor,Gubryn,Gudd,Gullyn,Gumyr,Gur,Gwadoc,Gwaec,Gwaeddyn,Gwan,Gweddyn,Gwegwyn,Gwellyn,Gwennyn,Gwenyc,Gweocyn,Gweodd,Gweodoc,Gweodry,Gweogwyn,Gweoran,Gwidoc,Gwilam,Gwodd,Gwoddyn,Gwollyn,Gwor,Gwucyn,Gwudoc,Gwumyr,Gwuran,Gwybryn,Gwycyn,Gwyddry,Gwydoc,Gwymyr,Gwynnyn,Gydoc,Gyllyn,Gymyr,Haldar,Labryn,Ladoc,Laellyn,Lan,Lannyn,Laran,Lec,Lemyr,Lenvan,Leogwyn,Lercyn,Ligwyn,Lin,Liryn,Lonnyn,Lorraent,Luddry,Ludoc,Lunnyn,Lunvan,Lurraent,Mac,Maddyn,Maennyn,Manry,Manyc,Marcyn,Mec,Menvan,Meollyn,Meon,Meonnyn,Meorraent,Middry,Midry,Mimyr,Modd,Moddry,Monry,Moran,Morcyn,Mubryn,Mudoc,Mugwyn,Murcyn,Mydoc,Mygwyn,Myn,Myrraent,Owac,Owadd,Owaddyn,Owaecyn,Owaedry,Owain,Owarcyn,Owaryn,Owecyn,Owedry,Oweomyr,Oweor,Oweorcyn,Oweran,Owercyn,Owidry,Owinvan,Owinyc,Owodd,Owoddry,Owogwyn,Owollyn,Oworan,Oworcyn,Oworraent,Owuddry,Owuddyn,Owugwyn,Owur,Owyran,Rabryn,Radd,Ranvan,Rar,Reoddyn,Reodry,Rhaecyn,Rhaedoc,Rhaemyr,Rhaerraent,Rhanry,Rharcyn,Rhenry,Rhenvan,Rhenyc,Rheodd,Rheoddyn,Rheollyn,Rheor,Rheoran,Rheorraent,Rheran,Rherraent,Rhobryn,Rhodry,Rhollyn,Rhonvan,Rhubryn,Rhugwyn,Rhunyc,Rhur,Rhygwyn,Rhyllyn,Rhynyc,Rhyrcyn,Rhyrraent,Rocyn,Roddyn,Romyr,Ron,Ronry,Rubryn,Ruddry,Rumyr,Run,Rurcyn,Rybryn,Rycyn,Ryddry,Rygwyn,Rynnyn,Rynry,Saec,Saellyn,Saemyr,Saenvan,Saercyn,Sanyc,Saran,Sarraent,Secyn,Seddyn,Sedry,Sellyn,Sennyn,Seoddry,Seorcyn,Sercyn,Siddry,Simyr,Siryn,Sodd,Sodry,Soran,Suc,Sudd,Surcyn,Sydd,Syran,Syryn,Tabryn,Taec,Taedd,Taedoc,Taemyr,Taenvan,Taercyn,Tanry,Tarcyn,Teddyn,Tegwyn,Ten,Tennyn,Tenvan,Teobryn,Teoddyn,Teor,Teorcyn,Terraent,Tinry,Tinvan,Tiryn,Todd,Tudd,Tuddry,Tudoc,Tunvan,Turraent,Tyddyn,Vaddyn,Vaeddyn,Vaedry,Vaennyn,Varcyn,Ven,Vennyn,Veocyn,Veoddyn,Veodry,Veogwyn,Veomyr,Vinvan,Vinyc,Virraent,Vobryn,Vogwyn,Vonry,Vuddyn,Vugwyn,Vyc,Vygwyn,Vyrcyn,Yracyn,Yraec,Yran,Yrannyn,Yranvan,Yraryn,Yredd,Yreddyn,Yregwyn,Yreryn,Yrinvan,Yrirraent,Yroddry,Yrullyn,Yrumyr,Yrunnyn,Yrunvan,Yryllyn,Yrymyr,Yrynyc,Yryrcyn"
+msgstr "Аддраецін,Аддраенван,Аддраер,Аддраерцін,Аддрарін,Аддреддрі,Аддредрі,Аддрегвін,Аддренік,Аддреоддрі,Аддреоддін,Аддреонік,Аддреорцін,Аддреран,Аддрібрін,Аддріддін,Аддроцін,Аддрорін,Аддрунван,Аддрурцін,Аддріллін,Аддрінван,Етацін,Етадрі,Етек,Етеран,Етерін,Етагвін,Етанрі,Етарцін,Етек,Етеллін,Етенван,Етеок,Етеоллін,Етеонік,Етеорцін,Етерцін,Етерраент,Етібрін,Етіддрі,Етірцін,Етобрін,Етоддін,Етоннін,Етук,Етудрі,Етугвін,Етун,Етунрі,Етідрі,Етінік,Блак,Бладок,Блаек,Блаедрі,Бланрі,Блебрін,Бледок,Блемір,Бленнін,Бленван,Блеоллін,Блерцін,Блідд,Бліддрі,Бліллін,Блінван,Блоллін,Блюбрін,Блюцін,Блюдрі,Блюллін,Блюран,Блібрін,Блюдд,Блігвін,Блімір,Блір,Буцін,Цак,Цадрі,Цебрін,Цедрі,Церан,Церцін,Кар,Карак,Караддрі,Карадок,Каредрі,Кареннін,Карарін,Каредд,Кареддрі,Карегвін,Карен,Кареобрін,Кареогвін,Кареонван,Кареорраент,Кареорін,Карерцін,Карік,Каріддрі,Кароцін,Кароддін,Карор,Кароран,Карраент,Карудок,Каруллін,Карігвін,Карін,Себрін,Семір,Сеннін,Сеок,Сеоддрі,Сеоддін,Сеомір,Сеоннін,Сеонрі,Сеорін,Сіцін,Сін,Сінрі,Кок,Конван,Корцін,Кубрін,Кунрі,Курін,Сінік,Сірін,Дак,Дадд,Дадок,Деддрі,Дедок,Деллін,Демір,Денван,Деодд,Деоллін,Деонік,Дерраент,Дібрін,Діннін,Дірцін,Діцін,Діддін,Гаддрі,Гебрін,Гедрі,Герцін,Гагвін,Ган,Ганнін,Гар,Гецін,Геддін,Гегвін,Геодрі,Гінван,Глацін,Гладок,Глерцін,Гларраент,Гледдрі,Глеоддін,Глеран,Гліддін,Гліллін,Глінрі,Глірцін,Глоддрі,Глоддін,Глонрі,Глонван,Глумір,Глун,Глунрі,Глунван,Глік,Глідд,Глідок,Глюнрі,Глінван,Гліран,Гок,Гор,Губрін,Гудд,Гуллін,Гумір,Гур,Гвадок,Гваек,Гваеддін,Гван,Гведдін,Гвегвін,Гвеллін,Гвеннін,Гвенік,Гвеоцін,Гвеодд,Гвеодок,Гвеодрі,Гвеогвін,Гвеоран,Гвідок,Гвілам,Гводд,Гводдін,Гволлін,Гвор,Гвуцін,Гвудок,Гвумір,Гвуран,Гвібрін,Гвіцін,Гвіддрі,Гвідок,Гвімір,Гвіннін,Гідок,Гіллін,Гімір,Гальдар,Лабрін,Ладок,Леллін,Лан,Ланнін,Ларан,Лек,Лемір,Ленван,Леогвін,Лерцін,Лігвін,Лін,Лірін,Лоннін,Лорраент,Луддрі,Лудок,Луннін,Лунван,Лурраент,Мак,Маддін,Меннін,Манрі,Манік,Марцін,Мек,Менван,Меоллін,Меон,Меоннін,Меорраент,Міддрі,Мідрі,Мімір,Модд,Моддрі,Монрі,Моран,Морцін,Мубрін,Мудок,Мугвін,Мурцін,Мідок,Мігвін,Мін,Мірраент,Овак,Овадд,Оваддін,Оваецін,Оваедрі,Овайн,Оварцін,Оварін,Овецін,Оведрі,Овеомір,Овеор,Овеорцін,Оверан,Оверцін,Овідрі,Овінван,Овінік,Оводд,Оводдрі,Овогвін,Оволлін,Оворан,Оворцін,Оворраент,Овуддрі,Овуддін,Овугвін,Овур,Овуран,Рабрін,Радд,Ранван,Рар,Реоддін,Реодрі,Раецін,Редок,Ремір,Рерраент,Ранрі,Рарцін,Ренрі,Ренван,Ренік,Реодд,Рёддін,Реоллін,Реор,Реоран,Реорраент,Реран,Рерраент,Робрін,Родрі,Роллін,Ронван,Рюбрін,Ругвін,Рунік,Рур,Рігвін,Ріллін,Рінік,Рірцін,Рірраент,Роцін,Роддін,Ромір,Рон,Ронрі,Рубрін,Руддрі,Румір,Рун,Рурцін,Рібрін,Ріцін,Ріддрі,Рігвін,Ріннін,Рінрі,Сек,Селлін,Семір,Сенван,Серцін,Санік,Саран,Сарраент,Сецін,Седдін,Седрі,Селлін,Зеннін,Зеоддрі,Сеорцін,Серцін,Сіддрі,Сімір,Зірін,Содд,Содрі,Соран,Сук,Судд,Сурцін,Сідд,Сіран,Сірін,Табрін,Тек,Тедд,Тедок,Темір,Тенван,Терцін,Танрі,Тарцін,Теддін,Тегвін,Тен,Теннін,Тенван,Теобрін,Теоддін,Теор,Теорцін,Терраент,Тінрі,Тінван,Тірін,Тодд,Тудд,Туддрі,Тудок,Тунван,Турраент,Тіддін,Ваддін,Веддін,Ведрі,Веннін,Варцін,Вен,Веннін,Веоцін,Веоддін,Веодрі,Веогвін,Веомір,Вінван,Вінік,Вірраент,Вобрін,Вогвін,Вонрі,Вуддін,Вугвін,Вік,Вігвін,Вірцін,Ірацін,Ірек,Іран,Іраннін,Іранван,Ірарін,Іредд,Іреддін,Ірегвін,Ірерін,Ірінван,Ірірраент,Іроддрі,Іруллін,Ірумір,Іруннін,Ірунван,Іріллін,Ірімір,Ірінік,Ірірцін"
 
 #: data/core/macros/names.cfg:108
-msgid ""
-"Alabrylla,Alaebrylla,Alaeniver,Alalla,Alalonna,Alaryan,Aleacla,Aleaniver,"
-"Aleara,Alearka,Alena,Alengwen,Alilonna,Alingwen,Alolla,Alolonna,Alora,"
-"Alubrylla,Aluniver,Aluryan,Alussa,Alwcla,Alwllyra,Alwlyan,Alwna,Alybrylla,"
-"Alynoic,Alyra,Alyryan,Braedda,Brassa,Bravyan,Breabrylla,Breall,Brealla,"
-"Brealonna,Breana,Brell,Brellyra,Brera,Brerka,Breryan,Bricla,Brirka,Brobrylla,"
-"Brollyra,Brona,Bronoic,Brora,Brorka,Brungwen,Bruryan,Brwra,Brycla,Brynoic,"
-"Caella,Caena,Caengwen,Caevyan,Call,Calla,Cassa,Cealonna,Cera,Ceryan,Cibrylla,"
-"Cicla,Cinoic,Cira,Cissa,Clacla,Claella,Claelyan,Claenoic,Clalla,Clallyra,"
-"Clara,Clarka,Clavyan,Cleacla,Cleall,Clealyan,Cleana,Cleanoic,Clenoic,"
-"Clibrylla,Clill,Clillyra,Clilyan,Clinoic,Clissa,Clobrylla,Clollyra,Clona,"
-"Clongwen,Clungwen,Clurka,Cluvyan,Clwdda,Clwlla,Clwvyan,Clydda,Clylla,Cora,"
-"Coryan,Cucla,Cudda,Curyan,Cwdda,Cwlonna,Cwngwen,Cwvyan,Cydda,Cylla,Cyllyra,"
-"Cylyan,Cyniver,Cyvyan,Daedda,Daelyan,Daengwen,Daenoic,Dalla,Dallyra,Dangwen,"
-"Dara,Dassa,Deanoic,Deassa,Della,Devyan,Dicla,Diniver,Dissa,Dollyra,Dullyra,"
-"Dulonna,Dwbrylla,Dwdda,Dwna,Dwnoic,Dwra,Dybrylla,Dydda,Dyssa,Elacla,Elaedda,"
-"Elaell,Elaelonna,Elaessa,Elaevyan,Elallyra,Elalonna,Elara,Elavyan,Elealla,"
-"Eleanoic,Elearka,Elenoic,Elerka,Elivyan,Elulonna,Elurka,Elwllyra,Elwlonna,"
-"Elwngwen,Elwra,Elycla,Elyllyra,Elyngwen,Elyniver,Elyrka,Gwaera,Gwaessa,"
-"Gwangwen,Gweacla,Gwedda,Gwerka,Gwicla,Gwirka,Gwobrylla,Gwoll,Gwona,Gwongwen,"
-"Gwonoic,Gworyan,Gwullyra,Gwussa,Gwwcla,Gwwna,Gwwvyan,Gwycla,Gwydda,Heldra,"
-"Jacla,Jaena,Jaerka,Jaevyan,Jalyan,Jana,Jarka,Jassa,Jeabrylla,Jealla,Jeanoic,"
-"Jeniver,Jiryan,Jissa,Joll,Jolla,Jona,Jongwen,Jonoic,Jora,Jorka,Jovyan,Judda,"
-"Jull,Julonna,Jura,Jwll,Jwlyan,Jycla,Jyniver,Jynoic,Jyrka,Jyvyan,Laeniver,"
-"Laenoic,Laeryan,Langwen,Larka,Lassa,Lealonna,Lealyan,Ledda,Lelonna,Lelyan,"
-"Lengwen,Lerka,Lessa,Lidda,Lill,Lina,Lirka,Liryan,Livyan,Locla,Lodda,Lollyra,"
-"Lolonna,Lulla,Lulyan,Lungwen,Lunoic,Luryan,Lwcla,Lwlla,Lwnoic,Lwryan,Lycla,"
-"Lylla,Lylyan,Lyna,Lynoic,Maecla,Maeniver,Mavyan,Meacla,Mealyan,Meana,"
-"Meangwen,Meanoic,Medda,Melonna,Mengwen,Meniver,Meradda,Meraecla,Meraelyan,"
-"Merall,Merallyra,Meralonna,Merana,Meranoic,Merealonna,Mereangwen,Mereaniver,"
-"Merebrylla,Merella,Merengwen,Meressa,Merilyan,Merina,Merinoic,Merissa,"
-"Merivyan,Merolla,Merolyan,Merona,Meroniver,Merubrylla,Merudda,Merurka,"
-"Merwlla,Merwnoic,Merwryan,Merydda,Merylyan,Messa,Milonna,Molyan,Moniver,"
-"Mossa,Mudda,Mullyra,Mulyan,Muryan,Mwbrylla,Mwlyan,Mwngwen,Mwnoic,Mycla,Myll,"
-"Mylla,Myra,Myvyan,Nabrylla,Naebrylla,Naecla,Naell,Nalyan,Nangwen,Nealla,"
-"Neallyra,Nealonna,Neavyan,Nera,Nessa,Ninoic,Niryan,Nivyan,Nobrylla,Nolla,"
-"Nonoic,Norka,Noryan,Nucla,Nulla,Nulyan,Nungwen,Nuvyan,Nwllyra,Nwryan,Nwvyan,"
-"Nybrylla,Nyll,Nylyan,Nyryan,Nyssa,Nyvyan,Raebrylla,Raera,Raerka,Ralonna,Rara,"
-"Rarka,Rassa,Reacla,Realla,Reana,Reangwen,Rella,Relyan,Rengwen,Rerka,Revyan,"
-"Rilonna,Rilyan,Rirka,Rora,Rucla,Ruryan,Rwdda,Rwlla,Rwllyra,Rwlonna,Rwngwen,"
-"Rybrylla,Ryna,Ryngwen,Saell,Saellyra,Saeniver,Saerka,Saessa,Sallyra,Sanoic,"
-"Sara,Sassa,Searka,Sena,Senoic,Sera,Silonna,Sira,Siryan,Sona,Sorka,Subrylla,"
-"Sull,Sulonna,Sulyan,Sura,Sussa,Swlla,Swlyan,Swngwen,Swnoic,Swvyan,Syllyra,"
-"Sylyan,Syssa,Ysacla,Ysaenoic,Ysaerka,Ysanoic,Yseacla,Ysealonna,Ysealyan,"
-"Ysedda,Ysell,Yselonna,Ysilyan,Ysinoic,Ysodda,Ysongwen,Ysonoic,Ysura,Yswniver,"
-"Ysycla,Ysylla,Ysylyan,Ysyrka,Ysyssa"
-msgstr ""
-"Алабрілла,Алаебрілла,Алаенівера,Алалла,Алалонна,Аларіана,Алеакла,Алеанівера,"
-"Алеара,Алеарка,Алена,Аленгвена,Алілонна,Алінгвена,Алолла,Алолонна,Алора,"
-"Алубрілла,Алунівера,Алуріана,Алусса,Алукла,Алулліра,Алуліана,Алуна,Алібрілла,"
-"Аліноіка,Аліра,Аліріана,Браедда,Брасса,Бравіана,Бреабрілла,Бреалла,Брілла,"
-"Бреалонна,Бреана,Брелла,Брелліра,Брера,Брерка,Бреріана,Брікла,Брірка,"
-"Бробрілла,Бролліра,Брона,Броноіка,Брора,Брорка,Брунгвена,Бруріана,Брура,"
-"Брукла,Бріноіка,Каелла,Каена,Каенгвена,Каевіана,Калла,Цалла,Касса,Кеалонна,"
-"Кера,Керіана,Кібрілла,Кікла,Кіноіка,Кіра,Кісса,Клакла,Клаелла,Клаеліана,"
-"Клаеноіка,Клалла,Клалліра,Клара,Кларка,Клавіана,Клеакла,Клеалла,Клеаліана,"
-"Клеана,Клеаноіка,Кленоіка,Клібрілла,Клілла,Клілліра,Кліліана,Кліноіка,Клісса,"
-"Клобрілла,Клолліра,Клона,Клонгвена,Клунгвена,Клурка,Клувіана,Клудда,Клулла,"
-"Клювіана,Клідда,Клюлла,Кора,Коріана,Кукла,Кудда,Куріана,Кюдда,Кулонна,"
-"Кунгвена,Кувіана,Кідда,Кілла,Кілліра,Кіліана,Кінівера,Ківіана,Даедда,"
-"Даеліана,Даенгвена,Даеноіка,Далла,Далліра,Дангвена,Дара,Дасса,Деаноіка,"
-"Деасса,Делла,Девіана,Дікла,Дінівера,Дісса,Долліра,Дулліра,Дулонна,Дубрілла,"
-"Дудда,Дуна,Дуноіка,Дурра,Дібрілла,Дідда,Дюсса,Елакла,Елаедда,Елаелла,"
-"Елаелонна,Елаесса,Елаевіана,Елалліра,Елалонна,Елара,Елавіана,Елеалла,"
-"Елеаноіка,Елеарка,Еленоіка,Елерка,Елівіана,Елулона,Елурка,Елулліра,Елулонна,"
-"Елунгвена,Елура,Елікла,Елілліра,Елінгвена,Елінівера,Елірка,Гваера,Гваесса,"
-"Гвангвена,Гвеакла,Гведда,Гверка,Гікла,Гвірка,Гвобрілла,Гволла,Гвона,"
-"Гвонгвена,Гвоноіка,Гворіана,Гвулліра,Гвусса,Гвукла,Гвуна,Гвувіана,Гвікла,"
-"Гвідда,Гельдра,Якла,Яена,Яерка,Яевіана,Яліана,Яна,Ярка,Ясса,Джеабрілла,"
-"Джеалла,Джеаноіка,Дженівера,Йіріана,Йісса,Джолла,Йолла,Джона,Джонгвена,"
-"Джоноіка,Джора,Джорка,Джовіана,Джудда,Джулла,Джулонна,Джура,Джула,Джуліана,"
-"Джікла,Джінівера,Джіноіка,Джірка,Джівіана,Лаенівера,Лаеноіка,Лаеріана,"
-"Лангвена,Ларка,Ласса,Леалонна,Леаліана,Ледда,Лелонна,Леліана,Ленгвена,Лерка,"
-"Лесса,Лідда,Ліла,Лінна,Лірка,Ліріана,Лівіана,Локла,Лодда,Лолліра,Лолонна,"
-"Лула,Луліана,Лунгвена,Лунаіка,Луріанна,Лукла,Лулла,Луноіка,Луріана,Лікла,"
-"Лілла,Ліліана,Ліна,Ліноіка,Маекла,Маенівера,Мавіана,Меакла,Меаліана,Меана,"
-"Меангвена,Меаноіка,Медда,Мелонна,Менгвена,Менівера,Мерадда,Мераекла,"
-"Мераеліана,Мералла,Мералліра,Мералонна,Мерана,Мераноіка,Мереалонна,"
-"Мереангвена,Мереанівера,Меребрілла,Мерелла,Меренгвена,Мересса,Мерілліана,"
-"Меріна,Меріноіка,Мерісса,Мерівіана,Меролла,Мероліана,Мерона,Меронівера,"
-"Мерубрілла,Мерудда,Мерурка,Мерулла,Меруноіка,Меруріана,Мерідда,Меріліана,"
-"Месса,Мілонна,Моліана,Монівера,Мосса,Мудда,Мулліра,Муліанна,Муріана,Мубрілла,"
-"Муліана,Мунгвена,Муноіка,Мікла,Міла,Мілла,Міра,Мівіана,Набрілла,Наебрілла,"
-"Наекла,Наелла,Наліана,Нангвена,Неалла,Неалліра,Неалонна,Неавіана,Нера,Несса,"
-"Ніноіка,Ніріанна,Нівіанна,Нобрілла,Нолла,Ноноіка,Норка,Норіана,Нукла,Нулла,"
-"Нуліана,Нунгвена,Нувіанна,Нулліра,Нуріана,Нувіана,Нібрілла,Нілла,Ніліана,"
-"Ніріана,Нісса,Нівіана,Раебрілла,Раера,Раерка,Ралонна,Рара,Рарка,Расса,Реакла,"
-"Реалла,Реана,Реангвена,Релла,Реліана,Ренгвена,Рерка,Ревіана,Рілонна,Ріліана,"
-"Рірка,Рора,Рукла,Руріана,Рудда,Рулла,Рулліра,Рулонна,Рунгвена,Рібрілла,Ріна,"
-"Рінгвена,Заелла,Заелліра,Заенівера,Заерка,Заесса,Залліра,Заноіка,Зара,Засса,"
-"Зеарка,Зена,Зеноіка,Зера,Зілонна,Зіра,Зіріана,Зона,Зорка,Зубрілла,Сулла,"
-"Зулонна,Суліана,Зура,Зусса,Зулла,Зуліана,Зунгвена,Зуноіка,Зувіана,Зілліра,"
-"Зіліана,Зісса,Ізакла,Ізаеноіка,Ізаерка,Ізаноіка,Ізеакла,ізеалонна,Ізеаліана,"
-"Ізедда,Ізелла,Ізелонна,Ісіліана,Ізіноіка,Ізодда,Ізонгвена,Ізоноіка,Ізура,"
-"Ізунівера,Ізікла,Ізілла,Ізіліана,Ізірка,Ізісса"
+msgid "Alabrylla,Alaebrylla,Alaeniver,Alalla,Alalonna,Alaryan,Aleacla,Aleaniver,Aleara,Alearka,Alena,Alengwen,Alilonna,Alingwen,Alolla,Alolonna,Alora,Alubrylla,Aluniver,Aluryan,Alussa,Alwcla,Alwllyra,Alwlyan,Alwna,Alybrylla,Alynoic,Alyra,Alyryan,Braedda,Brassa,Bravyan,Breabrylla,Breall,Brealla,Brealonna,Breana,Brell,Brellyra,Brera,Brerka,Breryan,Bricla,Brirka,Brobrylla,Brollyra,Brona,Bronoic,Brora,Brorka,Brungwen,Bruryan,Brwra,Brycla,Brynoic,Caella,Caena,Caengwen,Caevyan,Call,Calla,Cassa,Cealonna,Cera,Ceryan,Cibrylla,Cicla,Cinoic,Cira,Cissa,Clacla,Claella,Claelyan,Claenoic,Clalla,Clallyra,Clara,Clarka,Clavyan,Cleacla,Cleall,Clealyan,Cleana,Cleanoic,Clenoic,Clibrylla,Clill,Clillyra,Clilyan,Clinoic,Clissa,Clobrylla,Clollyra,Clona,Clongwen,Clungwen,Clurka,Cluvyan,Clwdda,Clwlla,Clwvyan,Clydda,Clylla,Cora,Coryan,Cucla,Cudda,Curyan,Cwdda,Cwlonna,Cwngwen,Cwvyan,Cydda,Cylla,Cyllyra,Cylyan,Cyniver,Cyvyan,Daedda,Daelyan,Daengwen,Daenoic,Dalla,Dallyra,Dangwen,Dara,Dassa,Deanoic,Deassa,Della,Devyan,Dicla,Diniver,Dissa,Dollyra,Dullyra,Dulonna,Dwbrylla,Dwdda,Dwna,Dwnoic,Dwra,Dybrylla,Dydda,Dyssa,Elacla,Elaedda,Elaell,Elaelonna,Elaessa,Elaevyan,Elallyra,Elalonna,Elara,Elavyan,Elealla,Eleanoic,Elearka,Elenoic,Elerka,Elivyan,Elulonna,Elurka,Elwllyra,Elwlonna,Elwngwen,Elwra,Elycla,Elyllyra,Elyngwen,Elyniver,Elyrka,Gwaera,Gwaessa,Gwangwen,Gweacla,Gwedda,Gwerka,Gwicla,Gwirka,Gwobrylla,Gwoll,Gwona,Gwongwen,Gwonoic,Gworyan,Gwullyra,Gwussa,Gwwcla,Gwwna,Gwwvyan,Gwycla,Gwydda,Heldra,Jacla,Jaena,Jaerka,Jaevyan,Jalyan,Jana,Jarka,Jassa,Jeabrylla,Jealla,Jeanoic,Jeniver,Jiryan,Jissa,Joll,Jolla,Jona,Jongwen,Jonoic,Jora,Jorka,Jovyan,Judda,Jull,Julonna,Jura,Jwll,Jwlyan,Jycla,Jyniver,Jynoic,Jyrka,Jyvyan,Laeniver,Laenoic,Laeryan,Langwen,Larka,Lassa,Lealonna,Lealyan,Ledda,Lelonna,Lelyan,Lengwen,Lerka,Lessa,Lidda,Lill,Lina,Lirka,Liryan,Livyan,Locla,Lodda,Lollyra,Lolonna,Lulla,Lulyan,Lungwen,Lunoic,Luryan,Lwcla,Lwlla,Lwnoic,Lwryan,Lycla,Lylla,Lylyan,Lyna,Lynoic,Maecla,Maeniver,Mavyan,Meacla,Mealyan,Meana,Meangwen,Meanoic,Medda,Melonna,Mengwen,Meniver,Meradda,Meraecla,Meraelyan,Merall,Merallyra,Meralonna,Merana,Meranoic,Merealonna,Mereangwen,Mereaniver,Merebrylla,Merella,Merengwen,Meressa,Merilyan,Merina,Merinoic,Merissa,Merivyan,Merolla,Merolyan,Merona,Meroniver,Merubrylla,Merudda,Merurka,Merwlla,Merwnoic,Merwryan,Merydda,Merylyan,Messa,Milonna,Molyan,Moniver,Mossa,Mudda,Mullyra,Mulyan,Muryan,Mwbrylla,Mwlyan,Mwngwen,Mwnoic,Mycla,Myll,Mylla,Myra,Myvyan,Nabrylla,Naebrylla,Naecla,Naell,Nalyan,Nangwen,Nealla,Neallyra,Nealonna,Neavyan,Nera,Nessa,Ninoic,Niryan,Nivyan,Nobrylla,Nolla,Nonoic,Norka,Noryan,Nucla,Nulla,Nulyan,Nungwen,Nuvyan,Nwllyra,Nwryan,Nwvyan,Nybrylla,Nyll,Nylyan,Nyryan,Nyssa,Nyvyan,Raebrylla,Raera,Raerka,Ralonna,Rara,Rarka,Rassa,Reacla,Realla,Reana,Reangwen,Rella,Relyan,Rengwen,Rerka,Revyan,Rilonna,Rilyan,Rirka,Rora,Rucla,Ruryan,Rwdda,Rwlla,Rwllyra,Rwlonna,Rwngwen,Rybrylla,Ryna,Ryngwen,Saell,Saellyra,Saeniver,Saerka,Saessa,Sallyra,Sanoic,Sara,Sassa,Searka,Sena,Senoic,Sera,Silonna,Sira,Siryan,Sona,Sorka,Subrylla,Sull,Sulonna,Sulyan,Sura,Sussa,Swlla,Swlyan,Swngwen,Swnoic,Swvyan,Syllyra,Sylyan,Syssa,Ysacla,Ysaenoic,Ysaerka,Ysanoic,Yseacla,Ysealonna,Ysealyan,Ysedda,Ysell,Yselonna,Ysilyan,Ysinoic,Ysodda,Ysongwen,Ysonoic,Ysura,Yswniver,Ysycla,Ysylla,Ysylyan,Ysyrka,Ysyssa"
+msgstr "Алабрілла,Алаебрілла,Алаенівера,Алалла,Алалонна,Аларіана,Алеакла,Алеанівера,Алеара,Алеарка,Алена,Аленгвена,Алілонна,Алінгвена,Алолла,Алолонна,Алора,Алубрілла,Алунівера,Алуріана,Алусса,Алукла,Алулліра,Алуліана,Алуна,Алібрілла,Аліноіка,Аліра,Аліріана,Браедда,Брасса,Бравіана,Бреабрілла,Бреалла,Брілла,Бреалонна,Бреана,Брелла,Брелліра,Брера,Брерка,Бреріана,Брікла,Брірка,Бробрілла,Бролліра,Брона,Броноіка,Брора,Брорка,Брунгвена,Бруріана,Брура,Брукла,Бріноіка,Каелла,Каена,Каенгвена,Каевіана,Калла,Цалла,Касса,Кеалонна,Кера,Керіана,Кібрілла,Кікла,Кіноіка,Кіра,Кісса,Клакла,Клаелла,Клаеліана,Клаеноіка,Клалла,Клалліра,Клара,Кларка,Клавіана,Клеакла,Клеалла,Клеаліана,Клеана,Клеаноіка,Кленоіка,Клібрілла,Клілла,Клілліра,Кліліана,Кліноіка,Клісса,Клобрілла,Клолліра,Клона,Клонгвена,Клунгвена,Клурка,Клувіана,Клудда,Клулла,Клювіана,Клідда,Клюлла,Кора,Коріана,Кукла,Кудда,Куріана,Кюдда,Кулонна,Кунгвена,Кувіана,Кідда,Кілла,Кілліра,Кіліана,Кінівера,Ківіана,Даедда,Даеліана,Даенгвена,Даеноіка,Далла,Далліра,Дангвена,Дара,Дасса,Деаноіка,Деасса,Делла,Девіана,Дікла,Дінівера,Дісса,Долліра,Дулліра,Дулонна,Дубрілла,Дудда,Дуна,Дуноіка,Дурра,Дібрілла,Дідда,Дюсса,Елакла,Елаедда,Елаелла,Елаелонна,Елаесса,Елаевіана,Елалліра,Елалонна,Елара,Елавіана,Елеалла,Елеаноіка,Елеарка,Еленоіка,Елерка,Елівіана,Елулона,Елурка,Елулліра,Елулонна,Елунгвена,Елура,Елікла,Елілліра,Елінгвена,Елінівера,Елірка,Гваера,Гваесса,Гвангвена,Гвеакла,Гведда,Гверка,Гікла,Гвірка,Гвобрілла,Гволла,Гвона,Гвонгвена,Гвоноіка,Гворіана,Гвулліра,Гвусса,Гвукла,Гвуна,Гвувіана,Гвікла,Гвідда,Гельдра,Якла,Яена,Яерка,Яевіана,Яліана,Яна,Ярка,Ясса,Джеабрілла,Джеалла,Джеаноіка,Дженівера,Йіріана,Йісса,Джолла,Йолла,Джона,Джонгвена,Джоноіка,Джора,Джорка,Джовіана,Джудда,Джулла,Джулонна,Джура,Джула,Джуліана,Джікла,Джінівера,Джіноіка,Джірка,Джівіана,Лаенівера,Лаеноіка,Лаеріана,Лангвена,Ларка,Ласса,Леалонна,Леаліана,Ледда,Лелонна,Леліана,Ленгвена,Лерка,Лесса,Лідда,Ліла,Лінна,Лірка,Ліріана,Лівіана,Локла,Лодда,Лолліра,Лолонна,Лула,Луліана,Лунгвена,Лунаіка,Луріанна,Лукла,Лулла,Луноіка,Луріана,Лікла,Лілла,Ліліана,Ліна,Ліноіка,Маекла,Маенівера,Мавіана,Меакла,Меаліана,Меана,Меангвена,Меаноіка,Медда,Мелонна,Менгвена,Менівера,Мерадда,Мераекла,Мераеліана,Мералла,Мералліра,Мералонна,Мерана,Мераноіка,Мереалонна,Мереангвена,Мереанівера,Меребрілла,Мерелла,Меренгвена,Мересса,Мерілліана,Меріна,Меріноіка,Мерісса,Мерівіана,Меролла,Мероліана,Мерона,Меронівера,Мерубрілла,Мерудда,Мерурка,Мерулла,Меруноіка,Меруріана,Мерідда,Меріліана,Месса,Мілонна,Моліана,Монівера,Мосса,Мудда,Мулліра,Муліанна,Муріана,Мубрілла,Муліана,Мунгвена,Муноіка,Мікла,Міла,Мілла,Міра,Мівіана,Набрілла,Наебрілла,Наекла,Наелла,Наліана,Нангвена,Неалла,Неалліра,Неалонна,Неавіана,Нера,Несса,Ніноіка,Ніріанна,Нівіанна,Нобрілла,Нолла,Ноноіка,Норка,Норіана,Нукла,Нулла,Нуліана,Нунгвена,Нувіанна,Нулліра,Нуріана,Нувіана,Нібрілла,Нілла,Ніліана,Ніріана,Нісса,Нівіана,Раебрілла,Раера,Раерка,Ралонна,Рара,Рарка,Расса,Реакла,Реалла,Реана,Реангвена,Релла,Реліана,Ренгвена,Рерка,Ревіана,Рілонна,Ріліана,Рірка,Рора,Рукла,Руріана,Рудда,Рулла,Рулліра,Рулонна,Рунгвена,Рібрілла,Ріна,Рінгвена,Заелла,Заелліра,Заенівера,Заерка,Заесса,Залліра,Заноіка,Зара,Засса,Зеарка,Зена,Зеноіка,Зера,Зілонна,Зіра,Зіріана,Зона,Зорка,Зубрілла,Сулла,Зулонна,Суліана,Зура,Зусса,Зулла,Зуліана,Зунгвена,Зуноіка,Зувіана,Зілліра,Зіліана,Зісса,Ізакла,Ізаеноіка,Ізаерка,Ізаноіка,Ізеакла,ізеалонна,Ізеаліана,Ізедда,Ізелла,Ізелонна,Ісіліана,Ізіноіка,Ізодда,Ізонгвена,Ізоноіка,Ізура,Ізунівера,Ізікла,Ізілла,Ізіліана,Ізірка,Ізісса"
 
 #. Generator for male Wesnothian human names; see <https://wiki.wesnoth.org/Context-free_grammar> for syntax
 #: data/core/macros/names.cfg:110
@@ -2791,253 +2358,171 @@ msgstr ""
 #: data/core/macros/names.cfg:144
 #, fuzzy
 #| msgid ""
-#| "Aban,Abbas,Abbud,Abdul-ʿAdl,Abdul-Ahad,Abdul-Alim,Abdul-Aliyy,Abdul-Azim,"
-#| "Abdul-Aziz,Abdul-Badi,Abdul-Baʿith,Abdul-Baqi,Abdul-Bari,Abdul-Barr,Abdul-"
-#| "Basir,Abdul-Basit,Abdul-Fattah,Abdul-Ghaffar,Abdul-Ghafur,Abdul-Ghani,"
-#| "Abdul-Hadi,Abdul-Hafiz,Abdul-Hakam,Abdul-Hakim,Abdul-Halim,Abdul-Hamid,"
-#| "Abdul-Haqq,Abdul-Hasib,Abdul-Hayy,Abdul-Jabbar,Abdul-Jalil,Abdul-Karim,"
-#| "Abdul-Khabir,Abdul-Khaliq,Abdul-Latif,Abdul-Malik,Abdul-Majid,Abdul-Matin,"
-#| "Abdul-Mubdiʾ,Abdul-Mughni,Abdul-Muhaimin,Abdul-Muhsi,Abdul-Muhyi,Abdul-"
-#| "Muʿid,Abdul-Muʿizz,Abdul-Mujib,Abdul-Mumin,Abdul-Muqaddim,Abdul-Muqtadir,"
-#| "Abdul-Musawwir,Abdul-Mutaʿal,Abdul-Nafi,Abdul-Nasser,Abdul-Nasir,Abdul-"
-#| "Nur,Abdul-Qadir,Abdul-Qahhar,Abdul-Qawi,Abdul-Qayyum,Abdul-Quddus,Abdul-"
-#| "Rafi,Abdul-Rahim,Abdul-Rahman,Abdul-Rashid,Abdul-Raʿuf,Abdul-Razzaq,Abdul-"
-#| "Shakur,Abdul-Tawwab,Abdul-Wadud,Abdul-Wahhab,Abdul-Wahid,Abdul-Wajid,"
-#| "Abdul-Wakil,Abdul-Wali,Abdul-Waliy,Abdul-Warith,Abdul-Zahir,Abdullah,"
-#| "ʿAbid,ʿAbidin,Abu Bakr,Aby al-Khayr,Adil,Adham,Adib,ʿAdli,ʿAdnan,ʿAfif,"
-#| "Ahmad,ʿAjib,ʿAkif,Akil,Akram,Alaʾ,Alaʾ al-Din,Alʿ Abbas,Aladdin,al-Bara,"
-#| "al-Hakam,al-Harith,Alhasan,Alhusain,Ali,Alim,Almahdi,al-Safi,Altaf,Altair,"
-#| "al-Tayyib,al-Tijani,al-Tufail,Amid,ʿAmid,Amin,Amir,ʿAmir,Amjad,ʿAmmar,"
-#| "ʿAmro,Anas,Anis,ʿAntarah,Anwar,ʿAqil,Arfan,Arif,ʿArif,Asad,Asʿad,Asadel,"
-#| "Ashraf,Asif,ʿAsim,Aswad,Ataʿ,Ataʿ Allah,Ataʿ al-Rahman,Athil,Athir,ʿAtif,"
-#| "ʿAwad,ʿAwf,Aws,Awwab,Ayham,Ayman,Ayser,Ayyub,Aza,ʿAzab,Azhar,Azim,ʿAziz,"
-#| "ʿAzzam,Badi,Badi al-Zaman,Badr,Badr al-Din,Badri,Bahaʿ,Bahiyy al-Din,"
-#| "Bahij,Bahir,Bakr,Bakri,Baligh,Bandar,Barakah,Barir,Bashshar,Basil,Basim,"
-#| "Bassam,Bayezid,Bayhas,Bilal,Bishr,Boulos,Budail,Burhan,Bushr,Butrus,Dabir,"
-#| "Dani,Darwish,Daʿud,Dhakir,Dhakiy,Dhakwan,Dhul Fiqar,Dirar,Diya,Diya al-"
-#| "Din,Duqaq,Fadi,Fadil,Fadl,Fadl Allah,Fahd,Fahad,Fahmi,Faisal,Faʿiz,Fakhir,"
-#| "Fakhr al-Din,Fakhri,Fakih,Falah,Falih,Faraj,Farhan,Farid,Fariq,Fariq,"
-#| "Faris,Faruq,Fath,Fathi,Fatih,Fatin,Fawwaz,Fawzan,Fawzi,Fayyad,Ferran,Fida,"
-#| "Fikri,Firas,Fuʿad,Fudail,Gamal,Ghayth,Ghali,Ghalib,Ghanim,Ghassan,Ghawth,"
-#| "Ghazwan,Ghiyath,Habbab,Habib,Haddad,Hadi,Hafiz,Hakem,Hakim,Halim,Hamal,"
-#| "Hamas,Hamdan,Hamdi,Hamid,Hamim,Hamzah,Hana,Hanaʾi,Hanbal,Hani,Hanif,"
-#| "Hannad,Haris,Harith,Harun,Hashim,Hassan,Hatim,Haydar,Haytham,Hayyan,Hazim,"
-#| "Hilal,Hilmi,Hisham,Hud,Hudad,Hudhafah,Hudhayfah,Humam,Hussein,Husam,Husam "
-#| "al-Din,Ibrahim,ʿId,Idris,Ihsan,Ihtisham,ʿIkrimah,Ilias,ʿImad,Imad al-Din,"
-#| "Imran,Imtiyaz,Inʿam,Iqbal,ʿIrfan,ʿIsa,ʿIsam,Ishaq,Ismaʿil,Iyad,Iyas,Izz "
-#| "al-Din,Jabbar,Jabr,Jabir,Jad Allah,Jaʿfar,Jal,Jalal,Jalal al-Din,Jalil,"
-#| "Jamal,Jamal al-Din,Jamil,Jarir,Jasim,Jaul,Jaun,Jawad,Jawdah,Jawhar,Jibran,"
-#| "Jibril,Jubair,Jul,Jumah,Junayd,Juwain,Kadar,Kadin,Kadir,Kahil,Kaliq,Kamal,"
-#| "Kamil,Karam,Kardal,Karif,Karim,Kasib,Kasim,Katib,Kazim,Khalaf,Khaldun,"
-#| "Khalid,Khalil,Khalil al-Allah,Khalis,Khatib,Khair al-Din,Khairi,Khoury,"
-#| "Khulus,Khuzaymah,Kutaiba,Labib,Lablab,Latif,Layth,LuʿayLubayd,Luqman,Lut,"
-#| "Lutfi,Maʿd,Madani,Mahbub,Mahdi,Mahfuz,Mahir,Mahjub,Mahmud,Mahrus,Maimun,"
-#| "Majd,Majdy,Majd al-Din,Majid,Makin,Malik,Mamduh,Maʿmun,Maʿin,Mandhur,"
-#| "Mansur,Marghub,Marid,Maʿruf,Marwan,Marzuq,Mashʿal,Mashhur,Masrur,Masʿud,"
-#| "Masun,Maysarah,Mazhar,Mazin,Mehmed,Mihran,Mihyar,Mikaʾil,Miqdad,Misbah,"
-#| "Mishʿal,Miyaz,Muʾadh,Muʾawiyah,Muʾayyad,Mubarak,Mubin,Mudar,Muddaththir,"
-#| "Mufid,Muflih,Muhab,Muhayr,Muhammad,Muhanna,Muhannad,Muhib,Muhibb,Muhsin,"
-#| "Muhtadi,Muhyi al-Din,Muʿin,Muʿizz,Mujab,Mujahid,Mukarram,Mukhlis,Mukhtar,"
-#| "Mulham,Mulhim,Muʿmmar,Muʿmin,Mumtaz,Munahid,Mundhir,Munib,Munif,Munir,"
-#| "Muʿnis,Munjid,Munsif,Muntasir,Murad,Murid,Murshid,Murtada,Musa,Musʿab,"
-#| "Musaʿid,Mushtaq,Muslih,Muslim,Mutafa,Mutaʾ,Muʿtasim,Mutawalli,Muʿtazz,"
-#| "Muthanna,Muti,Muwaffaq,Muyassar,Muzaffar,Mussammil,Nabhan,Nabighah,Nabih,"
-#| "Nabil,Nadhir,Nadim,Nadir,Nafiʾ,Nahid,Naʾil,Naʾim,Naji,Najib,Najid,Najjar,"
-#| "Najm al-Din,Naʿaman,Namir,Nashʿah,Nashʿat,Nashwan,Nasib,Nasih,Nasim,Nasir,"
-#| "Nasir al-Din,Nasr,Nasri,Nasuh,Nawaf,Nawfal,Nayif,Nazih,Nazim,Nazmi,Nibras,"
-#| "Nidal,Nijad,Nimr,Nizar,Nuʿaym,Nuh,Nuhayd,Numair,Nuʿman,Nur al-Din,Nuri,"
-#| "Nusrah,Nusrat,Omar,Orhan,Osman,Qasim,Qays,Qudamah,Qusay,Qatadah,Qutaybah,"
-#| "Qutb,Qutuz,Rabah,Rabi,Radi,Rafi,Rafid,Rafiq,Raghib,Rahman,Raʿid,Raʿif,"
-#| "Rais,Rajaa,Rajab,Raji,Rajih,Rakin,Rami,Ramih,Ramiz,Ramzi,Rani,Rashad,"
-#| "Rashid,Rasil,Rasin,Rasmi,Rasul,Ratib,Raʿuf,Rayhan,Rayyan,Razin,Ridha,"
-#| "Ridwan,Rihab,Riyad,Rizq,Ruhi,Rushd,Rushdi,Ruwayd,Saad,Saʿadah,Sab,Sabih,"
-#| "Sabir,Sabri,Saʿd,Saʿd al-Din,Sadad,Sadid,Sadiq,Saʿdun,Saʿid,Safi,Safiy,"
-#| "Safiy al-Din,Safuh,Safwah,Safwat,Safwan,Sahib,Sahir,Sahl,Saʾib,Saif,Saif "
-#| "al-Din,Sajid,Sajjad,Sakhr,Salah,Salah al-Din,Salamah,Salih,Salim,Salman,"
-#| "Sami,Samih,Samir,Samman,Saqr,Sariyah,Sati,Saud,Sayyid,Shaʿban,Shadi,"
-#| "Shadin,Shafi,Shafiq,Shahid,Shahin,Shahir,Shakib,Shakir,Shams al-Din,"
-#| "Shamal,Shamil,Shamim,Sharaf,Sharif,Shawqi,Shihab,Shihab al-Din,Shihad,"
-#| "Shuʿayb,Shukri,Shumayl,Siddiq,Sinan,Siraj,Siraj al-Din,Sofian,Subhi,"
-#| "Sufyan,Suhayb,Suhayl,Suhaym,Sulaiman,Sumrah,Suraqah,Suʿud,Tahir,Tahsin,"
-#| "Taym Allah,Taj,Taj al-Din,Talal,Talib,Tamim,Tamir,Tamam,Tammam,Taqiy,"
-#| "Tarif,Tariq,Taslim,Tawfiq,Tawhid,Taymullah,Taysir,Tayyib,Thabit,Thamir,"
-#| "Thaqib,Thawab,Thawban,ʿUbaidah,Ubaid,Ubayy,ʿUdayl,ʿUday,ʿUmar,Umarah,"
-#| "Umair,ʾaUrwah,Usaym,Usama,ʿUtbah,Uthal,Uthman,Waddah,Wadi,Wadid,Wafiq,"
-#| "Wahab,Wahhab,Wahid,Waʾil,Wajdi,Wajid,Wajih,Wakil,Walid,Walif,Waliy Allah,"
-#| "Waliy al-Din,Waqar,Waqqas,Ward,Wasif,Wasil,Wasim,Wazir,Yahya,Yaman,Yaʿqub,"
-#| "Yasar,Yasin,Yasir,Yazan,Yazid,Yunus,Yushua,Yusri,Yusuf,Zafar,Zafir,Zahid,"
-#| "Zahir,Zayd,Zaim,Zayn,Zarif,Zakarriya,Zaki,Zakwan,Ziyad,Zubayr,Zuhayr"
+#| "Aban,Abbas,Abbud,Abdul-ʿAdl,Abdul-Ahad,Abdul-Alim,Abdul-Aliyy,Abdul-"
+#| "Azim,Abdul-Aziz,Abdul-Badi,Abdul-Baʿith,Abdul-Baqi,Abdul-Bari,Abdul-"
+#| "Barr,Abdul-Basir,Abdul-Basit,Abdul-Fattah,Abdul-Ghaffar,Abdul-"
+#| "Ghafur,Abdul-Ghani,Abdul-Hadi,Abdul-Hafiz,Abdul-Hakam,Abdul-Hakim,Abdul-"
+#| "Halim,Abdul-Hamid,Abdul-Haqq,Abdul-Hasib,Abdul-Hayy,Abdul-Jabbar,Abdul-"
+#| "Jalil,Abdul-Karim,Abdul-Khabir,Abdul-Khaliq,Abdul-Latif,Abdul-Malik,Abdul-"
+#| "Majid,Abdul-Matin,Abdul-Mubdiʾ,Abdul-Mughni,Abdul-Muhaimin,Abdul-"
+#| "Muhsi,Abdul-Muhyi,Abdul-Muʿid,Abdul-Muʿizz,Abdul-Mujib,Abdul-Mumin,Abdul-"
+#| "Muqaddim,Abdul-Muqtadir,Abdul-Musawwir,Abdul-Mutaʿal,Abdul-Nafi,Abdul-"
+#| "Nasser,Abdul-Nasir,Abdul-Nur,Abdul-Qadir,Abdul-Qahhar,Abdul-Qawi,Abdul-"
+#| "Qayyum,Abdul-Quddus,Abdul-Rafi,Abdul-Rahim,Abdul-Rahman,Abdul-"
+#| "Rashid,Abdul-Raʿuf,Abdul-Razzaq,Abdul-Shakur,Abdul-Tawwab,Abdul-"
+#| "Wadud,Abdul-Wahhab,Abdul-Wahid,Abdul-Wajid,Abdul-Wakil,Abdul-Wali,Abdul-"
+#| "Waliy,Abdul-Warith,Abdul-Zahir,Abdullah,ʿAbid,ʿAbidin,Abu Bakr,Aby al-"
+#| "Khayr,Adil,Adham,Adib,ʿAdli,ʿAdnan,ʿAfif,Ahmad,ʿAjib,ʿAkif,Akil,Akram,Alaʾ,Alaʾ "
+#| "al-Din,Alʿ Abbas,Aladdin,al-Bara,al-Hakam,al-"
+#| "Harith,Alhasan,Alhusain,Ali,Alim,Almahdi,al-Safi,Altaf,Altair,al-"
+#| "Tayyib,al-Tijani,al-"
+#| "Tufail,Amid,ʿAmid,Amin,Amir,ʿAmir,Amjad,ʿAmmar,ʿAmro,Anas,Anis,ʿAntarah,Anwar,ʿAqil,Arfan,Arif,ʿArif,Asad,Asʿad,Asadel,Ashraf,Asif,ʿAsim,Aswad,Ataʿ,Ataʿ "
+#| "Allah,Ataʿ al-"
+#| "Rahman,Athil,Athir,ʿAtif,ʿAwad,ʿAwf,Aws,Awwab,Ayham,Ayman,Ayser,Ayyub,Aza,ʿAzab,Azhar,Azim,ʿAziz,ʿAzzam,Badi,Badi "
+#| "al-Zaman,Badr,Badr al-Din,Badri,Bahaʿ,Bahiyy al-"
+#| "Din,Bahij,Bahir,Bakr,Bakri,Baligh,Bandar,Barakah,Barir,Bashshar,Basil,Basim,Bassam,Bayezid,Bayhas,Bilal,Bishr,Boulos,Budail,Burhan,Bushr,Butrus,Dabir,Dani,Darwish,Daʿud,Dhakir,Dhakiy,Dhakwan,Dhul "
+#| "Fiqar,Dirar,Diya,Diya al-Din,Duqaq,Fadi,Fadil,Fadl,Fadl "
+#| "Allah,Fahd,Fahad,Fahmi,Faisal,Faʿiz,Fakhir,Fakhr al-"
+#| "Din,Fakhri,Fakih,Falah,Falih,Faraj,Farhan,Farid,Fariq,Fariq,Faris,Faruq,Fath,Fathi,Fatih,Fatin,Fawwaz,Fawzan,Fawzi,Fayyad,Ferran,Fida,Fikri,Firas,Fuʿad,Fudail,Gamal,Ghayth,Ghali,Ghalib,Ghanim,Ghassan,Ghawth,Ghazwan,Ghiyath,Habbab,Habib,Haddad,Hadi,Hafiz,Hakem,Hakim,Halim,Hamal,Hamas,Hamdan,Hamdi,Hamid,Hamim,Hamzah,Hana,Hanaʾi,Hanbal,Hani,Hanif,Hannad,Haris,Harith,Harun,Hashim,Hassan,Hatim,Haydar,Haytham,Hayyan,Hazim,Hilal,Hilmi,Hisham,Hud,Hudad,Hudhafah,Hudhayfah,Humam,Hussein,Husam,Husam "
+#| "al-Din,Ibrahim,ʿId,Idris,Ihsan,Ihtisham,ʿIkrimah,Ilias,ʿImad,Imad al-"
+#| "Din,Imran,Imtiyaz,Inʿam,Iqbal,ʿIrfan,ʿIsa,ʿIsam,Ishaq,Ismaʿil,Iyad,Iyas,Izz "
+#| "al-Din,Jabbar,Jabr,Jabir,Jad Allah,Jaʿfar,Jal,Jalal,Jalal al-"
+#| "Din,Jalil,Jamal,Jamal al-"
+#| "Din,Jamil,Jarir,Jasim,Jaul,Jaun,Jawad,Jawdah,Jawhar,Jibran,Jibril,Jubair,Jul,Jumah,Junayd,Juwain,Kadar,Kadin,Kadir,Kahil,Kaliq,Kamal,Kamil,Karam,Kardal,Karif,Karim,Kasib,Kasim,Katib,Kazim,Khalaf,Khaldun,Khalid,Khalil,Khalil "
+#| "al-Allah,Khalis,Khatib,Khair al-"
+#| "Din,Khairi,Khoury,Khulus,Khuzaymah,Kutaiba,Labib,Lablab,Latif,Layth,LuʿayLubayd,Luqman,Lut,Lutfi,Maʿd,Madani,Mahbub,Mahdi,Mahfuz,Mahir,Mahjub,Mahmud,Mahrus,Maimun,Majd,Majdy,Majd "
+#| "al-"
+#| "Din,Majid,Makin,Malik,Mamduh,Maʿmun,Maʿin,Mandhur,Mansur,Marghub,Marid,Maʿruf,Marwan,Marzuq,Mashʿal,Mashhur,Masrur,Masʿud,Masun,Maysarah,Mazhar,Mazin,Mehmed,Mihran,Mihyar,Mikaʾil,Miqdad,Misbah,Mishʿal,Miyaz,Muʾadh,Muʾawiyah,Muʾayyad,Mubarak,Mubin,Mudar,Muddaththir,Mufid,Muflih,Muhab,Muhayr,Muhammad,Muhanna,Muhannad,Muhib,Muhibb,Muhsin,Muhtadi,Muhyi "
+#| "al-"
+#| "Din,Muʿin,Muʿizz,Mujab,Mujahid,Mukarram,Mukhlis,Mukhtar,Mulham,Mulhim,Muʿmmar,Muʿmin,Mumtaz,Munahid,Mundhir,Munib,Munif,Munir,Muʿnis,Munjid,Munsif,Muntasir,Murad,Murid,Murshid,Murtada,Musa,Musʿab,Musaʿid,Mushtaq,Muslih,Muslim,Mutafa,Mutaʾ,Muʿtasim,Mutawalli,Muʿtazz,Muthanna,Muti,Muwaffaq,Muyassar,Muzaffar,Mussammil,Nabhan,Nabighah,Nabih,Nabil,Nadhir,Nadim,Nadir,Nafiʾ,Nahid,Naʾil,Naʾim,Naji,Najib,Najid,Najjar,Najm "
+#| "al-"
+#| "Din,Naʿaman,Namir,Nashʿah,Nashʿat,Nashwan,Nasib,Nasih,Nasim,Nasir,Nasir "
+#| "al-"
+#| "Din,Nasr,Nasri,Nasuh,Nawaf,Nawfal,Nayif,Nazih,Nazim,Nazmi,Nibras,Nidal,Nijad,Nimr,Nizar,Nuʿaym,Nuh,Nuhayd,Numair,Nuʿman,Nur "
+#| "al-"
+#| "Din,Nuri,Nusrah,Nusrat,Omar,Orhan,Osman,Qasim,Qays,Qudamah,Qusay,Qatadah,Qutaybah,Qutb,Qutuz,Rabah,Rabi,Radi,Rafi,Rafid,Rafiq,Raghib,Rahman,Raʿid,Raʿif,Rais,Rajaa,Rajab,Raji,Rajih,Rakin,Rami,Ramih,Ramiz,Ramzi,Rani,Rashad,Rashid,Rasil,Rasin,Rasmi,Rasul,Ratib,Raʿuf,Rayhan,Rayyan,Razin,Ridha,Ridwan,Rihab,Riyad,Rizq,Ruhi,Rushd,Rushdi,Ruwayd,Saad,Saʿadah,Sab,Sabih,Sabir,Sabri,Saʿd,Saʿd "
+#| "al-Din,Sadad,Sadid,Sadiq,Saʿdun,Saʿid,Safi,Safiy,Safiy al-"
+#| "Din,Safuh,Safwah,Safwat,Safwan,Sahib,Sahir,Sahl,Saʾib,Saif,Saif al-"
+#| "Din,Sajid,Sajjad,Sakhr,Salah,Salah al-"
+#| "Din,Salamah,Salih,Salim,Salman,Sami,Samih,Samir,Samman,Saqr,Sariyah,Sati,Saud,Sayyid,Shaʿban,Shadi,Shadin,Shafi,Shafiq,Shahid,Shahin,Shahir,Shakib,Shakir,Shams "
+#| "al-Din,Shamal,Shamil,Shamim,Sharaf,Sharif,Shawqi,Shihab,Shihab al-"
+#| "Din,Shihad,Shuʿayb,Shukri,Shumayl,Siddiq,Sinan,Siraj,Siraj al-"
+#| "Din,Sofian,Subhi,Sufyan,Suhayb,Suhayl,Suhaym,Sulaiman,Sumrah,Suraqah,Suʿud,Tahir,Tahsin,Taym "
+#| "Allah,Taj,Taj al-"
+#| "Din,Talal,Talib,Tamim,Tamir,Tamam,Tammam,Taqiy,Tarif,Tariq,Taslim,Tawfiq,Tawhid,Taymullah,Taysir,Tayyib,Thabit,Thamir,Thaqib,Thawab,Thawban,ʿUbaidah,Ubaid,Ubayy,ʿUdayl,ʿUday,ʿUmar,Umarah,Umair,ʾaUrwah,Usaym,Usama,ʿUtbah,Uthal,Uthman,Waddah,Wadi,Wadid,Wafiq,Wahab,Wahhab,Wahid,Waʾil,Wajdi,Wajid,Wajih,Wakil,Walid,Walif,Waliy "
+#| "Allah,Waliy al-"
+#| "Din,Waqar,Waqqas,Ward,Wasif,Wasil,Wasim,Wazir,Yahya,Yaman,Yaʿqub,Yasar,Yasin,Yasir,Yazan,Yazid,Yunus,Yushua,Yusri,Yusuf,Zafar,Zafir,Zahid,Zahir,Zayd,Zaim,Zayn,Zarif,Zakarriya,Zaki,Zakwan,Ziyad,Zubayr,Zuhayr"
 msgid ""
-"Aban,Abbas,Abbud,Abdul-ʿAdl,Abdul-Ahad,Abdul-Alim,Abdul-Aliyy,Abdul-Azim,"
-"Abdul-Aziz,Abdul-Badi,Abdul-Baʿith,Abdul-Baqi,Abdul-Bari,Abdul-Barr,Abdul-"
-"Basir,Abdul-Basit,Abdul-Fattah,Abdul-Ghaffar,Abdul-Ghafur,Abdul-Ghani,Abdul-"
-"Hadi,Abdul-Hafiz,Abdul-Hakam,Abdul-Hakim,Abdul-Halim,Abdul-Hamid,Abdul-Haqq,"
-"Abdul-Hasib,Abdul-Hayy,Abdul-Jabbar,Abdul-Jalil,Abdul-Karim,Abdul-Khabir,"
-"Abdul-Khaliq,Abdul-Latif,Abdul-Malik,Abdul-Majid,Abdul-Matin,Abdul-Mubdiʾ,"
-"Abdul-Mughni,Abdul-Muhaimin,Abdul-Muhsi,Abdul-Muhyi,Abdul-Muʿid,Abdul-Muʿizz,"
-"Abdul-Mujib,Abdul-Mumin,Abdul-Muqaddim,Abdul-Muqtadir,Abdul-Musawwir,Abdul-"
-"Mutaʿal,Abdul-Nafi,Abdul-Nasser,Abdul-Nasir,Abdul-Nur,Abdul-Qadir,Abdul-"
-"Qahhar,Abdul-Qawi,Abdul-Qayyum,Abdul-Quddus,Abdul-Rafi,Abdul-Rahim,Abdul-"
-"Rahman,Abdul-Rashid,Abdul-Raʿuf,Abdul-Razzaq,Abdul-Shakur,Abdul-Tawwab,Abdul-"
-"Wadud,Abdul-Wahhab,Abdul-Wahid,Abdul-Wajid,Abdul-Wakil,Abdul-Wali,Abdul-"
-"Waliy,Abdul-Warith,Abdul-Zahir,Abdullah,ʿAbid,ʿAbidin,Abu Bakr,Aby al-Khayr,"
-"Adil,Adham,Adib,ʿAdli,ʿAdnan,ʿAfif,Ahmad,ʿAjib,ʿAkif,Akil,Akram,Alaʾ,Alaʾ al-"
-"Din,Alʿ Abbas,Aladdin,al-Bara,al-Hakam,al-Harith,Alhasan,Alhusain,Ali,Alim,"
-"Almahdi,al-Safi,Altaf,Altair,al-Tayyib,al-Tijani,al-Tufail,Amid,ʿAmid,Amin,"
-"Amir,ʿAmir,Amjad,ʿAmmar,ʿAmro,Anas,Anis,ʿAntarah,Anwar,ʿAqil,Arfan,Arif,"
-"ʿArif,Asad,Asʿad,Asadel,Ashraf,Asif,ʿAsim,Aswad,Ataʿ,Ataʿ Allah,Ataʿ al-"
-"Rahman,Athil,Athir,ʿAtif,ʿAwad,ʿAwf,Aws,Awwab,Ayham,Ayman,Ayser,Ayyub,Aza,"
-"ʿAzab,Azhar,Azim,ʿAziz,ʿAzzam,Badi,Badi al-Zaman,Badr,Badr al-Din,Badri,"
-"Bahaʿ,Bahiyy al-Din,Bahij,Bahir,Bakr,Baligh,Bandar,Barakah,Barir,Bashshar,"
-"Basil,Basim,Bassam,Bayezid,Bayhas,Bilal,Bishr,Boulos,Budail,Burhan,Bushr,"
-"Butrus,Dabir,Dani,Darwish,Daʿud,Dhakir,Dhakiy,Dhakwan,Dhul Fiqar,Dirar,Diya,"
-"Diya al-Din,Duqaq,Fadi,Fadil,Fadl,Fadl Allah,Fahd,Fahad,Fahmi,Faisal,Faʿiz,"
-"Fakhir,Fakhr al-Din,Fakhri,Fakih,Falah,Falih,Faraj,Farhan,Farid,Fariq,Fariq,"
-"Faris,Faruq,Fath,Fathi,Fatih,Fatin,Fawwaz,Fawzan,Fawzi,Fayyad,Ferran,Fida,"
-"Fikri,Firas,Fuʿad,Fudail,Gamal,Ghayth,Ghali,Ghalib,Ghanim,Ghassan,Ghawth,"
-"Ghazwan,Ghiyath,Habbab,Habib,Haddad,Hadi,Hafiz,Hakem,Hakim,Halim,Hamal,Hamas,"
-"Hamdan,Hamdi,Hamid,Hamim,Hamzah,Hana,Hanaʾi,Hanbal,Hani,Hanif,Hannad,Haris,"
-"Harith,Harun,Hashim,Hassan,Hatim,Haydar,Haytham,Hayyan,Hazim,Hilal,Hilmi,"
-"Hisham,Hud,Hudad,Hudhafah,Hudhayfah,Humam,Hussein,Husam,Husam al-Din,Ibrahim,"
-"ʿId,Idris,Ihsan,Ihtisham,ʿIkrimah,Ilias,ʿImad,Imad al-Din,Imran,Imtiyaz,"
-"Inʿam,Iqbal,ʿIrfan,ʿIsa,ʿIsam,Ishaq,Ismaʿil,Iyad,Iyas,Izz al-Din,Jabbar,Jabr,"
-"Jabir,Jad Allah,Jaʿfar,Jal,Jalal,Jalal al-Din,Jalil,Jamal,Jamal al-Din,Jamil,"
-"Jarir,Jasim,Jaul,Jaun,Jawad,Jawdah,Jawhar,Jibran,Jibril,Jubair,Jul,Jumah,"
-"Junayd,Juwain,Kadar,Kadin,Kadir,Kahil,Kaliq,Kamal,Kamil,Karam,Kardal,Karif,"
-"Karim,Kasib,Kasim,Katib,Kazim,Khalaf,Khaldun,Khalid,Khalil,Khalil al-Allah,"
-"Khalis,Khatib,Khair al-Din,Khairi,Khoury,Khulus,Khuzaymah,Kutaiba,Labib,"
-"Lablab,Latif,Layth,LuʿayLubayd,Luqman,Lut,Lutfi,Maʿd,Madani,Mahbub,Mahdi,"
-"Mahfuz,Mahir,Mahjub,Mahmud,Mahrus,Maimun,Majd,Majdy,Majd al-Din,Majid,Makin,"
-"Malik,Mamduh,Maʿmun,Maʿin,Mandhur,Mansur,Marghub,Marid,Maʿruf,Marwan,Marzuq,"
-"Mashʿal,Mashhur,Masrur,Masʿud,Masun,Maysarah,Mazhar,Mazin,Mehmed,Mihran,"
-"Mihyar,Mikaʾil,Miqdad,Misbah,Mishʿal,Miyaz,Muʾadh,Muʾawiyah,Muʾayyad,Mubarak,"
-"Mubin,Mudar,Muddaththir,Mufid,Muflih,Muhab,Muhayr,Muhammad,Muhanna,Muhannad,"
-"Muhib,Muhibb,Muhsin,Muhtadi,Muhyi al-Din,Muʿin,Muʿizz,Mujab,Mujahid,Mukarram,"
-"Mukhlis,Mukhtar,Mulham,Mulhim,Muʿmmar,Muʿmin,Mumtaz,Munahid,Mundhir,Munib,"
-"Munif,Munir,Muʿnis,Munjid,Munsif,Muntasir,Murad,Murid,Murshid,Murtada,Musa,"
-"Musʿab,Musaʿid,Mushtaq,Muslih,Muslim,Mutafa,Mutaʾ,Muʿtasim,Mutawalli,Muʿtazz,"
-"Muthanna,Muti,Muwaffaq,Muyassar,Muzaffar,Mussammil,Nabhan,Nabighah,Nabih,"
-"Nabil,Nadhir,Nadim,Nadir,Nafiʾ,Nahid,Naʾil,Naʾim,Naji,Najib,Najid,Najjar,"
-"Najm al-Din,Naʿaman,Namir,Nashʿah,Nashʿat,Nashwan,Nasib,Nasih,Nasim,Nasir,"
-"Nasir al-Din,Nasr,Nasri,Nasuh,Nawaf,Nawfal,Nayif,Nazih,Nazim,Nazmi,Nibras,"
-"Nidal,Nijad,Nimr,Nizar,Nuʿaym,Nuh,Nuhayd,Numair,Nuʿman,Nur al-Din,Nuri,"
-"Nusrah,Nusrat,Omar,Orhan,Osman,Qasim,Qays,Qudamah,Qusay,Qatadah,Qutaybah,"
-"Qutb,Qutuz,Rabah,Rabi,Radi,Rafi,Rafid,Rafiq,Raghib,Rahman,Raʿid,Raʿif,Rais,"
-"Rajaa,Rajab,Raji,Rajih,Rakin,Rami,Ramih,Ramiz,Ramzi,Rani,Rashad,Rashid,Rasil,"
-"Rasin,Rasmi,Rasul,Ratib,Raʿuf,Rayhan,Rayyan,Razin,Ridha,Ridwan,Rihab,Riyad,"
-"Rizq,Ruhi,Rushd,Rushdi,Ruwayd,Saad,Saʿadah,Sab,Sabih,Sabir,Sabri,Saʿd,Saʿd "
-"al-Din,Sadad,Sadid,Sadiq,Saʿdun,Saʿid,Safi,Safiy,Safiy al-Din,Safuh,Safwah,"
-"Safwat,Safwan,Sahib,Sahir,Sahl,Saʾib,Saif,Saif al-Din,Sajid,Sajjad,Sakhr,"
-"Salah,Salah al-Din,Salamah,Salih,Salim,Salman,Sami,Samih,Samir,Samman,Saqr,"
-"Sariyah,Sati,Saud,Sayyid,Shaʿban,Shadi,Shadin,Shafi,Shafiq,Shahid,Shahin,"
-"Shahir,Shakib,Shakir,Shams al-Din,Shamal,Shamil,Shamim,Sharaf,Sharif,Shawqi,"
-"Shihab,Shihab al-Din,Shihad,Shuʿayb,Shukri,Shumayl,Siddiq,Sinan,Siraj,Siraj "
-"al-Din,Sofian,Subhi,Sufyan,Suhayb,Suhayl,Suhaym,Sulaiman,Sumrah,Suraqah,"
-"Suʿud,Tahir,Tahsin,Taym Allah,Taj,Taj al-Din,Talal,Talib,Tamim,Tamir,Tamam,"
-"Tammam,Taqiy,Tarif,Tariq,Taslim,Tawfiq,Tawhid,Taymullah,Taysir,Tayyib,Thabit,"
-"Thamir,Thaqib,Thawab,Thawban,ʿUbaidah,Ubaid,Ubayy,ʿUdayl,ʿUday,ʿUmar,Umarah,"
-"Umair,ʾaUrwah,Usaym,Usama,ʿUtbah,Uthal,Uthman,Waddah,Wadi,Wadid,Wafiq,Wahab,"
-"Wahhab,Wahid,Waʾil,Wajdi,Wajid,Wajih,Wakil,Walid,Walif,Waliy Allah,Waliy al-"
-"Din,Waqar,Waqqas,Ward,Wasif,Wasil,Wasim,Wazir,Yahya,Yaman,Yaʿqub,Yasar,Yasin,"
-"Yasir,Yazan,Yazid,Yunus,Yushua,Yusri,Yusuf,Zafar,Zafir,Zahid,Zahir,Zayd,Zaim,"
-"Zayn,Zarif,Zakarriya,Zaki,Zakwan,Ziyad,Zubayr,Zuhayr"
+"Aban,Abbas,Abbud,Abdul-ʿAdl,Abdul-Ahad,Abdul-Alim,Abdul-Aliyy,Abdul-"
+"Azim,Abdul-Aziz,Abdul-Badi,Abdul-Baʿith,Abdul-Baqi,Abdul-Bari,Abdul-"
+"Barr,Abdul-Basir,Abdul-Basit,Abdul-Fattah,Abdul-Ghaffar,Abdul-Ghafur,Abdul-"
+"Ghani,Abdul-Hadi,Abdul-Hafiz,Abdul-Hakam,Abdul-Hakim,Abdul-Halim,Abdul-"
+"Hamid,Abdul-Haqq,Abdul-Hasib,Abdul-Hayy,Abdul-Jabbar,Abdul-Jalil,Abdul-"
+"Karim,Abdul-Khabir,Abdul-Khaliq,Abdul-Latif,Abdul-Malik,Abdul-Majid,Abdul-"
+"Matin,Abdul-Mubdiʾ,Abdul-Mughni,Abdul-Muhaimin,Abdul-Muhsi,Abdul-Muhyi,Abdul-"
+"Muʿid,Abdul-Muʿizz,Abdul-Mujib,Abdul-Mumin,Abdul-Muqaddim,Abdul-"
+"Muqtadir,Abdul-Musawwir,Abdul-Mutaʿal,Abdul-Nafi,Abdul-Nasser,Abdul-"
+"Nasir,Abdul-Nur,Abdul-Qadir,Abdul-Qahhar,Abdul-Qawi,Abdul-Qayyum,Abdul-"
+"Quddus,Abdul-Rafi,Abdul-Rahim,Abdul-Rahman,Abdul-Rashid,Abdul-Raʿuf,Abdul-"
+"Razzaq,Abdul-Shakur,Abdul-Tawwab,Abdul-Wadud,Abdul-Wahhab,Abdul-Wahid,Abdul-"
+"Wajid,Abdul-Wakil,Abdul-Wali,Abdul-Waliy,Abdul-Warith,Abdul-"
+"Zahir,Abdullah,ʿAbid,ʿAbidin,Abu Bakr,Aby al-"
+"Khayr,Adil,Adham,Adib,ʿAdli,ʿAdnan,ʿAfif,Ahmad,ʿAjib,ʿAkif,Akil,Akram,Alaʾ,Alaʾ "
+"al-Din,Alʿ Abbas,Aladdin,al-Bara,al-Hakam,al-"
+"Harith,Alhasan,Alhusain,Ali,Alim,Almahdi,al-Safi,Altaf,Altair,al-Tayyib,al-"
+"Tijani,al-"
+"Tufail,Amid,ʿAmid,Amin,Amir,ʿAmir,Amjad,ʿAmmar,ʿAmro,Anas,Anis,ʿAntarah,Anwar,ʿAqil,Arfan,Arif,ʿArif,Asad,Asʿad,Asadel,Ashraf,Asif,ʿAsim,Aswad,Ataʿ,Ataʿ "
+"Allah,Ataʿ al-"
+"Rahman,Athil,Athir,ʿAtif,ʿAwad,ʿAwf,Aws,Awwab,Ayham,Ayman,Ayser,Ayyub,Aza,ʿAzab,Azhar,Azim,ʿAziz,ʿAzzam,Badi,Badi "
+"al-Zaman,Badr,Badr al-Din,Badri,Bahaʿ,Bahiyy al-"
+"Din,Bahij,Bahir,Bakr,Baligh,Bandar,Barakah,Barir,Bashshar,Basil,Basim,Bassam,Bayezid,Bayhas,Bilal,Bishr,Boulos,Budail,Burhan,Bushr,Butrus,Dabir,Dani,Darwish,Daʿud,Dhakir,Dhakiy,Dhakwan,Dhul "
+"Fiqar,Dirar,Diya,Diya al-Din,Duqaq,Fadi,Fadil,Fadl,Fadl "
+"Allah,Fahd,Fahad,Fahmi,Faisal,Faʿiz,Fakhir,Fakhr al-"
+"Din,Fakhri,Fakih,Falah,Falih,Faraj,Farhan,Farid,Fariq,Fariq,Faris,Faruq,Fath,Fathi,Fatih,Fatin,Fawwaz,Fawzan,Fawzi,Fayyad,Ferran,Fida,Fikri,Firas,Fuʿad,Fudail,Gamal,Ghayth,Ghali,Ghalib,Ghanim,Ghassan,Ghawth,Ghazwan,Ghiyath,Habbab,Habib,Haddad,Hadi,Hafiz,Hakem,Hakim,Halim,Hamal,Hamas,Hamdan,Hamdi,Hamid,Hamim,Hamzah,Hana,Hanaʾi,Hanbal,Hani,Hanif,Hannad,Haris,Harith,Harun,Hashim,Hassan,Hatim,Haydar,Haytham,Hayyan,Hazim,Hilal,Hilmi,Hisham,Hud,Hudad,Hudhafah,Hudhayfah,Humam,Hussein,Husam,Husam "
+"al-Din,Ibrahim,ʿId,Idris,Ihsan,Ihtisham,ʿIkrimah,Ilias,ʿImad,Imad al-"
+"Din,Imran,Imtiyaz,Inʿam,Iqbal,ʿIrfan,ʿIsa,ʿIsam,Ishaq,Ismaʿil,Iyad,Iyas,Izz "
+"al-Din,Jabbar,Jabr,Jabir,Jad Allah,Jaʿfar,Jal,Jalal,Jalal al-"
+"Din,Jalil,Jamal,Jamal al-"
+"Din,Jamil,Jarir,Jasim,Jaul,Jaun,Jawad,Jawdah,Jawhar,Jibran,Jibril,Jubair,Jul,Jumah,Junayd,Juwain,Kadar,Kadin,Kadir,Kahil,Kaliq,Kamal,Kamil,Karam,Kardal,Karif,Karim,Kasib,Kasim,Katib,Kazim,Khalaf,Khaldun,Khalid,Khalil,Khalil "
+"al-Allah,Khalis,Khatib,Khair al-"
+"Din,Khairi,Khoury,Khulus,Khuzaymah,Kutaiba,Labib,Lablab,Latif,Layth,LuʿayLubayd,Luqman,Lut,Lutfi,Maʿd,Madani,Mahbub,Mahdi,Mahfuz,Mahir,Mahjub,Mahmud,Mahrus,Maimun,Majd,Majdy,Majd "
+"al-"
+"Din,Majid,Makin,Malik,Mamduh,Maʿmun,Maʿin,Mandhur,Mansur,Marghub,Marid,Maʿruf,Marwan,Marzuq,Mashʿal,Mashhur,Masrur,Masʿud,Masun,Maysarah,Mazhar,Mazin,Mehmed,Mihran,Mihyar,Mikaʾil,Miqdad,Misbah,Mishʿal,Miyaz,Muʾadh,Muʾawiyah,Muʾayyad,Mubarak,Mubin,Mudar,Muddaththir,Mufid,Muflih,Muhab,Muhayr,Muhammad,Muhanna,Muhannad,Muhib,Muhibb,Muhsin,Muhtadi,Muhyi "
+"al-"
+"Din,Muʿin,Muʿizz,Mujab,Mujahid,Mukarram,Mukhlis,Mukhtar,Mulham,Mulhim,Muʿmmar,Muʿmin,Mumtaz,Munahid,Mundhir,Munib,Munif,Munir,Muʿnis,Munjid,Munsif,Muntasir,Murad,Murid,Murshid,Murtada,Musa,Musʿab,Musaʿid,Mushtaq,Muslih,Muslim,Mutafa,Mutaʾ,Muʿtasim,Mutawalli,Muʿtazz,Muthanna,Muti,Muwaffaq,Muyassar,Muzaffar,Mussammil,Nabhan,Nabighah,Nabih,Nabil,Nadhir,Nadim,Nadir,Nafiʾ,Nahid,Naʾil,Naʾim,Naji,Najib,Najid,Najjar,Najm "
+"al-Din,Naʿaman,Namir,Nashʿah,Nashʿat,Nashwan,Nasib,Nasih,Nasim,Nasir,Nasir "
+"al-"
+"Din,Nasr,Nasri,Nasuh,Nawaf,Nawfal,Nayif,Nazih,Nazim,Nazmi,Nibras,Nidal,Nijad,Nimr,Nizar,Nuʿaym,Nuh,Nuhayd,Numair,Nuʿman,Nur "
+"al-"
+"Din,Nuri,Nusrah,Nusrat,Omar,Orhan,Osman,Qasim,Qays,Qudamah,Qusay,Qatadah,Qutaybah,Qutb,Qutuz,Rabah,Rabi,Radi,Rafi,Rafid,Rafiq,Raghib,Rahman,Raʿid,Raʿif,Rais,Rajaa,Rajab,Raji,Rajih,Rakin,Rami,Ramih,Ramiz,Ramzi,Rani,Rashad,Rashid,Rasil,Rasin,Rasmi,Rasul,Ratib,Raʿuf,Rayhan,Rayyan,Razin,Ridha,Ridwan,Rihab,Riyad,Rizq,Ruhi,Rushd,Rushdi,Ruwayd,Saad,Saʿadah,Sab,Sabih,Sabir,Sabri,Saʿd,Saʿd "
+"al-Din,Sadad,Sadid,Sadiq,Saʿdun,Saʿid,Safi,Safiy,Safiy al-"
+"Din,Safuh,Safwah,Safwat,Safwan,Sahib,Sahir,Sahl,Saʾib,Saif,Saif al-"
+"Din,Sajid,Sajjad,Sakhr,Salah,Salah al-"
+"Din,Salamah,Salih,Salim,Salman,Sami,Samih,Samir,Samman,Saqr,Sariyah,Sati,Saud,Sayyid,Shaʿban,Shadi,Shadin,Shafi,Shafiq,Shahid,Shahin,Shahir,Shakib,Shakir,Shams "
+"al-Din,Shamal,Shamil,Shamim,Sharaf,Sharif,Shawqi,Shihab,Shihab al-"
+"Din,Shihad,Shuʿayb,Shukri,Shumayl,Siddiq,Sinan,Siraj,Siraj al-"
+"Din,Sofian,Subhi,Sufyan,Suhayb,Suhayl,Suhaym,Sulaiman,Sumrah,Suraqah,Suʿud,Tahir,Tahsin,Taym "
+"Allah,Taj,Taj al-"
+"Din,Talal,Talib,Tamim,Tamir,Tamam,Tammam,Taqiy,Tarif,Tariq,Taslim,Tawfiq,Tawhid,Taymullah,Taysir,Tayyib,Thabit,Thamir,Thaqib,Thawab,Thawban,ʿUbaidah,Ubaid,Ubayy,ʿUdayl,ʿUday,ʿUmar,Umarah,Umair,ʾaUrwah,Usaym,Usama,ʿUtbah,Uthal,Uthman,Waddah,Wadi,Wadid,Wafiq,Wahab,Wahhab,Wahid,Waʾil,Wajdi,Wajid,Wajih,Wakil,Walid,Walif,Waliy "
+"Allah,Waliy al-"
+"Din,Waqar,Waqqas,Ward,Wasif,Wasil,Wasim,Wazir,Yahya,Yaman,Yaʿqub,Yasar,Yasin,Yasir,Yazan,Yazid,Yunus,Yushua,Yusri,Yusuf,Zafar,Zafir,Zahid,Zahir,Zayd,Zaim,Zayn,Zarif,Zakarriya,Zaki,Zakwan,Ziyad,Zubayr,Zuhayr"
 msgstr ""
-"Абан,Аббас,Аббуд,Абдул-'Адл,Абдул-Ахад,Абдул-Алім,Абдул-Алійи,Абдул-Азім,"
-"Абдул-Азіз,Абдул-Баді,Абдул-Ба'ітх,Абдул-Баяі,Абдул-Барі,Абдул-Барр,Абдул-"
-"Басір,Абдул-Басіт,Абдул-Фаттах,Абдул-Гхаффар,Абдул-Гхафур,Абдул-Гхані,Абдул-"
-"Хаді,Абдул-Хафіз,Абдул-Хакам,Абдул-Хакім,Абдул-Халім,Абдул-Хамід,Абдул-Хаяя,"
-"Абдул-Хасіб,Абдул-Хайи,Абдул-Яббар,Абдул-Яліл,Абдул-Карім,Абдул-Кхабір,Абдул-"
-"Кхалія,Абдул-Латіф,Абдул-Малік,Абдул-Майід,Абдул-Матін,Абдул-Мубді',Абдул-"
-"Мугхні,Абдул-Мухаімін,Абдул-Мухсі,Абдул-Мухйі,Абдул-Му'ід,Абдул-Му'ізз,Абдул-"
-"Муйіб,Абдул-Мумін,Абдул-Муяаддім,Абдул-Муятадір,Абдул-Мусаввір,Абдул-Мута'ал,"
-"Абдул-Нафі,Абдул-Нассер,Абдул-Насір,Абдул-Нур,Абдул-Яадір,Абдул-Яаххар,Абдул-"
-"Яаві,Абдул-Яаюм,Абдул-Яуддус,Абдул-Рафі,Абдул-Рахім,Абдул-Рахман,Абдул-Рашід,"
-"Абдул-Ра'уф,Абдул-Раззая,Абдул-Шакур,Абдул-Тавваб,Абдул-Вадуд,Абдул-Ваххаб,"
-"Абдул-Вахід,Абдул-Вайід,Абдул-Вакіл,Абдул-Валі,Абдул-Валій,Абдул-Варітх,"
-"Абдул-Захір,Абдуллах,'Абід,'Абідін,Абу Бакр,Аби ал-Кхайр,Аділ,Адхам,"
-"Адіб,'Адлі,'Аднан,'Афіф,Ахмад,'Айіб,'Акіф,Акіл,Акрам,Ала',Ала' ал-Дін,Ал' "
-"Аббас,Аладдін,ал-Бара,ал-Хакам,ал-Харітх,Алхасан,Алхусаін,Алі,Алім,Алмахді,"
-"ал-Сафі,Алтаф,Алтаір,ал-Тайіб,ал-Тіяні,ал-Туфаіл,Амід,'Амід,Амін,Амір,'Амір,"
-"Амяд,'Аммар,'Амро,Анас,Аніс,'Антарах,Анвар,'Аяіл,Арфан,Аріф,'Аріф,Асад,Ас'ад,"
-"Асадел,Ашраф,Асіф,'Асім,Асвад,Ата',Ата' Аллах,Ата' ал-Рахман,Атхіл,"
-"Атхір,'Атіф,'Авад,'Авф,Авс,Авваб,Айхам,Айман,Айсер,Айюб,Аза,'Азаб,Ажар,"
-"Азім,'Азіз,'Аззам,Баді,Баді ал-Заман,Бадр,Бадр ал-Дін,Бадрі,Баха',Бахійи ал-"
-"Дін,Бахій,Бахір,Бакр,Бакрі,Балігх,Бандар,Бараках,Барір,Башшар,Басіл,Басім,"
-"Бассам,Байезід,Байхас,Білал,Бішр,Боулос,Будаіл,Бурхан,Бушр,Бутрус,Дабір,Дані,"
-"Дарвіш,Да'уд,Дхакір,Дхакій,Дхакван,Дхул Фіяар,Дірар,Дія,Дія ал-Дін,Дуяая,"
-"Фаді,Фаділ,Фадл,Фадл Аллах,Фахд,Фахад,Фахмі,Фаісал,Фа'із,Факхір,Факхр ал-Дін,"
-"Факхрі,Факіх,Фалах,Фаліх,Фарай,Фархан,Фарід,Фарія,Фарія,Фаріс,Фаруя,Фатх,"
-"Фатхі,Фатіх,Фатін,Фавваз,Фавзан,Фавзі,Файяд,Ферран,Фіда,Фікрі,Фірас,Фу'ад,"
-"Фудаіл,Гамал,Гхайтх,Гхалі,Гхаліб,Гханім,Гхассан,Гхавтх,Гхазван,Гхіятх,Хаббаб,"
-"Хабіб,Хаддад,Хаді,Хафіз,Хакем,Хакім,Халім,Хамал,Хамас,Хамдан,Хамді,Хамід,"
-"Хамім,Хамзах,Хана,Хана'і,Ханбал,Хані,Ханіф,Ханнад,Харіс,Харітх,Харун,Хашім,"
-"Хассан,Хатім,Хайдар,Хайтхам,Хайян,Хазім,Хілал,Хілмі,Хішам,Худ,Худад,Худхафах,"
-"Худхайфах,Хумам,Хуссеін,Хусам,Хусам ал-Дін,Ібрахім,'ід,Ідріс,Іхсан,"
-"Іхтішам,'ікрімах,Іліас,'імад,Імад ал-Дін,Імран,Імтіяз,Ін'ам,"
-"Іябал,'ірфан,'іса,'ісам,Ішая,Ісма'іл,Іяд,Іяс,Ізз ал-Дін,Яббар,Ябр,Ябір,Яд "
-"Аллах,Я'фар,Ял,Ялал,Ялал ал-Дін,Яліл,Ямал,Ямал ал-Дін,Яміл,Ярір,Ясім,Яул,Яун,"
-"Явад,Явдах,Явхар,Йібран,Йібріл,Юбаір,Юл,Юмах,Юнайд,Юваін,Кадар,Кадін,Кадір,"
-"Кахіл,Калія,Камал,Каміл,Карам,Кардал,Каріф,Карім,Касіб,Касім,Катіб,Казім,"
-"Кхалаф,Кхалдун,Кхалід,Кхаліл,Кхаліл ал-Аллах,Кхаліс,Кхатіб,Кхаір ал-Дін,"
-"Кхаірі,Кхоури,Кхулус,Кхузаймах,Кутаіба,Лабіб,Лаблаб,Латіф,Лайтх,Лу'айЛубайд,"
-"Луяман,Лут,Лутфі,Ма'д,Мадані,Махбуб,Махді,Махфуз,Махір,Махюб,Махмуд,Махрус,"
-"Маімун,Майд,Майдй,Майд ал-Дін,Майід,Макін,Малік,Мамдух,Ма'мун,Ма'ін,Мандхур,"
-"Мансур,Маргхуб,Марід,Ма'руф,Марван,Марзуя,Маш'ал,Мавур,Масрур,Мас'уд,Масун,"
-"Майсарах,Мажар,Мазін,Мехмед,Міхран,Міхяр,Міка'іл,Міядад,Місбах,Міш'ал,Міяз,"
-"Му'адх,Му'авіях,Му'айяд,Мубарак,Мубін,Мудар,Муддатхтхір,Муфід,Муфліх,Мухаб,"
-"Мухайр,Мухаммад,Муханна,Муханнад,Мухіб,Мухібб,Мухсін,Мухтаді,Мухйі ал-Дін,"
-"Му'ін,Му'ізз,Муяб,Муяхід,Мукаррам,Мукхліс,Мукхтар,Мулхам,Мулхім,Му'ммар,"
-"Му'мін,Мумтаз,Мунахід,Мундхір,Муніб,Муніф,Мунір,Му'ніс,Мунйід,Мунсіф,"
-"Мунтасір,Мурад,Мурід,Муршід,Муртада,Муса,Мус'аб,Муса'ід,Муштая,Мусліх,Муслім,"
-"Мутафа,Мута',Му'тасім,Мутаваллі,Му'тазз,Мутханна,Муті,Муваффая,Муяссар,"
-"Музаффар,Муссамміл,Набхан,Набігхах,Набіх,Набіл,Надхір,Надім,Надір,Нафі',"
-"Нахід,На'іл,На'ім,Найі,Найіб,Найід,Найяр,Найм ал-Дін,На'аман,Намір,Наш'ах,"
-"Наш'ат,Нашван,Насіб,Насіх,Насім,Насір,Насір ал-Дін,Наср,Насрі,Насух,Наваф,"
-"Навфал,Найіф,Назіх,Назім,Назмі,Нібрас,Нідал,Ніяд,Німр,Нізар,Ну'айм,Нух,"
-"Нухайд,Нумаір,Ну'ман,Нур ал-Дін,Нурі,Нусрах,Нусрат,Омар,Орхан,Осман,Яасім,"
-"Яайс,Яудамах,Яусай,Яатадах,Яутайбах,Яутб,Яутуз,Рабах,Рабі,Раді,Рафі,Рафід,"
-"Рафія,Рагхіб,Рахман,Ра'ід,Ра'іф,Раіс,Раяа,Раяб,Райі,Райіх,Ракін,Рамі,Раміх,"
-"Раміз,Рамзі,Рані,Рашад,Рашід,Расіл,Расін,Расмі,Расул,Ратіб,Ра'уф,Райхан,"
-"Райян,Разін,Рідха,Рідван,Ріхаб,Ріяд,Різя,Рухі,Рушд,Рушді,Рувайд,Саад,Са'адах,"
-"Саб,Сабіх,Сабір,Сабрі,Са'д,Са'д ал-Дін,Садад,Садід,Садія,Са'дун,Са'ід,Сафі,"
-"Сафій,Сафій ал-Дін,Сафух,Сафвах,Сафват,Сафван,Сахіб,Сахір,Сахл,Са'іб,Саіф,"
-"Саіф ал-Дін,Сайід,Сайяд,Сакхр,Салах,Салах ал-Дін,Саламах,Саліх,Салім,Салман,"
-"Самі,Саміх,Самір,Самман,Саяр,Саріях,Саті,Сауд,Сайід,Ша'бан,Шаді,Шадін,Шафі,"
-"Шафія,Шахід,Шахін,Шахір,Шакіб,Шакір,Шамс ал-Дін,Шамал,Шаміл,Шамім,Шараф,"
-"Шаріф,Шавяі,Шіхаб,Шіхаб ал-Дін,Шіхад,Шу'айб,Шукрі,Шумайл,Сіддія,Сінан,Сірай,"
-"Сірай ал-Дін,Софіан,Субхі,Суфян,Сухайб,Сухайл,Сухайм,Сулаіман,Сумрах,Сураяах,"
-"Су'уд,Тахір,Тахсін,Тайм Аллах,Тай,Тай ал-Дін,Талал,Таліб,Тамім,Тамір,Тамам,"
-"Таммам,Таяій,Таріф,Тарія,Таслім,Тавфія,Тавхід,Таймуллах,Тайсір,Тайіб,Тхабіт,"
-"Тхамір,Тхаяіб,Тхаваб,Тхавбан,'Убаідах,Убаід,Убайі,'Удайл,'Удай,'Умар,Умарах,"
-"Умаір,'аУрвах,Усайм,Усама,'Утбах,Утхал,Утхман,Ваддах,Ваді,Вадід,Вафія,Вахаб,"
-"Ваххаб,Вахід,Ва'іл,Вайді,Вайід,Вайіх,Вакіл,Валід,Валіф,Валій Аллах,Валій ал-"
-"Дін,Ваяар,Ваяяас,Вард,Васіф,Васіл,Васім,Вазір,Яхя,Яман,Я'яуб,Ясар,Ясін,Ясір,"
-"Язан,Язід,Юнус,Юшуа,Юсрі,Юсуф,Зафар,Зафір,Захід,Захір,Зайд,Заім,Зайн,Заріф,"
-"Закаррія,Закі,Закван,Зіяд,Зубайр,Зухайр"
+"Абан,Аббас,Аббуд,Абдул-'Адл,Абдул-Ахад,Абдул-Алім,Абдул-Алійи,Абдул-"
+"Азім,Абдул-Азіз,Абдул-Баді,Абдул-Ба'ітх,Абдул-Баяі,Абдул-Барі,Абдул-"
+"Барр,Абдул-Басір,Абдул-Басіт,Абдул-Фаттах,Абдул-Гхаффар,Абдул-Гхафур,Абдул-"
+"Гхані,Абдул-Хаді,Абдул-Хафіз,Абдул-Хакам,Абдул-Хакім,Абдул-Халім,Абдул-"
+"Хамід,Абдул-Хаяя,Абдул-Хасіб,Абдул-Хайи,Абдул-Яббар,Абдул-Яліл,Абдул-"
+"Карім,Абдул-Кхабір,Абдул-Кхалія,Абдул-Латіф,Абдул-Малік,Абдул-Майід,Абдул-"
+"Матін,Абдул-Мубді',Абдул-Мугхні,Абдул-Мухаімін,Абдул-Мухсі,Абдул-Мухйі,Абдул-"
+"Му'ід,Абдул-Му'ізз,Абдул-Муйіб,Абдул-Мумін,Абдул-Муяаддім,Абдул-"
+"Муятадір,Абдул-Мусаввір,Абдул-Мута'ал,Абдул-Нафі,Абдул-Нассер,Абдул-"
+"Насір,Абдул-Нур,Абдул-Яадір,Абдул-Яаххар,Абдул-Яаві,Абдул-Яаюм,Абдул-"
+"Яуддус,Абдул-Рафі,Абдул-Рахім,Абдул-Рахман,Абдул-Рашід,Абдул-Ра'уф,Абдул-"
+"Раззая,Абдул-Шакур,Абдул-Тавваб,Абдул-Вадуд,Абдул-Ваххаб,Абдул-Вахід,Абдул-"
+"Вайід,Абдул-Вакіл,Абдул-Валі,Абдул-Валій,Абдул-Варітх,Абдул-"
+"Захір,Абдуллах,'Абід,'Абідін,Абу Бакр,Аби ал-"
+"Кхайр,Аділ,Адхам,Адіб,'Адлі,'Аднан,'Афіф,Ахмад,'Айіб,'Акіф,Акіл,Акрам,Ала',Ала' "
+"ал-Дін,Ал' Аббас,Аладдін,ал-Бара,ал-Хакам,ал-"
+"Харітх,Алхасан,Алхусаін,Алі,Алім,Алмахді,ал-Сафі,Алтаф,Алтаір,ал-Тайіб,ал-"
+"Тіяні,ал-"
+"Туфаіл,Амід,'Амід,Амін,Амір,'Амір,Амяд,'Аммар,'Амро,Анас,Аніс,'Антарах,Анвар,'Аяіл,Арфан,Аріф,'Аріф,Асад,Ас'ад,Асадел,Ашраф,Асіф,'Асім,Асвад,Ата',Ата' "
+"Аллах,Ата' ал-"
+"Рахман,Атхіл,Атхір,'Атіф,'Авад,'Авф,Авс,Авваб,Айхам,Айман,Айсер,Айюб,Аза,'Азаб,Ажар,Азім,'Азіз,'Аззам,Баді,Баді "
+"ал-Заман,Бадр,Бадр ал-Дін,Бадрі,Баха',Бахійи ал-"
+"Дін,Бахій,Бахір,Бакр,Бакрі,Балігх,Бандар,Бараках,Барір,Башшар,Басіл,Басім,Бассам,Байезід,Байхас,Білал,Бішр,Боулос,Будаіл,Бурхан,Бушр,Бутрус,Дабір,Дані,Дарвіш,Да'уд,Дхакір,Дхакій,Дхакван,Дхул "
+"Фіяар,Дірар,Дія,Дія ал-Дін,Дуяая,Фаді,Фаділ,Фадл,Фадл "
+"Аллах,Фахд,Фахад,Фахмі,Фаісал,Фа'із,Факхір,Факхр ал-"
+"Дін,Факхрі,Факіх,Фалах,Фаліх,Фарай,Фархан,Фарід,Фарія,Фарія,Фаріс,Фаруя,Фатх,Фатхі,Фатіх,Фатін,Фавваз,Фавзан,Фавзі,Файяд,Ферран,Фіда,Фікрі,Фірас,Фу'ад,Фудаіл,Гамал,Гхайтх,Гхалі,Гхаліб,Гханім,Гхассан,Гхавтх,Гхазван,Гхіятх,Хаббаб,Хабіб,Хаддад,Хаді,Хафіз,Хакем,Хакім,Халім,Хамал,Хамас,Хамдан,Хамді,Хамід,Хамім,Хамзах,Хана,Хана'і,Ханбал,Хані,Ханіф,Ханнад,Харіс,Харітх,Харун,Хашім,Хассан,Хатім,Хайдар,Хайтхам,Хайян,Хазім,Хілал,Хілмі,Хішам,Худ,Худад,Худхафах,Худхайфах,Хумам,Хуссеін,Хусам,Хусам "
+"ал-Дін,Ібрахім,'ід,Ідріс,Іхсан,Іхтішам,'ікрімах,Іліас,'імад,Імад ал-"
+"Дін,Імран,Імтіяз,Ін'ам,Іябал,'ірфан,'іса,'ісам,Ішая,Ісма'іл,Іяд,Іяс,Ізз ал-"
+"Дін,Яббар,Ябр,Ябір,Яд Аллах,Я'фар,Ял,Ялал,Ялал ал-Дін,Яліл,Ямал,Ямал ал-"
+"Дін,Яміл,Ярір,Ясім,Яул,Яун,Явад,Явдах,Явхар,Йібран,Йібріл,Юбаір,Юл,Юмах,Юнайд,Юваін,Кадар,Кадін,Кадір,Кахіл,Калія,Камал,Каміл,Карам,Кардал,Каріф,Карім,Касіб,Касім,Катіб,Казім,Кхалаф,Кхалдун,Кхалід,Кхаліл,Кхаліл "
+"ал-Аллах,Кхаліс,Кхатіб,Кхаір ал-"
+"Дін,Кхаірі,Кхоури,Кхулус,Кхузаймах,Кутаіба,Лабіб,Лаблаб,Латіф,Лайтх,Лу'айЛубайд,Луяман,Лут,Лутфі,Ма'д,Мадані,Махбуб,Махді,Махфуз,Махір,Махюб,Махмуд,Махрус,Маімун,Майд,Майдй,Майд "
+"ал-"
+"Дін,Майід,Макін,Малік,Мамдух,Ма'мун,Ма'ін,Мандхур,Мансур,Маргхуб,Марід,Ма'руф,Марван,Марзуя,Маш'ал,Мавур,Масрур,Мас'уд,Масун,Майсарах,Мажар,Мазін,Мехмед,Міхран,Міхяр,Міка'іл,Міядад,Місбах,Міш'ал,Міяз,Му'адх,Му'авіях,Му'айяд,Мубарак,Мубін,Мудар,Муддатхтхір,Муфід,Муфліх,Мухаб,Мухайр,Мухаммад,Муханна,Муханнад,Мухіб,Мухібб,Мухсін,Мухтаді,Мухйі "
+"ал-"
+"Дін,Му'ін,Му'ізз,Муяб,Муяхід,Мукаррам,Мукхліс,Мукхтар,Мулхам,Мулхім,Му'ммар,Му'мін,Мумтаз,Мунахід,Мундхір,Муніб,Муніф,Мунір,Му'ніс,Мунйід,Мунсіф,Мунтасір,Мурад,Мурід,Муршід,Муртада,Муса,Мус'аб,Муса'ід,Муштая,Мусліх,Муслім,Мутафа,Мута',Му'тасім,Мутаваллі,Му'тазз,Мутханна,Муті,Муваффая,Муяссар,Музаффар,Муссамміл,Набхан,Набігхах,Набіх,Набіл,Надхір,Надім,Надір,Нафі',Нахід,На'іл,На'ім,Найі,Найіб,Найід,Найяр,Найм "
+"ал-Дін,На'аман,Намір,Наш'ах,Наш'ат,Нашван,Насіб,Насіх,Насім,Насір,Насір ал-"
+"Дін,Наср,Насрі,Насух,Наваф,Навфал,Найіф,Назіх,Назім,Назмі,Нібрас,Нідал,Ніяд,Німр,Нізар,Ну'айм,Нух,Нухайд,Нумаір,Ну'ман,Нур "
+"ал-"
+"Дін,Нурі,Нусрах,Нусрат,Омар,Орхан,Осман,Яасім,Яайс,Яудамах,Яусай,Яатадах,Яутайбах,Яутб,Яутуз,Рабах,Рабі,Раді,Рафі,Рафід,Рафія,Рагхіб,Рахман,Ра'ід,Ра'іф,Раіс,Раяа,Раяб,Райі,Райіх,Ракін,Рамі,Раміх,Раміз,Рамзі,Рані,Рашад,Рашід,Расіл,Расін,Расмі,Расул,Ратіб,Ра'уф,Райхан,Райян,Разін,Рідха,Рідван,Ріхаб,Ріяд,Різя,Рухі,Рушд,Рушді,Рувайд,Саад,Са'адах,Саб,Сабіх,Сабір,Сабрі,Са'д,Са'д "
+"ал-Дін,Садад,Садід,Садія,Са'дун,Са'ід,Сафі,Сафій,Сафій ал-"
+"Дін,Сафух,Сафвах,Сафват,Сафван,Сахіб,Сахір,Сахл,Са'іб,Саіф,Саіф ал-"
+"Дін,Сайід,Сайяд,Сакхр,Салах,Салах ал-"
+"Дін,Саламах,Саліх,Салім,Салман,Самі,Саміх,Самір,Самман,Саяр,Саріях,Саті,Сауд,Сайід,Ша'бан,Шаді,Шадін,Шафі,Шафія,Шахід,Шахін,Шахір,Шакіб,Шакір,Шамс "
+"ал-Дін,Шамал,Шаміл,Шамім,Шараф,Шаріф,Шавяі,Шіхаб,Шіхаб ал-"
+"Дін,Шіхад,Шу'айб,Шукрі,Шумайл,Сіддія,Сінан,Сірай,Сірай ал-"
+"Дін,Софіан,Субхі,Суфян,Сухайб,Сухайл,Сухайм,Сулаіман,Сумрах,Сураяах,Су'уд,Тахір,Тахсін,Тайм "
+"Аллах,Тай,Тай ал-"
+"Дін,Талал,Таліб,Тамім,Тамір,Тамам,Таммам,Таяій,Таріф,Тарія,Таслім,Тавфія,Тавхід,Таймуллах,Тайсір,Тайіб,Тхабіт,Тхамір,Тхаяіб,Тхаваб,Тхавбан,'Убаідах,Убаід,Убайі,'Удайл,'Удай,'Умар,Умарах,Умаір,'аУрвах,Усайм,Усама,'Утбах,Утхал,Утхман,Ваддах,Ваді,Вадід,Вафія,Вахаб,Ваххаб,Вахід,Ва'іл,Вайді,Вайід,Вайіх,Вакіл,Валід,Валіф,Валій "
+"Аллах,Валій ал-"
+"Дін,Ваяар,Ваяяас,Вард,Васіф,Васіл,Васім,Вазір,Яхя,Яман,Я'яуб,Ясар,Ясін,Ясір,Язан,Язід,Юнус,Юшуа,Юсрі,Юсуф,Зафар,Зафір,Захід,Захір,Зайд,Заім,Зайн,Заріф,Закаррія,Закі,Закван,Зіяд,Зубайр,Зухайр"
 
 #: data/core/macros/names.cfg:145
 #, fuzzy
-#| msgid ""
-#| "Abiha,Afaf,A'isha,Ajda,Aliya,Amira,Ashraqat,Atikah,Azra,Boutheina,Bushra,"
-#| "Chaima,Cynthia,Dalal,Dalia,Eliana,Esma,Farida,Fatima,Feyrouz,Habiba,Hafsa,"
-#| "Hajra,Halima,Hamida,Hanifa,Havva,Hayat,Hessa,Ibtisam,Ibtissam,Inaam,"
-#| "Jamila,Jawahir,Jena,Jumana,Kareena,Karima,Katya,Khadija,Khairunnisa,"
-#| "Khawla,Khawlah,Lama,Lamia,Latifa,Layal,Layan,Leila,Lina,Lulwa,Madiha,Maha,"
-#| "Mahmuna,Mai,Malika,Marwa,Maryam,Maya,Maysoon,Melissa,Nadia,Nafisa,Nahla,"
-#| "Naila,Najat,Nasim,Nasrin,Nejla,Nezha,Niusha,Qistina,Rahima,Rana,Rashida,"
-#| "Reem,Ruqayya,Saadia,Sabiha,Safiya,Sahar,Saida,Sajida,Sakhra,Salma,Samira,"
-#| "Sarah,Shahd,Shatha,Sherine,Shumaila,Sumaya,Taslima,Umm,Yara,Yasmin,Zahra,"
-#| "Zakiya,Zaynab"
-msgid ""
-"Abiha,Afaf,A’isha,Ajda,Aliya,Amira,Ashraqat,Atikah,Azra,Boutheina,Bushra,"
-"Chaima,Dalia,Esma,Farida,Fatima,Feyrouz,Habiba,Hafsa,Hajra,Halima,Hamida,"
-"Hanifa,Havva,Hayat,Hessa,Ibtisam,Ibtissam,Inaam,Jamila,Jawahir,Jena,Jumana,"
-"Kareena,Karima,Katya,Khadija,Khairunnisa,Khawla,Khawlah,Lama,Latifa,Layal,"
-"Layan,Leila,Lina,Lulwa,Madiha,Maha,Mahmuna,Mai,Malika,Marwa,Maryam,Maya,"
-"Maysoon,Nadia,Nafisa,Nahla,Naila,Najat,Nasim,Nasrin,Nejla,Nezha,Niusha,"
-"Rahima,Rana,Rashida,Reem,Ruqayya,Saadia,Sabiha,Safiya,Sahar,Saida,Sajida,"
-"Sakhra,Salma,Samira,Sarah,Shahd,Shatha,Shumaila,Sumaya,Taslima,Umm,Yara,"
-"Yasmin,Zahra,Zakiya,Zaynab"
+#| msgid "Abiha,Afaf,A'isha,Ajda,Aliya,Amira,Ashraqat,Atikah,Azra,Boutheina,Bushra,Chaima,Cynthia,Dalal,Dalia,Eliana,Esma,Farida,Fatima,Feyrouz,Habiba,Hafsa,Hajra,Halima,Hamida,Hanifa,Havva,Hayat,Hessa,Ibtisam,Ibtissam,Inaam,Jamila,Jawahir,Jena,Jumana,Kareena,Karima,Katya,Khadija,Khairunnisa,Khawla,Khawlah,Lama,Lamia,Latifa,Layal,Layan,Leila,Lina,Lulwa,Madiha,Maha,Mahmuna,Mai,Malika,Marwa,Maryam,Maya,Maysoon,Melissa,Nadia,Nafisa,Nahla,Naila,Najat,Nasim,Nasrin,Nejla,Nezha,Niusha,Qistina,Rahima,Rana,Rashida,Reem,Ruqayya,Saadia,Sabiha,Safiya,Sahar,Saida,Sajida,Sakhra,Salma,Samira,Sarah,Shahd,Shatha,Sherine,Shumaila,Sumaya,Taslima,Umm,Yara,Yasmin,Zahra,Zakiya,Zaynab"
+msgid "Abiha,Afaf,A’isha,Ajda,Aliya,Amira,Ashraqat,Atikah,Azra,Boutheina,Bushra,Chaima,Dalia,Esma,Farida,Fatima,Feyrouz,Habiba,Hafsa,Hajra,Halima,Hamida,Hanifa,Havva,Hayat,Hessa,Ibtisam,Ibtissam,Inaam,Jamila,Jawahir,Jena,Jumana,Kareena,Karima,Katya,Khadija,Khairunnisa,Khawla,Khawlah,Lama,Latifa,Layal,Layan,Leila,Lina,Lulwa,Madiha,Maha,Mahmuna,Mai,Malika,Marwa,Maryam,Maya,Maysoon,Nadia,Nafisa,Nahla,Naila,Najat,Nasim,Nasrin,Nejla,Nezha,Niusha,Rahima,Rana,Rashida,Reem,Ruqayya,Saadia,Sabiha,Safiya,Sahar,Saida,Sajida,Sakhra,Salma,Samira,Sarah,Shahd,Shatha,Shumaila,Sumaya,Taslima,Umm,Yara,Yasmin,Zahra,Zakiya,Zaynab"
 msgstr ""
 "Абіха, Афаф, Аіша, Аджда, Алія, Аміра, Ашракат, Атіка, Азра, Бутейна, Бушра, "
 "Хайма, Синтія, Далал, Далія, Еліана, Есма, Фаріда, Фатіма, Фейруз, Хабіба, "
@@ -3142,39 +2627,9 @@ msgstr ""
 
 #: data/core/macros/names.cfg:179
 #, fuzzy
-#| msgid ""
-#| "Amprixta,Anexir,Anitraz,Arix,Axiz,Bzz’Kza,Chamil,Cleezi,Clezz,Fazzis,"
-#| "Fizztrax,Flixta,Flizzil,Frikes,Frizzle,Hasz,Heffez,Hertrazzir,Hesz,Hezzir,"
-#| "Hezzis,Hix,Inexis,Irix,Jezzix,Jizz,Kaliez,Kepzs,Kernix,Kersezz,Kertrasz,"
-#| "Kerx,Kerxenix,Kezz,Klexaz,Klezyx,Krarax,Krenarex,Krex,Krinex,Krisess,"
-#| "Laizix,Lazki,Lixeez,Merax,Mexiss,Moxanzz,Naxisz,Nix,Pekzs,Plaxis,Plesix,"
-#| "Presch,Sailik,Salanix,Salik,Sandix,Saprazz,Satras,Skalix,Skandix,Skazix,"
-#| "Skeely,Skeezix,Sklizle,Skrez,Slizilx,Sprizz,Ssexur,Ssizer,Ssorix,Sszasz,"
-#| "Sterizz,Talerez,Tarex,Tarnix,Tezzaz,Tirasch,Tirax,Tirix,Trezz,Venezz,"
-#| "Vriss,Waks,Xaffrasz,Xartrez,Xasz,Xaztex,Xerxix,Xirasz,Xirr,Xirtras,"
-#| "Xirtrez,Xirz,Zandler,Zedrix,Zilrix,Zizzasz,Zslap,Zzalkz,Zzupde"
-msgid ""
-"Amprixta,Anexir,Anitraz,Arix,Axiz,Bzz’Kza,Chamil,Cleezi,Clezz,Fazzis,"
-"Fizztrax,Flixta,Flizzil,Frikes,Frizzle,Hasz,Heffez,Hertrazzir,Hesz,Hezzir,"
-"Hezzis,Hix,Inexis,Irix,Jezzix,Kaliez,Kepzs,Kernix,Kersezz,Kertrasz,Kerx,"
-"Kerxenix,Kezz,Klexaz,Klezyx,Krarax,Krenarex,Krex,Krinex,Krisess,Laizix,Lazki,"
-"Lixeez,Merax,Mexiss,Moxanzz,Naxisz,Nix,Pekzs,Plaxis,Plesix,Presch,Sailik,"
-"Salanix,Salik,Sandix,Saprazz,Satras,Skalix,Skandix,Skazix,Skeely,Skeezix,"
-"Sklizle,Skrez,Slizilx,Sprizz,Ssizer,Ssorix,Sszasz,Sterizz,Talerez,Tarex,"
-"Tarnix,Tezzaz,Tirasch,Tirax,Tirix,Trezz,Venezz,Vriss,Waks,Xaffrasz,Xartrez,"
-"Xasz,Xaztex,Xerxix,Xirasz,Xirr,Xirtras,Xirtrez,Xirz,Zandler,Zedrix,Zilrix,"
-"Zizzasz,Zslap,Zzalkz,Zzupde"
-msgstr ""
-"Ампрікста,Анексір,Анітраз,Арікс,Аксіз,Бзз'Кза,Вакс,Венезз,Врайсс,Джайзз,"
-"Джеззікс,Зайлрікс,Зандлер,Зедрікс,Ззалксз,Ззупде,Зіззасз,Зслап,Зслап,Каліез,"
-"Кезз,Кепзс,Керкс,Керксенікс,Кернікс,Керсезз,Кертрасз,Клезз,Клезікс,Клезікс,"
-"Клізі,Крайнекс,Краракс,Крекс,Крісесс,Ксазтекс,Ксайрасз,Ксайрз,Ксайтрас,Ксасз,"
-"Ксаффрасз,Ксерксікс,Лазкі,Лейзікс,Ліксеез,Меракс,Моксанзз,Найкс,Наксісз,"
-"Пекзс,Плаксіс,Плесікс,Пресш,Саланікс,Салік,Сандікс,Сапразз,Сатрас,Сейлік,"
-"Скалікс,Скандікс,Скеезікс,Скілі,Склізл,Скрез,Слізлікс,Спрізз,Ссексур,Ссзасз,"
-"Ссізер,Ссорікс,Стерізз,Тайраш,Тайрікс,Тайрікс,Талерез,Тарекс,Тарікс,Теззаз,"
-"Трезз,Фаззіс,Фіззтракс,Фіззтракс,Флайкста,Фрайкес,Фріззл,Хайкс,Хасз,Хеззір,"
-"Хеззіс,Хертраззір,Хесз,Хеффез,Чаміл"
+#| msgid "Amprixta,Anexir,Anitraz,Arix,Axiz,Bzz’Kza,Chamil,Cleezi,Clezz,Fazzis,Fizztrax,Flixta,Flizzil,Frikes,Frizzle,Hasz,Heffez,Hertrazzir,Hesz,Hezzir,Hezzis,Hix,Inexis,Irix,Jezzix,Jizz,Kaliez,Kepzs,Kernix,Kersezz,Kertrasz,Kerx,Kerxenix,Kezz,Klexaz,Klezyx,Krarax,Krenarex,Krex,Krinex,Krisess,Laizix,Lazki,Lixeez,Merax,Mexiss,Moxanzz,Naxisz,Nix,Pekzs,Plaxis,Plesix,Presch,Sailik,Salanix,Salik,Sandix,Saprazz,Satras,Skalix,Skandix,Skazix,Skeely,Skeezix,Sklizle,Skrez,Slizilx,Sprizz,Ssexur,Ssizer,Ssorix,Sszasz,Sterizz,Talerez,Tarex,Tarnix,Tezzaz,Tirasch,Tirax,Tirix,Trezz,Venezz,Vriss,Waks,Xaffrasz,Xartrez,Xasz,Xaztex,Xerxix,Xirasz,Xirr,Xirtras,Xirtrez,Xirz,Zandler,Zedrix,Zilrix,Zizzasz,Zslap,Zzalkz,Zzupde"
+msgid "Amprixta,Anexir,Anitraz,Arix,Axiz,Bzz’Kza,Chamil,Cleezi,Clezz,Fazzis,Fizztrax,Flixta,Flizzil,Frikes,Frizzle,Hasz,Heffez,Hertrazzir,Hesz,Hezzir,Hezzis,Hix,Inexis,Irix,Jezzix,Kaliez,Kepzs,Kernix,Kersezz,Kertrasz,Kerx,Kerxenix,Kezz,Klexaz,Klezyx,Krarax,Krenarex,Krex,Krinex,Krisess,Laizix,Lazki,Lixeez,Merax,Mexiss,Moxanzz,Naxisz,Nix,Pekzs,Plaxis,Plesix,Presch,Sailik,Salanix,Salik,Sandix,Saprazz,Satras,Skalix,Skandix,Skazix,Skeely,Skeezix,Sklizle,Skrez,Slizilx,Sprizz,Ssizer,Ssorix,Sszasz,Sterizz,Talerez,Tarex,Tarnix,Tezzaz,Tirasch,Tirax,Tirix,Trezz,Venezz,Vriss,Waks,Xaffrasz,Xartrez,Xasz,Xaztex,Xerxix,Xirasz,Xirr,Xirtras,Xirtrez,Xirz,Zandler,Zedrix,Zilrix,Zizzasz,Zslap,Zzalkz,Zzupde"
+msgstr "Ампрікста,Анексір,Анітраз,Арікс,Аксіз,Бзз'Кза,Вакс,Венезз,Врайсс,Джайзз,Джеззікс,Зайлрікс,Зандлер,Зедрікс,Ззалксз,Ззупде,Зіззасз,Зслап,Зслап,Каліез,Кезз,Кепзс,Керкс,Керксенікс,Кернікс,Керсезз,Кертрасз,Клезз,Клезікс,Клезікс,Клізі,Крайнекс,Краракс,Крекс,Крісесс,Ксазтекс,Ксайрасз,Ксайрз,Ксайтрас,Ксасз,Ксаффрасз,Ксерксікс,Лазкі,Лейзікс,Ліксеез,Меракс,Моксанзз,Найкс,Наксісз,Пекзс,Плаксіс,Плесікс,Пресш,Саланікс,Салік,Сандікс,Сапразз,Сатрас,Сейлік,Скалікс,Скандікс,Скеезікс,Скілі,Склізл,Скрез,Слізлікс,Спрізз,Ссексур,Ссзасз,Ссізер,Ссорікс,Стерізз,Тайраш,Тайрікс,Тайрікс,Талерез,Тарекс,Тарікс,Теззаз,Трезз,Фаззіс,Фіззтракс,Фіззтракс,Флайкста,Фрайкес,Фріззл,Хайкс,Хасз,Хеззір,Хеззіс,Хертраззір,Хесз,Хеффез,Чаміл"
 
 #. Generator for saurian names; see <https://wiki.wesnoth.org/Context-free_grammar> for syntax
 #: data/core/macros/names.cfg:181
@@ -3196,32 +2651,18 @@ msgstr ""
 "centre=ікс|’Кза|тра|на|ан|екс|сса|ззі|’Усз\n"
 
 #: data/core/macros/names.cfg:190
-msgid ""
-"Absu,Abzu,Aigaion,Alastyn,Apalala,Apam,Apsu,Aremata,Atlahua,Atlaua,Barinthus,"
-"Dhakhan,Dylan,Elcmar,Ember,Enki,Faro,Habaek,Ikatere,Jamm,Jin,Kinilau,Kulullu,"
-"Labuna,Laut,Lir,Llyr,Ludd,Makara,Maui,Melicertes,Mimir,Natat,Nechtan,Neptune,"
-"Nereus,Nethuns,Njord,Nuada,Nudd,Nudimmud,Nun,Oceanus,Okeanos,Phorcys,Pontus,"
-"Popoa,Poseidon,Proteus,Raja,Rau,Rorua,Ryujin,Scylla,Sinilau,Sisiutl,Tagaloa,"
-"Tanaoa,Tangaloa,Tangaroa,Thaumas,Tikitiki,Tini,Tinilau,Tinirau,Toniwha,"
-"Triton,Vizi,Vodnik,Vourukasa"
-msgstr ""
-"Абзу,Абсу,Аігайон,Аластін,Апалала,Апам,Апсу,Аремата,Атлауа,Атлахуа,Барінтус,"
-"Візі,Воднік,Вурукаса,Дахан,Джамм,Джін,Ділан,Ікатере,Кінілау,Кулуллу,Лабуна,"
-"Лаут,Лір,Ллір,Лудд,Макара,Мауі,Меліцертес,Мімір,Натат,Нептун,Нерейос,Нетунс,"
-"Нечтан,Нуада,Нудд,Нудіммуд,Нун,Ньорд,Океанос,Океанус,Понтус,Попоа,Посейдон,"
-"Протеус,Раджа,Рау,Роруа,Рюджін,Сінілау,Сісіутл,Сцілла,Тагалоа,Танаоа,"
-"Тангалоа,Тангароа,Таумас,Тікітікі,Тіні,Тінілау,Тінірау,Тоніва,Трітон,Фаро,"
-"Форціс,Хабаєк,Елкмар,Ембер,Енкі"
+msgid "Absu,Abzu,Aigaion,Alastyn,Apalala,Apam,Apsu,Aremata,Atlahua,Atlaua,Barinthus,Dhakhan,Dylan,Elcmar,Ember,Enki,Faro,Habaek,Ikatere,Jamm,Jin,Kinilau,Kulullu,Labuna,Laut,Lir,Llyr,Ludd,Makara,Maui,Melicertes,Mimir,Natat,Nechtan,Neptune,Nereus,Nethuns,Njord,Nuada,Nudd,Nudimmud,Nun,Oceanus,Okeanos,Phorcys,Pontus,Popoa,Poseidon,Proteus,Raja,Rau,Rorua,Ryujin,Scylla,Sinilau,Sisiutl,Tagaloa,Tanaoa,Tangaloa,Tangaroa,Thaumas,Tikitiki,Tini,Tinilau,Tinirau,Toniwha,Triton,Vizi,Vodnik,Vourukasa"
+msgstr "Абзу,Абсу,Аігайон,Аластін,Апалала,Апам,Апсу,Аремата,Атлауа,Атлахуа,Барінтус,Візі,Воднік,Вурукаса,Дахан,Джамм,Джін,Ділан,Ікатере,Кінілау,Кулуллу,Лабуна,Лаут,Лір,Ллір,Лудд,Макара,Мауі,Меліцертес,Мімір,Натат,Нептун,Нерейос,Нетунс,Нечтан,Нуада,Нудд,Нудіммуд,Нун,Ньорд,Океанос,Океанус,Понтус,Попоа,Посейдон,Протеус,Раджа,Рау,Роруа,Рюджін,Сінілау,Сісіутл,Сцілла,Тагалоа,Танаоа,Тангалоа,Тангароа,Таумас,Тікітікі,Тіні,Тінілау,Тінірау,Тоніва,Трітон,Фаро,Форціс,Хабаєк,Елкмар,Ембер,Енкі"
 
 #: data/core/macros/names.cfg:191
 msgid ""
-"Aglaopheme,Amphitrite,Aphrodite,Ariel,Atargatis,Calypso,Delphine,Derceto,"
-"Diktynna,Electra,Galatea,Himeropa,Jengu,Leucosia,Ligia,Lori Lamaris,Mama "
+"Aglaopheme,Amphitrite,Aphrodite,Ariel,Atargatis,Calypso,Delphine,Derceto,Diktynna,Electra,Galatea,Himeropa,Jengu,Leucosia,Ligia,Lori "
+"Lamaris,Mama "
 "Wata,Marina,Miranda,Miriam,Molpe,Parthenope,Pelagia,Pisinoe,Rân,Sedna,Stella "
 "Maris,Thelxiepia,Tirgata,Vatea,Ved-Ava,Veen emo,Vete-ema"
 msgstr ""
-"Аглаофема,Амфітріта,Афродіта,Аріель,Атаргатіс,Саліпсо,Дельфіна,Дерцето,"
-"Діктінна,Електра,Галатея,Хімеропа,Йенгу,Левкозія,Лігія,Лорі Ламаріс,Мама "
+"Аглаофема,Амфітріта,Афродіта,Аріель,Атаргатіс,Саліпсо,Дельфіна,Дерцето,Діктінна,Електра,Галатея,Хімеропа,Йенгу,Левкозія,Лігія,Лорі "
+"Ламаріс,Мама "
 "Вата,Маріна,Міранда,Міріам,Мольпе,Парфенопа,Пелагія,Пісіноя,Ран,Седна,Стелла "
 "Маріс,Телксепія,Тіргата,Ватея,Вед-Ава,Веен емо,Вете-ема"
 
@@ -3262,38 +2703,12 @@ msgstr ""
 "centre=офе|фрі|трі|фро|ді|сі|ксіе|ке|ти|ла|ме|ро|ко|мар|ран|зен|ла|га\n"
 
 #: data/core/macros/names.cfg:209
-msgid ""
-"Abraxas,Aleiss,Amail,Axmail,Blanal,Bleii,Blo,Bress,Briss,Gaxmol,Griam,Griss,"
-"Grissileii,Hailoss,Hainoss,Harxos,Huzel,Inaloss,Ineii,Issal,Klezel,Kras,"
-"Krezkps,Kzap,Lamaiss,Lameii,Lexpek,Liness,Lobor,Maissol,Malinos,Milbor,"
-"Mileii,Nildloss,Oxpeii,Poniaz,Psell,Pson,Pzakp,Reii,Sassal,Saxil,Saxrireii,"
-"Sekol,Silas,Skell,Skepz,Slell,Snol,Soill,Sorkol,Srell,Trixoz,Vilail,Vissal,"
-"Vlanis,Xabrak,Xamalel,Xinas,Xnamos,Xopkon,Zalsp,Zlek,Zpsek,Zsekp"
-msgstr ""
-"Абраксас,Аксмейл,Алейсс,Амейл,Бланал,Блеї,Бло,Бресс,Брісс,Вілейл,Віссал,"
-"Вланіс,Гаксмол,Гріам,Грісс,Гріссілеї,Залсп,Злек,Зпсек,Зсекп,Іналос,Інеї,"
-"Іссал,Кзап,Клезел,Крас,Крезкпс,Ксабрак,Ксамалел,Ксамос,Ксопкон,Ламаісс,Ламеї,"
-"Лекспек,Лінесс,Лобор,Малінос,Мейссол,Мілбор,Мілеї,Нілдлосс,Окспеї,Пзакп,"
-"Поніаз,Псел,Псон,Реї,Саксіл,Саксріреї,Сассал,Сєкол,Сілас,Скелл,Скепз,Слєлл,"
-"Снол,Сойлл,Соркол,Срелл,Тіксоз,Харксос,Хейлосс,Хейносс,Хузел"
+msgid "Abraxas,Aleiss,Amail,Axmail,Blanal,Bleii,Blo,Bress,Briss,Gaxmol,Griam,Griss,Grissileii,Hailoss,Hainoss,Harxos,Huzel,Inaloss,Ineii,Issal,Klezel,Kras,Krezkps,Kzap,Lamaiss,Lameii,Lexpek,Liness,Lobor,Maissol,Malinos,Milbor,Mileii,Nildloss,Oxpeii,Poniaz,Psell,Pson,Pzakp,Reii,Sassal,Saxil,Saxrireii,Sekol,Silas,Skell,Skepz,Slell,Snol,Soill,Sorkol,Srell,Trixoz,Vilail,Vissal,Vlanis,Xabrak,Xamalel,Xinas,Xnamos,Xopkon,Zalsp,Zlek,Zpsek,Zsekp"
+msgstr "Абраксас,Аксмейл,Алейсс,Амейл,Бланал,Блеї,Бло,Бресс,Брісс,Вілейл,Віссал,Вланіс,Гаксмол,Гріам,Грісс,Гріссілеї,Залсп,Злек,Зпсек,Зсекп,Іналос,Інеї,Іссал,Кзап,Клезел,Крас,Крезкпс,Ксабрак,Ксамалел,Ксамос,Ксопкон,Ламаісс,Ламеї,Лекспек,Лінесс,Лобор,Малінос,Мейссол,Мілбор,Мілеї,Нілдлосс,Окспеї,Пзакп,Поніаз,Псел,Псон,Реї,Саксіл,Саксріреї,Сассал,Сєкол,Сілас,Скелл,Скепз,Слєлл,Снол,Сойлл,Соркол,Срелл,Тіксоз,Харксос,Хейлосс,Хейносс,Хузел"
 
 #: data/core/macros/names.cfg:210
-msgid ""
-"Aliasse,Amailis,Axmailia,Blai,Blanalai,Bli,Bliana,Brassas,Brissal,Gaxmail,"
-"Griama,Grissa,Grissilai,Haila,Haina,Harxias,Huzi,Inai,Inalai,Issalai,Klez,"
-"Kras,Krezkps,Kzap,Lamai,Lamaissa,Lexpek,Liabra,Lilin,Linassa,Maissa,Malina,"
-"Mila,Milbra,Nildlasi,Oxpel,Poniazal,Psal,Psen,Pzakp,Riaa,Sall,Sassalia,"
-"Saxiala,Saxririaa,Sek,Skal,Skepz,Sla,Snelia,Srak,Sral,Szak,Trixzed,Vilaila,"
-"Vissalai,Vlanissa,Xabrak,Xamalia,Xina,Xinasia,Xnamas,Xopkne,Zalsp,Zlek,Zpsek,"
-"Zsekp"
-msgstr ""
-"Аксмаліа,Аліасс,Амейліс,Бланалей,Блей,Блі,Бліана,Брассас,Бріссал,Вілейла,"
-"Віссалей,Вланісса,Гаксмейл,Гріама,Грісса,Гріссілей,Залсп,Злек,Зпекп,Зпсек,"
-"Зсекп,Іналей,Іней,Іссалей,Кзап,Клез,Крас,Крезкпс,Ксабрак,Ксамалія,Ксіна,"
-"Ксінасіа,Кснамас,Ксопкне,Ламей,Ламейсса,Лекспек,Ліабра,Лілін,Лінасса,Маліна,"
-"Мейсса,Міла,Мілбра,Нілдласі,Окспел,Пзакп,Поніазал,Псал,Псен,Ріаа,Саксіала,"
-"Саксріріаа,Сассалія,Сек,Сзак,Скал,Скепз,Сла,Снелія,Солл,Срак,Срал,Тріксзед,"
-"Хайла,Хайна,Харксіас,Хузі"
+msgid "Aliasse,Amailis,Axmailia,Blai,Blanalai,Bli,Bliana,Brassas,Brissal,Gaxmail,Griama,Grissa,Grissilai,Haila,Haina,Harxias,Huzi,Inai,Inalai,Issalai,Klez,Kras,Krezkps,Kzap,Lamai,Lamaissa,Lexpek,Liabra,Lilin,Linassa,Maissa,Malina,Mila,Milbra,Nildlasi,Oxpel,Poniazal,Psal,Psen,Pzakp,Riaa,Sall,Sassalia,Saxiala,Saxririaa,Sek,Skal,Skepz,Sla,Snelia,Srak,Sral,Szak,Trixzed,Vilaila,Vissalai,Vlanissa,Xabrak,Xamalia,Xina,Xinasia,Xnamas,Xopkne,Zalsp,Zlek,Zpsek,Zsekp"
+msgstr "Аксмаліа,Аліасс,Амейліс,Бланалей,Блей,Блі,Бліана,Брассас,Бріссал,Вілейла,Віссалей,Вланісса,Гаксмейл,Гріама,Грісса,Гріссілей,Залсп,Злек,Зпекп,Зпсек,Зсекп,Іналей,Іней,Іссалей,Кзап,Клез,Крас,Крезкпс,Ксабрак,Ксамалія,Ксіна,Ксінасіа,Кснамас,Ксопкне,Ламей,Ламейсса,Лекспек,Ліабра,Лілін,Лінасса,Маліна,Мейсса,Міла,Мілбра,Нілдласі,Окспел,Пзакп,Поніазал,Псал,Псен,Ріаа,Саксіала,Саксріріаа,Сассалія,Сек,Сзак,Скал,Скепз,Сла,Снелія,Солл,Срак,Срал,Тріксзед,Хайла,Хайна,Харксіас,Хузі"
 
 #. Generator for male naga names; see <https://wiki.wesnoth.org/Context-free_grammar> for syntax
 #: data/core/macros/names.cfg:212
@@ -3334,19 +2749,8 @@ msgstr ""
 "на|бра|аа|ліа|лаі|лаіла|на|пкне|алсп|екп\n"
 
 #: data/core/macros/names.cfg:226
-msgid ""
-"Akoark,Akort,Akzalk,Arkarm,Barkuk,Blokkar,Borkuk,Bukkak,Bulruk,Corkkar,"
-"Delkkak,Garkuk,Gnukk,Goruk,Grak,Gurk,Gurm,Kalknix,Karak,Karbuk,Kargnak,"
-"Karterak,Kayrak,Kelkrar,Kerta,Kilkrar,Kingrok,Kirk,Klud,Kokkan,Kolk,Komak,"
-"Korgnak,Kork,Koruck,Kramak,Krog,Krukrak,Krumuk,Kuknuk,Kurkur,Kurmak,Makron,"
-"Markaak,Markuk,Merknik,Nargak,Olk,Orkut,Reknak,Takolak,Trabuk,Trakkon,Urkar,"
-"Urkark"
-msgstr ""
-"Акзалк,Акоарк,Акорт,Аркарм,Баркук,Блоккар,Боркук,Буккак,Булрук,Гаркук,Гнукк,"
-"Горук,Грак,Гурк,Гурм,Делккак,Кайрак,Калкнікс,Карак,Карбук,Каргнак,Картерак,"
-"Келкрар,Керта,Кілкрар,Кінгрок,Кірк,Клуд,Коккан,Колк,Комак,Коргнак,Корк,Корк,"
-"Корккар,Корук,Крамак,Крог,Крукрак,Крумук,Кулнук,Куркур,Курмак,Маркаак,Маркон,"
-"Маркук,Меркнік,Награк,Олк,Оркут,Рекнак,Таколак,Трабук,Траккон,Уркар,Уркарк"
+msgid "Akoark,Akort,Akzalk,Arkarm,Barkuk,Blokkar,Borkuk,Bukkak,Bulruk,Corkkar,Delkkak,Garkuk,Gnukk,Goruk,Grak,Gurk,Gurm,Kalknix,Karak,Karbuk,Kargnak,Karterak,Kayrak,Kelkrar,Kerta,Kilkrar,Kingrok,Kirk,Klud,Kokkan,Kolk,Komak,Korgnak,Kork,Koruck,Kramak,Krog,Krukrak,Krumuk,Kuknuk,Kurkur,Kurmak,Makron,Markaak,Markuk,Merknik,Nargak,Olk,Orkut,Reknak,Takolak,Trabuk,Trakkon,Urkar,Urkark"
+msgstr "Акзалк,Акоарк,Акорт,Аркарм,Баркук,Блоккар,Боркук,Буккак,Булрук,Гаркук,Гнукк,Горук,Грак,Гурк,Гурм,Делккак,Кайрак,Калкнікс,Карак,Карбук,Каргнак,Картерак,Келкрар,Керта,Кілкрар,Кінгрок,Кірк,Клуд,Коккан,Колк,Комак,Коргнак,Корк,Корк,Корккар,Корук,Крамак,Крог,Крукрак,Крумук,Кулнук,Куркур,Курмак,Маркаак,Маркон,Маркук,Меркнік,Награк,Олк,Оркут,Рекнак,Таколак,Трабук,Траккон,Уркар,Уркарк"
 
 #. Generator for ogre names; see <https://wiki.wesnoth.org/Context-free_grammar> for syntax
 #: data/core/macros/names.cfg:228
@@ -3364,73 +2768,8 @@ msgstr ""
 "suffix=арк|орт|алк|арм|кук|как|укк|нак|та|к|рок|рар|кон|гак|нік\n"
 
 #: data/core/macros/names.cfg:236
-msgid ""
-"Badush,Bagar,Bagdish,Barag,Barbag,Bart,Bashnak,Bidish,Bidush,Bik,Bilg,Bilo,"
-"Binak,Bink,Biol,Birt,Bogar,Bogdish,Bogdush,Bogor,Bok,Bolg,Bong,Borg,Bork,"
-"Bort,Boshnak,Budush,Bugdish,Buk,Bunak,Bung,Bunk,Burag,Burg,Burk,Buurk,"
-"Eradash,Eradish,Eragdish,Eragdush,Eragor,Eranak,Erang,Erarag,Erarg,Erart,"
-"Erigdush,Erik,Erinak,Eriol,Erirag,Erirbag,Erirg,Erirt,Erishnak,Eriurk,"
-"Erogdish,Erogdush,Erok,Erong,Eronk,Erorbag,Erudish,Erudush,Erugar,Erugdush,"
-"Erulo,Erunk,Eruol,Erurag,Eruurk,Gadash,Gagar,Gagdush,Gagor,Galo,Ganak,Gank,"
-"Gaol,Garag,Gashnak,Gigor,Ginak,Ging,Gink,Girt,Gogdish,Gogdush,Gong,Gork,Gort,"
-"Goshnak,Gradash,Gragar,Gragor,Grak,Gralg,Gralo,Granak,Graol,Grarbag,Gridash,"
-"Gridish,Gridush,Grigar,Grigor,Grilg,Grilo,Grink,Grirag,Grirg,Grirk,Grishnak,"
-"Grodish,Grogar,Grogdish,Grok,Grolg,Grong,Gronk,Grorag,Grorg,Grork,Grort,"
-"Groshnak,Grudash,Grugar,Grugdish,Grugdush,Gruk,Grulo,Grunk,Gruol,Grurg,Grurk,"
-"Grurt,Gruurk,Gugdish,Gugdush,Gulg,Gulo,Gunak,Gurbag,Gurt,Gushnak,Hadash,"
-"Hadish,Hadush,Hagar,Hagdush,Hagor,Hak,Halg,Hank,Hashnak,Hidash,Hidish,Hidush,"
-"Higdush,Hilg,Hinak,Hing,Hink,Hiol,Hirag,Hirg,Hodush,Hogar,Hogor,Hong,Hool,"
-"Horbag,Hork,Hort,Hoshnak,Hudash,Hudish,Hugor,Huk,Hulg,Hulo,Hunk,Huol,Hurag,"
-"Hurbag,Hurk,Hushnak,Huurk,Pagdish,Pagor,Palg,Palo,Paol,Parag,Pashnak,Pidush,"
-"Pigdish,Pigdush,Pilg,Pinak,Pink,Pirbag,Podash,Podish,Podush,Pogdish,Polg,"
-"Porbag,Porg,Pork,Port,Poshnak,Pradish,Pragdush,Pragor,Pralg,Pralo,Prang,"
-"Praol,Prarag,Prarbag,Prarg,Prark,Prart,Prashnak,Praurk,Pridish,Prigar,"
-"Prigdish,Prigor,Prilg,Prilo,Prinak,Priol,Prirbag,Prirg,Prirt,Priurk,Prodash,"
-"Prodish,Prodush,Prolg,Prolo,Pronak,Prong,Pronk,Prool,Prourk,Prudish,Prugar,"
-"Prugdish,Pruk,Prunak,Prunk,Prurg,Prurk,Pruurk,Puk,Pulg,Pulo,Punak,Pung,Punk,"
-"Purag,Purbag,Purg,Puurk,Radash,Ragar,Ragdish,Rak,Rang,Rank,Raol,Rarag,Rarbag,"
-"Rark,Rashnak,Raurk,Rigor,Rik,Rilg,Rinak,Rink,Rirg,Rirk,Rodish,Rodush,Rogdish,"
-"Rok,Rolo,Ronak,Rudash,Rugar,Rugdish,Ruk,Rung,Ruol,Rurag,Rushnak,Vadash,"
-"Vadish,Vadush,Vak,Valo,Vank,Varag,Varbag,Vigar,Vigdish,Vigor,Vilg,Vilo,Vink,"
-"Virag,Virt,Vishnak,Vogdish,Vogor,Vonak,Vong,Vorg,Vork,Voshnak,Vourk,Vradash,"
-"Vragar,Vragdush,Vragor,Vralo,Vrang,Vrarbag,Vrarg,Vrart,Vraurk,Vridash,"
-"Vridish,Vrigor,Vrik,Vrinak,Vring,Vrirt,Vrishnak,Vriurk,Vrodash,Vrodish,"
-"Vrogar,Vrogor,Vrolo,Vrong,Vrorg,Vrork,Vrudish,Vrugdush,Vrulg,Vrung,Vruol,"
-"Vrurg,Vrurt,Vruurk,Vudish,Vuk,Vulg,Vulo,Vunak,Vurag,Vurbag,Vurg,Vushnak"
-msgstr ""
-"Бараг,Багдіш,Бадуш,Бараг,Барбаг,Барт,Башнак,Бідіш,Бідуш,Бік,Білг,Біло,Бінак,"
-"Бінк,Біол,Біло,Бірт,Богар,Богдіш,Богдуш,Богор,Борог,Бок,Болг,Бонг,Борг,Борк,"
-"Борт,Бошнак,Бугдіш,Бугдіш,Будуш,Бук,Бунак,Бунг,Бунк,Бураг,Бург,Бурк,Буурк,"
-"Вадаш,Вадіш,Вадуш,Вадуш,Вак,Вак,Вало,Ванк,Вараг,Варбаг,Вігар,Вігдіш,Вігор,"
-"Вілг,Віло,Вінк,Віраг,Вірт,Вішнак,Вогдіш,Вогор,Вонак,Вонг,Ворг,Ворк,Воурк,"
-"Вошнак,Врагар,Врагдуш,Врагор,Врадаш,Врало,Вранг,Врарбаг,Врарг,Врарг,Врарт,"
-"Враурк,Враурк,Враурк,Врігор,Врідаш,Врідіш,Врік,Врінак,Врінг,Врірт,Вріурк,"
-"Врішнак,Врогар,Врогор,Вродаш,Вродіш,Вроло,Вронг,Врорг,Врорк,Врорк,Вругдуш,"
-"Врудіш,Врулг,Врунг,Вруол,Врург,Врурт,Вруурк,Вудіш,Вук,Вулг,Вуло,Вунак,Вураг,"
-"Вурбаг,Вург,Вушнак,Гагар,Гагдуш,Гагор,Гадаш,Гало,Ганак,Ганк,Гаол,Гараг,"
-"Гашнак,Гігор,Гігор,Гігор,Гінак,Гінг,Гінк,Гірт,Гогдіш,Гогдуш,Гонг,Горк,Горт,"
-"Гошнак,Гошнак,Грагар,Грагор,Градаш,Грак,Гралг,Грало,Гранак,Граол,Грарбаг,"
-"Грігар,Грігор,Грідаш,Грідіш,Грідуш,Грілг,Гріло,Грінк,Гріраг,Грірг,Грірк,"
-"Грішнак,Грогар,Грогдіш,Гродіш,Грок,Гролг,Гронг,Гронк,Грораг,Грорг,Грорк,"
-"Грорт,Грошнак,Гругар,Гругдіш,Гругдуш,Грудаш,Грук,Груло,Грунк,Груол,Грург,"
-"Грурк,Грурт,Груурк,Гугдіш,Гугдуш,Гулг,Гуло,Гунак,Гурбаг,Гурт,Гушнак,Ерагдіш,"
-"Ерагдуш,Ерагор,Ерагор,Ерагор,Ерадаш,Ерадіш,Еранак,Еранг,Ерараг,Ерарг,Ерарт,"
-"Ерігдуш,Ерік,Ерінак,Еріол,Еріраг,Ерірбаг,Ерірг,Ерірт,Еріурк,Еріурк,Ерішнак,"
-"Ерогдіш,Ерогдуш,Ерок,Еронг,Еронк,Еронк,Еронк,Еронк,Ерорбаг,Еругар,Еругдуш,"
-"Ерудіш,Ерудуш,Еруло,Ерунк,Еруол,Ерураг,Ерураг,Еруурк,Пагдіш,Пагор,Палг,Пало,"
-"Паол,Параг,Пашнак,Пігдіш,Пігдуш,Підуш,Пілг,Пінак,Пінк,Пірбаг,Погдіш,Подаш,"
-"Подіш,Подуш,Полг,Порбаг,Порг,Порк,Порт,Пошнак,Прагдуш,Прагор,Прадіш,Пралг,"
-"Прало,Пранг,Праол,Прараг,Прарбаг,Прарбаг,Прарг,Прарк,Прарт,Праурк,Прашнак,"
-"Прігар,Прігдіш,Прігор,Прідіш,Прілг,Пріло,Прінак,Пріол,Прірбаг,Прірг,Прірт,"
-"Пріурк,Продаш,Продіш,Продуш,Пролг,Проло,Пронак,Пронг,Пронк,Проол,Проурк,"
-"Пругар,Пругдіш,Прудіш,Прук,Прунак,Прунк,Прург,Прурк,Пруурк,Пук,Пулг,Пуло,"
-"Пунак,Пунг,Пунк,Пураг,Пурбаг,Пург,Пуурк,Рагар,Рагдіш,Радаш,Рак,Рак,Рак,Ранг,"
-"Ранк,Раол,Рараг,Рарбаг,Рарк,Раурк,Рашнак,Рігор,Рік,Рілг,Рінак,Рінк,Рірг,Рірк,"
-"Рогдіш,Родіш,Родуш,Рок,Роло,Ронак,Ругар,Ругдіш,Рудаш,Рук,Рунг,Руол,Рураг,"
-"Рушнак,Хагар,Хагдуш,Хагор,Хадаш,Хадіш,Хадуш,Хак,Халг,Ханк,Хашнак,Хашнак,"
-"Хігдуш,Хідаш,Хідіш,Хідуш,Хілг,Хінак,Хінг,Хінк,Хіол,Хіраг,Хірг,Хогар,Хогор,"
-"Ходуш,Хонг,Хоол,Хорбаг,Хорк,Хорт,Хошнак,Хугор,Худаш,Худіш,Хук,Хулг,Хуло,Хунк,"
-"Хуол,Хураг,Хурбаг,Хурк,Хуурк,Хушнак"
+msgid "Badush,Bagar,Bagdish,Barag,Barbag,Bart,Bashnak,Bidish,Bidush,Bik,Bilg,Bilo,Binak,Bink,Biol,Birt,Bogar,Bogdish,Bogdush,Bogor,Bok,Bolg,Bong,Borg,Bork,Bort,Boshnak,Budush,Bugdish,Buk,Bunak,Bung,Bunk,Burag,Burg,Burk,Buurk,Eradash,Eradish,Eragdish,Eragdush,Eragor,Eranak,Erang,Erarag,Erarg,Erart,Erigdush,Erik,Erinak,Eriol,Erirag,Erirbag,Erirg,Erirt,Erishnak,Eriurk,Erogdish,Erogdush,Erok,Erong,Eronk,Erorbag,Erudish,Erudush,Erugar,Erugdush,Erulo,Erunk,Eruol,Erurag,Eruurk,Gadash,Gagar,Gagdush,Gagor,Galo,Ganak,Gank,Gaol,Garag,Gashnak,Gigor,Ginak,Ging,Gink,Girt,Gogdish,Gogdush,Gong,Gork,Gort,Goshnak,Gradash,Gragar,Gragor,Grak,Gralg,Gralo,Granak,Graol,Grarbag,Gridash,Gridish,Gridush,Grigar,Grigor,Grilg,Grilo,Grink,Grirag,Grirg,Grirk,Grishnak,Grodish,Grogar,Grogdish,Grok,Grolg,Grong,Gronk,Grorag,Grorg,Grork,Grort,Groshnak,Grudash,Grugar,Grugdish,Grugdush,Gruk,Grulo,Grunk,Gruol,Grurg,Grurk,Grurt,Gruurk,Gugdish,Gugdush,Gulg,Gulo,Gunak,Gurbag,Gurt,Gushnak,Hadash,Hadish,Hadush,Hagar,Hagdush,Hagor,Hak,Halg,Hank,Hashnak,Hidash,Hidish,Hidush,Higdush,Hilg,Hinak,Hing,Hink,Hiol,Hirag,Hirg,Hodush,Hogar,Hogor,Hong,Hool,Horbag,Hork,Hort,Hoshnak,Hudash,Hudish,Hugor,Huk,Hulg,Hulo,Hunk,Huol,Hurag,Hurbag,Hurk,Hushnak,Huurk,Pagdish,Pagor,Palg,Palo,Paol,Parag,Pashnak,Pidush,Pigdish,Pigdush,Pilg,Pinak,Pink,Pirbag,Podash,Podish,Podush,Pogdish,Polg,Porbag,Porg,Pork,Port,Poshnak,Pradish,Pragdush,Pragor,Pralg,Pralo,Prang,Praol,Prarag,Prarbag,Prarg,Prark,Prart,Prashnak,Praurk,Pridish,Prigar,Prigdish,Prigor,Prilg,Prilo,Prinak,Priol,Prirbag,Prirg,Prirt,Priurk,Prodash,Prodish,Prodush,Prolg,Prolo,Pronak,Prong,Pronk,Prool,Prourk,Prudish,Prugar,Prugdish,Pruk,Prunak,Prunk,Prurg,Prurk,Pruurk,Puk,Pulg,Pulo,Punak,Pung,Punk,Purag,Purbag,Purg,Puurk,Radash,Ragar,Ragdish,Rak,Rang,Rank,Raol,Rarag,Rarbag,Rark,Rashnak,Raurk,Rigor,Rik,Rilg,Rinak,Rink,Rirg,Rirk,Rodish,Rodush,Rogdish,Rok,Rolo,Ronak,Rudash,Rugar,Rugdish,Ruk,Rung,Ruol,Rurag,Rushnak,Vadash,Vadish,Vadush,Vak,Valo,Vank,Varag,Varbag,Vigar,Vigdish,Vigor,Vilg,Vilo,Vink,Virag,Virt,Vishnak,Vogdish,Vogor,Vonak,Vong,Vorg,Vork,Voshnak,Vourk,Vradash,Vragar,Vragdush,Vragor,Vralo,Vrang,Vrarbag,Vrarg,Vrart,Vraurk,Vridash,Vridish,Vrigor,Vrik,Vrinak,Vring,Vrirt,Vrishnak,Vriurk,Vrodash,Vrodish,Vrogar,Vrogor,Vrolo,Vrong,Vrorg,Vrork,Vrudish,Vrugdush,Vrulg,Vrung,Vruol,Vrurg,Vrurt,Vruurk,Vudish,Vuk,Vulg,Vulo,Vunak,Vurag,Vurbag,Vurg,Vushnak"
+msgstr "Бараг,Багдіш,Бадуш,Бараг,Барбаг,Барт,Башнак,Бідіш,Бідуш,Бік,Білг,Біло,Бінак,Бінк,Біол,Біло,Бірт,Богар,Богдіш,Богдуш,Богор,Борог,Бок,Болг,Бонг,Борг,Борк,Борт,Бошнак,Бугдіш,Бугдіш,Будуш,Бук,Бунак,Бунг,Бунк,Бураг,Бург,Бурк,Буурк,Вадаш,Вадіш,Вадуш,Вадуш,Вак,Вак,Вало,Ванк,Вараг,Варбаг,Вігар,Вігдіш,Вігор,Вілг,Віло,Вінк,Віраг,Вірт,Вішнак,Вогдіш,Вогор,Вонак,Вонг,Ворг,Ворк,Воурк,Вошнак,Врагар,Врагдуш,Врагор,Врадаш,Врало,Вранг,Врарбаг,Врарг,Врарг,Врарт,Враурк,Враурк,Враурк,Врігор,Врідаш,Врідіш,Врік,Врінак,Врінг,Врірт,Вріурк,Врішнак,Врогар,Врогор,Вродаш,Вродіш,Вроло,Вронг,Врорг,Врорк,Врорк,Вругдуш,Врудіш,Врулг,Врунг,Вруол,Врург,Врурт,Вруурк,Вудіш,Вук,Вулг,Вуло,Вунак,Вураг,Вурбаг,Вург,Вушнак,Гагар,Гагдуш,Гагор,Гадаш,Гало,Ганак,Ганк,Гаол,Гараг,Гашнак,Гігор,Гігор,Гігор,Гінак,Гінг,Гінк,Гірт,Гогдіш,Гогдуш,Гонг,Горк,Горт,Гошнак,Гошнак,Грагар,Грагор,Градаш,Грак,Гралг,Грало,Гранак,Граол,Грарбаг,Грігар,Грігор,Грідаш,Грідіш,Грідуш,Грілг,Гріло,Грінк,Гріраг,Грірг,Грірк,Грішнак,Грогар,Грогдіш,Гродіш,Грок,Гролг,Гронг,Гронк,Грораг,Грорг,Грорк,Грорт,Грошнак,Гругар,Гругдіш,Гругдуш,Грудаш,Грук,Груло,Грунк,Груол,Грург,Грурк,Грурт,Груурк,Гугдіш,Гугдуш,Гулг,Гуло,Гунак,Гурбаг,Гурт,Гушнак,Ерагдіш,Ерагдуш,Ерагор,Ерагор,Ерагор,Ерадаш,Ерадіш,Еранак,Еранг,Ерараг,Ерарг,Ерарт,Ерігдуш,Ерік,Ерінак,Еріол,Еріраг,Ерірбаг,Ерірг,Ерірт,Еріурк,Еріурк,Ерішнак,Ерогдіш,Ерогдуш,Ерок,Еронг,Еронк,Еронк,Еронк,Еронк,Ерорбаг,Еругар,Еругдуш,Ерудіш,Ерудуш,Еруло,Ерунк,Еруол,Ерураг,Ерураг,Еруурк,Пагдіш,Пагор,Палг,Пало,Паол,Параг,Пашнак,Пігдіш,Пігдуш,Підуш,Пілг,Пінак,Пінк,Пірбаг,Погдіш,Подаш,Подіш,Подуш,Полг,Порбаг,Порг,Порк,Порт,Пошнак,Прагдуш,Прагор,Прадіш,Пралг,Прало,Пранг,Праол,Прараг,Прарбаг,Прарбаг,Прарг,Прарк,Прарт,Праурк,Прашнак,Прігар,Прігдіш,Прігор,Прідіш,Прілг,Пріло,Прінак,Пріол,Прірбаг,Прірг,Прірт,Пріурк,Продаш,Продіш,Продуш,Пролг,Проло,Пронак,Пронг,Пронк,Проол,Проурк,Пругар,Пругдіш,Прудіш,Прук,Прунак,Прунк,Прург,Прурк,Пруурк,Пук,Пулг,Пуло,Пунак,Пунг,Пунк,Пураг,Пурбаг,Пург,Пуурк,Рагар,Рагдіш,Радаш,Рак,Рак,Рак,Ранг,Ранк,Раол,Рараг,Рарбаг,Рарк,Раурк,Рашнак,Рігор,Рік,Рілг,Рінак,Рінк,Рірг,Рірк,Рогдіш,Родіш,Родуш,Рок,Роло,Ронак,Ругар,Ругдіш,Рудаш,Рук,Рунг,Руол,Рураг,Рушнак,Хагар,Хагдуш,Хагор,Хадаш,Хадіш,Хадуш,Хак,Халг,Ханк,Хашнак,Хашнак,Хігдуш,Хідаш,Хідіш,Хідуш,Хілг,Хінак,Хінг,Хінк,Хіол,Хіраг,Хірг,Хогар,Хогор,Ходуш,Хонг,Хоол,Хорбаг,Хорк,Хорт,Хошнак,Хугор,Худаш,Худіш,Хук,Хулг,Хуло,Хунк,Хуол,Хураг,Хурбаг,Хурк,Хуурк,Хушнак"
 
 #. Generator for orc names
 #: data/core/macros/names.cfg:238
@@ -3507,15 +2846,17 @@ msgstr ""
 
 #: data/core/macros/names.cfg:264
 msgid ""
-"Äg,Agh,Bog Äh,Borb,Brag,Brag Goh,Brok,Dak,Drog,Frok,Ga,Gah,Gark,Gnarf,Grar,"
-"Grokk,Grumph,Gulk,Hak,Hask,Hoth,Hug Bah,Hu Kah,Kak,Krak,Krug,Kub,Kuh,Lok,Luk,"
-"Nak,Nuk Kar,Pag,Reck,Rok,Ruk,Sark,Shak,Shuf,Stuh,Targ,Thog,Thruf,Thur,Tohg,"
-"Torg,Trok,Tsok,Tuh,Tuk Ruh,Ugg,Üh,Urg,Urgh,Urk,Vak,Zog,Zuug"
+"Äg,Agh,Bog Äh,Borb,Brag,Brag "
+"Goh,Brok,Dak,Drog,Frok,Ga,Gah,Gark,Gnarf,Grar,Grokk,Grumph,Gulk,Hak,Hask,Hoth,Hug "
+"Bah,Hu Kah,Kak,Krak,Krug,Kub,Kuh,Lok,Luk,Nak,Nuk "
+"Kar,Pag,Reck,Rok,Ruk,Sark,Shak,Shuf,Stuh,Targ,Thog,Thruf,Thur,Tohg,Torg,Trok,Tsok,Tuh,Tuk "
+"Ruh,Ugg,Üh,Urg,Urgh,Urk,Vak,Zog,Zuug"
 msgstr ""
-"Аг,Агх,Бог Ах,Борб,Браг Гох,Брок,Дак,Дрог,Фрок,Га,Гах,Гарк,Гнарф,Грар,Грокк,"
-"Грумф,Гулк,Хак,Хаск,Хот,Хуг Бах,Ху Ках,Как,Крак,Круг,Куб,Кух,Лок,Лук,Нак,Нук "
-"Кар,Паг,Рек,Рок,Рук,Сарк,Шак,Шуф,Стух,Тарг,Тог,Труф,Тур,Тог,Торг,Трок,Тух,"
-"Тук Рух,Угг,Юх,Ург,Ургх,Урк,Вак,Зог,Зууг"
+"Аг,Агх,Бог Ах,Борб,Браг "
+"Гох,Брок,Дак,Дрог,Фрок,Га,Гах,Гарк,Гнарф,Грар,Грокк,Грумф,Гулк,Хак,Хаск,Хот,Хуг "
+"Бах,Ху Ках,Как,Крак,Круг,Куб,Кух,Лок,Лук,Нак,Нук "
+"Кар,Паг,Рек,Рок,Рук,Сарк,Шак,Шуф,Стух,Тарг,Тог,Труф,Тур,Тог,Торг,Трок,Тух,Тук "
+"Рух,Угг,Юх,Ург,Ургх,Урк,Вак,Зог,Зууг"
 
 #. Generator for troll names; see <https://wiki.wesnoth.org/Context-free_grammar> for syntax
 #: data/core/macros/names.cfg:266
@@ -3539,32 +2880,8 @@ msgstr ""
 "suffix=рб|г|гх|к|рф|кк|р|г|з|х|рг\n"
 
 #: data/core/macros/names.cfg:277
-msgid ""
-"Bludebalmen,Boladrumbadrum,Bolwuldelman,Bombempomgontor,Bomtanbomkenton,"
-"Bomtanbomtonum,Bregalad,Bremdebubde,Brenbasnudnem,Brendumadoak,"
-"Brommantendronnor,Brumbendublun,Brumennarunom,Brummdlebroak,Bumbadadabum,"
-"Buomdumdenlol,Carnimirië,Dabumdabumtam,Dammantongonnur,Danmonlulbam,"
-"Debundbemun,Delmduelmdelom,Diblembumnde,Dolmannumbil,Drongnoblemdu,"
-"Dulmandarook,Dulwulmendom,Dumdumdumatum,Elmaroomadrum,Grelmadrumbumadum,"
-"Gulladroamadoak,Gumabeladrelm,Laffalialomdium,Landunwonbam,Lassemista,"
-"Lefnublemdde,Libleddnumm,Lolmandindel,Monlamwimdan,Muldondindal,"
-"Mundionalafla,Mundumblemdum,Munnamdulbon,Nanmildaldum,Nunmaldildun,Orofarnië,"
-"Pambedrumne,Pomtamkomtrobum,Rithramcamhan,Tantondernintan,Temtundembenn,"
-"Temtunnongetem,Tondenkontenkon,Troombadoom,Tumtentantarun,Tumtonnongatum,"
-"Tumtumgamtomtom,Wonrunmaldin,Wudadoonopl"
-msgstr ""
-"Блудебалмен,Боладрумбадрум,Болщулделман,Бомбемпомгонтор,Бомтанбомкентон,"
-"Бомтанбомтонум,Брегалад,Бремдебубде,Бренбаснуднем,Брендумадоак,"
-"Броммантендроннор,Брумбендублун,Бруменнаруном,Бруммдлеброак,Бумбададабум,"
-"Буомдумденлол,Царніміріе,Дабумдабумтам,Даммантонгоннур,Данмонлулбам,"
-"Дебундбемун,Делмдуелмделом,Діблембумнде,Долманнумбіл,Дронгноблемду,"
-"Дулмандароок,Дулщулмендом,Думдумдуматум,Елмароомадрум,Грелмадрумбумадум,"
-"Гулладроамадоак,Гумабеладрелм,Лаффаліаломдіум,Ландунщонбам,Лассеміста,"
-"Лефнублемдде,Лібледднумм,Лолмандіндел,Монламщімдан,Мулдондіндал,"
-"Мундіоналафла,Мундумблемдум,Муннамдулбон,Нанмілдалдум,Нунмалділдун,Орофарніе,"
-"Памбедрумне,Помтамкомтробум,Рітхрамцамхан,Тантондернінтан,Темтундембенн,"
-"Темтуннонгетем,Тонденконтенкон,Троомбадоом,Тумтентантарун,Тумтоннонгатум,"
-"Тумтумгамтомтом,Вонрунмалдін,Вудадоонопл"
+msgid "Bludebalmen,Boladrumbadrum,Bolwuldelman,Bombempomgontor,Bomtanbomkenton,Bomtanbomtonum,Bregalad,Bremdebubde,Brenbasnudnem,Brendumadoak,Brommantendronnor,Brumbendublun,Brumennarunom,Brummdlebroak,Bumbadadabum,Buomdumdenlol,Carnimirië,Dabumdabumtam,Dammantongonnur,Danmonlulbam,Debundbemun,Delmduelmdelom,Diblembumnde,Dolmannumbil,Drongnoblemdu,Dulmandarook,Dulwulmendom,Dumdumdumatum,Elmaroomadrum,Grelmadrumbumadum,Gulladroamadoak,Gumabeladrelm,Laffalialomdium,Landunwonbam,Lassemista,Lefnublemdde,Libleddnumm,Lolmandindel,Monlamwimdan,Muldondindal,Mundionalafla,Mundumblemdum,Munnamdulbon,Nanmildaldum,Nunmaldildun,Orofarnië,Pambedrumne,Pomtamkomtrobum,Rithramcamhan,Tantondernintan,Temtundembenn,Temtunnongetem,Tondenkontenkon,Troombadoom,Tumtentantarun,Tumtonnongatum,Tumtumgamtomtom,Wonrunmaldin,Wudadoonopl"
+msgstr "Блудебалмен,Боладрумбадрум,Болщулделман,Бомбемпомгонтор,Бомтанбомкентон,Бомтанбомтонум,Брегалад,Бремдебубде,Бренбаснуднем,Брендумадоак,Броммантендроннор,Брумбендублун,Бруменнаруном,Бруммдлеброак,Бумбададабум,Буомдумденлол,Царніміріе,Дабумдабумтам,Даммантонгоннур,Данмонлулбам,Дебундбемун,Делмдуелмделом,Діблембумнде,Долманнумбіл,Дронгноблемду,Дулмандароок,Дулщулмендом,Думдумдуматум,Елмароомадрум,Грелмадрумбумадум,Гулладроамадоак,Гумабеладрелм,Лаффаліаломдіум,Ландунщонбам,Лассеміста,Лефнублемдде,Лібледднумм,Лолмандіндел,Монламщімдан,Мулдондіндал,Мундіоналафла,Мундумблемдум,Муннамдулбон,Нанмілдалдум,Нунмалділдун,Орофарніе,Памбедрумне,Помтамкомтробум,Рітхрамцамхан,Тантондернінтан,Темтундембенн,Темтуннонгетем,Тонденконтенкон,Троомбадоом,Тумтентантарун,Тумтоннонгатум,Тумтумгамтомтом,Вонрунмалдін,Вудадоонопл"
 
 #. Generator for wose names; see <https://wiki.wesnoth.org/Context-free_grammar> for syntax
 #: data/core/macros/names.cfg:279
@@ -3594,12 +2911,8 @@ msgstr ""
 "діум|нумм|дан|доом|тум|дін\n"
 
 #: data/core/macros/names.cfg:289
-msgid ""
-"Bal,Cam,Corn,Del,Earl,El,Fox,Fren,Gel,Hel,Hex,Hol,Hox,Il,Kin,Nam,Nes,New,Ol,"
-"Old,Olf,Oul,Ox,Rock,Rook,Sal,Sam,Sed,Sel,Sen,Sil,Tal,Water,Wet,York"
-msgstr ""
-"Бал,Кам,Корн,Дел,Еарл,Ел,Фокс,Френ,Гел,Хел,Хекс,Хол,Хокс,Іл,Кін,Нам,Нес,Ню,"
-"Ол,Олд,Олф,Оул,Окс,Рок,Рук,Сал,Сам,Сед,Сел,Сен,Сіл,Тал,Уотер,Вет,Йорк"
+msgid "Bal,Cam,Corn,Del,Earl,El,Fox,Fren,Gel,Hel,Hex,Hol,Hox,Il,Kin,Nam,Nes,New,Ol,Old,Olf,Oul,Ox,Rock,Rook,Sal,Sam,Sed,Sel,Sen,Sil,Tal,Water,Wet,York"
+msgstr "Бал,Кам,Корн,Дел,Еарл,Ел,Фокс,Френ,Гел,Хел,Хекс,Хол,Хокс,Іл,Кін,Нам,Нес,Ню,Ол,Олд,Олф,Оул,Окс,Рок,Рук,Сал,Сам,Сед,Сел,Сен,Сіл,Тал,Уотер,Вет,Йорк"
 
 #. Generator for the base names of features assigned by the random map generator; see <https://wiki.wesnoth.org/Context-free_grammar> for syntax
 #: data/core/macros/names.cfg:291
@@ -3815,7 +3128,7 @@ msgstr "Мандруючий менестрель"
 
 #. [music]
 #. [time]: id=underground_noweather
-#: data/core/macros/sound-utils.cfg:336 data/internal/Weather/_main.cfg:300
+#: data/core/macros/sound-utils.cfg:336 data/internal/Weather/_main.cfg:384
 msgid "Underground"
 msgstr "Підземелля"
 
@@ -4428,61 +3741,64 @@ msgid "Screenshot"
 msgstr "Знімок екрану"
 
 #. [fonts]
-#: data/hardwired/fonts.cfg:18
+#. This is a font family name Wesnoth uses to render text, not text to translate. Leave it unchanged for Latin, Greek and Cyrillic character sets; add a suitable GPL-compatible font to fonts/ and use that font name here instead for scripts not covered by this font.
+#: data/hardwired/fonts.cfg:19
 msgid "Lato"
 msgstr "Lato"
 
 #. [fonts]
-#: data/hardwired/fonts.cfg:19
+#. This is a font family name Wesnoth uses to render monospace text, not text to translate. DejaVu Sans Mono covers Latin, Greek, Cyrillic, Armenian, Georgian and Arabic; add a suitable GPL-compatible font to fonts/ and use that font name here instead for scripts not covered by this font.
+#: data/hardwired/fonts.cfg:21
 msgid "DejaVu Sans Mono"
 msgstr "DejaVu Sans Mono"
 
 #. [fonts]
-#: data/hardwired/fonts.cfg:20
+#. This is a font family name Wesnoth uses to render calligraphic text, not text to translate. WesScript was derived from Oldania (a Gothic-style font) and covers only Western European Latin (no Greek or Cyrillic, and no letters commonly used in Eastern European languages); add a suitable GPL-compatible font to fonts/ and use that font name here instead for scripts not covered by this font.
+#: data/hardwired/fonts.cfg:23
 #, fuzzy
 #| msgid "Description"
 msgid "WesScript"
 msgstr "Опис"
 
 #. [time]: id=dawn_noweather
-#: data/internal/Weather/_main.cfg:221
+#: data/internal/Weather/_main.cfg:305
 msgid "Dawn"
 msgstr ""
 
 #. [time]: id=morning_noweather
-#: data/internal/Weather/_main.cfg:232
+#: data/internal/Weather/_main.cfg:316
 #, fuzzy
 #| msgid "Warning"
 msgid "Morning"
 msgstr "Попередження"
 
 #. [time]: id=midday_noweather
-#: data/internal/Weather/_main.cfg:240
+#: data/internal/Weather/_main.cfg:324
 msgid "Midday"
 msgstr ""
 
 #. [time]: id=afternoon_noweather
-#: data/internal/Weather/_main.cfg:248
+#: data/internal/Weather/_main.cfg:332
 msgid "Afternoon"
 msgstr ""
 
 #. [time]: id=dusk_noweather
-#: data/internal/Weather/_main.cfg:256
+#: data/internal/Weather/_main.cfg:340
 msgid "Dusk"
 msgstr ""
 
 #. [time]: id=first_watch_noweather
-#: data/internal/Weather/_main.cfg:267
+#: data/internal/Weather/_main.cfg:351
 msgid "First Watch"
 msgstr ""
 
 #. [time]: id=midnight_noweather
-#: data/internal/Weather/_main.cfg:278
+#: data/internal/Weather/_main.cfg:362
 msgid "Midnight"
 msgstr ""
 
 #. [time]: id=second_watch_noweather
-#: data/internal/Weather/_main.cfg:289
+#: data/internal/Weather/_main.cfg:373
 msgid "Second Watch"
 msgstr ""
 
@@ -6418,48 +5734,48 @@ msgid ""
 "Could not find add-ons matching the ids $addon_ids on the add-on server."
 msgstr "Не можу знайти на цьому сервері аддони з ідентифікаторами $addon_ids|."
 
-#: src/addon/validation.cpp:392
+#: src/addon/validation.cpp:393
 msgid "Success."
 msgstr "Успіх."
 
-#: src/addon/validation.cpp:396
+#: src/addon/validation.cpp:397
 msgid "Incorrect add-on passphrase."
 msgstr "Невірний пароль аддону."
 
-#: src/addon/validation.cpp:400
+#: src/addon/validation.cpp:401
 msgid ""
 "Forum authentication was requested for a user that is not registered on the "
 "forums."
 msgstr ""
 "Користувач спробував авторизуватися на сервері, не маючи профіля на форумі."
 
-#: src/addon/validation.cpp:404
+#: src/addon/validation.cpp:405
 msgid "Upload denied. Please contact the server administration for assistance."
 msgstr ""
 "Вивантаження відмовлено. Будь ласка, зверніться за допомогою до "
 "адміністратора серверу."
 
-#: src/addon/validation.cpp:408
+#: src/addon/validation.cpp:409
 msgid "Attempted to upload an update pack for a non-existent add-on."
 msgstr "Була спроба вивантажити оновлення для неіснуючого аддону."
 
-#: src/addon/validation.cpp:417
+#: src/addon/validation.cpp:418
 msgid "No add-on data was supplied by the client."
 msgstr "Клієнт не надав жодної інформації про аддон."
 
-#: src/addon/validation.cpp:421
+#: src/addon/validation.cpp:422
 msgid "Invalid upload pack."
 msgstr "Невірний пакет для вивантаження."
 
-#: src/addon/validation.cpp:425
+#: src/addon/validation.cpp:426
 msgid "Invalid add-on name."
 msgstr "Неправильна назва аддону."
 
-#: src/addon/validation.cpp:429
+#: src/addon/validation.cpp:430
 msgid "Formatting character in add-on name."
 msgstr "Символ форматування в назві аддону."
 
-#: src/addon/validation.cpp:433
+#: src/addon/validation.cpp:434
 msgid ""
 "The add-on contains files or directories with illegal names.\n"
 "\n"
@@ -6481,7 +5797,7 @@ msgstr ""
 "Також імена не можуть бути довшими за 255 символів та містити '..', or чи "
 "закінчуватися '.'."
 
-#: src/addon/validation.cpp:443
+#: src/addon/validation.cpp:444
 msgid ""
 "The add-on contains files or directories with case conflicts.\n"
 "\n"
@@ -6492,60 +5808,60 @@ msgstr ""
 "\n"
 "Ім'я файлів або тек не можуть відрізнятися лише великими та малими літерами."
 
-#: src/addon/validation.cpp:449
+#: src/addon/validation.cpp:450
 msgid "The add-on name contains an invalid UTF-8 sequence."
 msgstr "Ім'я аддону містить неправильну послідовність UTF-8."
 
-#: src/addon/validation.cpp:458
+#: src/addon/validation.cpp:459
 msgid "No add-on title specified."
 msgstr "Не вказано назву аддону."
 
-#: src/addon/validation.cpp:462
+#: src/addon/validation.cpp:463
 msgid "No add-on author/maintainer name specified."
 msgstr "Не вказано ім'я автора/підтримувача аддону."
 
-#: src/addon/validation.cpp:466
+#: src/addon/validation.cpp:467
 msgid "No add-on version specified."
 msgstr "Не вказано версію аддону."
 
-#: src/addon/validation.cpp:470
+#: src/addon/validation.cpp:471
 msgid "No add-on description specified."
 msgstr "Не вказано опис аддону."
 
-#: src/addon/validation.cpp:474
+#: src/addon/validation.cpp:475
 msgid "No add-on author/maintainer email specified."
 msgstr "Не було вказано пошту автора/підтримувача аддону."
 
-#: src/addon/validation.cpp:478
+#: src/addon/validation.cpp:479
 msgid "Missing passphrase."
 msgstr "Відсутня кодова фраза."
 
-#: src/addon/validation.cpp:482
+#: src/addon/validation.cpp:483
 msgid "Formatting character in add-on title."
 msgstr "Символ форматування в назві аддону."
 
-#: src/addon/validation.cpp:486
+#: src/addon/validation.cpp:487
 msgid "Invalid or unspecified add-on type."
 msgstr "Недійсний чи невказаний тип аддону."
 
-#: src/addon/validation.cpp:490
+#: src/addon/validation.cpp:491
 msgid "Version number not greater than the latest uploaded version."
 msgstr "Номер версії не перевищує останню завантажену версію."
 
-#: src/addon/validation.cpp:494
+#: src/addon/validation.cpp:495
 msgid "Feedback topic id is not a number."
 msgstr "ID теми зворотнього зв'язку не є числом."
 
-#: src/addon/validation.cpp:498
+#: src/addon/validation.cpp:499
 msgid "Feedback topic does not exist."
 msgstr "Теми зворотнього зв'язку не існує."
 
-#: src/addon/validation.cpp:502
+#: src/addon/validation.cpp:503
 msgid "The add-on publish information contains an invalid UTF-8 sequence."
 msgstr ""
 "Інформація про публікацію аддону містить неправильну послідовність UTF-8."
 
-#: src/addon/validation.cpp:506
+#: src/addon/validation.cpp:507
 #, fuzzy
 #| msgid ""
 #| "The add-on's forum_auth attribute does not match what was previously "
@@ -6556,32 +5872,32 @@ msgid ""
 msgstr ""
 "Атрибут forum_auth аддону не відповідає тому, що було завантажено раніше."
 
-#: src/addon/validation.cpp:510
+#: src/addon/validation.cpp:511
 msgid "The add-on’s icon’s file size is too large."
 msgstr ""
 
-#: src/addon/validation.cpp:519
+#: src/addon/validation.cpp:520
 msgid "Unspecified server error."
 msgstr "Невстановлена помилка сервера."
 
-#: src/addon/validation.cpp:523
+#: src/addon/validation.cpp:524
 msgid "Server is in read-only mode."
 msgstr "Сервер працює лише в режимі зчитування."
 
-#: src/addon/validation.cpp:527
+#: src/addon/validation.cpp:528
 msgid "Corrupted server add-ons list."
 msgstr "Список аддонів сервера пошкоджений."
 
-#: src/addon/validation.cpp:531
+#: src/addon/validation.cpp:532
 msgid "Empty add-on version list on the server."
 msgstr "Список аддонів сервера пустий."
 
-#: src/addon/validation.cpp:535
+#: src/addon/validation.cpp:536
 msgid ""
 "This server does not support using the forum_auth attribute in your pbl."
 msgstr "Цей сервер не підтримує властивість forum_auth у вашому pbl."
 
-#: src/addon/validation.cpp:545
+#: src/addon/validation.cpp:546
 msgid "Unspecified validation failure."
 msgstr "Невстановлена помилка ідентифікації."
 
@@ -6629,7 +5945,7 @@ msgstr "запрошую інформацію про користувача $nic
 msgid "(A) — admin command"
 msgstr "(A) — адмінська команда"
 
-#: src/chat_command_handler.hpp:58 src/menu_events.cpp:1216
+#: src/chat_command_handler.hpp:58 src/menu_events.cpp:1219
 msgid "(admin only)"
 msgstr "(лише для адмінів)"
 
@@ -6747,7 +6063,7 @@ msgstr "Показати версію."
 msgid "Request information about a nickname."
 msgstr "Запитати дані про прізвисько."
 
-#: src/chat_command_handler.hpp:121 src/menu_events.cpp:1266
+#: src/chat_command_handler.hpp:121 src/menu_events.cpp:1269
 msgid "Clear chat history."
 msgstr "Очистити історію чату."
 
@@ -7015,7 +6331,7 @@ msgstr[1] ""
 msgstr[2] ""
 "Будь ласка, повідомте про це відповідним авторам або наглядачам цього аддону."
 
-#: src/game_events/pump.cpp:389 src/game_launcher.cpp:948
+#: src/game_events/pump.cpp:389 src/game_launcher.cpp:950
 msgid "Error: "
 msgstr "Помилка: "
 
@@ -7379,20 +6695,20 @@ msgstr "Ви намагалися увійти надто багато разі�
 msgid "Password hashing failed."
 msgstr "Хешування паролю не вдалося."
 
-#: src/game_initialization/playcampaign.cpp:150 src/game_launcher.cpp:901
+#: src/game_initialization/playcampaign.cpp:150 src/game_launcher.cpp:903
 msgid "The game could not be loaded: "
 msgstr "Не вдалось завантажити гру: "
 
-#: src/game_initialization/playcampaign.cpp:156 src/game_launcher.cpp:903
+#: src/game_initialization/playcampaign.cpp:156 src/game_launcher.cpp:905
 msgid "Error while playing the game: "
 msgstr "Виникла помилка під час гри: "
 
-#: src/game_initialization/playcampaign.cpp:159 src/game_launcher.cpp:940
+#: src/game_initialization/playcampaign.cpp:159 src/game_launcher.cpp:942
 msgid "The game map could not be loaded: "
 msgstr "Не вдалось завантажити ігрову карту: "
 
-#: src/game_initialization/playcampaign.cpp:162 src/game_launcher.cpp:905
-#: src/game_launcher.cpp:1026
+#: src/game_initialization/playcampaign.cpp:162 src/game_launcher.cpp:907
+#: src/game_launcher.cpp:1028
 msgid "Map generator error: "
 msgstr "Помилка генератора карт: "
 
@@ -7419,28 +6735,28 @@ msgstr "Невідомий сценарій: '$scenario|'"
 msgid "No campaigns are available."
 msgstr "Немає доступних кампаній."
 
-#: src/game_launcher.cpp:683 src/game_launcher.cpp:702
+#: src/game_launcher.cpp:685 src/game_launcher.cpp:704
 #: src/hotkey/hotkey_handler_sp.cpp:324 src/replay.cpp:664 src/savegame.cpp:167
 msgid "The file you have tried to load is corrupt"
 msgstr "Файл, який Ви намагалися завантажити, пошкоджений"
 
-#: src/game_launcher.cpp:685 src/game_launcher.cpp:704
+#: src/game_launcher.cpp:687 src/game_launcher.cpp:706
 msgid "The file you have tried to load is corrupt: '"
 msgstr "Файл, який Ви намагалися завантажити, пошкоджений: '"
 
-#: src/game_launcher.cpp:694
+#: src/game_launcher.cpp:696
 msgid "File I/O Error while reading the game"
 msgstr "Помилка вводу/виводу при читанні файлу з грою"
 
-#: src/game_launcher.cpp:696
+#: src/game_launcher.cpp:698
 msgid "File I/O Error while reading the game: '"
 msgstr "Помилка вводу/виводу при читанні файлу з грою: '"
 
-#: src/game_launcher.cpp:899
+#: src/game_launcher.cpp:901
 msgid "Error while starting server: "
 msgstr "Помилка запуску сервера: "
 
-#: src/game_launcher.cpp:921
+#: src/game_launcher.cpp:923
 msgid "Connection failed: "
 msgstr "Не вдалося встановити з'єднання: "
 
@@ -7667,7 +6983,7 @@ msgstr ""
 msgid "Next"
 msgstr "Наступний хід"
 
-#: src/help/help_impl.cpp:751 src/units/types.cpp:450
+#: src/help/help_impl.cpp:751 src/units/types.cpp:449
 msgid "No description available."
 msgstr "Опису немає."
 
@@ -7783,11 +7099,11 @@ msgstr "Продивитись з Початку"
 msgid "(press $hotkey to deactivate)"
 msgstr "(натисніть $hotkey, щоб дезактивувати)"
 
-#: src/hotkey/hotkey_handler_sp.cpp:156 src/menu_events.cpp:2105
+#: src/hotkey/hotkey_handler_sp.cpp:156 src/menu_events.cpp:2108
 msgid "Planning mode activated!"
 msgstr "Режим планування ввімкнений!"
 
-#: src/hotkey/hotkey_handler_sp.cpp:158 src/menu_events.cpp:2108
+#: src/hotkey/hotkey_handler_sp.cpp:158 src/menu_events.cpp:2111
 msgid "Planning mode deactivated!"
 msgstr "Режим планування вимкнений!"
 
@@ -7926,31 +7242,31 @@ msgstr[2] "Псевдоніми"
 msgid "$login|’s game"
 msgstr "Гра $login"
 
-#: src/menu_events.cpp:185
+#: src/menu_events.cpp:184
 msgid "Save Map As"
 msgstr "Зберегти карту як"
 
-#: src/menu_events.cpp:196
+#: src/menu_events.cpp:195
 msgid "Map saved."
 msgstr "Карту збережено."
 
-#: src/menu_events.cpp:200
+#: src/menu_events.cpp:199
 msgid "Could not save the map: $msg"
 msgstr "Не вдалось зберегти карту: $msg"
 
-#: src/menu_events.cpp:227
+#: src/menu_events.cpp:226
 msgid "Message:"
 msgstr "Повідомлення:"
 
-#: src/menu_events.cpp:229
+#: src/menu_events.cpp:228
 msgid "Send to observers only"
 msgstr "Відправити лише спостерігачам"
 
-#: src/menu_events.cpp:230
+#: src/menu_events.cpp:229
 msgid "Send to allies only"
 msgstr "Відправити лише союзникам"
 
-#: src/menu_events.cpp:303
+#: src/menu_events.cpp:302
 msgid "Error: there’s an unknown unit type on your recruit list: $unknown_ids"
 msgid_plural ""
 "Error: there are several unknown unit types on your recruit list: "
@@ -7959,15 +7275,15 @@ msgstr[0] "Помилка: невідомий боєць у списку вер�
 msgstr[1] "Помилка: невідомі бійці у списку вербування: $unknown_ids"
 msgstr[2] "Помилка: невідомі бійці у списку вербування: $unknown_ids"
 
-#: src/menu_events.cpp:311
+#: src/menu_events.cpp:310
 msgid "You have no units available to recruit."
 msgstr "Немає бійців для вербування."
 
-#: src/menu_events.cpp:392
+#: src/menu_events.cpp:391
 msgid "You are separated from your soldiers and may not recall them."
 msgstr "Ви відокремлені від ваших солдатів і не можете їх закликати."
 
-#: src/menu_events.cpp:411
+#: src/menu_events.cpp:410
 msgid ""
 "There are no troops available to recall.\n"
 "(You must have veteran survivors from a previous scenario.)"
@@ -7975,85 +7291,85 @@ msgstr ""
 "Немає військ для заклику\n"
 "(У Вас мають бути бійці, що уціліли з минулого сценарію)"
 
-#: src/menu_events.cpp:416
+#: src/menu_events.cpp:415
 #, fuzzy
 #| msgid "You currently can't recall at the highlighted location."
 msgid "You currently can’t recall at the highlighted location."
 msgstr "Зараз Ви не можете закликати на цій клітинці."
 
-#: src/menu_events.cpp:447
+#: src/menu_events.cpp:446
 msgid "You must have at least 1 gold piece to recall a unit."
 msgid_plural "You must have at least $cost gold pieces to recall this unit."
 msgstr[0] "У Вас має бути хоча би 1 золотий для заклику бійця."
 msgstr[1] "У Вас має бути хоча би $cost золотих для заклику бійця."
 msgstr[2] "У Вас має бути хоча би $cost золотих для заклику бійця."
 
-#: src/menu_events.cpp:592
+#: src/menu_events.cpp:591
 msgid "You cannot end your turn yet!"
 msgstr "Ви поки що не можете закінчити хід!"
 
-#: src/menu_events.cpp:607
+#: src/menu_events.cpp:606
 msgid ""
 "You have not started your turn yet. Do you really want to end your turn?"
 msgstr "Ви ще не починали свій хід. Ви дійсно хочете завершити свій хід?"
 
-#: src/menu_events.cpp:616
+#: src/menu_events.cpp:615
 msgid "Some units have movement left. Do you really want to end your turn?"
 msgstr "Деякі бійці ще можуть ходити. Ви дійсно хочете завершити свій хід?"
 
-#: src/menu_events.cpp:625
+#: src/menu_events.cpp:624
 msgid "Some units have not moved. Do you really want to end your turn?"
 msgstr "Деякі бійці ще не походили. Ви дійсно хочете завершити хід?"
 
-#: src/menu_events.cpp:681
+#: src/menu_events.cpp:680
 msgid "Rename Unit"
 msgstr "Перейменувати бійця"
 
-#: src/menu_events.cpp:682 src/reports.cpp:176
+#: src/menu_events.cpp:681 src/reports.cpp:176
 msgid "Name:"
 msgstr "Ім'я:"
 
-#: src/menu_events.cpp:862
+#: src/menu_events.cpp:865
 msgid "Clear Labels"
 msgstr "Очистити мітки"
 
-#: src/menu_events.cpp:863
+#: src/menu_events.cpp:866
 msgid "Are you sure you want to clear map labels?"
 msgstr "Ви упевнені, що хочете всі мітки на карті?"
 
-#: src/menu_events.cpp:1067
+#: src/menu_events.cpp:1070
 msgid "Search"
 msgstr "Пошук"
 
-#: src/menu_events.cpp:1207
+#: src/menu_events.cpp:1210
 msgid "(D) — debug only, (N) — network only, (A) — admin only"
 msgstr ""
 "(D) - налагоджувальна команда, (N) - мережна команда, (A) - адмін команда"
 
-#: src/menu_events.cpp:1214
+#: src/menu_events.cpp:1217
 msgid "(debug command)"
 msgstr "(налагоджувальна команда)"
 
-#: src/menu_events.cpp:1215
+#: src/menu_events.cpp:1218
 msgid "(network only)"
 msgstr "(мережна команда)"
 
-#: src/menu_events.cpp:1217
+#: src/menu_events.cpp:1220
 msgid "(not during other events)"
 msgstr "(не впродовж інших подій)"
 
-#: src/menu_events.cpp:1247
+#: src/menu_events.cpp:1250
 msgid "Refresh gui."
 msgstr "Оновити GUI."
 
-#: src/menu_events.cpp:1248
+#: src/menu_events.cpp:1251
 msgid "Switch a side to/from AI control."
 msgstr "Віддати контроль над стороною ПК або людині."
 
 #. TRANSLATORS: These are the arguments accepted by the "droid" command,
 #. which must be a side-number and then optionally one of "on", "off" or "full".
 #. As with the command's name, "on", "off" and "full" are hardcoded, and shouldn't change in the translation.
-#: src/menu_events.cpp:1252
+#: src/menu_events.cpp:1255
 msgid ""
 "[<side> [on/off/full]]\n"
 "“on” = enable but retain vision, “full” = as if it’s controlled by another "
@@ -8063,59 +7379,59 @@ msgstr ""
 "“on” = включити, але зберегти видимість, “full” = якби воно повністю "
 "контролювалося іншим гравцем"
 
-#: src/menu_events.cpp:1253
+#: src/menu_events.cpp:1256
 msgid "Change terrain type of current hex"
 msgstr "Змінити тип місцевості на цій клітинці"
 
 #. TRANSLATORS: [both|base|overlay] are hardcoded literal arguments and shouldn't be translated.
-#: src/menu_events.cpp:1255
+#: src/menu_events.cpp:1258
 msgid "<terrain type> [both|base|overlay]"
 msgstr "<terrain type> [both|base|overlay]"
 
-#: src/menu_events.cpp:1256
+#: src/menu_events.cpp:1259
 msgid "Switch a side to/from idle state."
 msgstr "Перемкнути сторону у/зі сплячого стану."
 
 #. TRANSLATORS: These are the arguments accepted by the "idle" command,
 #. which must be a side-number and then optionally "on" or "off".
 #. As with the command's name, "on" and "off" are hardcoded, and shouldn't change in the translation.
-#: src/menu_events.cpp:1260
+#: src/menu_events.cpp:1263
 msgid "command_idle^[<side> [on/off]]"
 msgstr "[<side> [on/off]]"
 
-#: src/menu_events.cpp:1261
+#: src/menu_events.cpp:1264
 msgid "Change the in-game theme."
 msgstr "Змінити музичну тему."
 
-#: src/menu_events.cpp:1263
+#: src/menu_events.cpp:1266
 msgid "<side> <nickname>"
 msgstr "<side> <нік>"
 
-#: src/menu_events.cpp:1263
+#: src/menu_events.cpp:1266
 msgid "Assign control of a side to a different player or observer."
 msgstr "Віддати контроль над стороною іншому гравцеві або глядачеві."
 
-#: src/menu_events.cpp:1264
+#: src/menu_events.cpp:1267
 msgid "Query the controller status of a side."
 msgstr "Запитати статус оператора сторони."
 
-#: src/menu_events.cpp:1265
+#: src/menu_events.cpp:1268
 msgid "<side>"
 msgstr "<side>"
 
-#: src/menu_events.cpp:1267
+#: src/menu_events.cpp:1270
 msgid "Debug foreground terrain."
 msgstr "Відладка верхнього шару місцевості."
 
-#: src/menu_events.cpp:1269
+#: src/menu_events.cpp:1272
 msgid "Debug layers from terrain under the mouse."
 msgstr "Відладка шарів місцевості під курсором."
 
-#: src/menu_events.cpp:1270
+#: src/menu_events.cpp:1273
 msgid "Display and log fps (Frames Per Second)."
 msgstr "Показувати та зберігати fsp(Кадри на секунду)"
 
-#: src/menu_events.cpp:1271
+#: src/menu_events.cpp:1274
 #, fuzzy
 #| msgid ""
 #| "Similar to the 'fps' command, but also forces everything to redraw "
@@ -8127,41 +7443,41 @@ msgstr ""
 "Схоже на команду 'fps', але також змушує перемалювати все на екрані, а не "
 "лише те, що змінилося."
 
-#: src/menu_events.cpp:1272
+#: src/menu_events.cpp:1275
 msgid "Save game."
 msgstr "Зберегти гру."
 
-#: src/menu_events.cpp:1274
+#: src/menu_events.cpp:1277
 msgid "Quit game."
 msgstr "Вийти з гри."
 
-#: src/menu_events.cpp:1277
+#: src/menu_events.cpp:1280
 msgid "Save and quit."
 msgstr "Зберегти та вийти."
 
-#: src/menu_events.cpp:1279
+#: src/menu_events.cpp:1282
 msgid "Ignore replay errors."
 msgstr "Ігнорувати помилки в повторі."
 
-#: src/menu_events.cpp:1280
+#: src/menu_events.cpp:1283
 msgid "Disable autosaves."
 msgstr "Вимкнути автозбереження."
 
-#: src/menu_events.cpp:1282
+#: src/menu_events.cpp:1285
 msgid "<id>"
 msgstr "<id>"
 
-#: src/menu_events.cpp:1282
+#: src/menu_events.cpp:1285
 #, fuzzy
 #| msgid "Advance to the next scenario, or scenario identified by 'id'"
 msgid "Advance to the next scenario, or scenario identified by ‘id’"
 msgstr "Перейти до наступного сценарію, або сценарію за 'id'"
 
-#: src/menu_events.cpp:1284
+#: src/menu_events.cpp:1287
 msgid "Choose next scenario"
 msgstr "Вибрати наступний сценарій"
 
-#: src/menu_events.cpp:1287
+#: src/menu_events.cpp:1290
 msgid ""
 "Change turn number (and time of day), or increase by one if no number is "
 "specified."
@@ -8169,11 +7485,11 @@ msgstr ""
 "Змінити номер ходу (і час дня), або збільшити його на один, якщо значення не "
 "вказане."
 
-#: src/menu_events.cpp:1287
+#: src/menu_events.cpp:1290
 msgid "[turn]"
 msgstr "[хід]"
 
-#: src/menu_events.cpp:1290
+#: src/menu_events.cpp:1293
 msgid ""
 "Change turn limit, or turn the turn limit off if no number is specified or "
 "it’s −1."
@@ -8181,68 +7497,68 @@ msgstr ""
 "Змінити ліміт ходів, або вимкнути його зовсім, якщо значення не вказане або "
 "це −1."
 
-#: src/menu_events.cpp:1290
+#: src/menu_events.cpp:1293
 msgid "[limit]"
 msgstr "[ліміт]"
 
-#: src/menu_events.cpp:1292
+#: src/menu_events.cpp:1295
 msgid "Turn debug mode on."
 msgstr "Ввімкнути налагодження."
 
-#: src/menu_events.cpp:1293
+#: src/menu_events.cpp:1296
 msgid "Turn debug mode off."
 msgstr "Вимкнути налагодження."
 
-#: src/menu_events.cpp:1295 src/menu_events.cpp:1299
+#: src/menu_events.cpp:1298 src/menu_events.cpp:1302
 msgid "<command>[;<command>...]"
 msgstr "<command>[;<команда>...]"
 
-#: src/menu_events.cpp:1295
+#: src/menu_events.cpp:1298
 msgid "Execute a Lua statement."
 msgstr "Виконати інструкцію Lua."
 
-#: src/menu_events.cpp:1297
+#: src/menu_events.cpp:1300
 msgid "Grant higher privileges to Lua scripts."
 msgstr "Дати скриптам на Lua високий пріоритет."
 
-#: src/menu_events.cpp:1298
+#: src/menu_events.cpp:1301
 msgid "Set the command used by the custom command hotkey"
 msgstr "Змінити команду на гарячій клавіші"
 
-#: src/menu_events.cpp:1301
+#: src/menu_events.cpp:1304
 msgid "Invoke a dialog allowing changing control of MP sides."
 msgstr "Викликати діалог зміни сторін в мультиплеєрі."
 
-#: src/menu_events.cpp:1302
+#: src/menu_events.cpp:1305
 msgid "Launch the gamestate inspector"
 msgstr "Запустити Інспектор стану гри"
 
-#: src/menu_events.cpp:1304
+#: src/menu_events.cpp:1307
 msgid "<name>[=<command>]"
 msgstr "<name>[=<команда>]"
 
-#: src/menu_events.cpp:1304
+#: src/menu_events.cpp:1307
 msgid "Set or show alias to a command"
 msgstr "Встановити/показати псевдонім команди"
 
-#: src/menu_events.cpp:1306 src/menu_events.cpp:1311
+#: src/menu_events.cpp:1309 src/menu_events.cpp:1314
 msgid "<var>=<value>"
 msgstr "<змінна>=<значення>"
 
-#: src/menu_events.cpp:1306
+#: src/menu_events.cpp:1309
 msgid "Set a scenario variable."
 msgstr "Задати змінну в сценарії."
 
-#: src/menu_events.cpp:1307
+#: src/menu_events.cpp:1310
 msgid "<var>"
 msgstr "<змінна>"
 
-#: src/menu_events.cpp:1307
+#: src/menu_events.cpp:1310
 msgid "Show a scenario variable."
 msgstr "Показати змінну сценарію."
 
 #. TRANSLATORS: Do not translate the word "advances"; it is a hardcoded literal argument.
-#: src/menu_events.cpp:1310
+#: src/menu_events.cpp:1313
 msgid ""
 "Modify a unit variable. (Only top level keys are supported, and "
 "advances=<number>.)"
@@ -8250,85 +7566,85 @@ msgstr ""
 "Модифікувати змінну бійця. (Підтримуються лише ключі верхнього рівня та "
 "advances=<число>.)"
 
-#: src/menu_events.cpp:1317
+#: src/menu_events.cpp:1320
 msgid "Discover all units in help."
 msgstr "Розкрити всіх бійців в довідці."
 
-#: src/menu_events.cpp:1318
+#: src/menu_events.cpp:1321
 #, fuzzy
 #| msgid "'Undiscover' all units in help."
 msgid "‘Undiscover’ all units in help."
 msgstr "Згорнути всіх бійців в довідці."
 
-#: src/menu_events.cpp:1319
+#: src/menu_events.cpp:1322
 msgid "<unit type id>"
 msgstr "<id типу бійця>"
 
-#: src/menu_events.cpp:1319
+#: src/menu_events.cpp:1322
 msgid "Create a unit."
 msgstr "Створити бійця."
 
-#: src/menu_events.cpp:1320
+#: src/menu_events.cpp:1323
 msgid "Toggle fog for the current player."
 msgstr "Перемкнути туман для поточного гравця."
 
-#: src/menu_events.cpp:1321
+#: src/menu_events.cpp:1324
 msgid "Toggle shroud for the current player."
 msgstr "Перемкнути пелену для поточного гравця."
 
-#: src/menu_events.cpp:1322
+#: src/menu_events.cpp:1325
 msgid "<amount>"
 msgstr "<кількість>"
 
-#: src/menu_events.cpp:1322
+#: src/menu_events.cpp:1325
 msgid "Give gold to the current player."
 msgstr "Дати золота поточному гравцеві."
 
-#: src/menu_events.cpp:1323
+#: src/menu_events.cpp:1326
 msgid "<event name>"
 msgstr "<ім'я події>"
 
-#: src/menu_events.cpp:1323
+#: src/menu_events.cpp:1326
 msgid "Fire a game event."
 msgstr "Запустити ігрову подію."
 
-#: src/menu_events.cpp:1326
+#: src/menu_events.cpp:1329
 msgid "Toggle overlaying of x,y coordinates on hexes."
 msgstr "Перемкнути покриття координат x, y на сітці."
 
-#: src/menu_events.cpp:1329
+#: src/menu_events.cpp:1332
 msgid "Toggle overlaying of terrain codes on hexes."
 msgstr "Перемкнути покриття кодів місцевості на сітці."
 
-#: src/menu_events.cpp:1332
+#: src/menu_events.cpp:1335
 msgid "Toggle overlaying of number of bitmaps on hexes."
 msgstr "Перемкнути покриття кількості бітів на сітці."
 
-#: src/menu_events.cpp:1334
+#: src/menu_events.cpp:1337
 msgid "Toggle planning mode."
 msgstr "Перемкнути режим планування."
 
-#: src/menu_events.cpp:1337
+#: src/menu_events.cpp:1340
 msgid "Access whiteboard options dialog."
 msgstr "Відкрити налаштування планувальника."
 
-#: src/menu_events.cpp:1450
+#: src/menu_events.cpp:1453
 msgid "Could not find label or unit containing the string ‘$search’."
 msgstr "Не можу знайти мітку або бійця з текстом ‘$search’."
 
-#: src/menu_events.cpp:1498
+#: src/menu_events.cpp:1501
 #, fuzzy
 #| msgid "Can't droid invalid side: '$side'."
 msgid "Can’t droid invalid side: ‘$side’."
 msgstr "Не можу перемкнути на ПК недійсну сторону: '$side'."
 
-#: src/menu_events.cpp:1501
+#: src/menu_events.cpp:1504
 #, fuzzy
 #| msgid "Can't droid networked side: '$side'."
 msgid "Can’t droid networked side: ‘$side’."
 msgstr "Не можу перемкнути на ПК мережну сторону: '$side'."
 
-#: src/menu_events.cpp:1513 src/menu_events.cpp:1529 src/menu_events.cpp:1561
+#: src/menu_events.cpp:1516 src/menu_events.cpp:1532 src/menu_events.cpp:1564
 #, fuzzy
 #| msgid ""
 #| "It is not allowed to change a side from AI to human control when it's not "
@@ -8340,31 +7656,31 @@ msgstr ""
 "Не дозволено змінювати сторону з комп'ютерного противника на людину, якщо це "
 "не ваш хід."
 
-#: src/menu_events.cpp:1523 src/menu_events.cpp:1579
+#: src/menu_events.cpp:1526 src/menu_events.cpp:1582
 #, fuzzy
 #| msgid "Side '$side' controller is now controlled by: AI."
 msgid "Side ‘$side’ controller is now controlled by: AI."
 msgstr "Сторона '$side' тепер контролюється: ПК."
 
-#: src/menu_events.cpp:1525
+#: src/menu_events.cpp:1528
 #, fuzzy
 #| msgid "Side '$side' is already droided."
 msgid "Side ‘$side’ is already droided."
 msgstr "Сторону '$side' вже перемкнуто на ПК."
 
-#: src/menu_events.cpp:1539 src/menu_events.cpp:1571
+#: src/menu_events.cpp:1542 src/menu_events.cpp:1574
 #, fuzzy
 #| msgid "Side '$side' controller is now controlled by: human."
 msgid "Side ‘$side’ controller is now controlled by: human."
 msgstr "Сторона '$side' тепер контролюється: людиною."
 
-#: src/menu_events.cpp:1541
+#: src/menu_events.cpp:1544
 #, fuzzy
 #| msgid "Side '$side' is already not droided."
 msgid "Side ‘$side’ is already not droided."
 msgstr "Сторону '$side' вже не перемкнуто на ПК."
 
-#: src/menu_events.cpp:1545
+#: src/menu_events.cpp:1548
 #, fuzzy
 #| msgid ""
 #| "It is not allowed to change a side from human to AI control when it's not "
@@ -8376,19 +7692,19 @@ msgstr ""
 "Не дозволено змінювати сторону з людини на комп'ютерного противника, якщо це "
 "не ваш хід."
 
-#: src/menu_events.cpp:1555
+#: src/menu_events.cpp:1558
 #, fuzzy
 #| msgid "Side '$side' controller is now fully controlled by: AI."
 msgid "Side ‘$side’ controller is now fully controlled by: AI."
 msgstr "Сторона '$side' тепер контролюється: ПК."
 
-#: src/menu_events.cpp:1557
+#: src/menu_events.cpp:1560
 #, fuzzy
 #| msgid "Side '$side' is already fully AI controlled."
 msgid "Side ‘$side’ is already fully AI controlled."
 msgstr "Сторону '$side' вже перемкнуто на ПК."
 
-#: src/menu_events.cpp:1582
+#: src/menu_events.cpp:1585
 #, fuzzy
 #| msgid ""
 #| "Invalid action provided for side '$side'. Valid actions are: on, off, "
@@ -8398,75 +7714,75 @@ msgid ""
 msgstr ""
 "Недопустима дія відносно сторони '$side'. Доступні варіанти: on, off, full."
 
-#: src/menu_events.cpp:1591
+#: src/menu_events.cpp:1594
 #, fuzzy
 #| msgid "Side '$side' is already fully AI controlled."
 msgid "Side ‘$side’ is not a human or AI player."
 msgstr "Сторону '$side' вже перемкнуто на ПК."
 
-#: src/menu_events.cpp:1628
+#: src/menu_events.cpp:1631
 #, fuzzy
 #| msgid "Can't idle invalid side: '$side'."
 msgid "Can’t idle invalid side: ‘$side’."
 msgstr "Не можу зробити вільною недійсну сторону: '$side'."
 
-#: src/menu_events.cpp:1633
+#: src/menu_events.cpp:1636
 #, fuzzy
 #| msgid "Can't idle networked side: '$side'."
 msgid "Can’t idle networked side: ‘$side’."
 msgstr "Не можу зробити вільною мережну сторону: '$side'."
 
-#: src/menu_events.cpp:1638
+#: src/menu_events.cpp:1641
 #, fuzzy
 #| msgid "Can't idle local ai side: '$side'."
 msgid "Can’t idle local ai side: ‘$side’."
 msgstr "Не можу зробити вільною сторону: '$side'."
 
-#: src/menu_events.cpp:1684
+#: src/menu_events.cpp:1687
 #, fuzzy
 #| msgid "Can't change control of invalid side: '$side'."
 msgid "Can’t change control of invalid side: ‘$side’."
 msgstr "Не можу змінити управління: недійсна сторона '$side'."
 
-#: src/menu_events.cpp:1694
+#: src/menu_events.cpp:1697
 #, fuzzy
 #| msgid "Can't change control of out-of-bounds side: '$side'."
 msgid "Can’t change control of out-of-bounds side: ‘$side’."
 msgstr "Не можу змінити управління: сторона '$side' поза межами."
 
-#: src/menu_events.cpp:1711
+#: src/menu_events.cpp:1714
 #, fuzzy
 #| msgid "Can't query control of invalid side: '$side'."
 msgid "Can’t query control of invalid side: ‘$side’."
 msgstr "Не можу зробити запит оператора сторони: '$side'."
 
-#: src/menu_events.cpp:1718
+#: src/menu_events.cpp:1721
 #, fuzzy
 #| msgid "Can't query control of out-of-bounds side: '$side'."
 msgid "Can’t query control of out-of-bounds side: ‘$side’."
 msgstr "Не можу зробити запит оператора: сторона '$side' поза межами."
 
-#: src/menu_events.cpp:1840
+#: src/menu_events.cpp:1843
 msgid "Choose Scenario (Debug!)"
 msgstr "Виберіть сценарій (Відладка!)"
 
-#: src/menu_events.cpp:1876
+#: src/menu_events.cpp:1879
 msgid "Debug mode activated!"
 msgstr "Налагодження ввімкнено!"
 
-#: src/menu_events.cpp:1879
+#: src/menu_events.cpp:1882
 msgid "Debug mode not available in network games"
 msgstr "У мережевій грі налагоджувальний режим недоступний"
 
-#: src/menu_events.cpp:1886
+#: src/menu_events.cpp:1889
 msgid "Debug mode deactivated!"
 msgstr "Налагодження вимкнено!"
 
-#: src/menu_events.cpp:1906
+#: src/menu_events.cpp:1909
 msgid "WARNING! Unsafe Lua Mode"
 msgstr "УВАГА! Небезпечний режим Lua"
 
-#: src/menu_events.cpp:1907
+#: src/menu_events.cpp:1910
 msgid ""
 "Executing Lua code in in this manner opens your computer to potential "
 "security breaches from any malicious add-ons or other programs you may have "
@@ -8479,15 +7795,15 @@ msgstr ""
 "\n"
 "Продовжуйте лише за умови, що ви дійсно знаєте що робите."
 
-#: src/menu_events.cpp:1912
+#: src/menu_events.cpp:1915
 msgid "Unsafe mode enabled!"
 msgstr "Ввімкнений небезпечний режим!"
 
-#: src/menu_events.cpp:1961
+#: src/menu_events.cpp:1964
 msgid "Variable not found"
 msgstr "Змінна не знайдена"
 
-#: src/menu_events.cpp:1994
+#: src/menu_events.cpp:1997
 #, fuzzy
 #| msgid ""
 #| "Debug command 'unit: $unit' failed: no unit selected or hovered over."
@@ -8495,7 +7811,7 @@ msgid "Debug command ‘unit: $unit’ failed: no unit selected or hovered over.
 msgstr ""
 "Команда налагодження 'unit: $unit' провалилася: не вибрано жодного бійця."
 
-#: src/menu_events.cpp:2012
+#: src/menu_events.cpp:2015
 #, fuzzy
 #| msgid ""
 #| "Invalid alignment: '$alignment', needs to be one of lawful, neutral, "
@@ -8507,24 +7823,24 @@ msgstr ""
 "Невідомий характер: '$alignment' має бути одним з: порядний, нейтральний, "
 "хаотичний або тіньовий."
 
-#: src/menu_events.cpp:2038
+#: src/menu_events.cpp:2041
 msgid "Do you wish to clear all of your discovered units from help?"
 msgstr ""
 "Ви точно хочете прибрати всю інформацію про відкритих бійців з довідки?"
 
-#: src/menu_events.cpp:2052
+#: src/menu_events.cpp:2055
 msgid "Invalid unit type"
 msgstr "Недійсний тип бійця"
 
-#: src/menu_events.cpp:2059
+#: src/menu_events.cpp:2062
 msgid "Invalid location"
 msgstr "Невірне місце"
 
-#: src/menu_events.cpp:2134
+#: src/menu_events.cpp:2137
 msgid "prompt^Command:"
 msgstr "Команда:"
 
-#: src/menu_events.cpp:2160
+#: src/menu_events.cpp:2163
 #, fuzzy
 #| msgid "prompt^Command:"
 msgid "prompt^Formula:"
@@ -8603,33 +7919,33 @@ msgstr "$name прийняв управління"
 msgid "Turn changed"
 msgstr "Хід змінився"
 
-#: src/network_download_file.cpp:50
+#: src/network_download_file.cpp:47
 #, fuzzy
 #| msgid "not available."
 msgid "Download unavailable"
 msgstr "не доступно."
 
-#: src/network_download_file.cpp:50
+#: src/network_download_file.cpp:47
 msgid "Standalone file downloads are not currently supported on iOS."
 msgstr ""
 
-#: src/network_download_file.cpp:55
+#: src/network_download_file.cpp:52
 msgid "Confirm overwrite"
 msgstr "Підтвердити перезапис"
 
-#: src/network_download_file.cpp:55
+#: src/network_download_file.cpp:52
 msgid "Overwrite existing file?"
 msgstr "Перезаписати існуючий файл?"
 
-#: src/network_download_file.cpp:61
+#: src/network_download_file.cpp:58
 msgid "Download complete"
 msgstr "Завантаження завершено"
 
-#: src/network_download_file.cpp:61
+#: src/network_download_file.cpp:58
 msgid "The file has been downloaded."
 msgstr "Файл було завантажено."
 
-#: src/network_download_file.cpp:63
+#: src/network_download_file.cpp:60
 msgid ""
 "An error occurred when downloading the file. Check the game logs for more "
 "information."
@@ -8637,7 +7953,7 @@ msgstr ""
 "Сталася помилка при завантаженні файлу. Перевірте логи гри, щоб отримати "
 "додаткову інформацію."
 
-#: src/network_download_file.cpp:63
+#: src/network_download_file.cpp:60
 msgid "Download error"
 msgstr "Помилка завантаження"
 
@@ -8714,7 +8030,7 @@ msgstr[2] ""
 msgid "Once this is fixed, you will need to restart this scenario."
 msgstr "Коли це починять, вам необхідно буде перезапустити цей сценарій."
 
-#: src/play_controller.cpp:1343
+#: src/play_controller.cpp:1348
 msgid "No objectives available"
 msgstr "Немає цілей"
 
@@ -8745,8 +8061,8 @@ msgid ""
 "example."
 msgstr ""
 "Ця сторона вільна. Для того, щоб її оброблювала гра, ви маєте призначити їй "
-"оператора. Для прикладу, ви можете скористатися :droid, :control або :"
-"give_control."
+"оператора. Для прикладу, ви можете скористатися :droid, :control "
+"або :give_control."
 
 #: src/playmp_controller.cpp:578
 msgid "Give control to their ally $player"
@@ -9480,77 +8796,77 @@ msgstr "у $pos"
 msgid "Value: ‘$value’ Previous: ‘$previous_value’"
 msgstr "Значення: '$value' Попереднє: '$previous_value'"
 
-#: src/serialization/string_utils.cpp:569
+#: src/serialization/string_utils.cpp:549
 msgid "prefix_milli^m"
 msgstr "м"
 
-#: src/serialization/string_utils.cpp:570
+#: src/serialization/string_utils.cpp:550
 msgid "prefix_micro^µ"
 msgstr "мк"
 
-#: src/serialization/string_utils.cpp:571
+#: src/serialization/string_utils.cpp:551
 msgid "prefix_nano^n"
 msgstr "н"
 
-#: src/serialization/string_utils.cpp:572
+#: src/serialization/string_utils.cpp:552
 msgid "prefix_pico^p"
 msgstr "п"
 
-#: src/serialization/string_utils.cpp:573
+#: src/serialization/string_utils.cpp:553
 msgid "prefix_femto^f"
 msgstr "ф"
 
-#: src/serialization/string_utils.cpp:574
+#: src/serialization/string_utils.cpp:554
 msgid "prefix_atto^a"
 msgstr "а"
 
-#: src/serialization/string_utils.cpp:575
+#: src/serialization/string_utils.cpp:555
 msgid "prefix_zepto^z"
 msgstr "з"
 
-#: src/serialization/string_utils.cpp:576
+#: src/serialization/string_utils.cpp:556
 msgid "prefix_yocto^y"
 msgstr "й"
 
 #. TRANSLATORS: Translate the K in KiB only
-#: src/serialization/string_utils.cpp:589
+#: src/serialization/string_utils.cpp:569
 msgid "prefix_kibi^K"
 msgstr "К"
 
-#: src/serialization/string_utils.cpp:590
+#: src/serialization/string_utils.cpp:570
 msgid "prefix_kilo^k"
 msgstr "к"
 
-#: src/serialization/string_utils.cpp:592
+#: src/serialization/string_utils.cpp:572
 msgid "prefix_mega^M"
 msgstr "М"
 
-#: src/serialization/string_utils.cpp:593
+#: src/serialization/string_utils.cpp:573
 msgid "prefix_giga^G"
 msgstr "Г"
 
-#: src/serialization/string_utils.cpp:594
+#: src/serialization/string_utils.cpp:574
 msgid "prefix_tera^T"
 msgstr "Т"
 
-#: src/serialization/string_utils.cpp:595
+#: src/serialization/string_utils.cpp:575
 msgid "prefix_peta^P"
 msgstr "П"
 
-#: src/serialization/string_utils.cpp:596
+#: src/serialization/string_utils.cpp:576
 msgid "prefix_exa^E"
 msgstr "Е"
 
-#: src/serialization/string_utils.cpp:597
+#: src/serialization/string_utils.cpp:577
 msgid "prefix_zetta^Z"
 msgstr "З"
 
-#: src/serialization/string_utils.cpp:598
+#: src/serialization/string_utils.cpp:578
 msgid "prefix_yotta^Y"
 msgstr "Й"
 
 #. TRANSLATORS: Translate the i in (for example) KiB only
-#: src/serialization/string_utils.cpp:613
+#: src/serialization/string_utils.cpp:593
 msgid "infix_binary^i"
 msgstr "і"
 
@@ -9805,35 +9121,35 @@ msgstr "У вас замало золота, щоб завербувати ць�
 msgid "The $unit_type is not available to recruit."
 msgstr "Немає бійців для вербування."
 
-#: src/units/types.cpp:785 src/units/types.cpp:793
+#: src/units/types.cpp:784 src/units/types.cpp:792
 msgid "female^lawful"
 msgstr "порядна"
 
-#: src/units/types.cpp:787
+#: src/units/types.cpp:786
 msgid "female^neutral"
 msgstr "нейтральна"
 
-#: src/units/types.cpp:789
+#: src/units/types.cpp:788
 msgid "female^chaotic"
 msgstr "хаотична"
 
-#: src/units/types.cpp:791
+#: src/units/types.cpp:790
 msgid "female^liminal"
 msgstr "тіньова"
 
-#: src/units/types.cpp:799 src/units/types.cpp:807
+#: src/units/types.cpp:798 src/units/types.cpp:806
 msgid "lawful"
 msgstr "порядний"
 
-#: src/units/types.cpp:801
+#: src/units/types.cpp:800
 msgid "neutral"
 msgstr "нейтральний"
 
-#: src/units/types.cpp:803
+#: src/units/types.cpp:802
 msgid "chaotic"
 msgstr "хаотичний"
 
-#: src/units/types.cpp:805
+#: src/units/types.cpp:804
 msgid "liminal"
 msgstr "тіньовий"
 
@@ -9912,7 +9228,7 @@ msgstr "$year до П."
 msgid "$year AF"
 msgstr "$year після П."
 
-#: src/wesnoth.cpp:808
+#: src/wesnoth.cpp:810
 msgid ""
 "Unable to create log files in directory $logdir. This is often caused by "
 "incorrect folder permissions, anti-virus software restricting folder access, "
@@ -9922,7 +9238,7 @@ msgstr ""
 "неправильні дозволи папок та антивірусні програми, що обмежують доступи до "
 "папок, або при використанні OneDrive для керування папкою My Documents."
 
-#: src/wesnoth.cpp:809
+#: src/wesnoth.cpp:811
 msgid "Logging Failure"
 msgstr "Логування провалено"
 
@@ -10335,11 +9651,13 @@ msgstr "Параметри планувальника"
 #~ msgstr "Групувати гравців в фойє"
 
 #~ msgid ""
-#~ "Lato-Regular.ttf,DejaVuSans.ttf,Andagii.ttf,DroidSansJapanese.ttf,"
-#~ "DroidSansFallbackFull.ttf,Junicode-Regular.ttf"
+#~ "Lato-"
+#~ "Regular.ttf,DejaVuSans.ttf,Andagii.ttf,DroidSansJapanese.ttf,DroidSansFallbackFull.ttf,Junicode-"
+#~ "Regular.ttf"
 #~ msgstr ""
-#~ "Lato-Regular.ttf,DejaVuSans.ttf,Andagii.ttf,DroidSansJapanese.ttf,"
-#~ "DroidSansFallbackFull.ttf,Junicode-Regular.ttf"
+#~ "Lato-"
+#~ "Regular.ttf,DejaVuSans.ttf,Andagii.ttf,DroidSansJapanese.ttf,DroidSansFallbackFull.ttf,Junicode-"
+#~ "Regular.ttf"
 
 #~ msgid "Read the <b>Hotkeys</b> list in the <b>Preferences</b> menu."
 #~ msgstr "Проглянете список <b>Гарячих клавіш</b> у меню <b>Налаштувань</b>."

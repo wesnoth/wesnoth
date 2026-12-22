@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: bn\n"
 "Report-Msgid-Bugs-To: https://bugs.wesnoth.org/\n"
-"POT-Creation-Date: 2026-11-19 18:47-0600\n"
+"POT-Creation-Date: 2026-12-21 23:46-0600\n"
 "PO-Revision-Date: 2026-12-12 08:57+0530\n"
 "Last-Translator: Subhraman Sarkar <sbmskmm@protonmail.com>\n"
 "Language-Team: Bengali < >\n"
@@ -278,7 +278,7 @@ msgstr "ঝঞ্ঝার ত্রিশূল"
 
 #. [objectives]
 #. [lua]: generate_objectives
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/15_A_New_Land.cfg:236
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/15_A_New_Land.cfg:237
 #: data/lua/wml/objectives.lua:38
 msgid "Gold carryover:"
 msgstr "স্বর্ণ নিয়ে যাওয়া যাবে:"
@@ -286,7 +286,7 @@ msgstr "স্বর্ণ নিয়ে যাওয়া যাবে:"
 #. #-#-#-#-#  wesnoth.wml.pot (PACKAGE VERSION)  #-#-#-#-#
 #. [note]
 #. [lua]: generate_objectives
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/15_A_New_Land.cfg:248
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/15_A_New_Land.cfg:249
 #: data/lua/wml/objectives.lua:39 src/map_command_handler.hpp:390
 msgid "Notes:"
 msgstr "টীকা:"
@@ -634,53 +634,53 @@ msgid "Serbian Translation"
 msgstr "সার্বিয় অনুবাদ"
 
 #. [about]
-#: data/core/about_i18n.cfg:1704
+#: data/core/about_i18n.cfg:1708
 msgid "Slovak Translation"
 msgstr "স্লোভাক অনুবাদ"
 
 #. [about]
-#: data/core/about_i18n.cfg:1739
+#: data/core/about_i18n.cfg:1743
 msgid "Slovenian Translation"
 msgstr "স্লোভেনীয় অনুবাদ"
 
 #. [about]
-#: data/core/about_i18n.cfg:1755
+#: data/core/about_i18n.cfg:1759
 msgid "Spanish Translation"
 msgstr "স্পানিশ অনুবাদ"
 
 #. [about]
-#: data/core/about_i18n.cfg:1849
+#: data/core/about_i18n.cfg:1853
 msgid "Swedish Translation"
 msgstr "সুইডিশ অনুবাদ"
 
 #. [about]
-#: data/core/about_i18n.cfg:1894
+#: data/core/about_i18n.cfg:1898
 msgid "Turkish Translation"
 msgstr "তুর্কি অনুবাদ"
 
 #. [about]
-#: data/core/about_i18n.cfg:1919
+#: data/core/about_i18n.cfg:1923
 msgid "Ukrainian Translation"
 msgstr "ইউক্রেনীয় অনুবাদ"
 
 #. [about]
-#: data/core/about_i18n.cfg:1953
+#: data/core/about_i18n.cfg:1957
 msgid "Valencian (southern Catalan) Translation"
 msgstr "ভ্যালেন্সিয় (দক্ষিণ কাতালান) অনুবাদ"
 
 #. [about]
-#: data/core/about_i18n.cfg:1966
+#: data/core/about_i18n.cfg:1970
 msgid "Vietnamese Translation"
 msgstr "ভিয়েতনামীয় অনুবাদ"
 
 #. [about]
-#: data/core/about_i18n.cfg:1985
+#: data/core/about_i18n.cfg:1989
 msgid "Welsh Translation"
 msgstr "ওয়েল্শ অনুবাদ"
 
 #. [about]
 #. Real Acadèmia de Cultura Valenciana
-#: data/core/about_i18n.cfg:1994
+#: data/core/about_i18n.cfg:1998
 msgid "RACV’s Translation"
 msgstr "RACV-র অনুবাদ"
 
@@ -2796,7 +2796,7 @@ msgstr "ট্রাভেলিং মিনস্ট্রেলস্"
 
 #. [music]
 #. [time]: id=underground_noweather
-#: data/core/macros/sound-utils.cfg:336 data/internal/Weather/_main.cfg:300
+#: data/core/macros/sound-utils.cfg:336 data/internal/Weather/_main.cfg:384
 msgid "Underground"
 msgstr "ভুগর্ভ"
 
@@ -3408,57 +3408,60 @@ msgid "Screenshot"
 msgstr "স্ক্রিনশট"
 
 #. [fonts]
-#: data/hardwired/fonts.cfg:18
+#. This is a font family name Wesnoth uses to render text, not text to translate. Leave it unchanged for Latin, Greek and Cyrillic character sets; add a suitable GPL-compatible font to fonts/ and use that font name here instead for scripts not covered by this font.
+#: data/hardwired/fonts.cfg:19
 msgid "Lato"
 msgstr "Lohit Bengali"
 
 #. [fonts]
-#: data/hardwired/fonts.cfg:19
+#. This is a font family name Wesnoth uses to render monospace text, not text to translate. DejaVu Sans Mono covers Latin, Greek, Cyrillic, Armenian, Georgian and Arabic; add a suitable GPL-compatible font to fonts/ and use that font name here instead for scripts not covered by this font.
+#: data/hardwired/fonts.cfg:21
 msgid "DejaVu Sans Mono"
 msgstr "Lohit Bengali"
 
 #. [fonts]
-#: data/hardwired/fonts.cfg:20
+#. This is a font family name Wesnoth uses to render calligraphic text, not text to translate. WesScript was derived from Oldania (a Gothic-style font) and covers only Western European Latin (no Greek or Cyrillic, and no letters commonly used in Eastern European languages); add a suitable GPL-compatible font to fonts/ and use that font name here instead for scripts not covered by this font.
+#: data/hardwired/fonts.cfg:23
 msgid "WesScript"
 msgstr "Lohit Bengali"
 
 #. [time]: id=dawn_noweather
-#: data/internal/Weather/_main.cfg:221
+#: data/internal/Weather/_main.cfg:305
 msgid "Dawn"
 msgstr "ভোর"
 
 #. [time]: id=morning_noweather
-#: data/internal/Weather/_main.cfg:232
+#: data/internal/Weather/_main.cfg:316
 msgid "Morning"
 msgstr "সকাল"
 
 #. [time]: id=midday_noweather
-#: data/internal/Weather/_main.cfg:240
+#: data/internal/Weather/_main.cfg:324
 msgid "Midday"
 msgstr "মধ্যাহ্ন"
 
 #. [time]: id=afternoon_noweather
-#: data/internal/Weather/_main.cfg:248
+#: data/internal/Weather/_main.cfg:332
 msgid "Afternoon"
 msgstr "বিকেল"
 
 #. [time]: id=dusk_noweather
-#: data/internal/Weather/_main.cfg:256
+#: data/internal/Weather/_main.cfg:340
 msgid "Dusk"
 msgstr "সন্ধ্যা"
 
 #. [time]: id=first_watch_noweather
-#: data/internal/Weather/_main.cfg:267
+#: data/internal/Weather/_main.cfg:351
 msgid "First Watch"
 msgstr "রাত্রির প্রথমার্ধ"
 
 #. [time]: id=midnight_noweather
-#: data/internal/Weather/_main.cfg:278
+#: data/internal/Weather/_main.cfg:362
 msgid "Midnight"
 msgstr "মধ্যরাত্রি"
 
 #. [time]: id=second_watch_noweather
-#: data/internal/Weather/_main.cfg:289
+#: data/internal/Weather/_main.cfg:373
 msgid "Second Watch"
 msgstr "রাত্রির দ্বিতীয়ার্ধ"
 
@@ -5311,15 +5314,15 @@ msgid ""
 "Could not find add-ons matching the ids $addon_ids on the add-on server."
 msgstr "$addon_ids মেলে এমন আইডি বিশিষ্ট কোনো অ্যাড-অন সার্ভারে নেই ।"
 
-#: src/addon/validation.cpp:392
+#: src/addon/validation.cpp:393
 msgid "Success."
 msgstr "সফল"
 
-#: src/addon/validation.cpp:396
+#: src/addon/validation.cpp:397
 msgid "Incorrect add-on passphrase."
 msgstr "ভুল অ্যাড-অন পাসফ্রেজ ।"
 
-#: src/addon/validation.cpp:400
+#: src/addon/validation.cpp:401
 msgid ""
 "Forum authentication was requested for a user that is not registered on the "
 "forums."
@@ -5327,33 +5330,33 @@ msgstr ""
 "এমন একজন ব্যবহারকারীর জন্য ফোরাম অথেন্টিকেশন অনুরোধ করা হয়েছে যে ফোরামে নথিভুক্ত "
 "নয় ।"
 
-#: src/addon/validation.cpp:404
+#: src/addon/validation.cpp:405
 msgid "Upload denied. Please contact the server administration for assistance."
 msgstr ""
 "আপলোডের অনুমতি নেই । অনুগ্রহ করে সহায়তার জন্য সার্ভার অ্যাডমিনস্ট্রেররের সঙ্গে "
 "যোগাযোগ করুন ।"
 
-#: src/addon/validation.cpp:408
+#: src/addon/validation.cpp:409
 msgid "Attempted to upload an update pack for a non-existent add-on."
 msgstr "অস্তিত্বহীন অ্যাড-অনের জন্য আপডেট আপলোড করার চেষ্টা করা হয়েছে ।"
 
-#: src/addon/validation.cpp:417
+#: src/addon/validation.cpp:418
 msgid "No add-on data was supplied by the client."
 msgstr "ক্লায়েন্ট অ্যাড-অনের কোনো তথ্য পাঠায়নি ।"
 
-#: src/addon/validation.cpp:421
+#: src/addon/validation.cpp:422
 msgid "Invalid upload pack."
 msgstr "অবৈধ আপলোড প্যাক ।"
 
-#: src/addon/validation.cpp:425
+#: src/addon/validation.cpp:426
 msgid "Invalid add-on name."
 msgstr "অবৈধ অ্যাড-অন নাম ।"
 
-#: src/addon/validation.cpp:429
+#: src/addon/validation.cpp:430
 msgid "Formatting character in add-on name."
 msgstr "অ্যাড-অনের নামে ফরম্যাটিং অক্ষর রয়েছে ।"
 
-#: src/addon/validation.cpp:433
+#: src/addon/validation.cpp:434
 msgid ""
 "The add-on contains files or directories with illegal names.\n"
 "\n"
@@ -5374,7 +5377,7 @@ msgstr ""
 "তাছাড়া, নামগুলি 255 অক্ষরের থেকে বেশী হওয়া চলবে না, '..' থাকা চলবে না, বা '.' "
 "দিয়ে শেষ হওয়া চলবে না ।"
 
-#: src/addon/validation.cpp:443
+#: src/addon/validation.cpp:444
 msgid ""
 "The add-on contains files or directories with case conflicts.\n"
 "\n"
@@ -5385,91 +5388,91 @@ msgstr ""
 "\n"
 "একই ডিরেক্টরিতে নামগুলি একে অপরের ভিন্ন-কেসযুক্ত সংস্করণ হওয়া চলবে না ।"
 
-#: src/addon/validation.cpp:449
+#: src/addon/validation.cpp:450
 msgid "The add-on name contains an invalid UTF-8 sequence."
 msgstr "অ্যাড-অন নামে অবৈধ ইউটিএফ-8 অক্ষরক্রম রয়েছে ।"
 
-#: src/addon/validation.cpp:458
+#: src/addon/validation.cpp:459
 msgid "No add-on title specified."
 msgstr "অ্যাড-অনের শিরোনাম নেই ।"
 
-#: src/addon/validation.cpp:462
+#: src/addon/validation.cpp:463
 msgid "No add-on author/maintainer name specified."
 msgstr "অ্যাড-অন লেখক/মেইনটেনার-এর নাম দেওয়া নেই ।"
 
-#: src/addon/validation.cpp:466
+#: src/addon/validation.cpp:467
 msgid "No add-on version specified."
 msgstr "অ্যাড-অনের সংস্করণ নেই ।"
 
-#: src/addon/validation.cpp:470
+#: src/addon/validation.cpp:471
 msgid "No add-on description specified."
 msgstr "অ্যাড-অনের বর্ণনা নেই ।"
 
-#: src/addon/validation.cpp:474
+#: src/addon/validation.cpp:475
 msgid "No add-on author/maintainer email specified."
 msgstr "অ্যাড-অন লেখক/মেইনটেনার-এর ইমেল দেওয়া নেই ।"
 
-#: src/addon/validation.cpp:478
+#: src/addon/validation.cpp:479
 msgid "Missing passphrase."
 msgstr "পাসফ্রেজ নেই ।"
 
-#: src/addon/validation.cpp:482
+#: src/addon/validation.cpp:483
 msgid "Formatting character in add-on title."
 msgstr "অ্যাড-অন শিরোনামে ফরম্যাটিং অক্ষর ।"
 
-#: src/addon/validation.cpp:486
+#: src/addon/validation.cpp:487
 msgid "Invalid or unspecified add-on type."
 msgstr "অ্যাড-অনের অবৈধ বা অজানা প্রকার"
 
-#: src/addon/validation.cpp:490
+#: src/addon/validation.cpp:491
 msgid "Version number not greater than the latest uploaded version."
 msgstr "সংস্করণ নম্বর সাম্প্রতিকতম আপলোড করা সংস্করণের চেয়ে বড় নয় ।"
 
-#: src/addon/validation.cpp:494
+#: src/addon/validation.cpp:495
 msgid "Feedback topic id is not a number."
 msgstr "ফিডব্যাক টপিক আইডি সংখ্যা নয় ।"
 
-#: src/addon/validation.cpp:498
+#: src/addon/validation.cpp:499
 msgid "Feedback topic does not exist."
 msgstr "ফিডব্যাক টপিকের অস্তিত্ব নেই ।"
 
-#: src/addon/validation.cpp:502
+#: src/addon/validation.cpp:503
 msgid "The add-on publish information contains an invalid UTF-8 sequence."
 msgstr "অ্যাড-অন প্রকাশনা তথ্যে অবৈধ ইউটিএফ-8 সংখ্যা রয়েছে ।"
 
-#: src/addon/validation.cpp:506
+#: src/addon/validation.cpp:507
 msgid ""
 "The add-on’s forum_auth attribute does not match what was previously "
 "uploaded."
 msgstr ""
 "এই অ্যাড-অনটির forum_auth অ্যাট্রিবিউট পূর্ববর্তী আপলোডকৃত সংস্করণের সঙ্গে মিলছে না । "
 
-#: src/addon/validation.cpp:510
+#: src/addon/validation.cpp:511
 msgid "The add-on’s icon’s file size is too large."
 msgstr "অ্যাড-অনের আইকনের ফাইল সাইজ খুব বড়ো ।"
 
-#: src/addon/validation.cpp:519
+#: src/addon/validation.cpp:520
 msgid "Unspecified server error."
 msgstr "অজানা সার্ভার ত্রুটি ।"
 
-#: src/addon/validation.cpp:523
+#: src/addon/validation.cpp:524
 msgid "Server is in read-only mode."
 msgstr "সার্ভার রিড-ওনলি অবস্থায় রয়েছে ।"
 
-#: src/addon/validation.cpp:527
+#: src/addon/validation.cpp:528
 msgid "Corrupted server add-ons list."
 msgstr "সার্ভারের অ্যাড-অন তালিকা ভুল ।"
 
-#: src/addon/validation.cpp:531
+#: src/addon/validation.cpp:532
 msgid "Empty add-on version list on the server."
 msgstr "সার্ভারে অ্যাড-অনের তালিকা ফাঁকা ।"
 
-#: src/addon/validation.cpp:535
+#: src/addon/validation.cpp:536
 msgid ""
 "This server does not support using the forum_auth attribute in your pbl."
 msgstr "এই সার্ভারটি আপনার পিবিএল-এ forum_auth অ্যাট্রিবিউট সমর্থন করে না ।"
 
-#: src/addon/validation.cpp:545
+#: src/addon/validation.cpp:546
 msgid "Unspecified validation failure."
 msgstr "অজানা ভ্যালিডেশন ত্রুটি ।"
 
@@ -5517,7 +5520,7 @@ msgstr "ব্যবহারকারী $nick-এর সম্পর্কে 
 msgid "(A) — admin command"
 msgstr "(A) — অ্যাডমিন কমান্ড"
 
-#: src/chat_command_handler.hpp:58 src/menu_events.cpp:1216
+#: src/chat_command_handler.hpp:58 src/menu_events.cpp:1219
 msgid "(admin only)"
 msgstr "(শুধুমাত্র অ্যাডমিন)"
 
@@ -5637,7 +5640,7 @@ msgstr "সংস্করণের তথ্য দেখান ।"
 msgid "Request information about a nickname."
 msgstr "একটি ডাকনামের সম্পর্কে তথ্য জানার জন্য অনুরোধ করুন ।"
 
-#: src/chat_command_handler.hpp:121 src/menu_events.cpp:1266
+#: src/chat_command_handler.hpp:121 src/menu_events.cpp:1269
 msgid "Clear chat history."
 msgstr "চ্যাটের ইতিহাস মুছুন"
 
@@ -5890,7 +5893,7 @@ msgid_plural ""
 msgstr[0] "অনুগ্রহ করে এই অ্যাড-অনের লেখক বা মেইনটেনারকে জানান ।"
 msgstr[1] "অনুগ্রহ করে এই অ্যাড-অনের লেখকদের বা মেইনটেনারদের জানান ।"
 
-#: src/game_events/pump.cpp:389 src/game_launcher.cpp:948
+#: src/game_events/pump.cpp:389 src/game_launcher.cpp:950
 msgid "Error: "
 msgstr "ত্রুটি:"
 
@@ -6231,20 +6234,20 @@ msgstr "আপনি অনেক বেশিবার লগইন করা�
 msgid "Password hashing failed."
 msgstr "পাসওয়ার্ড হ্যাশিং করা যায়নি ।"
 
-#: src/game_initialization/playcampaign.cpp:150 src/game_launcher.cpp:901
+#: src/game_initialization/playcampaign.cpp:150 src/game_launcher.cpp:903
 msgid "The game could not be loaded: "
 msgstr "খেলাটি খোলা যাচ্ছে না:"
 
-#: src/game_initialization/playcampaign.cpp:156 src/game_launcher.cpp:903
+#: src/game_initialization/playcampaign.cpp:156 src/game_launcher.cpp:905
 msgid "Error while playing the game: "
 msgstr "খেলা খেলতে গিয়ে ত্রুটি:"
 
-#: src/game_initialization/playcampaign.cpp:159 src/game_launcher.cpp:940
+#: src/game_initialization/playcampaign.cpp:159 src/game_launcher.cpp:942
 msgid "The game map could not be loaded: "
 msgstr "খেলার মানচিত্র খোলা যাচ্ছে না:"
 
-#: src/game_initialization/playcampaign.cpp:162 src/game_launcher.cpp:905
-#: src/game_launcher.cpp:1026
+#: src/game_initialization/playcampaign.cpp:162 src/game_launcher.cpp:907
+#: src/game_launcher.cpp:1028
 msgid "Map generator error: "
 msgstr "মানচিত্র সৃষ্টিকারকে ত্রুটি:"
 
@@ -6269,28 +6272,28 @@ msgstr "অজানা ঘটনাক্রম: ‘$scenario|’"
 msgid "No campaigns are available."
 msgstr "কোনো অভিযান নেই ।"
 
-#: src/game_launcher.cpp:683 src/game_launcher.cpp:702
+#: src/game_launcher.cpp:685 src/game_launcher.cpp:704
 #: src/hotkey/hotkey_handler_sp.cpp:324 src/replay.cpp:664 src/savegame.cpp:167
 msgid "The file you have tried to load is corrupt"
 msgstr "আপনি যে ফাইলটি খোলার চেষ্টা করেছেন তা ত্রুটিযুক্ত"
 
-#: src/game_launcher.cpp:685 src/game_launcher.cpp:704
+#: src/game_launcher.cpp:687 src/game_launcher.cpp:706
 msgid "The file you have tried to load is corrupt: '"
 msgstr "আপনি যে ফাইলটি খোলার চেষ্টা করেছেন তা ত্রুটিযুক্ত: '"
 
-#: src/game_launcher.cpp:694
+#: src/game_launcher.cpp:696
 msgid "File I/O Error while reading the game"
 msgstr "খেলাটি পড়ার সময় ফাইল আই/ও ত্রুটি"
 
-#: src/game_launcher.cpp:696
+#: src/game_launcher.cpp:698
 msgid "File I/O Error while reading the game: '"
 msgstr "খেলাটি পড়ার সময় ফাইল আই/ও ত্রুটি: '"
 
-#: src/game_launcher.cpp:899
+#: src/game_launcher.cpp:901
 msgid "Error while starting server: "
 msgstr "সার্ভার শুর করতে গিয়ে ত্রুটি:"
 
-#: src/game_launcher.cpp:921
+#: src/game_launcher.cpp:923
 msgid "Connection failed: "
 msgstr "সংযোগ করা যাচ্ছে না:"
 
@@ -6502,7 +6505,7 @@ msgstr "পূর্ববর্তী"
 msgid "Next"
 msgstr "পরবর্তী"
 
-#: src/help/help_impl.cpp:751 src/units/types.cpp:450
+#: src/help/help_impl.cpp:751 src/units/types.cpp:449
 msgid "No description available."
 msgstr "কোনো বর্ণনা নেই ।"
 
@@ -6596,11 +6599,11 @@ msgstr "শুরু থেকে পুনরায় খেলুন"
 msgid "(press $hotkey to deactivate)"
 msgstr "($hotkey টিপে নিস্ক্রিয় করুন)"
 
-#: src/hotkey/hotkey_handler_sp.cpp:156 src/menu_events.cpp:2105
+#: src/hotkey/hotkey_handler_sp.cpp:156 src/menu_events.cpp:2108
 msgid "Planning mode activated!"
 msgstr "পরিকল্পনা মোড সক্রিয়"
 
-#: src/hotkey/hotkey_handler_sp.cpp:158 src/menu_events.cpp:2108
+#: src/hotkey/hotkey_handler_sp.cpp:158 src/menu_events.cpp:2111
 msgid "Planning mode deactivated!"
 msgstr "পরিকল্পনা মোড নিস্ক্রিয়"
 
@@ -6726,31 +6729,31 @@ msgstr[1] "অ্যালায়াসগুলি:"
 msgid "$login|’s game"
 msgstr "$login|-র খেলা"
 
-#: src/menu_events.cpp:185
+#: src/menu_events.cpp:184
 msgid "Save Map As"
 msgstr "মানচিত্র সঞ্চয় করুন"
 
-#: src/menu_events.cpp:196
+#: src/menu_events.cpp:195
 msgid "Map saved."
 msgstr "মানচিত্র সঞ্চিত ।"
 
-#: src/menu_events.cpp:200
+#: src/menu_events.cpp:199
 msgid "Could not save the map: $msg"
 msgstr "মানচিত্র সঞ্চয় করা যায়নি: $msg"
 
-#: src/menu_events.cpp:227
+#: src/menu_events.cpp:226
 msgid "Message:"
 msgstr "বার্তা:"
 
-#: src/menu_events.cpp:229
+#: src/menu_events.cpp:228
 msgid "Send to observers only"
 msgstr "শুধুমাত্র দর্শকদের পাঠান"
 
-#: src/menu_events.cpp:230
+#: src/menu_events.cpp:229
 msgid "Send to allies only"
 msgstr "শুধুমাত্র মিত্রদেরই পাঠান"
 
-#: src/menu_events.cpp:303
+#: src/menu_events.cpp:302
 msgid "Error: there’s an unknown unit type on your recruit list: $unknown_ids"
 msgid_plural ""
 "Error: there are several unknown unit types on your recruit list: "
@@ -6758,16 +6761,16 @@ msgid_plural ""
 msgstr[0] "ত্রুটি: আপনার তালিকায় অজানা ইউনিট রয়েছে: $unknown_ids"
 msgstr[1] "ত্রুটি: আপনার তালিকায় একাধিক অজানা ইউনিট রয়েছে: $unknown_ids"
 
-#: src/menu_events.cpp:311
+#: src/menu_events.cpp:310
 msgid "You have no units available to recruit."
 msgstr "আপনার কাছে নিয়োগ করার মতো কোনো ইউনিট নেই ।"
 
-#: src/menu_events.cpp:392
+#: src/menu_events.cpp:391
 msgid "You are separated from your soldiers and may not recall them."
 msgstr ""
 "আপনি আপনার সেনাদের থেকে বিছিন্ন হয়ে গিয়েছেন এবং তাদের পুনরায় ডাকতে পারবেন না ।"
 
-#: src/menu_events.cpp:411
+#: src/menu_events.cpp:410
 msgid ""
 "There are no troops available to recall.\n"
 "(You must have veteran survivors from a previous scenario.)"
@@ -6775,81 +6778,81 @@ msgstr ""
 "পুনরায় ডাকার মতো কোনো সেনা নেই.\n"
 "(পূর্বের ঘটনাক্রম থেকে অভিজ্ঞ বেঁচে থাকা সেনা থাকা জরুরী ।)"
 
-#: src/menu_events.cpp:416
+#: src/menu_events.cpp:415
 msgid "You currently can’t recall at the highlighted location."
 msgstr "আপনি এইমুহূর্তে নির্বাচিত স্থানে পুনরায় ডাকতে পারবেন না ।"
 
-#: src/menu_events.cpp:447
+#: src/menu_events.cpp:446
 msgid "You must have at least 1 gold piece to recall a unit."
 msgid_plural "You must have at least $cost gold pieces to recall this unit."
 msgstr[0] "একটি ইউনিটকে পুনরায় ডাকার জন্য অন্ততপক্ষে 1টি স্বর্ণমুদ্রা থাকতে হবে ।"
 msgstr[1] "এই ইউনিটকে পুনরায় ডাকার জন্য অন্ততপক্ষে $cost স্বর্ণমুদ্রা থাকতে হবে ।"
 
-#: src/menu_events.cpp:592
+#: src/menu_events.cpp:591
 msgid "You cannot end your turn yet!"
 msgstr "আপনি এখন আপনার দান শেষ করতে পারবেন না!"
 
-#: src/menu_events.cpp:607
+#: src/menu_events.cpp:606
 msgid ""
 "You have not started your turn yet. Do you really want to end your turn?"
 msgstr "আপনি এখনও আপনার দান শুরু করেননি । এখনই আপনার দান শেষ করতে চান?"
 
-#: src/menu_events.cpp:616
+#: src/menu_events.cpp:615
 msgid "Some units have movement left. Do you really want to end your turn?"
 msgstr "কিছু ইউনিটেরা আরও চলতে পারবে । আপনি কী সত্যিই আপনার দান শেষ করতে চান?"
 
-#: src/menu_events.cpp:625
+#: src/menu_events.cpp:624
 msgid "Some units have not moved. Do you really want to end your turn?"
 msgstr "কিছু ইউনিটেরা চলেনি । আপনি কী সত্যিই আপনার দান শেষ করতে চান?"
 
-#: src/menu_events.cpp:681
+#: src/menu_events.cpp:680
 msgid "Rename Unit"
 msgstr "ইউনিটের নাম পরিবর্তন"
 
-#: src/menu_events.cpp:682 src/reports.cpp:176
+#: src/menu_events.cpp:681 src/reports.cpp:176
 msgid "Name:"
 msgstr "নাম:"
 
-#: src/menu_events.cpp:862
+#: src/menu_events.cpp:865
 msgid "Clear Labels"
 msgstr "লেবেলগুলি মুছুন"
 
-#: src/menu_events.cpp:863
+#: src/menu_events.cpp:866
 msgid "Are you sure you want to clear map labels?"
 msgstr "আপনি কী নিশ্চিতভাবে মানচিত্রের লেবেলগুলি মুছতে চান?"
 
-#: src/menu_events.cpp:1067
+#: src/menu_events.cpp:1070
 msgid "Search"
 msgstr "খোঁজ"
 
-#: src/menu_events.cpp:1207
+#: src/menu_events.cpp:1210
 msgid "(D) — debug only, (N) — network only, (A) — admin only"
 msgstr "(D) — শুধুমাত্র ডিবাগ, (N) — শুধুমাত্র নেটওয়ার্ক, (A) — শুধু অ্যাডমিন"
 
-#: src/menu_events.cpp:1214
+#: src/menu_events.cpp:1217
 msgid "(debug command)"
 msgstr "(ডিবাগ কমান্ড)"
 
-#: src/menu_events.cpp:1215
+#: src/menu_events.cpp:1218
 msgid "(network only)"
 msgstr "(শুধু নেটওয়ার্ক)"
 
-#: src/menu_events.cpp:1217
+#: src/menu_events.cpp:1220
 msgid "(not during other events)"
 msgstr "(অন্য ঘটনার সময় নয়)"
 
-#: src/menu_events.cpp:1247
+#: src/menu_events.cpp:1250
 msgid "Refresh gui."
 msgstr "জিইউআই রিফ্রেশ করুন ।"
 
-#: src/menu_events.cpp:1248
+#: src/menu_events.cpp:1251
 msgid "Switch a side to/from AI control."
 msgstr "একটি পক্ষকে এআই নিয়ন্ত্রণে/নিয়ন্ত্রণ থেকে সরান ।"
 
 #. TRANSLATORS: These are the arguments accepted by the "droid" command,
 #. which must be a side-number and then optionally one of "on", "off" or "full".
 #. As with the command's name, "on", "off" and "full" are hardcoded, and shouldn't change in the translation.
-#: src/menu_events.cpp:1252
+#: src/menu_events.cpp:1255
 msgid ""
 "[<side> [on/off/full]]\n"
 "“on” = enable but retain vision, “full” = as if it’s controlled by another "
@@ -6859,98 +6862,98 @@ msgstr ""
 "“on” = সক্রিয় করুন কিন্তু দৃষ্টি বজায় রাখুন, “full” = ঠিক যেন অন্য খেলোয়াড় দ্বারা "
 "নিয়ন্ত্রিত"
 
-#: src/menu_events.cpp:1253
+#: src/menu_events.cpp:1256
 msgid "Change terrain type of current hex"
 msgstr "বর্তমান ষড়ভুজের ভূমিরূপের প্রকৃতি পাল্টান"
 
 #. TRANSLATORS: [both|base|overlay] are hardcoded literal arguments and shouldn't be translated.
-#: src/menu_events.cpp:1255
+#: src/menu_events.cpp:1258
 msgid "<terrain type> [both|base|overlay]"
 msgstr "<terrain type> [both|base|overlay]"
 
-#: src/menu_events.cpp:1256
+#: src/menu_events.cpp:1259
 msgid "Switch a side to/from idle state."
 msgstr "একটি পক্ষকে অলস অবস্থা থেকে/অলস অবস্থায় পাল্টান ।"
 
 #. TRANSLATORS: These are the arguments accepted by the "idle" command,
 #. which must be a side-number and then optionally "on" or "off".
 #. As with the command's name, "on" and "off" are hardcoded, and shouldn't change in the translation.
-#: src/menu_events.cpp:1260
+#: src/menu_events.cpp:1263
 msgid "command_idle^[<side> [on/off]]"
 msgstr "[<side> [on/off]]"
 
-#: src/menu_events.cpp:1261
+#: src/menu_events.cpp:1264
 msgid "Change the in-game theme."
 msgstr "খেলার থিম পাল্টান ।"
 
-#: src/menu_events.cpp:1263
+#: src/menu_events.cpp:1266
 msgid "<side> <nickname>"
 msgstr "<side> <nickname>"
 
-#: src/menu_events.cpp:1263
+#: src/menu_events.cpp:1266
 msgid "Assign control of a side to a different player or observer."
 msgstr "অন্য একজন খেলোয়াড় বা দর্শককে পক্ষের নিয়ন্ত্রণ দিয়ে দিন ।"
 
-#: src/menu_events.cpp:1264
+#: src/menu_events.cpp:1267
 msgid "Query the controller status of a side."
 msgstr "দলটি কে নিয়ন্ত্রণ করছে তা জানুন ।"
 
-#: src/menu_events.cpp:1265
+#: src/menu_events.cpp:1268
 msgid "<side>"
 msgstr "<side>"
 
-#: src/menu_events.cpp:1267
+#: src/menu_events.cpp:1270
 msgid "Debug foreground terrain."
 msgstr "ফোরগ্রাউন্ড ভূমি ডিবাগ করুন ।"
 
-#: src/menu_events.cpp:1269
+#: src/menu_events.cpp:1272
 msgid "Debug layers from terrain under the mouse."
 msgstr "মাউসের নীচে থাকা স্তরগুলি ডিবাগ করুন ।"
 
-#: src/menu_events.cpp:1270
+#: src/menu_events.cpp:1273
 msgid "Display and log fps (Frames Per Second)."
 msgstr "fps (প্রতি সেকেন্ডে ফ্রেমের সংখ্যা) দেখান এবং লগে লিখুন ।"
 
-#: src/menu_events.cpp:1271
+#: src/menu_events.cpp:1274
 msgid ""
 "Similar to the ‘fps’ command, but also forces everything to redraw instead "
 "of only things that have changed."
 msgstr ""
 "'fps' কমান্ডের মতোই, কিন্তু শুধুমাত্র পরিবর্তিতস নয়, বরং সবকিছুই পুনরায় আঁকা হবে ।"
 
-#: src/menu_events.cpp:1272
+#: src/menu_events.cpp:1275
 msgid "Save game."
 msgstr "খেলা সঞ্চয় করুন ।"
 
-#: src/menu_events.cpp:1274
+#: src/menu_events.cpp:1277
 msgid "Quit game."
 msgstr "খেলা থেকে বেরিয়ে যান ।"
 
-#: src/menu_events.cpp:1277
+#: src/menu_events.cpp:1280
 msgid "Save and quit."
 msgstr "সঞ্চয় করে বেরিয়ে যান ।"
 
-#: src/menu_events.cpp:1279
+#: src/menu_events.cpp:1282
 msgid "Ignore replay errors."
 msgstr "রিপ্লে ত্রুটি এড়িয়ে যান ।"
 
-#: src/menu_events.cpp:1280
+#: src/menu_events.cpp:1283
 msgid "Disable autosaves."
 msgstr "স্বয়ংক্রিয় সঞ্চয় নিস্ক্রিয় করুন ।"
 
-#: src/menu_events.cpp:1282
+#: src/menu_events.cpp:1285
 msgid "<id>"
 msgstr "<id>"
 
-#: src/menu_events.cpp:1282
+#: src/menu_events.cpp:1285
 msgid "Advance to the next scenario, or scenario identified by ‘id’"
 msgstr "পরবর্তী ঘটনাক্রম, বা ‘id’ দ্বারা নির্দেশিত ঘটনাক্রমে এগিয়ে যান"
 
-#: src/menu_events.cpp:1284
+#: src/menu_events.cpp:1287
 msgid "Choose next scenario"
 msgstr "পরবর্তী ঘটনাক্রম পছন্দ করুন"
 
-#: src/menu_events.cpp:1287
+#: src/menu_events.cpp:1290
 msgid ""
 "Change turn number (and time of day), or increase by one if no number is "
 "specified."
@@ -6958,11 +6961,11 @@ msgstr ""
 "দান সংখ্যা (এবং দিনের সময় পাল্টান), বা কোনো সংখ্যা না দেওয়া থাকলে এক দান এগিয়ে "
 "যান ।"
 
-#: src/menu_events.cpp:1287
+#: src/menu_events.cpp:1290
 msgid "[turn]"
 msgstr "[turn]"
 
-#: src/menu_events.cpp:1290
+#: src/menu_events.cpp:1293
 msgid ""
 "Change turn limit, or turn the turn limit off if no number is specified or "
 "it’s −1."
@@ -6970,68 +6973,68 @@ msgstr ""
 "দানের সীমা পাল্টান, অথবা দানের সীমা নিস্ক্রিয় করুন যদি কোনো সংখ্যা না দেওয়া থাকে "
 "বা -1 হয় ।"
 
-#: src/menu_events.cpp:1290
+#: src/menu_events.cpp:1293
 msgid "[limit]"
 msgstr "[limit]"
 
-#: src/menu_events.cpp:1292
+#: src/menu_events.cpp:1295
 msgid "Turn debug mode on."
 msgstr "ডিবাগ মোড সক্রিয় করুন ।"
 
-#: src/menu_events.cpp:1293
+#: src/menu_events.cpp:1296
 msgid "Turn debug mode off."
 msgstr "ডিবাগ মোড নিস্ক্রিয় করুন ।"
 
-#: src/menu_events.cpp:1295 src/menu_events.cpp:1299
+#: src/menu_events.cpp:1298 src/menu_events.cpp:1302
 msgid "<command>[;<command>...]"
 msgstr "<command>[;<command>...]"
 
-#: src/menu_events.cpp:1295
+#: src/menu_events.cpp:1298
 msgid "Execute a Lua statement."
 msgstr "লুয়া স্টেটমেন্ট চালান ।"
 
-#: src/menu_events.cpp:1297
+#: src/menu_events.cpp:1300
 msgid "Grant higher privileges to Lua scripts."
 msgstr "লুয়া স্ক্রিপ্টগুলিকে উচ্চতর সুবিধা দিন ।"
 
-#: src/menu_events.cpp:1298
+#: src/menu_events.cpp:1301
 msgid "Set the command used by the custom command hotkey"
 msgstr "নিজস্ব কমান্ড হটকির মাধ্যমে ব্যবহৃত কমান্ড দেখান"
 
-#: src/menu_events.cpp:1301
+#: src/menu_events.cpp:1304
 msgid "Invoke a dialog allowing changing control of MP sides."
 msgstr "মাল্টিপ্লেয়ার দলগুলির নিয়ন্ত্রণ পাল্টানো যাবে এমন একটি ডায়ালগ খুলুন ।"
 
-#: src/menu_events.cpp:1302
+#: src/menu_events.cpp:1305
 msgid "Launch the gamestate inspector"
 msgstr "খেলার অবস্থা পরিদর্শক চালু করুন"
 
-#: src/menu_events.cpp:1304
+#: src/menu_events.cpp:1307
 msgid "<name>[=<command>]"
 msgstr "<name>[=<command>]"
 
-#: src/menu_events.cpp:1304
+#: src/menu_events.cpp:1307
 msgid "Set or show alias to a command"
 msgstr "একটি কমান্ডের অ্যালায়াস্ দেখান বা সেট করুন ।"
 
-#: src/menu_events.cpp:1306 src/menu_events.cpp:1311
+#: src/menu_events.cpp:1309 src/menu_events.cpp:1314
 msgid "<var>=<value>"
 msgstr "<var>=<value>"
 
-#: src/menu_events.cpp:1306
+#: src/menu_events.cpp:1309
 msgid "Set a scenario variable."
 msgstr "ঘটনাক্রমে একটি চলরাশি সেট করুন ।"
 
-#: src/menu_events.cpp:1307
+#: src/menu_events.cpp:1310
 msgid "<var>"
 msgstr "<var>"
 
-#: src/menu_events.cpp:1307
+#: src/menu_events.cpp:1310
 msgid "Show a scenario variable."
 msgstr "ঘটনাক্রমের একটি চলরাশি দেখান ।"
 
 #. TRANSLATORS: Do not translate the word "advances"; it is a hardcoded literal argument.
-#: src/menu_events.cpp:1310
+#: src/menu_events.cpp:1313
 msgid ""
 "Modify a unit variable. (Only top level keys are supported, and "
 "advances=<number>.)"
@@ -7039,173 +7042,173 @@ msgstr ""
 "একটি ইউনিট চলরাশি পাল্টান । (শুধুমাত্র সর্বোচ্চ পর্যায়ের কী-গুলি এবং "
 "advances=<number>-ই পাল্টানো যাবে ।)"
 
-#: src/menu_events.cpp:1317
+#: src/menu_events.cpp:1320
 msgid "Discover all units in help."
 msgstr "সাহায্যে সকল ইউনিট দেখান ।"
 
-#: src/menu_events.cpp:1318
+#: src/menu_events.cpp:1321
 msgid "‘Undiscover’ all units in help."
 msgstr "সাহায্যে সকল ইউনিট ‘না দেখা’ করুন"
 
-#: src/menu_events.cpp:1319
+#: src/menu_events.cpp:1322
 msgid "<unit type id>"
 msgstr "<unit type id>"
 
-#: src/menu_events.cpp:1319
+#: src/menu_events.cpp:1322
 msgid "Create a unit."
 msgstr "ইউনিট সৃষ্টি করুন ।"
 
-#: src/menu_events.cpp:1320
+#: src/menu_events.cpp:1323
 msgid "Toggle fog for the current player."
 msgstr "বর্তমান খেলোয়াড়ের জন্য কুয়াশা সক্রিয়/নিস্ক্রিয় করুন ।"
 
-#: src/menu_events.cpp:1321
+#: src/menu_events.cpp:1324
 msgid "Toggle shroud for the current player."
 msgstr "বর্তমান খেলোয়াড়ের জন্য আচ্ছাদন সক্রিয়/নিস্ক্রিয় করুন ।"
 
-#: src/menu_events.cpp:1322
+#: src/menu_events.cpp:1325
 msgid "<amount>"
 msgstr "<amount>"
 
-#: src/menu_events.cpp:1322
+#: src/menu_events.cpp:1325
 msgid "Give gold to the current player."
 msgstr "বর্তমান খেলোয়াড়কে স্বর্ণ দিন ।"
 
-#: src/menu_events.cpp:1323
+#: src/menu_events.cpp:1326
 msgid "<event name>"
 msgstr "<event name>"
 
-#: src/menu_events.cpp:1323
+#: src/menu_events.cpp:1326
 msgid "Fire a game event."
 msgstr "খেলার কোনো একটি ঘটনা সক্রিয় করুন ।"
 
-#: src/menu_events.cpp:1326
+#: src/menu_events.cpp:1329
 msgid "Toggle overlaying of x,y coordinates on hexes."
 msgstr "ষড়ভুজের ওপরে x,y স্থানাঙ্ক দেখান/লুকোন ।"
 
-#: src/menu_events.cpp:1329
+#: src/menu_events.cpp:1332
 msgid "Toggle overlaying of terrain codes on hexes."
 msgstr "ষড়ভুজের ওপরে ভুমির কোড দেখান/লুকোন ।"
 
-#: src/menu_events.cpp:1332
+#: src/menu_events.cpp:1335
 msgid "Toggle overlaying of number of bitmaps on hexes."
 msgstr "ষড়ভুজের ওপরে অভিলিপ্ত বিটম্যাপের সংখ্যা লুকোন/মুছুন ।"
 
-#: src/menu_events.cpp:1334
+#: src/menu_events.cpp:1337
 msgid "Toggle planning mode."
 msgstr "পরিকল্পনা মোড সক্রিয়/নিস্ক্রিয় করুন ।"
 
-#: src/menu_events.cpp:1337
+#: src/menu_events.cpp:1340
 msgid "Access whiteboard options dialog."
 msgstr "হোয়াইটবোর্ড অপশন ডায়ালগ দেখান ।"
 
-#: src/menu_events.cpp:1450
+#: src/menu_events.cpp:1453
 msgid "Could not find label or unit containing the string ‘$search’."
 msgstr "‘$search’ আছে এমন কোনো ইউনিট বা লেবেল খুঁজে পাওয়া যায়নি ।"
 
-#: src/menu_events.cpp:1498
+#: src/menu_events.cpp:1501
 msgid "Can’t droid invalid side: ‘$side’."
 msgstr "অজানা পক্ষ ‘$side’ ড্রইড করা যাবে না ।"
 
-#: src/menu_events.cpp:1501
+#: src/menu_events.cpp:1504
 msgid "Can’t droid networked side: ‘$side’."
 msgstr "নেটওয়ার্ক নিয়ন্ত্রিত পক্ষ ‘$side’ ড্রইড করা যাবে না ।"
 
-#: src/menu_events.cpp:1513 src/menu_events.cpp:1529 src/menu_events.cpp:1561
+#: src/menu_events.cpp:1516 src/menu_events.cpp:1532 src/menu_events.cpp:1564
 msgid ""
 "It is not allowed to change a side from AI to human control when it’s not "
 "your turn."
 msgstr ""
 "আপনার দান না হলে আপনি কোনো দলকে এআই থেকে মানব নিয়ন্ত্রণে পাল্টাতে পারবেন না ।"
 
-#: src/menu_events.cpp:1523 src/menu_events.cpp:1579
+#: src/menu_events.cpp:1526 src/menu_events.cpp:1582
 msgid "Side ‘$side’ controller is now controlled by: AI."
 msgstr "পক্ষ ‘$side’ এখন নিয়ন্ত্রিত: এআই দ্বারা"
 
-#: src/menu_events.cpp:1525
+#: src/menu_events.cpp:1528
 msgid "Side ‘$side’ is already droided."
 msgstr "‘$side’ ইতিমধ্যেই ড্রইড-নিয়ন্ত্রিত ।"
 
-#: src/menu_events.cpp:1539 src/menu_events.cpp:1571
+#: src/menu_events.cpp:1542 src/menu_events.cpp:1574
 msgid "Side ‘$side’ controller is now controlled by: human."
 msgstr "পক্ষ ‘$side’ এখন নিয়ন্ত্রিত: মানুষ দ্বারা"
 
-#: src/menu_events.cpp:1541
+#: src/menu_events.cpp:1544
 msgid "Side ‘$side’ is already not droided."
 msgstr "‘$side’ ইতিমধ্যেই ড্রইড-নিয়ন্ত্রিত নয় ।"
 
-#: src/menu_events.cpp:1545
+#: src/menu_events.cpp:1548
 msgid ""
 "It is not allowed to change a side from human to AI control when it’s not "
 "your turn."
 msgstr "আপনার দানের বাইরে দলকে মানব থেকে এআই নিয়ন্ত্রণে পাঠানো যাবে না ।"
 
-#: src/menu_events.cpp:1555
+#: src/menu_events.cpp:1558
 msgid "Side ‘$side’ controller is now fully controlled by: AI."
 msgstr "পক্ষ ‘$side’ এখন সম্পূর্ণরূপে এআই দ্বারা নিয়ন্ত্রিত ।"
 
-#: src/menu_events.cpp:1557
+#: src/menu_events.cpp:1560
 msgid "Side ‘$side’ is already fully AI controlled."
 msgstr "পক্ষ ‘$side’ ইতিমধ্যেই সম্পূর্ণরূপে এআই দ্বারা নিয়ন্ত্রিত ।"
 
-#: src/menu_events.cpp:1582
+#: src/menu_events.cpp:1585
 msgid ""
 "Invalid action provided for side ‘$side’. Valid actions are: on, off, full."
 msgstr "পক্ষ ‘$side’-এর জন্য অবৈধ অ্যাকশন । বৈধ অ্যাকশনগুলি হল: on, off, full ।"
 
-#: src/menu_events.cpp:1591
+#: src/menu_events.cpp:1594
 msgid "Side ‘$side’ is not a human or AI player."
 msgstr "পক্ষ ‘$side’ মানব বা এআই খেলোয়াড় নয় ।"
 
-#: src/menu_events.cpp:1628
+#: src/menu_events.cpp:1631
 msgid "Can’t idle invalid side: ‘$side’."
 msgstr "অজানা পক্ষ ‘$side’-কে অলস করা যাবে না ।"
 
-#: src/menu_events.cpp:1633
+#: src/menu_events.cpp:1636
 msgid "Can’t idle networked side: ‘$side’."
 msgstr "নেটওয়ার্ক নিয়ন্ত্রিত পক্ষ ‘$side’ ড্রইড করা যাবে না ।"
 
-#: src/menu_events.cpp:1638
+#: src/menu_events.cpp:1641
 msgid "Can’t idle local ai side: ‘$side’."
 msgstr "অজানা পক্ষ ‘$side’-কে অলস করা যাবে না ।"
 
-#: src/menu_events.cpp:1684
+#: src/menu_events.cpp:1687
 msgid "Can’t change control of invalid side: ‘$side’."
 msgstr "অজানা পক্ষ ‘$side’ ড্রইড করা যাবে না ।"
 
-#: src/menu_events.cpp:1694
+#: src/menu_events.cpp:1697
 msgid "Can’t change control of out-of-bounds side: ‘$side’."
 msgstr "সীমা বহির্ভূত সাইড ‘$side’-এর নিয়ন্ত্রণ পাল্টানো যাবে না ।"
 
-#: src/menu_events.cpp:1711
+#: src/menu_events.cpp:1714
 msgid "Can’t query control of invalid side: ‘$side’."
 msgstr "অজানা পক্ষ ‘$side’-এর নিয়ন্ত্রণ অবস্থা জানা যাবে না ।"
 
-#: src/menu_events.cpp:1718
+#: src/menu_events.cpp:1721
 msgid "Can’t query control of out-of-bounds side: ‘$side’."
 msgstr "সীমা বহির্ভূত পক্ষ ‘$side’-এর নিয়ন্ত্রণ অবস্থা জানা যাবে না ।"
 
-#: src/menu_events.cpp:1840
+#: src/menu_events.cpp:1843
 msgid "Choose Scenario (Debug!)"
 msgstr "ঘটনাক্রম নির্বাচন (ডিবাগ!)"
 
-#: src/menu_events.cpp:1876
+#: src/menu_events.cpp:1879
 msgid "Debug mode activated!"
 msgstr "ডিবাগ মোড সক্রিয়!"
 
-#: src/menu_events.cpp:1879
+#: src/menu_events.cpp:1882
 msgid "Debug mode not available in network games"
 msgstr "নেটওয়ার্ক খেলাগুলিতে ডিবাগ মোড উপলভ্য নয়"
 
-#: src/menu_events.cpp:1886
+#: src/menu_events.cpp:1889
 msgid "Debug mode deactivated!"
 msgstr "ডিবাগ মোড নিস্ক্রিয়!"
 
-#: src/menu_events.cpp:1906
+#: src/menu_events.cpp:1909
 msgid "WARNING! Unsafe Lua Mode"
 msgstr "সতর্কতা! অসুরক্ষিত লুয়া মোড"
 
-#: src/menu_events.cpp:1907
+#: src/menu_events.cpp:1910
 msgid ""
 "Executing Lua code in in this manner opens your computer to potential "
 "security breaches from any malicious add-ons or other programs you may have "
@@ -7218,21 +7221,21 @@ msgstr ""
 "\n"
 "নিশ্চিতভাবে না জানালে আর না এগিয়ে যাওয়াই শ্রেয় ।"
 
-#: src/menu_events.cpp:1912
+#: src/menu_events.cpp:1915
 msgid "Unsafe mode enabled!"
 msgstr "অসুরক্ষিত মোড সক্রিয়!"
 
-#: src/menu_events.cpp:1961
+#: src/menu_events.cpp:1964
 msgid "Variable not found"
 msgstr "চলরাশি পাওয়া যায়নি"
 
-#: src/menu_events.cpp:1994
+#: src/menu_events.cpp:1997
 msgid "Debug command ‘unit: $unit’ failed: no unit selected or hovered over."
 msgstr ""
 "ডিবাগ কমান্ড ‘unit: $unit’ করা যায়নি: কোনো ইউনিট নির্বাচিত বা হোভার করা অবস্থায় "
 "নেই ।"
 
-#: src/menu_events.cpp:2012
+#: src/menu_events.cpp:2015
 msgid ""
 "Invalid alignment: ‘$alignment’, needs to be one of lawful, neutral, "
 "chaotic, or liminal."
@@ -7240,23 +7243,23 @@ msgstr ""
 "অজানা স্বভাব: ‘$alignment’, নৈতিক, নিরপেক্ষ, বিশৃঙ্খল, বা মধ্যবর্তীর মধ্যে একটি হতে "
 "হবে ।"
 
-#: src/menu_events.cpp:2038
+#: src/menu_events.cpp:2041
 msgid "Do you wish to clear all of your discovered units from help?"
 msgstr "আপনি কী সাহায্য থেকে আপনার খুঁজে পাওয়া ইউনিটদের তালিকা মুছে ফেলতে চান?"
 
-#: src/menu_events.cpp:2052
+#: src/menu_events.cpp:2055
 msgid "Invalid unit type"
 msgstr "অবৈধ ইউনিট প্রকার"
 
-#: src/menu_events.cpp:2059
+#: src/menu_events.cpp:2062
 msgid "Invalid location"
 msgstr "অবৈধ অবস্থান"
 
-#: src/menu_events.cpp:2134
+#: src/menu_events.cpp:2137
 msgid "prompt^Command:"
 msgstr "কমান্ড"
 
-#: src/menu_events.cpp:2160
+#: src/menu_events.cpp:2163
 msgid "prompt^Formula:"
 msgstr "ফর্মুলা"
 
@@ -7333,33 +7336,33 @@ msgstr "$name নিয়ন্ত্রণ নিয়ে নিয়েছে"
 msgid "Turn changed"
 msgstr "দান পাল্টেছে"
 
-#: src/network_download_file.cpp:50
+#: src/network_download_file.cpp:47
 #, fuzzy
 #| msgid "not available."
 msgid "Download unavailable"
 msgstr "উপলব্ধ নয় ।"
 
-#: src/network_download_file.cpp:50
+#: src/network_download_file.cpp:47
 msgid "Standalone file downloads are not currently supported on iOS."
 msgstr ""
 
-#: src/network_download_file.cpp:55
+#: src/network_download_file.cpp:52
 msgid "Confirm overwrite"
 msgstr "পুনর্লিখন নিশ্চিত করুন"
 
-#: src/network_download_file.cpp:55
+#: src/network_download_file.cpp:52
 msgid "Overwrite existing file?"
 msgstr "আগে থেকে থাকা ফাইল পাল্টাবেন?"
 
-#: src/network_download_file.cpp:61
+#: src/network_download_file.cpp:58
 msgid "Download complete"
 msgstr "ডাউনলোড সম্পূর্ণ"
 
-#: src/network_download_file.cpp:61
+#: src/network_download_file.cpp:58
 msgid "The file has been downloaded."
 msgstr "ফাইলটি ডাউনলোড করা হয়ে গিয়েছে ।"
 
-#: src/network_download_file.cpp:63
+#: src/network_download_file.cpp:60
 msgid ""
 "An error occurred when downloading the file. Check the game logs for more "
 "information."
@@ -7367,7 +7370,7 @@ msgstr ""
 "ফাইলটি ডাউনলোড করার সময় কোনো ত্রুটি হয়েছে । অতিরিক্ত তথ্যের জন্য খেলার লগগুলি দেখুন "
 "।"
 
-#: src/network_download_file.cpp:63
+#: src/network_download_file.cpp:60
 msgid "Download error"
 msgstr "ডাউনলোডে ত্রুটি"
 
@@ -7440,7 +7443,7 @@ msgstr[1] ""
 msgid "Once this is fixed, you will need to restart this scenario."
 msgstr "এটি ঠিক হয়ে গেলে, আপনাকে ঘটনাক্রমটি পুনরায় শুরু করতে হবে ।"
 
-#: src/play_controller.cpp:1343
+#: src/play_controller.cpp:1348
 msgid "No objectives available"
 msgstr "কোনো উদ্দেশ্য নেই"
 
@@ -8125,77 +8128,77 @@ msgstr "$pos-এ"
 msgid "Value: ‘$value’ Previous: ‘$previous_value’"
 msgstr "মান: ‘$value’ পূর্ববর্তী: ‘$previous_value’"
 
-#: src/serialization/string_utils.cpp:569
+#: src/serialization/string_utils.cpp:549
 msgid "prefix_milli^m"
 msgstr "m"
 
-#: src/serialization/string_utils.cpp:570
+#: src/serialization/string_utils.cpp:550
 msgid "prefix_micro^µ"
 msgstr "µ"
 
-#: src/serialization/string_utils.cpp:571
+#: src/serialization/string_utils.cpp:551
 msgid "prefix_nano^n"
 msgstr "n"
 
-#: src/serialization/string_utils.cpp:572
+#: src/serialization/string_utils.cpp:552
 msgid "prefix_pico^p"
 msgstr "p"
 
-#: src/serialization/string_utils.cpp:573
+#: src/serialization/string_utils.cpp:553
 msgid "prefix_femto^f"
 msgstr "f"
 
-#: src/serialization/string_utils.cpp:574
+#: src/serialization/string_utils.cpp:554
 msgid "prefix_atto^a"
 msgstr "a"
 
-#: src/serialization/string_utils.cpp:575
+#: src/serialization/string_utils.cpp:555
 msgid "prefix_zepto^z"
 msgstr "z"
 
-#: src/serialization/string_utils.cpp:576
+#: src/serialization/string_utils.cpp:556
 msgid "prefix_yocto^y"
 msgstr "y"
 
 #. TRANSLATORS: Translate the K in KiB only
-#: src/serialization/string_utils.cpp:589
+#: src/serialization/string_utils.cpp:569
 msgid "prefix_kibi^K"
 msgstr "K"
 
-#: src/serialization/string_utils.cpp:590
+#: src/serialization/string_utils.cpp:570
 msgid "prefix_kilo^k"
 msgstr "k"
 
-#: src/serialization/string_utils.cpp:592
+#: src/serialization/string_utils.cpp:572
 msgid "prefix_mega^M"
 msgstr "M"
 
-#: src/serialization/string_utils.cpp:593
+#: src/serialization/string_utils.cpp:573
 msgid "prefix_giga^G"
 msgstr "G"
 
-#: src/serialization/string_utils.cpp:594
+#: src/serialization/string_utils.cpp:574
 msgid "prefix_tera^T"
 msgstr "T"
 
-#: src/serialization/string_utils.cpp:595
+#: src/serialization/string_utils.cpp:575
 msgid "prefix_peta^P"
 msgstr "P"
 
-#: src/serialization/string_utils.cpp:596
+#: src/serialization/string_utils.cpp:576
 msgid "prefix_exa^E"
 msgstr "E"
 
-#: src/serialization/string_utils.cpp:597
+#: src/serialization/string_utils.cpp:577
 msgid "prefix_zetta^Z"
 msgstr "Z"
 
-#: src/serialization/string_utils.cpp:598
+#: src/serialization/string_utils.cpp:578
 msgid "prefix_yotta^Y"
 msgstr "Y"
 
 #. TRANSLATORS: Translate the i in (for example) KiB only
-#: src/serialization/string_utils.cpp:613
+#: src/serialization/string_utils.cpp:593
 msgid "infix_binary^i"
 msgstr "i"
 
@@ -8427,35 +8430,35 @@ msgstr "আপনার কাছে এই ইউনিটটিকে নি�
 msgid "The $unit_type is not available to recruit."
 msgstr "$unit_type নিয়োগের জন্য উপলব্ধ নয়।"
 
-#: src/units/types.cpp:785 src/units/types.cpp:793
+#: src/units/types.cpp:784 src/units/types.cpp:792
 msgid "female^lawful"
 msgstr "নৈতিক"
 
-#: src/units/types.cpp:787
+#: src/units/types.cpp:786
 msgid "female^neutral"
 msgstr "নিরপেক্ষ"
 
-#: src/units/types.cpp:789
+#: src/units/types.cpp:788
 msgid "female^chaotic"
 msgstr "অনৈতিক"
 
-#: src/units/types.cpp:791
+#: src/units/types.cpp:790
 msgid "female^liminal"
 msgstr "মধ্যবর্তী"
 
-#: src/units/types.cpp:799 src/units/types.cpp:807
+#: src/units/types.cpp:798 src/units/types.cpp:806
 msgid "lawful"
 msgstr "নৈতিক"
 
-#: src/units/types.cpp:801
+#: src/units/types.cpp:800
 msgid "neutral"
 msgstr "নিরপেক্ষ"
 
-#: src/units/types.cpp:803
+#: src/units/types.cpp:802
 msgid "chaotic"
 msgstr "অনৈতিক"
 
-#: src/units/types.cpp:805
+#: src/units/types.cpp:804
 msgid "liminal"
 msgstr "মধ্যবর্তী"
 
@@ -8528,7 +8531,7 @@ msgstr "$year ধ.পূ."
 msgid "$year AF"
 msgstr "$year ধ.অব্দ"
 
-#: src/wesnoth.cpp:808
+#: src/wesnoth.cpp:810
 msgid ""
 "Unable to create log files in directory $logdir. This is often caused by "
 "incorrect folder permissions, anti-virus software restricting folder access, "
@@ -8538,7 +8541,7 @@ msgstr ""
 "করা,অ্যান্টি-ভাইরাস ফোল্ডার ব্যবহারে বাধা দেওয়া, বা ওয়ানড্রাইভের মাধ্যমে মাই "
 "ডকুমেন্টস ফোল্ডার ব্যবস্থপনাকরার জন্য এটি হয়ে থাকে ।"
 
-#: src/wesnoth.cpp:809
+#: src/wesnoth.cpp:811
 msgid "Logging Failure"
 msgstr "লগকালীন ত্রুটি"
 

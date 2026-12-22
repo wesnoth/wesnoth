@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Battle for Wesnoth\n"
 "Report-Msgid-Bugs-To: https://bugs.wesnoth.org/\n"
-"POT-Creation-Date: 2026-11-20 00:47 UTC\n"
+"POT-Creation-Date: 2026-12-22 05:46 UTC\n"
 "PO-Revision-Date: 2026-11-06 17:43+0100\n"
 "Last-Translator: Michal Žejdl <lachim@emer.cz>\n"
 "Language-Team: Czech https://wiki.wesnoth.org/CzechTranslation\n"
@@ -1074,7 +1074,7 @@ msgstr "Ostrov Alduin"
 
 #. [unit]: id=Elrian, type=Mage
 #: data/campaigns/Heir_To_The_Throne/overworld/00a_western_wesnoth.cfg:649
-#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:144
+#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:146
 msgid "Elrian"
 msgstr "Elrian"
 
@@ -4241,12 +4241,12 @@ msgstr ""
 #: data/campaigns/Heir_To_The_Throne/overworld/00d_sceptre_scenarios.cfg:235
 msgid ""
 "I have not located the Sceptre yet, but I am making progress. I shall send a "
-"messenger once we are ready to retrieve it — perhaps in "
-"$( $bm_milestone_scepter - $bm_turns ) battles’ time."
+"messenger once we are ready to retrieve it — perhaps in $"
+"( $bm_milestone_scepter - $bm_turns ) battles’ time."
 msgstr ""
 "Žezlo jsem zatím nenašel, ale postupuji vpřed. Jakmile budeme připraveni ho "
-"získat, pošlu posla – možná to bude trvat ještě několik bitev, asi "
-"$( $bm_milestone_scepter - $bm_turns )."
+"získat, pošlu posla – možná to bude trvat ještě několik bitev, asi $"
+"( $bm_milestone_scepter - $bm_turns )."
 
 #. [message]: speaker=Delfador
 #: data/campaigns/Heir_To_The_Throne/overworld/00d_sceptre_scenarios.cfg:240
@@ -4555,7 +4555,7 @@ msgstr "Krize vedení"
 #. [scenario]
 #: data/campaigns/Heir_To_The_Throne/overworld/00e_eastern_wesnoth.cfg:145
 #: data/campaigns/Heir_To_The_Throne/scenarios/42_A_Crisis_of_Leadership.cfg:270
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1980
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2060
 msgid "Fagh-mok the Flattered"
 msgstr "Fagh-mok Namyšlený"
 
@@ -4652,8 +4652,8 @@ msgstr ""
 #: data/campaigns/Heir_To_The_Throne/scenarios/32_The_Swamp_of_Dread.cfg:1330
 #: data/campaigns/Heir_To_The_Throne/scenarios/41_Snow_Plains.cfg:223
 #: data/campaigns/Heir_To_The_Throne/scenarios/41_Snow_Plains.cfg:340
-#: data/campaigns/Heir_To_The_Throne/scenarios/50x_Overlook.cfg:120
-#: data/campaigns/Heir_To_The_Throne/scenarios/50x_Overlook.cfg:207
+#: data/campaigns/Heir_To_The_Throne/scenarios/50x_Overlook.cfg:121
+#: data/campaigns/Heir_To_The_Throne/scenarios/50x_Overlook.cfg:208
 msgid "..."
 msgstr "..."
 
@@ -5570,7 +5570,7 @@ msgstr "Sir Daryn"
 #. [scenario]
 #: data/campaigns/Heir_To_The_Throne/overworld/00e_eastern_wesnoth.cfg:1079
 #: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:107
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2059
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2139
 msgid "Lord Bayar"
 msgstr "Lord Bayar"
 
@@ -5830,8 +5830,8 @@ msgstr "Velký kontinent"
 #. [side]
 #. [unit]: id=Lisar, type=Princess, gender=female
 #: data/campaigns/Heir_To_The_Throne/scenarios/00_The_Great_Continent.cfg:176
-#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:933
-#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:939
+#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:934
+#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:940
 #: data/campaigns/Heir_To_The_Throne/scenarios/17_Crossroads.cfg:44
 #: data/campaigns/Heir_To_The_Throne/scenarios/30_The_Sceptre_of_Fire.cfg:109
 #: data/campaigns/Heir_To_The_Throne/utils/unified_characters.cfg:126
@@ -5883,8 +5883,8 @@ msgid ""
 "Prepare to fight Asheviere ($( $bm_milestone_finale - $bm_turns ) battles "
 "remaining)"
 msgstr ""
-"Připrav se na boj s Ašvírou (počet zbývajících bitev: "
-"$( $bm_milestone_finale - $bm_turns ))"
+"Připrav se na boj s Ašvírou (počet zbývajících bitev: $"
+"( $bm_milestone_finale - $bm_turns ))"
 
 #. [objective]: condition=win
 #: data/campaigns/Heir_To_The_Throne/scenarios/00_The_Great_Continent.cfg:570
@@ -7309,7 +7309,6 @@ msgstr "No, je čas zjistit, z čeho je Delfador tak rozčilený."
 #. [side]
 #. [side]: type=Iron Mauler, id=leader4
 #. [side]: type=Longbowman, id=leader5
-#. [side]: type=Knight, id=leader6
 #. [side]: type=Lieutenant, id=leader3
 #. [side]: type=Longbowman, id=leader4
 #. [side]: type=Pikeman, id=leader5
@@ -7324,7 +7323,6 @@ msgstr "No, je čas zjistit, z čeho je Delfador tak rozčilený."
 #: data/campaigns/Heir_To_The_Throne/scenarios/01_The_Elves_Besieged.cfg:590
 #: data/campaigns/Heir_To_The_Throne/scenarios/01_The_Elves_Besieged.cfg:638
 #: data/campaigns/Heir_To_The_Throne/scenarios/01_The_Elves_Besieged.cfg:654
-#: data/campaigns/Heir_To_The_Throne/scenarios/01_The_Elves_Besieged.cfg:670
 #: data/campaigns/Heir_To_The_Throne/scenarios/02_Flight_of_the_Elves.cfg:47
 #: data/campaigns/Heir_To_The_Throne/scenarios/02_Flight_of_the_Elves.cfg:63
 #: data/campaigns/Heir_To_The_Throne/scenarios/02_Flight_of_the_Elves.cfg:83
@@ -7345,6 +7343,13 @@ msgstr "No, je čas zjistit, z čeho je Delfador tak rozčilený."
 #: data/campaigns/Heir_To_The_Throne/scenarios/48_Dan_Tonk.cfg:93
 msgid "Army of Wesnoth"
 msgstr "Vojsko Wesnothu"
+
+#. [side]: type=Orcish Warrior, id=leader6
+#. [side]
+#: data/campaigns/Heir_To_The_Throne/scenarios/01_The_Elves_Besieged.cfg:670
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:144
+msgid "Orcish Auxiliaries"
+msgstr "Skřetí pomocníci"
 
 #. [side]
 #: data/campaigns/Heir_To_The_Throne/scenarios/01_The_Elves_Besieged.cfg:760
@@ -7368,16 +7373,16 @@ msgstr "60 zlatých"
 #: data/campaigns/Heir_To_The_Throne/scenarios/01_The_Elves_Besieged.cfg:890
 #: data/campaigns/Heir_To_The_Throne/scenarios/01_The_Elves_Besieged.cfg:891
 #: data/campaigns/Heir_To_The_Throne/scenarios/01_The_Elves_Besieged.cfg:892
-#: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:194
 #: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:195
 #: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:196
 #: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:197
 #: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:198
+#: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:199
 msgid "30 gold"
 msgstr "30 zlatých"
 
 #. [message]: speaker=Konrad {KONRAD_VARIATION concerned}
-#: data/campaigns/Heir_To_The_Throne/scenarios/01_The_Elves_Besieged.cfg:1161
+#: data/campaigns/Heir_To_The_Throne/scenarios/01_The_Elves_Besieged.cfg:1181
 msgid ""
 "I’m here, Delfador! I thought you were calling me for more training, but "
 "there’s smoke rising from the forest. What’s going on?"
@@ -7387,7 +7392,7 @@ msgstr ""
 
 #. [message]: speaker=Ethiliel
 #. human armies have surrounded the Aethenwood and are burning it
-#: data/campaigns/Heir_To_The_Throne/scenarios/01_The_Elves_Besieged.cfg:1167
+#: data/campaigns/Heir_To_The_Throne/scenarios/01_The_Elves_Besieged.cfg:1187
 msgid ""
 "Trouble from your Queen Asheviere, child! She knows that we sheltered you "
 "throughout your youth. Now she comes bearing fiery retribution, and the dawn "
@@ -7398,14 +7403,14 @@ msgstr ""
 "Aethenský les."
 
 #. [message]: speaker=Delfador
-#: data/campaigns/Heir_To_The_Throne/scenarios/01_The_Elves_Besieged.cfg:1171
+#: data/campaigns/Heir_To_The_Throne/scenarios/01_The_Elves_Besieged.cfg:1191
 msgid ""
 "I have already been injured. I fear she is after you personally, Master "
 "Konrad!"
 msgstr "Já už byl zraněn. Obávám se, že jde po tobě osobně, mistře Konráde!"
 
 #. [message]: speaker=Delfador
-#: data/campaigns/Heir_To_The_Throne/scenarios/01_The_Elves_Besieged.cfg:1175
+#: data/campaigns/Heir_To_The_Throne/scenarios/01_The_Elves_Besieged.cfg:1195
 msgid ""
 "They have us nearly surrounded, but we can still flee to the west. I will "
 "protect you!"
@@ -7413,12 +7418,12 @@ msgstr ""
 "Téměř nás obklíčili, ale stále můžeme utéct na západ. Budu tě ochraňovat!"
 
 #. [message]: speaker=Konrad {KONRAD_VARIATION concerned}
-#: data/campaigns/Heir_To_The_Throne/scenarios/01_The_Elves_Besieged.cfg:1179
+#: data/campaigns/Heir_To_The_Throne/scenarios/01_The_Elves_Besieged.cfg:1199
 msgid "But what about the elves? They are our friends! We have to help fight!"
 msgstr "Ale co elfové? Jsou to naši přátelé! Musíme jim pomoci bojovat!"
 
 #. [message]: speaker=Galdrad
-#: data/campaigns/Heir_To_The_Throne/scenarios/01_The_Elves_Besieged.cfg:1183
+#: data/campaigns/Heir_To_The_Throne/scenarios/01_The_Elves_Besieged.cfg:1203
 msgid ""
 "Asheviere is all of our enemy. We will fight the invaders, but you must "
 "escape, Konrad. Lord Kalenz has commanded your safety. It is imperative that "
@@ -7428,27 +7433,27 @@ msgstr ""
 "utéct, Konráde. Lord Kalenz nařídil tvé bezpečí. Je nutné, abys uprchl!"
 
 #. [message]: speaker=Delfador
-#: data/campaigns/Heir_To_The_Throne/scenarios/01_The_Elves_Besieged.cfg:1187
+#: data/campaigns/Heir_To_The_Throne/scenarios/01_The_Elves_Besieged.cfg:1207
 msgid "Galdrad is right. Do not throw your life away so easily, Your Highness."
 msgstr "Galdrad má pravdu. Nezahazujte svůj život tak snadno, Vaše Výsosti."
 
 #. [message]: speaker=Delfador
-#: data/campaigns/Heir_To_The_Throne/scenarios/01_The_Elves_Besieged.cfg:1191
+#: data/campaigns/Heir_To_The_Throne/scenarios/01_The_Elves_Besieged.cfg:1211
 msgid "There can be no looking back. We must go quickly!"
 msgstr "Nelze se ohlížet zpět. Musíme jít rychle!"
 
 #. [objective]: condition=win
-#: data/campaigns/Heir_To_The_Throne/scenarios/01_The_Elves_Besieged.cfg:1203
+#: data/campaigns/Heir_To_The_Throne/scenarios/01_The_Elves_Besieged.cfg:1223
 msgid "Move Konrad and Delfador to the west edge of the map"
 msgstr "Přesuň Konráda a Delfadora na západní okraj mapy"
 
 #. [message]: speaker=Konrad
-#: data/campaigns/Heir_To_The_Throne/scenarios/01_The_Elves_Besieged.cfg:1237
+#: data/campaigns/Heir_To_The_Throne/scenarios/01_The_Elves_Besieged.cfg:1257
 msgid "Watch out for the fire!"
 msgstr "Pozor na oheň!"
 
 #. [message]: speaker=Delfador
-#: data/campaigns/Heir_To_The_Throne/scenarios/01_The_Elves_Besieged.cfg:1248
+#: data/campaigns/Heir_To_The_Throne/scenarios/01_The_Elves_Besieged.cfg:1268
 msgid ""
 "Konrad, it took you some time to rise this morning. I’m not angry, but I am "
 "worried. I won’t always be here to keep you safe!"
@@ -7458,7 +7463,7 @@ msgstr ""
 
 #. [message]: speaker=Konrad
 #. Asheviere and her army are burning the Aethenwood and killing Konrad's elven friends.
-#: data/campaigns/Heir_To_The_Throne/scenarios/01_The_Elves_Besieged.cfg:1253
+#: data/campaigns/Heir_To_The_Throne/scenarios/01_The_Elves_Besieged.cfg:1273
 msgid ""
 "I know, Delfador, and I’m sorry. This is horrible! How did the fires get so "
 "close without me noticing!?"
@@ -7468,7 +7473,7 @@ msgstr ""
 
 #. [message]: speaker=Konrad
 #. Asheviere and her army are burning the Aethenwood and killing Konrad's elven friends.
-#: data/campaigns/Heir_To_The_Throne/scenarios/01_The_Elves_Besieged.cfg:1258
+#: data/campaigns/Heir_To_The_Throne/scenarios/01_The_Elves_Besieged.cfg:1278
 msgid ""
 "I’ve never seen so many humans all in one place before. I can’t believe you "
 "and I are really the same as them..."
@@ -7477,7 +7482,7 @@ msgstr ""
 "dva jsme úplně stejní jako oni..."
 
 #. [message]: speaker=Delfador
-#: data/campaigns/Heir_To_The_Throne/scenarios/01_The_Elves_Besieged.cfg:1262
+#: data/campaigns/Heir_To_The_Throne/scenarios/01_The_Elves_Besieged.cfg:1282
 msgid ""
 "<i><b>I’m</b></i> sorry you couldn’t have grown up among your own people. "
 "Our kind can be a little crude, but we aren’t usually so bad — it’s "
@@ -7488,7 +7493,7 @@ msgstr ""
 "všechny tyhle rozbroje."
 
 #. [message]: speaker=Delfador
-#: data/campaigns/Heir_To_The_Throne/scenarios/01_The_Elves_Besieged.cfg:1266
+#: data/campaigns/Heir_To_The_Throne/scenarios/01_The_Elves_Besieged.cfg:1286
 msgid ""
 "And if my suspicions are true, this is merely a small part of the greater "
 "whole of her armies! We must get out of this forest so we can see what else "
@@ -7499,48 +7504,48 @@ msgstr ""
 "ještě děje."
 
 #. [message]: type=Cavalryman # their armored helm looks more intimidating than our Bowman or Spearman portraits
-#: data/campaigns/Heir_To_The_Throne/scenarios/01_The_Elves_Besieged.cfg:1278
+#: data/campaigns/Heir_To_The_Throne/scenarios/01_The_Elves_Besieged.cfg:1298
 msgid "Surround the enclaves! Don’t let anyone escape!"
 msgstr "Obkličte enklávy! Nenechte nikoho utéct!"
 
 #. [message]: speaker=Galdrad
-#: data/campaigns/Heir_To_The_Throne/scenarios/01_The_Elves_Besieged.cfg:1297
+#: data/campaigns/Heir_To_The_Throne/scenarios/01_The_Elves_Besieged.cfg:1317
 msgid "I am Galdrad. You will have to fight me to get any further!"
 msgstr "Já jsem Galdrad. Abyste se dostali dál, budete se mnou muset bojovat!"
 
 #. [message]: speaker=Konrad {KONRAD_VARIATION mad}
 #. said when Konrad attacks / is attacked
-#: data/campaigns/Heir_To_The_Throne/scenarios/01_The_Elves_Besieged.cfg:1318
+#: data/campaigns/Heir_To_The_Throne/scenarios/01_The_Elves_Besieged.cfg:1338
 msgid "Leave my home alone, you villain!"
 msgstr "Nech můj domov na pokoji, ty darebáku!"
 
 #. [message]
 #. Asheviere's official stance is that Konrad is a fraud. At this point, the player believes Konrad is the true prince
-#: data/campaigns/Heir_To_The_Throne/scenarios/01_The_Elves_Besieged.cfg:1323
+#: data/campaigns/Heir_To_The_Throne/scenarios/01_The_Elves_Besieged.cfg:1343
 msgid ""
 "You’re just an imposter! Everyone knows the real Prince Konrad died long ago."
 msgstr "Jsi jen podvodník! Každý ví, že skutečný princ Konrád už dávno zemřel."
 
 #. [message]: speaker=second_unit
 #. said when Delfador attacks. The unit flees off the map before Delfador can deal damage
-#: data/campaigns/Heir_To_The_Throne/scenarios/01_The_Elves_Besieged.cfg:1336
+#: data/campaigns/Heir_To_The_Throne/scenarios/01_The_Elves_Besieged.cfg:1356
 msgid "Oh no, it’s HIM, it’s Delfador THE GREAT! Get me out of here!"
 msgstr "Ale ne, to je ON, to je Delfador VELIKÝ! Dostaňte mě odsud!"
 
 #. [message]: speaker=Delfador
 #. an enemy has just fled, even before Delfador got a chance to attack
-#: data/campaigns/Heir_To_The_Throne/scenarios/01_The_Elves_Besieged.cfg:1358
+#: data/campaigns/Heir_To_The_Throne/scenarios/01_The_Elves_Besieged.cfg:1389
 msgid "My reputation precedes me."
 msgstr "Moje pověst mě předchází."
 
 #. [message]: speaker=Delfador
 #. Delfador has killed 10 enemies, and the player has earned an achievement
-#: data/campaigns/Heir_To_The_Throne/scenarios/01_The_Elves_Besieged.cfg:1385
+#: data/campaigns/Heir_To_The_Throne/scenarios/01_The_Elves_Besieged.cfg:1416
 msgid "Only fools dare oppose me."
 msgstr "Jen blázni se mi odváží odporovat."
 
 #. [message]: speaker=narrator
-#: data/campaigns/Heir_To_The_Throne/scenarios/01_The_Elves_Besieged.cfg:1399
+#: data/campaigns/Heir_To_The_Throne/scenarios/01_The_Elves_Besieged.cfg:1430
 msgid ""
 "Wow, you’ve defeated all the invaders and saved the Aethenwood! I didn’t "
 "expect this to be possible, so if you’re reading this message in-game you’ve "
@@ -7553,7 +7558,7 @@ msgstr ""
 "silná rozšíření)"
 
 #. [message]: speaker=narrator
-#: data/campaigns/Heir_To_The_Throne/scenarios/01_The_Elves_Besieged.cfg:1404
+#: data/campaigns/Heir_To_The_Throne/scenarios/01_The_Elves_Besieged.cfg:1435
 msgid ""
 "Unfortunately this breaks the story, so for the rest of the campaign we’re "
 "going to have to pretend that this never happened, okay?"
@@ -7562,33 +7567,33 @@ msgstr ""
 "že se to nikdy nestalo, ano?"
 
 #. [message]: speaker=Isolde
-#: data/campaigns/Heir_To_The_Throne/scenarios/01_The_Elves_Besieged.cfg:1417
+#: data/campaigns/Heir_To_The_Throne/scenarios/01_The_Elves_Besieged.cfg:1448
 msgid "Impossible! I must report back to the queen."
 msgstr "Nemožné! Musím to ohlásit královně."
 
 #. [message]: speaker=Konrad
-#: data/campaigns/Heir_To_The_Throne/scenarios/01_The_Elves_Besieged.cfg:1440
+#: data/campaigns/Heir_To_The_Throne/scenarios/01_The_Elves_Besieged.cfg:1471
 msgid "Hurry, Delfador! I’m not leaving without you."
 msgstr "Pospěš si, Delfadore! Bez tebe neodejdu."
 
 #. [message]: speaker=Delfador
-#: data/campaigns/Heir_To_The_Throne/scenarios/01_The_Elves_Besieged.cfg:1454
+#: data/campaigns/Heir_To_The_Throne/scenarios/01_The_Elves_Besieged.cfg:1485
 msgid "Hurry along, Konrad! We leave together, or not at all."
 msgstr "Pospěš si, Konráde! Buď odejdeme společně, nebo vůbec."
 
 #. [message]: speaker=Delfador
-#: data/campaigns/Heir_To_The_Throne/scenarios/01_The_Elves_Besieged.cfg:1480
+#: data/campaigns/Heir_To_The_Throne/scenarios/01_The_Elves_Besieged.cfg:1511
 msgid "Time to go, Konrad! Come on!"
 msgstr "Je čas jít, Konráde! Pojď!"
 
 #. [message]: speaker=Konrad {KONRAD_VARIATION concerned}
-#: data/campaigns/Heir_To_The_Throne/scenarios/01_The_Elves_Besieged.cfg:1484
+#: data/campaigns/Heir_To_The_Throne/scenarios/01_The_Elves_Besieged.cfg:1515
 msgid ""
 "Of course you are right, Delfador. But what will become of our friends here?"
 msgstr "Samozřejmě máš pravdu, Delfadore. Ale co bude s našimi přáteli tady?"
 
 #. [message]: speaker=Delfador
-#: data/campaigns/Heir_To_The_Throne/scenarios/01_The_Elves_Besieged.cfg:1488
+#: data/campaigns/Heir_To_The_Throne/scenarios/01_The_Elves_Besieged.cfg:1519
 msgid ""
 "The elves will fight. They may even prevail. But I fear things do not bode "
 "well for them. Let us not speak of it now. Onward!"
@@ -7597,12 +7602,12 @@ msgstr ""
 "nevěstí nic dobrého. Teď o tom nemluvme. Kupředu!"
 
 #. [message]: speaker=Delfador
-#: data/campaigns/Heir_To_The_Throne/scenarios/01_The_Elves_Besieged.cfg:1504
+#: data/campaigns/Heir_To_The_Throne/scenarios/01_The_Elves_Besieged.cfg:1535
 msgid "Hurry, hurry! We have but a moment left."
 msgstr "Pospěš si, pospěš si! Zbývá nám už jen chvilka."
 
 #. [message]: role=halberdier
-#: data/campaigns/Heir_To_The_Throne/scenarios/01_The_Elves_Besieged.cfg:1515
+#: data/campaigns/Heir_To_The_Throne/scenarios/01_The_Elves_Besieged.cfg:1546
 msgid ""
 "General, we’ve seized the western forest and occupied the elf-roads! The "
 "rest of the men will be here shortly."
@@ -7611,7 +7616,7 @@ msgstr ""
 "bude co nevidět."
 
 #. [message]: speaker=Delfador
-#: data/campaigns/Heir_To_The_Throne/scenarios/01_The_Elves_Besieged.cfg:1519
+#: data/campaigns/Heir_To_The_Throne/scenarios/01_The_Elves_Besieged.cfg:1550
 msgid "We have run out of time! There can be no more escape..."
 msgstr "Došel nám čas! Už není úniku..."
 
@@ -7997,12 +8002,12 @@ msgid "Rebels"
 msgstr "Povstalci"
 
 #. [message]: speaker=Konrad {KONRAD_VARIATION concerned}
-#: data/campaigns/Heir_To_The_Throne/scenarios/03_Blackwater_Port.cfg:300
+#: data/campaigns/Heir_To_The_Throne/scenarios/03_Blackwater_Port.cfg:301
 msgid "Uncle Kaylan, we’re here! Are you alright? What can I do to help?"
 msgstr "Strýčku Kaylane, jsme tady! Jsi v pořádku? Jak vám mohu pomoci?"
 
 #. [message]: speaker=Kaylan
-#: data/campaigns/Heir_To_The_Throne/scenarios/03_Blackwater_Port.cfg:305
+#: data/campaigns/Heir_To_The_Throne/scenarios/03_Blackwater_Port.cfg:306
 msgid ""
 "Welcome Delfador, welcome Konrad! It is an honor to once again lay eyes upon "
 "the true heir of Wesnoth. The false queen’s forces have caught us "
@@ -8016,7 +8021,7 @@ msgstr ""
 
 #. [message]: speaker=Delfador
 #. after the player completes this scenario, Delfador leaves. Foreshadow that now.
-#: data/campaigns/Heir_To_The_Throne/scenarios/03_Blackwater_Port.cfg:310
+#: data/campaigns/Heir_To_The_Throne/scenarios/03_Blackwater_Port.cfg:311
 msgid ""
 "How soon, Kaylan? I suspect Elensefar to be under siege as well — I cannot "
 "leave Maddock to fight alone, yet neither can I leave the prince unguarded."
@@ -8025,7 +8030,7 @@ msgstr ""
 "nechat Maddoka bojovat samotného, ale ani prince nemohu nechat bez ochrany."
 
 #. [message]: speaker=Kaylan
-#: data/campaigns/Heir_To_The_Throne/scenarios/03_Blackwater_Port.cfg:315
+#: data/campaigns/Heir_To_The_Throne/scenarios/03_Blackwater_Port.cfg:316
 msgid ""
 "Welcome, young Konrad! It is an honor to once again lay eyes upon the true "
 "heir of Wesnoth. The false queen’s forces have caught us unprepared, but the "
@@ -8036,7 +8041,7 @@ msgstr ""
 "jezdců se brzy vrátí, aby nepřítele rozdrtila a zajistila naše vítězství!"
 
 #. [message]: speaker=Konrad
-#: data/campaigns/Heir_To_The_Throne/scenarios/03_Blackwater_Port.cfg:319
+#: data/campaigns/Heir_To_The_Throne/scenarios/03_Blackwater_Port.cfg:320
 msgid ""
 "I’m glad to be here, but sorry we couldn’t come sooner. For how long must we "
 "defend before your reinforcements arrive?"
@@ -8045,7 +8050,7 @@ msgstr ""
 "musíme bránit, než dorazí tvé posily?"
 
 #. [message]: speaker=Kaylan
-#: data/campaigns/Heir_To_The_Throne/scenarios/03_Blackwater_Port.cfg:324
+#: data/campaigns/Heir_To_The_Throne/scenarios/03_Blackwater_Port.cfg:325
 msgid ""
 "If we can hold Blackwater for just a few more days, victory shall be "
 "assured! I am encircled and trapped in the port, but with your help the "
@@ -8057,9 +8062,9 @@ msgstr ""
 "podaří prolomit. Slyš má slova, Konráde, a přístav Temná Voda ještě přetrvá!"
 
 #. [objective]: condition=win
-#: data/campaigns/Heir_To_The_Throne/scenarios/03_Blackwater_Port.cfg:333
+#: data/campaigns/Heir_To_The_Throne/scenarios/03_Blackwater_Port.cfg:334
 #: data/campaigns/Heir_To_The_Throne/scenarios/07_Muff_Malals_Peninsula.cfg:284
-#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:638
+#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:639
 #: data/campaigns/Heir_To_The_Throne/scenarios/15b_Valley_of_Death_part2.cfg:350
 #: data/campaigns/Heir_To_The_Throne/scenarios/48_Dan_Tonk.cfg:318
 msgid "Survive until turns run out"
@@ -8068,16 +8073,16 @@ msgstr "Přežij, dokud nevyprší počet kol"
 #. [objective]: condition=win
 #. [objective]: description=<span strikethrough='true' color='#A9A9A9'>, condition=win
 #. if Kaylan is protected, Konrad will learn to recruit Cavalrymen and Horsemen
-#: data/campaigns/Heir_To_The_Throne/scenarios/03_Blackwater_Port.cfg:340
-#: data/campaigns/Heir_To_The_Throne/scenarios/03_Blackwater_Port.cfg:348
+#: data/campaigns/Heir_To_The_Throne/scenarios/03_Blackwater_Port.cfg:341
+#: data/campaigns/Heir_To_The_Throne/scenarios/03_Blackwater_Port.cfg:349
 msgid "Protect Sir Kaylan: recruit Cavalrymen and Horsemen"
 msgstr "Ochraň sira Kaylana: verbuješ kavaleristy a jezdce"
 
 #. [objective]: condition=win
-#: data/campaigns/Heir_To_The_Throne/scenarios/03_Blackwater_Port.cfg:361
-#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:274
+#: data/campaigns/Heir_To_The_Throne/scenarios/03_Blackwater_Port.cfg:362
+#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:276
 #: data/campaigns/Heir_To_The_Throne/scenarios/08a_Isle_of_the_Damned_part1.cfg:273
-#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:340
+#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:341
 #: data/campaigns/Heir_To_The_Throne/scenarios/15a_Valley_of_Death_part1.cfg:268
 #: data/campaigns/Heir_To_The_Throne/scenarios/28_The_Lost_General.cfg:238
 msgid "Defeat all enemy leaders"
@@ -8085,12 +8090,12 @@ msgstr "Poraz všechny nepřátelské vůdce"
 
 #. [objective]: condition=win
 #. This is an objective note. Completing this objective will be very hard, but you gain an early finish bonus and a loyal unit.
-#: data/campaigns/Heir_To_The_Throne/scenarios/03_Blackwater_Port.cfg:363
+#: data/campaigns/Heir_To_The_Throne/scenarios/03_Blackwater_Port.cfg:364
 msgid "(very hard: early finish bonus &#38; loyal companion)"
 msgstr "(velmi těžké: odměna za brzké ukončení a věrný společník)"
 
 #. [message]: speaker=Kaylan
-#: data/campaigns/Heir_To_The_Throne/scenarios/03_Blackwater_Port.cfg:383
+#: data/campaigns/Heir_To_The_Throne/scenarios/03_Blackwater_Port.cfg:384
 msgid ""
 "Brothers-in-arms, fighting side-by-side! Not since the death of the old king "
 "have I felt this way, young Konrad. If I have but one regret in my life, it "
@@ -8101,7 +8106,7 @@ msgstr ""
 "toho, že jsem tě tu nemohl vychovat jako vlastního."
 
 #. [message]: speaker=Konrad
-#: data/campaigns/Heir_To_The_Throne/scenarios/03_Blackwater_Port.cfg:387
+#: data/campaigns/Heir_To_The_Throne/scenarios/03_Blackwater_Port.cfg:388
 msgid ""
 "Master Delfador told me: You wanted to raise me in Blackwater Port among "
 "other humans, but he felt it was too dangerous."
@@ -8110,7 +8115,7 @@ msgstr ""
 "ostatními lidmi, ale připadalo mu to příliš nebezpečné."
 
 #. [message]: speaker=Konrad
-#: data/campaigns/Heir_To_The_Throne/scenarios/03_Blackwater_Port.cfg:391
+#: data/campaigns/Heir_To_The_Throne/scenarios/03_Blackwater_Port.cfg:392
 msgid ""
 "I don’t mind though. I like elves, and we still got to come visit you "
 "sometimes."
@@ -8118,7 +8123,7 @@ msgstr ""
 "Mně to ale nevadí. Mám rád elfy a pořád tě můžeme čas od času navštívit."
 
 #. [message]: speaker=Delfador
-#: data/campaigns/Heir_To_The_Throne/scenarios/03_Blackwater_Port.cfg:395
+#: data/campaigns/Heir_To_The_Throne/scenarios/03_Blackwater_Port.cfg:396
 msgid ""
 "And I was quite right, too. A military town is no place for a young child; "
 "Blackwater Port has seen its fair share of battles since I first rescued "
@@ -8128,17 +8133,17 @@ msgstr ""
 "tě poprvé zachránil, zažil přístav Temná Voda slušnou řádku bitev, Konráde."
 
 #. [event]
-#: data/campaigns/Heir_To_The_Throne/scenarios/03_Blackwater_Port.cfg:406
+#: data/campaigns/Heir_To_The_Throne/scenarios/03_Blackwater_Port.cfg:407
 msgid "Vygwyn"
 msgstr "Vygwyn"
 
 #. [event]
-#: data/campaigns/Heir_To_The_Throne/scenarios/03_Blackwater_Port.cfg:407
+#: data/campaigns/Heir_To_The_Throne/scenarios/03_Blackwater_Port.cfg:408
 msgid "Gaebryn"
 msgstr "Gaebryn"
 
 #. [message]: speaker=Vygwyn
-#: data/campaigns/Heir_To_The_Throne/scenarios/03_Blackwater_Port.cfg:411
+#: data/campaigns/Heir_To_The_Throne/scenarios/03_Blackwater_Port.cfg:412
 msgid ""
 "Hail, Sir Kaylan! We rode as swiftly as we could, and come to aid in the "
 "defense! The others will arrive soon — do not despair!"
@@ -8147,7 +8152,7 @@ msgstr ""
 "pomoc s obranou! Ostatní brzy dorazí – nezoufejte!"
 
 #. [message]: speaker=Vygwyn
-#: data/campaigns/Heir_To_The_Throne/scenarios/03_Blackwater_Port.cfg:416
+#: data/campaigns/Heir_To_The_Throne/scenarios/03_Blackwater_Port.cfg:417
 msgid ""
 "Hail, is anyone still alive? We rode as swiftly as we could, and come to aid "
 "in the defense. Do not despair — the rest of your reinforcements will soon "
@@ -8157,43 +8162,43 @@ msgstr ""
 "a přijeli na pomoc s obranou. Nezoufejte – zbytek vašich posil brzy dorazí!"
 
 #. [event]
-#: data/campaigns/Heir_To_The_Throne/scenarios/03_Blackwater_Port.cfg:463
+#: data/campaigns/Heir_To_The_Throne/scenarios/03_Blackwater_Port.cfg:464
 msgid "Yredd"
 msgstr "Yredd"
 
 #. [event]
-#: data/campaigns/Heir_To_The_Throne/scenarios/03_Blackwater_Port.cfg:464
+#: data/campaigns/Heir_To_The_Throne/scenarios/03_Blackwater_Port.cfg:465
 msgid "Tarcyn"
 msgstr "Tarcyn"
 
 #. [event]
-#: data/campaigns/Heir_To_The_Throne/scenarios/03_Blackwater_Port.cfg:465
+#: data/campaigns/Heir_To_The_Throne/scenarios/03_Blackwater_Port.cfg:466
 msgid "Syryn"
 msgstr "Syryn"
 
 #. [event]
-#: data/campaigns/Heir_To_The_Throne/scenarios/03_Blackwater_Port.cfg:466
+#: data/campaigns/Heir_To_The_Throne/scenarios/03_Blackwater_Port.cfg:467
 msgid "Cicyn"
 msgstr "Cicyn"
 
 #. [event]
-#: data/campaigns/Heir_To_The_Throne/scenarios/03_Blackwater_Port.cfg:467
+#: data/campaigns/Heir_To_The_Throne/scenarios/03_Blackwater_Port.cfg:468
 msgid "Ginvan"
 msgstr "Ginvan"
 
 #. [unit]: id=Haldiel, type=Horseman
-#: data/campaigns/Heir_To_The_Throne/scenarios/03_Blackwater_Port.cfg:471
+#: data/campaigns/Heir_To_The_Throne/scenarios/03_Blackwater_Port.cfg:472
 msgid "Haldiel"
 msgstr "Haldiel"
 
 #. [unit]: type=Knight, id=Simyr
-#: data/campaigns/Heir_To_The_Throne/scenarios/03_Blackwater_Port.cfg:486
+#: data/campaigns/Heir_To_The_Throne/scenarios/03_Blackwater_Port.cfg:487
 msgid "Simyr"
 msgstr "Simyr"
 
 #. [message]: speaker=Simyr
-#: data/campaigns/Heir_To_The_Throne/scenarios/03_Blackwater_Port.cfg:513
-#: data/campaigns/Heir_To_The_Throne/scenarios/03_Blackwater_Port.cfg:554
+#: data/campaigns/Heir_To_The_Throne/scenarios/03_Blackwater_Port.cfg:514
+#: data/campaigns/Heir_To_The_Throne/scenarios/03_Blackwater_Port.cfg:555
 msgid ""
 "Your promised reinforcements have arrived! Time to drive back the false "
 "queen’s troops from the port!"
@@ -8202,7 +8207,7 @@ msgstr ""
 "z přístavu!"
 
 #. [message]: speaker=Kaylan
-#: data/campaigns/Heir_To_The_Throne/scenarios/03_Blackwater_Port.cfg:518
+#: data/campaigns/Heir_To_The_Throne/scenarios/03_Blackwater_Port.cfg:519
 msgid ""
 "Our promised reinforcements have arrived! Time to drive back the false "
 "queen’s troops from the port!"
@@ -8211,7 +8216,7 @@ msgstr ""
 "z přístavu!"
 
 #. [message]: speaker=Mokolo Qimur
-#: data/campaigns/Heir_To_The_Throne/scenarios/03_Blackwater_Port.cfg:523
+#: data/campaigns/Heir_To_The_Throne/scenarios/03_Blackwater_Port.cfg:524
 msgid ""
 "So many foul humans riding on horses! Asheviere isn’t paying me nearly "
 "enough for this. Let’s get out of here!"
@@ -8220,17 +8225,17 @@ msgstr ""
 "dost. Vypadneme odsud!"
 
 #. [message]: speaker=enemy1
-#: data/campaigns/Heir_To_The_Throne/scenarios/03_Blackwater_Port.cfg:528
+#: data/campaigns/Heir_To_The_Throne/scenarios/03_Blackwater_Port.cfg:529
 msgid "The enemy has been reinforced! Quick, we must make our escape!"
 msgstr "Nepřítel byl posílen! Rychle, musíme utéct!"
 
 #. [message]: speaker=enemy2
-#: data/campaigns/Heir_To_The_Throne/scenarios/03_Blackwater_Port.cfg:533
+#: data/campaigns/Heir_To_The_Throne/scenarios/03_Blackwater_Port.cfg:534
 msgid "Retreat! Fall back!"
 msgstr "Ústup! Stáhněte se!"
 
 #. [message]: speaker=Kaylan
-#: data/campaigns/Heir_To_The_Throne/scenarios/03_Blackwater_Port.cfg:559
+#: data/campaigns/Heir_To_The_Throne/scenarios/03_Blackwater_Port.cfg:560
 msgid ""
 "Reinforcements have arrived, but lo! Together we have already managed to "
 "repel the false queen’s attack!"
@@ -8239,7 +8244,7 @@ msgstr ""
 "falešné královny!"
 
 #. [message]: speaker=Simyr
-#: data/campaigns/Heir_To_The_Throne/scenarios/03_Blackwater_Port.cfg:586
+#: data/campaigns/Heir_To_The_Throne/scenarios/03_Blackwater_Port.cfg:587
 msgid ""
 "Victory is ours — but at such cost! Where is the lord of the town? What has "
 "become of Sir Kaylan?"
@@ -8248,7 +8253,7 @@ msgstr ""
 "sirem Kaylanem?"
 
 #. [message]: speaker=Konrad {KONRAD_VARIATION concerned}
-#: data/campaigns/Heir_To_The_Throne/scenarios/03_Blackwater_Port.cfg:590
+#: data/campaigns/Heir_To_The_Throne/scenarios/03_Blackwater_Port.cfg:591
 msgid ""
 "Uncle Kaylan— <b>Sir</b> Kaylan fought bravely... but in the end he fell, "
 "pierced by Asheviere’s spears. It is thanks to his sacrifice that Blackwater "
@@ -8259,7 +8264,7 @@ msgstr ""
 "stále svobodný."
 
 #. [message]: speaker=Simyr
-#: data/campaigns/Heir_To_The_Throne/scenarios/03_Blackwater_Port.cfg:597
+#: data/campaigns/Heir_To_The_Throne/scenarios/03_Blackwater_Port.cfg:598
 msgid ""
 "Alas, this is ill news indeed. A hero’s death, but a death nonetheless. "
 "Kaylan had hoped to send some of our number with you on your journey, but "
@@ -8271,7 +8276,7 @@ msgstr ""
 "si nemůžeme dovolit poslat jezdce a kavaleristy, které chtěl poskytnout."
 
 #. [message]: speaker=Haldiel
-#: data/campaigns/Heir_To_The_Throne/scenarios/03_Blackwater_Port.cfg:601
+#: data/campaigns/Heir_To_The_Throne/scenarios/03_Blackwater_Port.cfg:602
 msgid ""
 "Yet with Asheviere’s armies defeated today, surely we can spare at least a "
 "few of our number? Though it is true that the bulk of our forces must remain "
@@ -8284,7 +8289,7 @@ msgstr ""
 "sire Simyre."
 
 #. [message]: speaker=Simyr
-#: data/campaigns/Heir_To_The_Throne/scenarios/03_Blackwater_Port.cfg:605
+#: data/campaigns/Heir_To_The_Throne/scenarios/03_Blackwater_Port.cfg:606
 msgid ""
 "Very well. Haldiel and I shall join you on your quest, Your Royal Highness."
 msgstr ""
@@ -8292,7 +8297,7 @@ msgstr ""
 "Výsosti."
 
 #. [message]: speaker=Simyr
-#: data/campaigns/Heir_To_The_Throne/scenarios/03_Blackwater_Port.cfg:615
+#: data/campaigns/Heir_To_The_Throne/scenarios/03_Blackwater_Port.cfg:616
 msgid ""
 "Alas, this is ill news indeed. A hero’s death, but a death nonetheless. "
 "Kaylan had hoped to send some of our number with you on your journey, but "
@@ -8305,7 +8310,7 @@ msgstr ""
 "a sedláky po svém boku."
 
 #. [message]: speaker=Kaylan
-#: data/campaigns/Heir_To_The_Throne/scenarios/03_Blackwater_Port.cfg:623
+#: data/campaigns/Heir_To_The_Throne/scenarios/03_Blackwater_Port.cfg:624
 msgid ""
 "A glorious victory — thank you for your help, compatriots! I must remain "
 "here to safeguard the port, but with the false queen’s troops repelled many "
@@ -8317,12 +8322,12 @@ msgstr ""
 "jezdců mohou doprovázet na vaší výpravě. Konráde, ať ti dobře slouží!"
 
 #. [else]
-#: data/campaigns/Heir_To_The_Throne/scenarios/03_Blackwater_Port.cfg:625
+#: data/campaigns/Heir_To_The_Throne/scenarios/03_Blackwater_Port.cfg:626
 msgid "Konrad can now recruit Cavalrymen and Horsemen!"
 msgstr "Konrád nyní může verbovat kavaleristy a jezdce!"
 
 #. [message]: speaker=Kaylan
-#: data/campaigns/Heir_To_The_Throne/scenarios/03_Blackwater_Port.cfg:634
+#: data/campaigns/Heir_To_The_Throne/scenarios/03_Blackwater_Port.cfg:635
 msgid ""
 "... and with the invading force so thoroughly defeated, I can afford to give "
 "you more riders than I had originally planned. Haldiel, Simyr, step forward! "
@@ -8335,7 +8340,7 @@ msgstr ""
 "obnovit pořádek v zemi."
 
 #. [message]: speaker=Kaylan
-#: data/campaigns/Heir_To_The_Throne/scenarios/03_Blackwater_Port.cfg:639
+#: data/campaigns/Heir_To_The_Throne/scenarios/03_Blackwater_Port.cfg:640
 msgid ""
 "... and with the invading force so thoroughly defeated, I can afford to give "
 "you more riders than I had originally planned. Haldiel, step forward! I "
@@ -8348,34 +8353,34 @@ msgstr ""
 "v zemi."
 
 #. [message]: speaker=Haldiel
-#: data/campaigns/Heir_To_The_Throne/scenarios/03_Blackwater_Port.cfg:652
+#: data/campaigns/Heir_To_The_Throne/scenarios/03_Blackwater_Port.cfg:653
 msgid "Greetings, young master. I pledge myself to your service."
 msgstr "Zdravím vás, mladý pane. Slibuji, že vám budu sloužit."
 
 #. [message]: speaker=Simyr
-#: data/campaigns/Heir_To_The_Throne/scenarios/03_Blackwater_Port.cfg:657
+#: data/campaigns/Heir_To_The_Throne/scenarios/03_Blackwater_Port.cfg:658
 msgid "It is my pleasure and honor to serve, my liege."
 msgstr "Je mi potěšením a ctí vám sloužit, můj vládce."
 
 #. [message]: speaker=unit
-#: data/campaigns/Heir_To_The_Throne/scenarios/03_Blackwater_Port.cfg:676
+#: data/campaigns/Heir_To_The_Throne/scenarios/03_Blackwater_Port.cfg:677
 msgid "I have failed in my duty to protect the rightful heir and the port..."
 msgstr "Nesplnil jsem svou povinnost chránit právoplatného dědice a přístav..."
 
 #. [message]: speaker=Konrad {KONRAD_VARIATION concerned}
-#: data/campaigns/Heir_To_The_Throne/scenarios/03_Blackwater_Port.cfg:683
+#: data/campaigns/Heir_To_The_Throne/scenarios/03_Blackwater_Port.cfg:684
 msgid "Kaylan, no! Please, you have to get back up! You have to keep fighting!"
 msgstr "Kaylane, ne! Prosím, musíš znovu vstát! Musíš bojovat dál!"
 
 #. [message]: speaker=Delfador
-#: data/campaigns/Heir_To_The_Throne/scenarios/03_Blackwater_Port.cfg:690
+#: data/campaigns/Heir_To_The_Throne/scenarios/03_Blackwater_Port.cfg:691
 msgid "I’m sorry, Konrad. He is lost to us now... Today we mourn a good man..."
 msgstr ""
 "Je mi to líto, Konráde. Teď je pro nás ztracen... Dnes truchlíme nad dobrým "
 "člověkem..."
 
 #. [message]: speaker=Konrad {KONRAD_VARIATION concerned}
-#: data/campaigns/Heir_To_The_Throne/scenarios/03_Blackwater_Port.cfg:697
+#: data/campaigns/Heir_To_The_Throne/scenarios/03_Blackwater_Port.cfg:698
 msgid "He’s gone, isn’t he... Today we mourn a good man."
 msgstr "Je pryč, že ano... Dnes truchlíme nad dobrým člověkem."
 
@@ -8887,13 +8892,13 @@ msgid "Yaerby"
 msgstr "Yaerby"
 
 #. [event]
-#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:159
+#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:161
 msgid "Alyra"
 msgstr "Alyra"
 
 #. [message]: speaker=leader2lieutenant
 #. ship can't be from Weldyn, because Elensefar might still be held by Maddock right now.
-#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:183
+#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:185
 msgid ""
 "They’re all locked up? Good. The ship from Fort Tahn will be here any day "
 "now, and then we can finally get these troublemakers off the Isle."
@@ -8902,7 +8907,7 @@ msgstr ""
 "a pak můžeme konečně dostat tyhle potížisty z ostrova."
 
 #. [message]: speaker=Seimus
-#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:187
+#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:189
 msgid ""
 "Is all this really necessary? I mean— back in my day... Just a few drunken "
 "words... Hardly worth being press-ganged, I don’t think..."
@@ -8911,7 +8916,7 @@ msgstr ""
 "v opilosti... Nemyslím..., že by museli hned narukovat."
 
 #. [message]: speaker=leader2lieutenant
-#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:191
+#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:193
 msgid ""
 "If we let a few apprentices speak ill of the queen, how long until they all "
 "do? Don’t forget whose royal endorsement secured you your position, Seimus."
@@ -8921,7 +8926,7 @@ msgstr ""
 "tvé postavení, Seime."
 
 #. [message]: speaker=Konrad
-#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:210
+#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:212
 msgid ""
 "Hail, scholars of Alduin! I’ve heard much about your home! I’ve even heard "
 "that there are some of you brave enough to stand up to the dark queen."
@@ -8930,7 +8935,7 @@ msgstr ""
 "se mi doneslo, že někteří z vás mají dost odvahy postavit se temné královně."
 
 #. [message]: speaker=Elrian
-#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:214
+#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:216
 msgid ""
 "Who’re you to ask, stranger? That kind of talk can be dangerous. Did you see "
 "what happened to our locked-up friends?"
@@ -8939,7 +8944,7 @@ msgstr ""
 "co se stalo našim zavřeným přátelům?"
 
 #. [message]: speaker=Konrad {KONRAD_VARIATION mad}
-#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:218
+#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:220
 msgid ""
 "Who am I? I am Konrad, son of Prince Arand and heir to the throne of "
 "Wesnoth! I am Asheviere’s sworn enemy, and would welcome to my cause all who "
@@ -8950,7 +8955,7 @@ msgstr ""
 "jí chtěli postavit!"
 
 #. [message]: speaker=Alyra
-#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:222
+#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:224
 msgid ""
 "Konrad? The one they call “the false prince”! I— I wasn’t even sure you "
 "existed!"
@@ -8959,7 +8964,7 @@ msgstr ""
 "že jsi skutečný!"
 
 #. [message]: speaker=Elrian
-#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:226
+#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:228
 msgid ""
 "Do you really think you can beat the queen? Is your whole rebel army here?!"
 msgstr ""
@@ -8967,7 +8972,7 @@ msgstr ""
 "povstalců?!"
 
 #. [message]: speaker=Seimus
-#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:230
+#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:232
 msgid ""
 "Now now, everybody just calm down. We don’t want any trouble. If you really "
 "are Konrad then you’d best leave right now, before the queen’s soldiers "
@@ -8977,7 +8982,7 @@ msgstr ""
 "Konrád, tak bys měl raději hned odejít, než tě chytí královnini vojáci."
 
 #. [message]: speaker=Elrian
-#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:234
+#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:236
 msgid ""
 "Don’t listen to him, Konrad. Soldiers from Wesnoth have locked up our "
 "friends. They dared to criticize the throne, and now they’ve been both "
@@ -8987,7 +8992,7 @@ msgstr ""
 "se vytýkat chyby trůnu a teď byli vyloučeni i uvězněni."
 
 #. [message]: speaker=Elrian
-#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:238
+#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:240
 msgid ""
 "You have to help us rescue them! Many of the older apprentices here think "
 "like Seimus, but my friends and I will fight with you!"
@@ -8996,43 +9001,43 @@ msgstr ""
 "Seimus, ale já a moji přátelé budeme bojovat s tebou!"
 
 #. [event]
-#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:242
+#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:244
 msgid "You can now advance Mages to Red Mages!"
 msgstr "Nyní můžeš povyšovat mágy na červené mágy!"
 
 #. [event]
-#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:243
+#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:245
 msgid "Konrad can now recruit Mages, and advance them to (only) Red Mages!"
 msgstr "Konrád nyní může verbovat mágy a povyšovat je (pouze) na červené mágy!"
 
 #. [message]: speaker=Konrad {KONRAD_VARIATION mad}
-#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:247
+#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:249
 msgid "Of course I will help. To battle!"
 msgstr "Samozřejmě vám pomůžu. Do boje!"
 
 #. [objective]: condition=win
-#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:255
+#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:257
 msgid "Reach the prisoner mages, then move one near Konrad’s keep."
 msgstr ""
 "Dostaň se k vězněným mágům a jednoho z nich přesuň blízko Konrádovy pevnosti."
 
 #. [objective]: condition=win
-#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:264
+#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:266
 msgid "Move any prisoner mage to one of the marked hexes."
 msgstr "Přesuň libovolného vězněného mága na jedno z vyznačených políček."
 
 #. [objective]: condition=win
-#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:274
+#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:276
 msgid "(gain a loyal Arch Mage)"
 msgstr "(získáš věrného arcimága)"
 
 #. [objective]: condition=lose
-#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:282
+#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:284
 msgid "Death of all prisoner mages"
 msgstr "Všichni věznění mágové zemřou"
 
 #. [message]: speaker=Delfador
-#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:309
+#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:311
 msgid ""
 "Seimus! My old colleague, what has come over you? There are soldiers "
 "occupying the Isle and you do nothing?"
@@ -9041,7 +9046,7 @@ msgstr ""
 "neděláš?"
 
 #. [message]: speaker=Seimus
-#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:313
+#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:315
 msgid ""
 "Delfador!? You’re here too? ...well, surely you know that Alduin is in no "
 "position to oppose the crown. I mean, we’re not all cut out to be rebels "
@@ -9052,7 +9057,7 @@ msgstr ""
 "jako ty."
 
 #. [message]: speaker=Seimus
-#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:317
+#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:319
 msgid ""
 "And those chained up apprentices really are troublemakers. Really! It’s not "
 "that I wouldn’t like to help. I would! But Alduin has a future to think "
@@ -9062,7 +9067,7 @@ msgstr ""
 "pomoci. Já bych chtěl! Ale Alduin musí myslet na budoucnost!"
 
 #. [message]: speaker=Delfador
-#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:321
+#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:323
 msgid ""
 "You’ll recall that I was a troublemaker once. How many atrocities will "
 "happen because good men like you stay silent?"
@@ -9071,12 +9076,12 @@ msgstr ""
 "stane jen proto, že dobří lidé jako ty mlčí?"
 
 #. [message]: speaker=leader2lieutenant
-#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:325
+#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:327
 msgid "Ignore him, Seimus. Attack, or I will have you charged with treason!"
 msgstr "Nevšímej si ho, Seime. Zaútoč, nebo tě obviním ze zrady!"
 
 #. [message]: speaker=Delfador {DELFADOR_VARIATION mad}
-#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:329
+#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:331
 msgid ""
 "The Seimus I knew would never stoop so low! What good is a master who "
 "abandons his apprentices!"
@@ -9085,12 +9090,12 @@ msgstr ""
 "mistr, který opustí své učně!"
 
 #. [message]: speaker=Seimus
-#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:333
+#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:335
 msgid "Oh... well..."
 msgstr "Ale... no..."
 
 #. [message]: speaker=Seimus
-#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:343
+#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:345
 msgid ""
 "Alright. Okay! Lieutenant, I will not assist you against our own students. "
 "If I am to be branded a rebel, so be it."
@@ -9099,12 +9104,12 @@ msgstr ""
 "studentům. Pokud mám být označen za rebela, budiž."
 
 #. [message]: speaker=leader2lieutenant
-#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:347
+#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:349
 msgid "Traitor!"
 msgstr "Zrádce!"
 
 #. [message]: speaker=Seimus
-#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:351
+#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:353
 msgid ""
 "Delfador, I cannot fight alongside you now, but neither will I fight against "
 "you. I must assemble the faculty and make clear Alduin’s new allegiance."
@@ -9113,7 +9118,7 @@ msgstr ""
 "tobě. Musím shromáždit sbor a vyjasnit novou úlohu Alduinu."
 
 #. [message]: speaker=Seimus
-#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:355
+#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:357
 msgid ""
 "And, if you can clear Asheviere’s soldiers off the Isle entirely, I promise "
 "to personally join your army!"
@@ -9122,7 +9127,7 @@ msgstr ""
 "se osobně připojím k vašemu vojsku!"
 
 #. [message]: speaker=leader2lieutenant
-#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:373
+#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:375
 msgid ""
 "Seimus, don’t just stand there. There are rebels on the Isle! Put that magic "
 "training to good use and throw some fireballs!"
@@ -9131,7 +9136,7 @@ msgstr ""
 "průpravu a vrhni pár ohnivých koulí!"
 
 #. [message]: speaker=Seimus
-#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:377
+#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:379
 msgid ""
 "Rebels? Well... I mean... the worst of the trouble is more or less "
 "apprentices, isn’t it? You can hardly expect faculty to fight students!"
@@ -9140,7 +9145,7 @@ msgstr ""
 "že? Těžko můžete očekávat, že se sbor bude prát se studenty!"
 
 #. [message]: speaker=leader2lieutenant
-#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:381
+#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:383
 msgid ""
 "That’s precisely what I expect, provost. There are no students in Konrad’s "
 "army — only rebels. Prove your loyalty to the queen."
@@ -9149,7 +9154,7 @@ msgstr ""
 "jen rebelové. Prokažte svou oddanost královně."
 
 #. [message]: id=Elrian,Alyra
-#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:394
+#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:396
 msgid ""
 "Academy housing is down this way, Konrad. There’re many other students "
 "there, but I think most of them are trying to keep their heads down."
@@ -9158,12 +9163,12 @@ msgstr ""
 "studentů, ale myslím, že většina z nich se snaží držet při zemi."
 
 #. [message]: type=Shackled Mage, gender=male
-#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:409
+#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:411
 msgid "I hear sounds of fighting outside! Should we do something?"
 msgstr "Slyším venku zvuky boje! Neměli bychom něco udělat?"
 
 #. [message]: type=Shackled Mage, gender=female
-#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:414
+#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:416
 msgid "I would if I could get out of these manacles..."
 msgstr "Něco bych zkusila, kdybych se mohla dostat z těch pout..."
 
@@ -9172,22 +9177,22 @@ msgstr "Něco bych zkusila, kdybych se mohla dostat z těch pout..."
 #. [message]: speaker=leader4
 #. [message]: speaker=Warven
 #. [message]: speaker=Mirya
-#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:426
+#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:428
 #: data/campaigns/Heir_To_The_Throne/scenarios/13_Fort_Tahn.cfg:243
 #: data/campaigns/Heir_To_The_Throne/scenarios/22_Glamdrol.cfg:759
 #: data/campaigns/Heir_To_The_Throne/scenarios/43_Cliffs_of_Thoria.cfg:808
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1867
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1947
 msgid "Urgh..."
 msgstr "Uf..."
 
 #. [message]: type=Shackled Mage
-#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:449
-#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:466
+#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:451
+#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:468
 msgid "Who are you! What’s going on?"
 msgstr "Kdo jsi? Co se děje?"
 
 #. [message]: speaker=Konrad
-#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:453
+#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:455
 msgid ""
 "I’m a friend. We have to go — there’s no time to cut loose your shackles. "
 "Are you willing to help us fight Asheviere?"
@@ -9196,13 +9201,13 @@ msgstr ""
 "pomoci v boji s Ašvírou?"
 
 #. [message]: type=Shackled Mage
-#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:457
-#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:474
+#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:459
+#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:476
 msgid "Better than rotting in here. Come on, everyone, we’re leaving!"
 msgstr "Lepší než tady hnít. Pojďte všichni, odcházíme!"
 
 #. [message]: speaker=Konrad
-#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:470
+#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:472
 msgid ""
 "I’m a friend. Come — let us cut loose your shackles. Are you willing to help "
 "us fight Asheviere?"
@@ -9211,7 +9216,7 @@ msgstr ""
 "s Ašvírou?"
 
 #. [message]
-#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:509
+#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:511
 msgid "We need more gold! Send in the reserves."
 msgstr "Potřebujeme více zlata! Pošlete zálohu."
 
@@ -9219,22 +9224,22 @@ msgstr "Potřebujeme více zlata! Pošlete zálohu."
 #. the speaker is a level 1 "Shackled Mage", who's just received an AMLA
 #. Shackled Mages are very weak, but when this scenario ends he/she will transform into a regular Mage, keeping the AMLA (including the downside: +20% XP cost)
 #. this mechanic is a little silly, but not at all important to winning/losing this scenario, so we lampshade it with this line of dialogue
-#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:530
+#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:532
 msgid "I’m going to be so strong if I ever get out of these shackles..."
 msgstr "Já budu tak silný, jestli se někdy dostanu z těch okovů..."
 
 #. [message]: speaker=unit
-#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:531
+#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:533
 msgid "female^I’m going to be so strong if I ever get out of these shackles..."
 msgstr "Já budu tak silná, jestli se někdy dostanu z těch okovů..."
 
 #. [message]: speaker=Seimus
-#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:560
+#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:562
 msgid "Wait! Stop! Please don’t kill me!"
 msgstr "Počkej! Zastav! Prosím, nezabíjej mě!"
 
 #. [message]: speaker=Konrad {KONRAD_VARIATION mad}
-#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:564
+#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:566
 msgid ""
 "I’m not going to kill you, provost. But I can see that you’re a coward. Run. "
 "And as long as you live, never forget what would’ve happened to your "
@@ -9244,12 +9249,12 @@ msgstr ""
 "nikdy nezapomeň, co by se stalo tvým učňům, kdybych tu nepomohl."
 
 #. [message]: speaker=Konrad {KONRAD_VARIATION glad}
-#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:594
+#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:596
 msgid "Asheviere’s armies are defeated! We’ve won!"
 msgstr "Ašvířina vojska jsou poražena! Zvítězili jsme!"
 
 #. [message]: speaker=Seimus
-#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:602
+#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:604
 msgid ""
 "You... you really did it! Incredible! Alduin is in your debt, Delfador. And "
 "Konrad. And you apprentices too!"
@@ -9258,7 +9263,7 @@ msgstr ""
 "Delfadore. A Konrádovi. A vám také, učedníci!"
 
 #. [message]: speaker=Seimus
-#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:606
+#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:608
 msgid ""
 "And, well, I made a promise to join you if you wiped those soldiers out. And "
 "I intend to keep it. I place myself at your service, young master."
@@ -9267,7 +9272,7 @@ msgstr ""
 "A hodlám to dodržet. Dávám se vám do služeb, mladý pane."
 
 #. [message]: speaker=Konrad
-#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:625
+#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:627
 msgid ""
 "We’ve done well to defeat Asheviere’s leaders on the isle, but we still need "
 "to rescue the prisoners and escape before reinforcements arrive."
@@ -9276,7 +9281,7 @@ msgstr ""
 "zachránit vězně a utéct, než dorazí posily."
 
 #. [message]: speaker=Konrad
-#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:641
+#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:643
 msgid ""
 "We set out to save lives, but we lost many more than we helped. I’m sorry we "
 "couldn’t do better, but at least we’ve shown the people here that Asheviere "
@@ -9287,14 +9292,14 @@ msgstr ""
 "lidem ukázali, že Ašvíru lze porazit."
 
 #. [message]: speaker=Konrad {KONRAD_VARIATION glad}
-#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:647
+#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:649
 msgid "We’ve saved everyone we could! Now it’s time for us to save ourselves."
 msgstr ""
 "Zachránili jsme všechny, které jsme mohli! Teď je čas, abychom zachránili "
 "sami sebe."
 
 #. [message]: speaker=Konrad
-#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:654
+#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:656
 msgid ""
 "Live not in fear, Alduin! Once I’m king I will return here to set things "
 "right."
@@ -9303,7 +9308,7 @@ msgstr ""
 "napravil."
 
 #. [message]: speaker=Konrad {KONRAD_VARIATION glad}
-#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:660
+#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:662
 msgid ""
 "Live not in fear, Alduin, for today proves that Asheviere can be beaten! "
 "Once I’m king I will return here to set things right."
@@ -9312,7 +9317,7 @@ msgstr ""
 "se stanu králem, vrátím se sem, abych vše napravil."
 
 #. [message]: speaker=Konrad {KONRAD_VARIATION concerned}
-#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:681
+#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:683
 msgid ""
 "All of the prisoners we set out to rescue are dead! This has been a "
 "disaster..."
@@ -9321,7 +9326,7 @@ msgstr ""
 "katastrofa..."
 
 #. [message]: speaker=Konrad
-#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:695
+#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:697
 msgid ""
 "Asheviere’s soldiers spoke of a royal ship coming to take the imprisoned "
 "mages away. If we take too long to finish our work here, that ship will "
@@ -9332,7 +9337,7 @@ msgstr ""
 "loď jistě připluje s posilami a porazí nás."
 
 #. [message]: role=ship
-#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:704
+#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:706
 msgid ""
 "Hail, Alduin! We’re here on schedule with a fresh rotation of guards for the "
 "garrison. It looks like you need them!"
@@ -9341,7 +9346,7 @@ msgstr ""
 "Vypadá to, že ji potřebujete!"
 
 #. [message]: speaker=Konrad {KONRAD_VARIATION mad}
-#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:708
+#: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:710
 msgid ""
 "Oh no! Asheviere’s soldiers have been reinforced! We cannot flee while their "
 "ship controls the waters, and we cannot afford the time to stop and fight..."
@@ -10270,22 +10275,22 @@ msgstr "Drodriš"
 
 #. [event]
 #. "Daneth" is the name of Lord Maddock's late son, as referenced in Liberty. This ship also appears in Liberty's S04, with the same name.
-#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:419
+#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:420
 msgid "The Daneth"
 msgstr "Danet"
 
 #. [event]
-#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:420
+#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:421
 msgid "Elyn's Folly"
 msgstr "Elynina šaráda"
 
 #. [event]
-#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:421
+#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:422
 msgid "Charlock"
 msgstr "Charlock"
 
 #. [message]: speaker=wesnoth4
-#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:504
+#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:505
 msgid ""
 "Push, you blaggards! We take the isle or it’s back to the gallows for us all!"
 msgstr ""
@@ -10293,7 +10298,7 @@ msgstr ""
 "šibenici!"
 
 #. [message]: speaker=wesnoth4
-#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:525
+#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:526
 msgid ""
 "Damnations, still no progress! The defenders can’t keep this up forever — "
 "prepare another assault."
@@ -10302,7 +10307,7 @@ msgstr ""
 "další útok."
 
 #. [message]: speaker=Maddock
-#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:585
+#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:586
 msgid ""
 "Welcome to Elensefar, young master. Delfador has told me a great deal about "
 "you over the years! If you truly possess the potential that he claims, now "
@@ -10313,7 +10318,7 @@ msgstr ""
 "správný čas, abys ho začal naplňovat."
 
 #. [message]: speaker=Maddock
-#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:591
+#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:592
 msgid ""
 "As you can see we’re hard-pressed, for Asheviere’s loyalists besiege the "
 "south bridge while orcs push in from the north. Every attack has been "
@@ -10326,7 +10331,7 @@ msgstr ""
 "donekonečna."
 
 #. [companion_message]
-#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:595
+#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:596
 msgid ""
 "Sir Kaylan sends his regards, Lord Maddock. Konrad has brought the knights "
 "of Blackwater Port to stand with you."
@@ -10335,7 +10340,7 @@ msgstr ""
 "Voda, aby vám stáli po boku."
 
 #. [companion_message]
-#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:596
+#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:597
 msgid ""
 "Got yourself into trouble again, Maddock? Ain’t no cursed soldiers this "
 "time, but we’re still here to help."
@@ -10344,7 +10349,7 @@ msgstr ""
 "vojáky, ale i tak jsme tu, abychom ti pomohli."
 
 #. [companion_message]
-#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:597
+#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:598
 msgid ""
 "Ah’m not afraid! Jus’ give the word an’ I’ll see them chicken-hearted pox "
 "wrinklers clear back to Weldyn!"
@@ -10353,7 +10358,7 @@ msgstr ""
 "zpátky až do Weldynu!"
 
 #. [companion_message]
-#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:598
+#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:599
 msgid ""
 "The dark queen’s shadow spreads, but the Light shall burn her back! We shall "
 "stand together against the darkness!"
@@ -10362,7 +10367,7 @@ msgstr ""
 "postavíme temnotě!"
 
 #. [companion_message]
-#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:599
+#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:600
 msgid ""
 "We’re here to help, Lord Maddock. Elensefar has long been a bastion of "
 "freedom against Asheviere’s tyranny. We can’t let it fall!"
@@ -10371,7 +10376,7 @@ msgstr ""
 "svobody proti Ašvířině krutovládě. Nesmíme dopustit, aby padl!"
 
 #. [message]: speaker=Delfador
-#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:603
+#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:604
 msgid ""
 "Exposing yourself here is a great risk, Master Konrad. But your position "
 "behind enemy lines does afford us opportunity for a counterattack."
@@ -10380,7 +10385,7 @@ msgstr ""
 "nepřátelskými liniemi nám však skýtá příležitost k protiútoku."
 
 #. [message]: speaker=Delfador
-#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:607
+#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:608
 msgid ""
 "If you can defeat enough of their leaders to break the siege, the remainder "
 "will most certainly be forced to withdraw."
@@ -10390,42 +10395,42 @@ msgstr ""
 "nuceny ustoupit."
 
 #. [message]: speaker=Konrad
-#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:611
+#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:612
 msgid "I won’t let you down, Delfador. Prepare for battle!"
 msgstr "Nezklamu tě, Delfadore. Připravte se na bitvu!"
 
 #. [objective]: condition=win
-#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:622
+#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:623
 msgid "Defeat any $leaders_to_kill enemy leaders"
 msgstr "Poraz $leaders_to_kill z nepřátelských vůdců"
 
 #. [objective]: condition=win
 #. $leaders_to_kill is always 3. $leaders_killed will be either 1 or 2.
-#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:630
+#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:631
 msgid "Defeat any $leaders_to_kill enemy leaders ($leaders_killed defeated)"
 msgstr ""
 "Poraz $leaders_to_kill z nepřátelských vůdců (počet poražených: "
 "$leaders_killed)"
 
 #. [objective]: condition=lose
-#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:642
+#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:643
 msgid "Death of Lord Maddock"
 msgstr "Lord Maddok zemře"
 
 #. [message]: speaker=Konrad
-#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:661
+#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:662
 msgid "It’s good to see you again, Delfador. I’m glad you’re still okay!"
 msgstr "Rád tě zase vidím, Delfadore. Jsem rád, že jsi stále v pořádku!"
 
 #. [message]: speaker=Delfador
-#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:665
+#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:666
 msgid ""
 "Alive and kicking indeed, young master. But there is no time for idle "
 "chatter."
 msgstr "Vskutku živý a čilý, mladý pane. Ale na zbytečné tlachání není čas."
 
 #. [message]: speaker=Harper
-#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:679
+#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:680
 msgid ""
 "Tried t’ tell you this would happen, Maddock. You shoulda fought with us "
 "back when the going was better."
@@ -10434,7 +10439,7 @@ msgstr ""
 "když to ještě šlo líp."
 
 #. [message]: speaker=Maddock
-#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:683
+#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:684
 msgid ""
 "You’ll recall that I did, through my son. It is not by mere chance that "
 "Elensefar has been kept free thus far, and nor is it by chance that it will "
@@ -10445,7 +10450,7 @@ msgstr ""
 "tomu tak bude i dnes."
 
 #. [message]: speaker=Delfador
-#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:717
+#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:718
 msgid ""
 "What’s this? Lord Maddock, Master Konrad, I scry many small ships coming "
 "down the river! An ill tiding indeed, for they carry fresh fighters from "
@@ -10456,7 +10461,7 @@ msgstr ""
 "z Weldynu."
 
 #. [message]: speaker=Maddock
-#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:721
+#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:722
 msgid ""
 "Impossible! What remains of the royal fleet already withdrew to the "
 "blockade; they don’t have the numbers for another amphibious attack."
@@ -10465,7 +10470,7 @@ msgstr ""
 "Na další vyloďovací útok nemají dostatek sil."
 
 #. [message]: speaker=Maddock
-#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:762
+#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:763
 msgid ""
 "Damn... converted smallcraft. I shouldn’t have committed so many warships to "
 "the bridge defense."
@@ -10474,7 +10479,7 @@ msgstr ""
 "obranu mostu."
 
 #. [message]: speaker=Maddock
-#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:764
+#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:765
 msgid ""
 "Charlock, move to intercept! Those transports must not be allowed to land on "
 "the isle!"
@@ -10483,7 +10488,7 @@ msgstr ""
 "přistály na ostrově!"
 
 #. [message]: speaker=Lisar
-#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:801
+#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:802
 msgid ""
 "Elensefar Isle. Good work everyone — they weren’t ready for us to press the "
 "Carcyn fishers into service. But our fight’s not done yet."
@@ -10492,7 +10497,7 @@ msgstr ""
 "z Carcynu, aby nám pomohli. Ale náš boj ještě neskončil."
 
 #. [message]: speaker=Lisar
-#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:810
+#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:811
 msgid ""
 "Secure a beachhead and prepare to receive the rest of the boats. We must act "
 "swiftly, before they can pivot their defenses."
@@ -10501,7 +10506,7 @@ msgstr ""
 "jednat rychle, než stihnou přeskupit své obranné síly."
 
 #. [message]: speaker=Konrad
-#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:820
+#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:821
 msgid ""
 "We meet again, princess! I’ve beaten you before, and I’ll do so again. "
 "Elensefar deserves a better ruler than you."
@@ -10510,7 +10515,7 @@ msgstr ""
 "Elensefar si zaslouží lepšího vládce než jsi ty."
 
 #. [message]: speaker=Lisar
-#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:824
+#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:825
 msgid ""
 "Konrad. I underestimated you once before — never again. You should have "
 "picked a different battle, princeling."
@@ -10519,7 +10524,7 @@ msgstr ""
 "vybrat jinou bitvu, princátko."
 
 #. [message]: speaker=Konrad {KONRAD_VARIATION mad}
-#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:829
+#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:830
 msgid ""
 "Your Highness, we meet at last! I’ve heard stories about the battles you’ve "
 "won in your mother’s name. I won’t let Elensefar be one of them!"
@@ -10528,7 +10533,7 @@ msgstr ""
 "jste vyhrála ve jménu své matky. Nedopustím, aby tohle stalo v Elensefaru!"
 
 #. [message]: speaker=Lisar {LISAR_VARIATION mad}
-#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:833
+#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:834
 msgid ""
 "Hello, “Konrad.” I think you’re a little out of your depth, pretender — the "
 "battlefield is no place for a con man."
@@ -10537,7 +10542,7 @@ msgstr ""
 "co si nárokuješ – bojiště není místo pro podvodníka."
 
 #. [message]: speaker=Lisar {LISAR_VARIATION mad}
-#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:837
+#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:838
 msgid ""
 "Your lies have sown enough discord and chaos among my people. How convenient "
 "that you’re here; I can capture both you and Maddock at the same time."
@@ -10546,7 +10551,7 @@ msgstr ""
 "jsi tady. Můžu tebe i Maddoka zajmout najednou."
 
 #. [message]: speaker=Maddock
-#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:849
+#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:850
 msgid ""
 "Elensefar has weathered countless storms, Your Highness. Your queen will be "
 "neither the first nor the last that breaks upon our shores."
@@ -10555,7 +10560,7 @@ msgstr ""
 "první, ani poslední, která ztroskotá na našich březích."
 
 #. [message]: speaker=Lisar
-#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:853
+#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:854
 msgid ""
 "You’ve been a capable lord, Maddock, and from what I can tell you truly care "
 "about your city. If it’s any consolation, when all’s said and done I intend "
@@ -10566,7 +10571,7 @@ msgstr ""
 "o to, abys měl spravedlivý soud."
 
 #. [message]: speaker=Lisar
-#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:857
+#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:858
 msgid ""
 "As for you, Delfador... you’re going to regret what you did to my brother."
 msgstr ""
@@ -10575,19 +10580,19 @@ msgstr ""
 
 #. [floating_text]
 #. $gold will be between 10 and 40.
-#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:889
+#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:890
 msgid "$gold gold"
 msgstr "$gold zlatých"
 
 #. [message]: role=lisar_skiff
-#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:935
+#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:936
 msgid "—how did you know?! It seems I’m not half so clever as I thought."
 msgstr ""
 "— jak jsi to věděl?! Zdá se, že nejsem ani z poloviny tak chytrá, jak jsem "
 "si myslela."
 
 #. [message]: role=lisar_skiff
-#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:941
+#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:942
 msgid ""
 "You win this round, Konrad. I need to get out of here before this boat takes "
 "any more damage."
@@ -10596,7 +10601,7 @@ msgstr ""
 "další škody."
 
 #. [message]: speaker=Lisar
-#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:960
+#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:961
 msgid ""
 "My last landed boat is badly damaged! I hate to retreat, but I can’t risk "
 "being trapped here and captured."
@@ -10605,7 +10610,7 @@ msgstr ""
 "ale nemůžu riskovat, že tu uvíznu a budu zajata."
 
 #. [message]: speaker=Lisar
-#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:977
+#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:978
 msgid ""
 "You prove your skills once again, cousin. A worthy foe indeed... Elensefar "
 "survives another day."
@@ -10614,7 +10619,7 @@ msgstr ""
 "Elensefar přežil další den."
 
 #. [message]: speaker=Lisar
-#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:982
+#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:983
 msgid ""
 "I underestimated you, “cousin” — it seems you’re more than just a good actor "
 "and a pretty face. I may be forced to flee the field today, but this isn’t "
@@ -10624,13 +10629,13 @@ msgstr ""
 "a hezká tvář. Možná dnes budu nucena ustoupit, ale tím to nekončí."
 
 #. [message]: speaker=Konrad {KONRAD_VARIATION mad}
-#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:1018
+#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:1019
 msgid ""
 "That’s the first of the besieging leaders defeated! Keep pressing the attack!"
 msgstr "To je první poražený vůdce obléhajících vojsk! Pokračujte v útoku!"
 
 #. [message]: race=orc
-#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:1049
+#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:1050
 msgid ""
 "Forget this! I was promised an easy fight full of plunder, not a flank and a "
 "rout! Deal with your problems yourselves, pink-skins."
@@ -10639,7 +10644,7 @@ msgstr ""
 "porážku! Vyřešte si své problémy sami, bledé kůže."
 
 #. [message]: id=(self.hitpoints>0)
-#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:1055
+#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:1056
 msgid ""
 "They’ve gone. I hate to retreat, but without support I can’t risk being "
 "trapped here and captured. We came so, so close to taking the city!"
@@ -10648,7 +10653,7 @@ msgstr ""
 "a nechám se zajmout. Byli jsme tak, tak blízko k dobytí města!"
 
 #. [message]: id=(self.hitpoints>0)
-#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:1060
+#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:1061
 msgid ""
 "They’ve gone. I hate to retreat, but without support I can’t risk being "
 "trapped here and captured. We already pushed dangerously hard just to get "
@@ -10659,12 +10664,12 @@ msgstr ""
 "nebezpečně velké úsilí."
 
 #. [message]
-#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:1072
+#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:1073
 msgid "Useless orcs! You were hired for a siege, not a rout!"
 msgstr "Jste k ničemu, skřeti! Najali vás na obléhání, ne na úprk!"
 
 #. [message]: id=Lisar {OR( side=2,3,4 {AND canrecruit=yes} )}
-#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:1077
+#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:1078
 msgid ""
 "I hate to retreat, but we’re already overextended pushing this far into the "
 "city. With the north shore fallen, I can’t risk the whole army any further. "
@@ -10675,7 +10680,7 @@ msgstr ""
 "armádu ještě dál. Byli jsme tak, tak blízko k dobytí města!"
 
 #. [message]: id=Lisar {OR( side=2,3,4 {AND canrecruit=yes} )}
-#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:1082
+#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:1083
 msgid ""
 "I hate to retreat, but with the north shore fallen we have little hope of "
 "taking the city. We already pushed dangerously hard just to get this far — I "
@@ -10686,12 +10691,12 @@ msgstr ""
 "sil – nemůžu už dál riskovat."
 
 #. [message]: speaker=Konrad
-#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:1101
+#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:1102
 msgid "We’ve driven them back! The siege of Elensefar is over!"
 msgstr "Zahnali jsme je! Obléhání Elensefaru skončilo!"
 
 #. [message]: speaker=Delfador
-#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:1105
+#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:1106
 msgid ""
 "Well done, Konrad. I was worried when you decided to join the fight, but "
 "Maddock and I could not have carried the day without your help. Together we "
@@ -10703,7 +10708,7 @@ msgstr ""
 
 #. [message]: speaker=Maddock
 #. "pigs will fly" is an expression indicating that something is very unlikely toh appen
-#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:1110
+#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:1111
 msgid ""
 "Pigs will fly before the silver city bows to any queen. After the thrashing "
 "we gave them, they won’t return anytime soon."
@@ -10712,7 +10717,7 @@ msgstr ""
 "královnou. Po tom, jak jsme jim to nandali, se v dohledné době nevrátí."
 
 #. [message]: speaker=Maddock
-#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:1114
+#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:1115
 msgid ""
 "Konrad, Elensefar is in your debt today. What soldiers I can spare are now "
 "yours to command — as well as many of the Elensefar thieves’ guild’s more "
@@ -10723,17 +10728,17 @@ msgstr ""
 "mladých chmatáků z elensefarského cechu zlodějů."
 
 #. [event]
-#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:1116
+#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:1117
 msgid "Konrad can now recruit Swordsmen, Pikemen, and Thieves!"
 msgstr "Konrád nyní může verbovat bojovníky s mečem, pikenýry a zloděje!"
 
 #. [message]: speaker=Maddock
-#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:1119
+#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:1120
 msgid "May they serve you well. Keep up the good fight, my lord."
 msgstr "Ať ti dobře poslouží. Pokračuj v dobrém boji, můj pane."
 
 #. [message]
-#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:1141
+#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:1142
 msgid ""
 "Sirs, we’re running low on supplies. We have only a few more chances to take "
 "Elensefar castle’s storerooms before we’ll be forced to retreat!"
@@ -10742,7 +10747,7 @@ msgstr ""
 "obsazení skladů hradu Elensefar, než budeme nuceni ustoupit!"
 
 #. [message]
-#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:1145
+#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:1146
 msgid ""
 "Bah, this is starting to get ridiculous. I’m not sticking around forever, no "
 "matter what your queen promises me!"
@@ -10751,7 +10756,7 @@ msgstr ""
 "královna slibuje cokoli!"
 
 #. [message]
-#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:1156
+#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:1157
 msgid ""
 "Forget this! I was promised an easy fight full of plunder, not this siege "
 "that never ends! Deal with your problems yourselves, pink-skins."
@@ -10760,7 +10765,7 @@ msgstr ""
 "obléhání! Vyřešte si svoje problémy sami, bledý kůže."
 
 #. [message]: speaker=Lisar
-#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:1160
+#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:1161
 msgid ""
 "I hate to retreat, but we’re already overextended pushing just this far. We "
 "already exerted ourselves dangerously hard — I can’t risk things any further."
@@ -10769,12 +10774,12 @@ msgstr ""
 "tak daleko. Již jsme se namáhali nebezpečně moc – nemůžu ještě více riskovat."
 
 #. [message]: speaker=Maddock
-#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:1174
+#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:1175
 msgid "I surrender! I am beaten!"
 msgstr "Vzdávám se! Jsem poražen!"
 
 #. [message]: speaker=Delfador
-#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:1178
+#: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:1179
 msgid "Alas, Maddock has capitulated. Elensefar is lost!"
 msgstr "Běda, Maddok se vzdal. Elensefar je ztracen!"
 
@@ -10791,7 +10796,7 @@ msgstr ""
 "Dobrá, vy pitomci si můžete nechat jižní břeh! Skřeti, ustupte do města."
 
 #. [message]: speaker=foxtail1
-#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:291
+#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:292
 msgid ""
 "Hahaha, this town is great! Top-quality slaves, houses made with real "
 "shingles, and all the gold and silver in the world!"
@@ -10800,7 +10805,7 @@ msgstr ""
 "šindelema a všecko zlato a stříbro na světě!"
 
 #. [message]: speaker=Konrad
-#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:323
+#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:324
 msgid ""
 "If Asheviere has truly given Elensefar to the orcs like they claim, it can "
 "only be because she expects them to ravage it."
@@ -10809,7 +10814,7 @@ msgstr ""
 "jen proto, že očekává, že ho zpustoší."
 
 #. [message]: speaker=Konrad
-#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:327
+#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:328
 msgid ""
 "She must believe the people will never submit to her rule, and would rather "
 "ruin them entirely than risk another revolt. How awful."
@@ -10818,28 +10823,28 @@ msgstr ""
 "úplně zničila, než aby riskovala další povstání. To je strašné."
 
 #. [message]: speaker=Konrad
-#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:331
+#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:332
 msgid "We can’t let that happen. To arms, warriors!"
 msgstr "To nemůžeme dopustit. Do zbraně, válečníci!"
 
 #. [event]
-#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:337
+#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:338
 msgid "Five"
 msgstr "pět"
 
 #. [event]
-#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:337
+#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:338
 msgid "Four"
 msgstr "čtyři"
 
 #. [event]
-#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:337
+#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:338
 msgid "Three"
 msgstr "tři"
 
 #. [note]
 #. $thief_count will be the word "Three" "Four" or "Five"
-#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:351
+#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:352
 msgid ""
 "$thief_count thieves/rogues will join your attack once you capture any "
 "village on one of Elensefar’s islands."
@@ -10848,7 +10853,7 @@ msgstr ""
 "k tvému útoku $thief_count ze zlodějů nebo ničemů."
 
 #. [companion_message]
-#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:368
+#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:369
 msgid ""
 "Look, Konrad! I see a human fording the river, sneaking out of the city "
 "towards us."
@@ -10856,16 +10861,16 @@ msgstr ""
 "Podívej, Konráde! Vidím člověka, jak brodí řeku a plíží se z města k nám."
 
 #. [companion_message]
-#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:369
 #: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:370
 #: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:371
+#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:372
 msgid ""
 "Look, Konrad! A man is fording the river, sneaking out of the city towards "
 "us."
 msgstr "Podívej, Konráde! Nějaký muž brodí řeku a plíží se z města k nám."
 
 #. [companion_message]
-#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:372
+#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:373
 msgid ""
 "Look there, boy! One o’ ’em city-folk’s gone yellow. I think he’s sneakin’ "
 "out to see us."
@@ -10874,7 +10879,7 @@ msgstr ""
 "Myslím, že se k nám plíží."
 
 #. [companion_message]
-#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:373
+#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:374
 msgid ""
 "Look, Konrad! Someone’s fording the river, sneakin’ out to see us. How is he "
 "movin’ across the deep water?!"
@@ -10883,13 +10888,13 @@ msgstr ""
 "hlubokou vodu?!"
 
 #. [companion_message]
-#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:374
+#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:375
 msgid ""
 "Hark, Konrad! One of the cityfolk steals across the river towards our shore!"
 msgstr "Poslyš, Konráde! Jeden z měšťanů se plíží přes řeku k našemu břehu!"
 
 #. [companion_message]
-#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:375
+#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:376
 msgid ""
 "Oh, hello? Err... I think I see — yes, Konrad, someone’s sneaking across the "
 "river towards us."
@@ -10898,7 +10903,7 @@ msgstr ""
 "řeku k nám."
 
 #. [companion_message]
-#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:376
+#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:377
 msgid ""
 "Look there, Konrad. Dosh is seein’ a softskin sneakin’ across dis river "
 "towards us."
@@ -10907,19 +10912,19 @@ msgstr ""
 "tu řeku k nám."
 
 #. [companion_message]
-#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:377
+#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:378
 msgid ""
 "Look, someone’s fording the river! I think he’s sneaking out of the city "
 "towards us."
 msgstr "Hele, někdo brodí řeku! Myslím, že se plíží z města k nám."
 
 #. [message]: speaker=Konrad {KONRAD_VARIATION mad}
-#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:388
+#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:389
 msgid "Halt! Who goes there, friend or foe?"
 msgstr "Stát! Kdo tam je, přítel, nebo nepřítel?"
 
 #. [message]: speaker=Reglok
-#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:392
+#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:393
 msgid ""
 "Greetings, friend. I am Reglok, guildmaster of the Elensefar thieves. We "
 "would like to help you against the orcs."
@@ -10928,7 +10933,7 @@ msgstr ""
 "bychom ti pomohli v boji proti skřetům."
 
 #. [companion_message]
-#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:396
+#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:397
 msgid ""
 "I know the sort of aid offered by a thief, Reglok. We do not trust you and "
 "we do not need you."
@@ -10936,7 +10941,7 @@ msgstr ""
 "Vím, jakou pomoc nabízí zloději, Regloku. Nedůvěřujeme ti a nepotřebujeme tě."
 
 #. [companion_message]
-#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:397
+#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:398
 msgid ""
 "Is that so? What honor is there among thieves? We do not trust you and we do "
 "not need you."
@@ -10944,8 +10949,8 @@ msgstr ""
 "Opravdu? Jak mohou zloději něco dodržet? Nevěříme ti a nepotřebujeme tě."
 
 #. [companion_message]
-#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:398
 #: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:399
+#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:400
 msgid ""
 "I don’t like the idea of working with thieves. Who says we can trust you? We "
 "should send him on his way, Konrad."
@@ -10954,7 +10959,7 @@ msgstr ""
 "že ti můžeme věřit? Měli bychom ho poslat pryč, Konráde."
 
 #. [companion_message]
-#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:400
+#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:401
 msgid ""
 "Aye, sure ye do. An’ as soon as our backs are turned we’ll find yer fingers "
 "down our purses an’ yer knives stickin’ out o’ our spleens! What sort o’ "
@@ -10964,13 +10969,13 @@ msgstr ""
 "kapes a nože nám trčí ze slezin! Za jakýho hňupa mě máš?"
 
 #. [companion_message]
-#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:401
+#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:402
 msgid "Uh huh. I’ve dealt with thieves before. What’s in it for you, Reglok?"
 msgstr ""
 "Aha. Se zloději už jsem měla co do činění. Co z toho budeš mít ty, Regloku?"
 
 #. [companion_message]
-#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:402
+#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:403
 msgid ""
 "There is no Light within you, thief. You lie and you steal and you kill. Who "
 "says we can trust such as you?"
@@ -10979,7 +10984,7 @@ msgstr ""
 "můžeme věřit někomu, jako jsi ty?"
 
 #. [companion_message]
-#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:403
+#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:404
 msgid ""
 "That’s very kind of you to offer! But, well, you’re a thief? The lying and "
 "stealing and... killing kind of thief?"
@@ -10988,7 +10993,7 @@ msgstr ""
 "zloděje, co lže, krade a... zabíjí?"
 
 #. [companion_message]
-#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:404
+#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:405
 msgid ""
 "Dosh not be trustin’ any thief. Dosh know what thieves do. Lie and steal and "
 "kill."
@@ -10996,12 +11001,12 @@ msgstr ""
 "Doš nevěří žádnému zloději. Doš ví, co zloději dělají. Lžou, kradou a zabíjí."
 
 #. [companion_message]
-#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:405
+#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:406
 msgid "Thieves, hmmm? Who says we can trust such as you?"
 msgstr "Zloději, hmmm? Kdo říká, že můžeme lidem, jako jste vy, věřit?"
 
 #. [message]: speaker=Reglok
-#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:409
+#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:410
 msgid ""
 "We would understand if you didn’t trust us, of course, but it is in our "
 "mutual interest to rid the city of the orcs. Since Lord Maddock was dragged "
@@ -11014,7 +11019,7 @@ msgstr ""
 "narušuje náš monopol."
 
 #. [message]: speaker=Reglok
-#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:413
+#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:414
 msgid ""
 "You shall find that there is honor, even among thieves. We served Maddock "
 "well, and if you can liberate Elensefar we shall do the same for you."
@@ -11023,27 +11028,27 @@ msgstr ""
 "a pokud se vám podaří osvobodit Elensefar, uděláme totéž i pro vás."
 
 #. [message]: speaker=Konrad
-#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:417
+#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:418
 msgid "Yes, but where is your fighting force? How can you help us?"
 msgstr "Ano, ale kde jsou vaše bojové jednotky? Jak nám můžete pomoci?"
 
 #. [event]
-#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:423
+#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:424
 msgid "five"
 msgstr "pět"
 
 #. [event]
-#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:423
+#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:424
 msgid "four"
 msgstr "čtyři"
 
 #. [event]
-#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:423
+#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:424
 msgid "three"
 msgstr "tři"
 
 #. [message]: speaker=Reglok
-#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:429
+#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:430
 msgid ""
 "There is a hidden ford on the southwest side of the city, but coming from "
 "the north that shall be of little use. Instead, we shall lay in wait until "
@@ -11055,7 +11060,7 @@ msgstr ""
 
 #. [message]: speaker=Reglok
 #. $thief_count will be the word "three" "four" or "five"
-#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:434
+#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:435
 msgid ""
 "When you raise your blue banner over any village in the city proper, we will "
 "see the sign and attack from the city’s center. Expect $thief_count of us to "
@@ -11066,14 +11071,14 @@ msgstr ""
 "k útoku připojí $thief_count z nás."
 
 #. [message]: speaker=Konrad
-#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:438
-#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:523
+#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:439
+#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:524
 msgid "Agreed. But, will you be able to see our flag if it’s dark?"
 msgstr "Platí. Ale uvidíte naši vlajku, když bude tma?"
 
 #. [message]: speaker=Reglok
-#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:442
-#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:527
+#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:443
+#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:528
 msgid ""
 "Yes, we will see it. In fact, we prefer to fight at night. I pray you do not "
 "lead us into slaughter."
@@ -11082,8 +11087,8 @@ msgstr ""
 "porážku."
 
 #. [message]: speaker=Konrad {KONRAD_VARIATION mad}
-#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:446
-#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:531
+#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:447
+#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:532
 msgid ""
 "Do not fear, friends. There will be a slaughter here, but it will be orcish "
 "blood staining the streets."
@@ -11091,7 +11096,7 @@ msgstr ""
 "Nebojte se, přátelé. K zabíjení tu dojde, ale ulice zbarví skřetí krev."
 
 #. [message]: speaker=Reglok
-#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:458
+#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:459
 msgid ""
 "Information, child. There is a hidden ford on the southwest side of the "
 "city. Very few people know about it, least of all the orcs. I can show you "
@@ -11103,7 +11108,7 @@ msgstr ""
 
 #. [message]: speaker=Reglok
 #. $thief_count will be the word "three" "four" or "five"
-#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:463
+#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:464
 msgid ""
 "Alternatively, we can lay in wait until you give us a signal then ambush the "
 "orcs’ rear. Expect $thief_count of us to join the attack."
@@ -11112,17 +11117,17 @@ msgstr ""
 "z týlu. Počítej s tím, že se k útoku připojí $thief_count z nás."
 
 #. [option]
-#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:472
+#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:473
 msgid "Help us infiltrate the city. We can do the rest."
 msgstr "Pomozte nám proniknout do města. O zbytek se postaráme my."
 
 #. [message]: speaker=Reglok
-#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:476
+#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:477
 msgid "Very well. Watch exactly where I step."
 msgstr "Dobře. Dávejte pozor, kam přesně šlapu."
 
 #. [message]: speaker=Reglok
-#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:505
+#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:506
 msgid ""
 "You see? When the tide is at its lowest, the turbulent waters reveal a ford "
 "wide enough for two soldiers to march shoulder-to-shoulder. The orcs know "
@@ -11133,17 +11138,17 @@ msgstr ""
 "stoupnout. Vy to teď víte."
 
 #. [message]: speaker=Reglok
-#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:509
+#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:510
 msgid "Good luck. You shall see me again if you succeed."
 msgstr "Hodně štěstí. Jestli uspějete, ještě mě uvidíte."
 
 #. [option]
-#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:515
+#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:516
 msgid "I want you to reinforce us once we break through their line."
 msgstr "Chci, abyste nám poskytli posily, jakmile prorazíme jejich linii."
 
 #. [message]: speaker=Reglok
-#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:519
+#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:520
 msgid ""
 "Very well. When you raise your blue banner over any village in the city "
 "proper, we will see the sign and attack from the city’s center."
@@ -11152,19 +11157,19 @@ msgstr ""
 "městě, uvidíme to znamení a zaútočíme ze středu města."
 
 #. [message]: speaker=foxtail1
-#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:551
+#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:552
 msgid "What!? How are you walking on water?"
 msgstr "Cože!? Jak to, že chodíš po vodě?"
 
 #. [message]: speaker=Reglok
-#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:571
+#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:572
 msgid ""
 "That’s their banner! Let’s expel these invaders. Today, the city is ours "
 "again!"
 msgstr "To je jejich vlajka! Vyžeňme ty vetřelce. Dnes je město zase naše!"
 
 #. [message]: speaker=Harper
-#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:614
+#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:615
 msgid ""
 "We tried t’ tell Maddock this would happen. We had a real chance after "
 "Halstead fell, back when his son helped us fight."
@@ -11173,7 +11178,7 @@ msgstr ""
 "když Halstead padl, tehdy, když nám jeho syn pomáhal v boji."
 
 #. [message]: speaker=Harper
-#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:618
+#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:619
 msgid ""
 "I suppose he kept his city safe for a while. But were it worth it in the end?"
 msgstr ""
@@ -11181,13 +11186,13 @@ msgstr ""
 "nakonec za to?"
 
 #. [message]: speaker=unit
-#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:640
+#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:641
 msgid "Arrgh! Lousy humans..."
 msgstr "Argh! Mizerný lidi..."
 
 #. [message]: speaker=Konrad
 #. I say that the orc wasn't actually wearing the sandals, because otherwise we'd have to change his behavior in-game
-#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:652
+#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:653
 msgid ""
 "Look — that orc had in his pouch some strange, magical-looking sandals, "
 "likely looted from some wealthy merchant or ship captain. They seem oddly "
@@ -11198,12 +11203,12 @@ msgstr ""
 "kapitánovi lodi. Přestože je všude kolem voda, vypadají zvláštně suché."
 
 #. [event]
-#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:659
+#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:660
 msgid "Seafarer’s Sandals"
 msgstr "Námořníkovy sandály"
 
 #. [event]
-#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:660
+#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:661
 msgid ""
 "This enchanted footwear repels nearby water, allowing\n"
 "its wearer to walk on water, swamp, or snow as if standing on solid ground."
@@ -11212,7 +11217,7 @@ msgstr ""
 "chodit ve vodě, bažinách nebo sněhu, jako by stál na pevné zemi."
 
 #. [message]: speaker=Konrad {KONRAD_VARIATION glad}
-#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:666
+#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:667
 msgid ""
 "Magic of this caliber is most rare and hard-to-come-by! I shall wear them "
 "myself, and be grateful for the boon. Now, to finish off the remaining "
@@ -11223,12 +11228,12 @@ msgstr ""
 "vůdcem."
 
 #. [message]: speaker=unit
-#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:680
+#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:681
 msgid "I’m not dying! Orcs never die! I just... need a moment..."
 msgstr "Já neumírám! Skřeti nikdy neumírají! Jen... potřebuju chvilku..."
 
 #. [message]: speaker=Reglok
-#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:688
+#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:689
 msgid ""
 "Well done, well done! Elensefar is finally rid of those loathsome beasts."
 msgstr ""
@@ -11236,7 +11241,7 @@ msgstr ""
 "surovců."
 
 #. [message]: speaker=Konrad
-#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:692
+#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:693
 msgid ""
 "You walk free once more! But for how long? Once we leave, who will remain to "
 "defend the bridges?"
@@ -11245,7 +11250,7 @@ msgstr ""
 "bránil mosty?"
 
 #. [message]: speaker=Reglok
-#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:696
+#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:697
 msgid ""
 "They say the best defense is a good offense, no? I place the thieves of "
 "Elensefar in your service, your exaltedness, ready to take the fight to the "
@@ -11256,12 +11261,12 @@ msgstr ""
 "královně."
 
 #. [event]
-#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:698
+#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:699
 msgid "Konrad can now recruit Thieves!"
 msgstr "Konrád nyní může verbovat zloděje!"
 
 #. [message]: speaker=Reglok
-#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:701
+#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:702
 msgid ""
 "I myself must of course remain behind to oversee the city. You understand."
 msgstr ""
@@ -11269,7 +11274,7 @@ msgstr ""
 "chápeš."
 
 #. [message]: speaker=Konrad
-#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:705
+#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:706
 msgid ""
 "All too well. Rule wisely, ambitious Reglok, for I shall return to Elensefar "
 "once Asheviere is defeated and I am king. Prove yourself a better lord than "
@@ -11280,7 +11285,7 @@ msgstr ""
 "lepší vládce než skřeti."
 
 #. [message]: speaker=Konrad
-#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:724
+#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:725
 msgid ""
 "Between the siege and our attack, Elensefar has been badly damaged. "
 "Countless townsfolk will die if we cannot finish things off soon!"
@@ -11289,7 +11294,7 @@ msgstr ""
 "nedotáhneme do konce, zemře nespočet obyvatel města!"
 
 #. [message]: speaker=Konrad
-#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:731
+#: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:732
 msgid ""
 "Our battle has dragged on too long; Elensefar is all but destroyed. Even if "
 "we defeat these orcs, the city will never-again return to its former "
@@ -13642,7 +13647,7 @@ msgid "Clan Stoneskin"
 msgstr "Klan Šutrokožců"
 
 #. [message]: speaker=Konrad {KONRAD_VARIATION mad}
-#: data/campaigns/Heir_To_The_Throne/scenarios/20_The_Ford_of_Abez.cfg:127
+#: data/campaigns/Heir_To_The_Throne/scenarios/20_The_Ford_of_Abez.cfg:128
 msgid ""
 "Have you reconsidered, troll? Let us pass, and bloodshed may yet be averted."
 msgstr ""
@@ -13650,7 +13655,7 @@ msgstr ""
 "krveprolití."
 
 #. [message]: speaker=Dosh
-#: data/campaigns/Heir_To_The_Throne/scenarios/20_The_Ford_of_Abez.cfg:131
+#: data/campaigns/Heir_To_The_Throne/scenarios/20_The_Ford_of_Abez.cfg:132
 msgid ""
 "Sorry, I done already told you, softskin. You gots to pay if you wants to "
 "cross. Stoneskins fight hard to own ford, kill lotsa other trolls ’n orcs. "
@@ -13661,7 +13666,7 @@ msgstr ""
 "jiných trollů a skřetů. Doš zabije i tebe, o nic nejde."
 
 #. [message]: speaker=Konrad {KONRAD_VARIATION mad}
-#: data/campaigns/Heir_To_The_Throne/scenarios/20_The_Ford_of_Abez.cfg:135
+#: data/campaigns/Heir_To_The_Throne/scenarios/20_The_Ford_of_Abez.cfg:136
 msgid ""
 "The Ford of Abez was here long before you, and it will be here long after. "
 "You have no more right to own it than do I, or any of the free peoples of "
@@ -13672,13 +13677,13 @@ msgstr ""
 "Wesnothu. Připrav se na bitvu!"
 
 #. [objective]: condition=win
-#: data/campaigns/Heir_To_The_Throne/scenarios/20_The_Ford_of_Abez.cfg:143
+#: data/campaigns/Heir_To_The_Throne/scenarios/20_The_Ford_of_Abez.cfg:144
 msgid "Defeat Dosh"
 msgstr "Poraz Doše"
 
 #. [companion_message]
-#: data/campaigns/Heir_To_The_Throne/scenarios/20_The_Ford_of_Abez.cfg:161
 #: data/campaigns/Heir_To_The_Throne/scenarios/20_The_Ford_of_Abez.cfg:162
+#: data/campaigns/Heir_To_The_Throne/scenarios/20_The_Ford_of_Abez.cfg:163
 msgid ""
 "This is where the final betrayal took place. Where Eldred killed Garard and "
 "his allies, opening the way for Asheviere’s domination. She has much to "
@@ -13688,7 +13693,7 @@ msgstr ""
 "spojence, čímž otevřel cestu k Ašvířině nadvládě. Má se za co zodpovídat."
 
 #. [companion_message]
-#: data/campaigns/Heir_To_The_Throne/scenarios/20_The_Ford_of_Abez.cfg:163
+#: data/campaigns/Heir_To_The_Throne/scenarios/20_The_Ford_of_Abez.cfg:164
 msgid ""
 "Many terrible battles were once fought at this ford, Konrad. May ours prove "
 "itself less deadly."
@@ -13697,7 +13702,7 @@ msgstr ""
 "naše nebude tak krvavá."
 
 #. [companion_message]
-#: data/campaigns/Heir_To_The_Throne/scenarios/20_The_Ford_of_Abez.cfg:164
+#: data/campaigns/Heir_To_The_Throne/scenarios/20_The_Ford_of_Abez.cfg:165
 msgid ""
 "Delfador told me about the many terrible battles that were fought here. I "
 "hope ours won’t prove itself so deadly."
@@ -13706,17 +13711,17 @@ msgstr ""
 "Doufám, že ta naše nebude tak krvavá."
 
 #. [message]: speaker=Dosh
-#: data/campaigns/Heir_To_The_Throne/scenarios/20_The_Ford_of_Abez.cfg:187
+#: data/campaigns/Heir_To_The_Throne/scenarios/20_The_Ford_of_Abez.cfg:188
 msgid "Urgh... Dosh don’ feel so good. Maybe fight was mistake..."
 msgstr "Urgh... Doš se necítí zrovna nejlíp. Možná ta rvačka byla chyba..."
 
 #. [message]
-#: data/campaigns/Heir_To_The_Throne/scenarios/20_The_Ford_of_Abez.cfg:196
+#: data/campaigns/Heir_To_The_Throne/scenarios/20_The_Ford_of_Abez.cfg:197
 msgid "Run away!"
 msgstr "Utíkejte!"
 
 #. [message]: speaker=Konrad
-#: data/campaigns/Heir_To_The_Throne/scenarios/20_The_Ford_of_Abez.cfg:214
+#: data/campaigns/Heir_To_The_Throne/scenarios/20_The_Ford_of_Abez.cfg:215
 msgid ""
 "The leader of the trolls is defeated, and we have secured safe passage "
 "across the ford! Great work, everyone — onwards into the Northlands!"
@@ -13725,7 +13730,7 @@ msgstr ""
 "Skvělá práce, všichni – hurá do Severních zemí!"
 
 #. [message]: speaker=Konrad
-#: data/campaigns/Heir_To_The_Throne/scenarios/20_The_Ford_of_Abez.cfg:219
+#: data/campaigns/Heir_To_The_Throne/scenarios/20_The_Ford_of_Abez.cfg:220
 msgid ""
 "The leader of the trolls is defeated, and we have secured safe passage "
 "across the ford! Great work, everyone — we can now return to Wesnoth!"
@@ -13734,24 +13739,24 @@ msgstr ""
 "Skvělá práce, všichni — teď se můžeme vrátit do Wesnothu!"
 
 #. [event]
-#: data/campaigns/Heir_To_The_Throne/scenarios/20_The_Ford_of_Abez.cfg:234
+#: data/campaigns/Heir_To_The_Throne/scenarios/20_The_Ford_of_Abez.cfg:235
 msgid "Ormok"
 msgstr "Ormok"
 
 #. [message]: speaker=Ormok
-#: data/campaigns/Heir_To_The_Throne/scenarios/20_The_Ford_of_Abez.cfg:242
+#: data/campaigns/Heir_To_The_Throne/scenarios/20_The_Ford_of_Abez.cfg:243
 msgid "Ha ha ha, what’s this? Someone’s trying to dethrone the Stoneskins!"
 msgstr "Ha ha ha, co to má být? Někdo se snaží sesadit Šutrokožce z trůnu!"
 
 #. [message]: speaker=Ormok
-#: data/campaigns/Heir_To_The_Throne/scenarios/20_The_Ford_of_Abez.cfg:246
+#: data/campaigns/Heir_To_The_Throne/scenarios/20_The_Ford_of_Abez.cfg:247
 msgid "Hope you don’t mind if we take over! C’mon, boys, let’s kill ’em all!"
 msgstr ""
 "Snad ti nevadí, že to tu převezmeme! No tak, kluci, pojďme je všechny "
 "vyřídit!"
 
 #. [message]: speaker=Konrad {KONRAD_VARIATION concerned}
-#: data/campaigns/Heir_To_The_Throne/scenarios/20_The_Ford_of_Abez.cfg:250
+#: data/campaigns/Heir_To_The_Throne/scenarios/20_The_Ford_of_Abez.cfg:251
 msgid ""
 "We’ve taken too long to secure the ford! Now more orcs have arrived! Even if "
 "we defeat them all, we’ll suffer greatly from the delay..."
@@ -21117,7 +21122,7 @@ msgid "Plainsmen"
 msgstr "Lid plání"
 
 #. [message]: speaker=Lisar
-#: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:203
+#: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:204
 msgid ""
 "The clans are rich and powerful, even under my mother, and their lands are "
 "overflowing with stockpiled supplies. We’ll make better use of it than they "
@@ -21127,18 +21132,18 @@ msgstr ""
 "překypuje nashromážděnými zásobami. Využijeme je lépe, než by to udělali oni."
 
 #. [message]: speaker=Konrad
-#: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:258
+#: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:259
 msgid "Hail, men of the plains! I greet you with a proposal."
 msgstr "Buďte zdrávi, muži z plání! Přicházím k vám s návrhem."
 
 #. [message]: speaker=Daryn
-#: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:262
+#: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:263
 msgid ""
 "What do these intruders want? We did not invite them here, that is certain."
 msgstr "Co ti vetřelci chtějí? My jsme je sem rozhodně nepozvali, to je jisté."
 
 #. [message]: speaker=Konrad
-#: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:266
+#: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:267
 msgid ""
 "You know that my late uncle, King Garard II, was a friend of the clans. Your "
 "knights made up the cream of his army, and were venerated for their service. "
@@ -21151,7 +21156,7 @@ msgstr ""
 "a zaměstnavatelky skřetů?"
 
 #. [message]: speaker=Konrad
-#: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:270
+#: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:271
 msgid ""
 "Join us to overthrow the evil queen, and I will see the clans restored to "
 "prominence within the courts of Weldyn. Oppose us, and I will strip you of "
@@ -21162,7 +21167,7 @@ msgstr ""
 "zbavím vás moci, jakmile bude trůn právoplatně navrácen."
 
 #. [message]: speaker=Alric
-#: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:276
+#: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:277
 msgid ""
 "Hah! You think you can seize the throne? You who are led by these youths and "
 "this old man?"
@@ -21171,7 +21176,7 @@ msgstr ""
 "mládeží a tím starým mužem?"
 
 #. [message]: speaker=Bayar
-#: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:280
+#: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:281
 msgid ""
 "He will confront Asheviere, as he claims. Then he will die. And if we have "
 "lent our support it will be all the worse for us."
@@ -21180,7 +21185,7 @@ msgstr ""
 "poskytli podporu, bude to pro nás o to horší."
 
 #. [message]: speaker=Lisar {LISAR_VARIATION mad}
-#: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:284
+#: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:285
 msgid ""
 "“These youths”, you dare call us? Don’t think me so weak that I cannot prove "
 "my worth in pitched battle."
@@ -21189,7 +21194,7 @@ msgstr ""
 "nedokážu prokázat svou hodnotu v otevřeném boji."
 
 #. [message]: speaker=Bayar
-#: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:288
+#: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:289
 msgid ""
 "Hah! You would challenge us? I accept. Rout our clansmen and we will "
 "repudiate the queen. Or otherwise leave now and never return!"
@@ -21198,7 +21203,7 @@ msgstr ""
 "se zřekneme královny. Jinak odejděte hned a už se nikdy nevracejte!"
 
 #. [message]: speaker=Delfador {DELFADOR_VARIATION mad}
-#: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:292
+#: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:293
 msgid ""
 "If you will not listen to reason, then so be it. Ready your lances, men of "
 "the plains!"
@@ -21206,18 +21211,18 @@ msgstr ""
 "Pokud nechcete naslouchat rozumu, tak ať. Připravte svá kopí, muži z plání!"
 
 #. [message]: speaker=Ruga
-#: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:298
+#: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:299
 msgid "Fools! We will run you down like dogs!"
 msgstr "Blázni! Rozdrtíme vás jako psy!"
 
 #. [message]: speaker=Daryn
-#: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:302
+#: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:303
 msgid "There is no turning back for you now. You will not break us!"
 msgstr "Teď už pro vás není cesty zpět. Nás nezlomíte!"
 
 #. [objective]: description={ON_DIFFICULTY4, condition=win
 #. $clansmen_remaining will be between 1 and 60
-#: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:348
+#: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:349
 msgid ""
 "Defeat 30 enemies to rout the Horse Clans ($clansmen_remaining remaining)"
 msgstr ""
@@ -21225,7 +21230,7 @@ msgstr ""
 "$clansmen_remaining)"
 
 #. [objective]: description={ON_DIFFICULTY4, condition=win
-#: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:349
+#: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:350
 msgid ""
 "Defeat 40 enemies to rout the Horse Clans ($clansmen_remaining remaining)"
 msgstr ""
@@ -21233,7 +21238,7 @@ msgstr ""
 "$clansmen_remaining)"
 
 #. [objective]: description={ON_DIFFICULTY4, condition=win
-#: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:350
+#: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:351
 msgid ""
 "Defeat 50 enemies to rout the Horse Clans ($clansmen_remaining remaining)"
 msgstr ""
@@ -21241,7 +21246,7 @@ msgstr ""
 "$clansmen_remaining)"
 
 #. [objective]: description={ON_DIFFICULTY4, condition=win
-#: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:351
+#: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:352
 msgid ""
 "Defeat 60 enemies to rout the Horse Clans ($clansmen_remaining remaining)"
 msgstr ""
@@ -21249,7 +21254,7 @@ msgstr ""
 "$clansmen_remaining)"
 
 #. [objective]: condition=win
-#: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:357
+#: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:358
 msgid ""
 "Defeat one or more enemy leaders — defeated leaders will join your recall "
 "list after this scenario"
@@ -21258,7 +21263,7 @@ msgstr ""
 "tohoto scénáře zařadí do tvého povolávacího seznamu"
 
 #. [objective]: condition=win
-#: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:365
+#: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:366
 msgid ""
 "Defeat mounted enemies with Haldiel or Simyr — defeated cavalry will join "
 "your recall list after this scenario"
@@ -21267,7 +21272,7 @@ msgstr ""
 "tomto scénáři přidá do tvého povolávacího seznamu"
 
 #. [objective]: condition=win
-#: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:375
+#: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:376
 msgid ""
 "Defeat mounted enemies with Haldiel — defeated cavalry will join your recall "
 "list after this scenario"
@@ -21276,7 +21281,7 @@ msgstr ""
 "scénáři přidá do tvého povolávacího seznamu"
 
 #. [objective]: condition=win
-#: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:385
+#: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:386
 msgid ""
 "Defeat mounted enemies with Simyr — defeated cavalry will join your recall "
 "list after this scenario"
@@ -21285,7 +21290,7 @@ msgstr ""
 "přidá do tvého povolávacího seznamu"
 
 #. [message]: speaker=Konrad
-#: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:407
+#: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:408
 msgid ""
 "This is sheer madness. We cannot afford to wage war against these clansmen "
 "when we should be marching against the Queen..."
@@ -21294,23 +21299,23 @@ msgstr ""
 "když máme táhnout proti královně..."
 
 #. [message]: speaker=Konrad {KONRAD_VARIATION mad}
-#: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:412
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2102
+#: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:413
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2182
 msgid "Lord Bayar, halt this folly! I challenge you to a personal combat."
 msgstr "Lorde Bayare, přestaňte s tou pošetilostí! Vyzývám vás na souboj."
 
 #. [message]: speaker=Bayar
-#: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:416
+#: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:417
 msgid "Ho! You have amused me, young heir. Ho, ho, challenge indeed."
 msgstr "Ho! To mě pobavilo, mladý dědici. Ho, ho, to je tedy výzva."
 
 #. [message]: speaker=Konrad {KONRAD_VARIATION mad}
-#: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:420
+#: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:421
 msgid "Young heir? Then you assent to my claim?"
 msgstr "Mladý dědic? To znamená, že schvaluješ můj nárok?"
 
 #. [message]: speaker=Bayar
-#: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:424
+#: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:425
 msgid ""
 "Impudence. Bah! Do you see orcs on our plains? Did we not grant you a test "
 "of your strength?"
@@ -21319,7 +21324,7 @@ msgstr ""
 "jsme ti nedali příležitost vyzkoušet svou sílu?"
 
 #. [message]: speaker=Konrad
-#: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:428
+#: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:429
 msgid ""
 "This is hardly a test. Our battle serves only to spill needless blood and "
 "weaken us both."
@@ -21328,12 +21333,12 @@ msgstr ""
 "krve a oslabuje nás oba."
 
 #. [message]: speaker=Bayar
-#: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:432
+#: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:433
 msgid "No, whelp. You may be weakened, but the horse clans are eternal."
 msgstr "Ne, štěně. Ty jsi možná oslabený, ale klany jezdců jsou věčné."
 
 #. [message]: speaker=Bayar
-#: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:434
+#: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:435
 msgid ""
 "I will promise you this, however. If your forces can defeat me personally, I "
 "myself will join your cause."
@@ -21344,14 +21349,14 @@ msgstr ""
 #. [message]: speaker=Ruga
 #. [message]: speaker=Daryn
 #. [message]: speaker=Alric
-#: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:440
-#: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:444
-#: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:450
+#: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:441
+#: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:445
+#: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:451
 msgid "Aye."
 msgstr "I já."
 
 #. [message]: id=Haldiel,Simyr
-#: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:480
+#: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:481
 msgid ""
 "This is my home, Konrad, and Simyr’s too. Although we were barely men when "
 "we left, their Horsemen will still recognize us as kin."
@@ -21360,7 +21365,7 @@ msgstr ""
 "když jsme odtud odcházeli, jejich jezdci nás i tak uznají za své příbuzné."
 
 #. [message]: id=Haldiel,Simyr
-#: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:486
+#: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:487
 msgid ""
 "This is my home, Konrad. Although I was barely a man when I left, their "
 "Horsemen will still recognize me as kin."
@@ -21369,7 +21374,7 @@ msgstr ""
 "odcházel, jejich jezdci mě i tak budou považovat za jednoho z nich."
 
 #. [message]: id=Haldiel,Simyr
-#: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:492
+#: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:493
 msgid ""
 "Now that their leaders have offered to join our cause, I believe I can "
 "convince their fighters as well. Help me defeat Cavalrymen and Horsemen in "
@@ -21383,13 +21388,13 @@ msgstr ""
 
 #. [message]: speaker=second_unit
 #. said by either Haldiel or Simyr
-#: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:521
+#: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:522
 msgid "I have persuaded this one to join us in the next battle, Konrad."
 msgstr "Přiměl jsem ho, Konráde, aby se k nám připojil v příští bitvě."
 
 #. [message]: speaker=second_unit
 #. said by either Haldiel or Simyr
-#: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:529
+#: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:530
 msgid ""
 "This fighter is injured now, but he is willing to join us for our next "
 "battle."
@@ -21399,7 +21404,7 @@ msgstr ""
 
 #. [message]: speaker=second_unit
 #. said by either Haldiel or Simyr
-#: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:537
+#: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:538
 msgid "Konrad, I have convinced this fighter to join us in our next battle."
 msgstr ""
 "Konráde, přesvědčil jsem tohoto bojovníka, aby se k nám připojil v naší "
@@ -21407,13 +21412,13 @@ msgstr ""
 
 #. [message]: speaker=second_unit
 #. said by either Haldiel or Simyr
-#: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:545
+#: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:546
 msgid ""
 "I have spoken with this one, Konrad. He will join us in the next battle."
 msgstr "S tímhle jsem promluvil, Konráde. V příští bitvě se k nám připojí."
 
 #. [scenario]
-#: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:609
+#: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:610
 msgid ""
 "How can this be?! You have bested me in combat! Impossible... but true. I "
 "will honor my pledge to join your army."
@@ -21422,7 +21427,7 @@ msgstr ""
 "se. Dodržím svůj slib a připojím se k tvému vojsku."
 
 #. [scenario]
-#: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:610
+#: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:611
 msgid ""
 "I cannot believe this! You have defeated me, despite everything. I pledge my "
 "lance into your service, young ones."
@@ -21431,7 +21436,7 @@ msgstr ""
 "k službám, mládeži."
 
 #. [scenario]
-#: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:611
+#: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:612
 msgid ""
 "A heroic battle! Yet in the end I am bested — incredible. I will join you, "
 "Konrad and Li’sar."
@@ -21440,7 +21445,7 @@ msgstr ""
 "Konráde a Lisar."
 
 #. [scenario]
-#: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:612
+#: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:613
 msgid ""
 "Bah, a humiliating defeat! But a defeat nonetheless. Let it not be said that "
 "Sir Rugan is without honor — as agreed, I will join your army."
@@ -21449,7 +21454,7 @@ msgstr ""
 "Rugan postrádá čest – připojím se k vašemu vojsku, jak jsme se dohodli."
 
 #. [message]: speaker=Konrad {KONRAD_VARIATION mad}
-#: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:648
+#: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:649
 msgid ""
 "We have defeated many foes — the plainsmen’s resolve is shaken! Only a few "
 "more and they will surely break."
@@ -21458,17 +21463,17 @@ msgstr ""
 "takových a určitě se zlomí."
 
 #. [message]: role=clanboss
-#: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:665
+#: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:666
 msgid "Stop! Stop! Our armies can bear this no longer."
 msgstr "Dost! Dost! Naše vojska to už déle nevydrží."
 
 #. [message]: speaker=Konrad
-#: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:669
+#: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:670
 msgid "So you admit defeat! You assent to my claim and repudiate Asheviere?"
 msgstr "Takže uznáváš porážku! Souhlasíš s mým nárokem a zříkáš se Ašvíry?"
 
 #. [message]: role=clanboss
-#: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:673
+#: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:674
 msgid ""
 "Indeed — you have humbled us, bearers of the Sceptre. His and Her Royal "
 "Highnesses fighting in tandem... perhaps you truly do have a chance at "
@@ -21478,7 +21483,7 @@ msgstr ""
 "bojující bok po boku... možná opravdu máte šanci porazit velkou královnu."
 
 #. [message]: role=clanboss
-#: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:677
+#: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:678
 msgid ""
 "The Clans cannot risk all by joining you in your attack on Weldyn, but you "
 "have proven yourself — neither shall we join Asheviere in opposition."
@@ -21488,7 +21493,7 @@ msgstr ""
 "v boji proti vám."
 
 #. [message]: role=clanboss
-#: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:679
+#: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:680
 msgid ""
 "And as a gesture of goodwill, I instead offer you our warchest; a vast "
 "reserve of supplies and coin to sustain you on your crusade."
@@ -21498,13 +21503,13 @@ msgstr ""
 "tažení."
 
 #. [message]: speaker=narrator
-#: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:684
+#: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:685
 msgid "Konrad and Li’sar have each gained 300 gold!"
 msgstr "Konrád i Lisar získali každý 300 zlatých!"
 
 #. [message]: role=clanboss
 #. "Her" refers to Asheviere
-#: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:694
+#: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:695
 msgid ""
 "Now go from this place, and fight with courage. Fight Her as ferociously as "
 "you have fought us."
@@ -21513,7 +21518,7 @@ msgstr ""
 "jste bojovali proti nám."
 
 #. [scenario]
-#: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:715
+#: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:716
 msgid ""
 "Bah, the Sceptre is but a magic staff. Steel is the true test of a ruler."
 msgstr "Pah, žezlo je jen kouzelná hůl. Ocel je tou pravou zkouškou vládce."
@@ -21704,11 +21709,6 @@ msgstr ""
 msgid "scenario name^The Battle for Wesnoth"
 msgstr "Bitva o Wesnoth"
 
-#. [side]
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:144
-msgid "Orcish Auxiliaries"
-msgstr "Skřetí pomocníci"
-
 #. [event]
 #: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:149
 msgid "Shnog"
@@ -21730,37 +21730,37 @@ msgid "Royal Guard"
 msgstr "Královská stráž"
 
 #. [event]
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:217
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:233
 msgid "Asheviere"
 msgstr "Ašvíra"
 
 #. [event]
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:218
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:234
 msgid "Sir Aeollet"
 msgstr "Sir Aeollet"
 
 #. [event]
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:219
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:235
 msgid "Sir Gunter"
 msgstr "Sir Gunter"
 
 #. [event]
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:220
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:236
 msgid "Sir Aebaud"
 msgstr "Sir Aebaud"
 
 #. [then]
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:234
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:250
 msgid "Beastmaster Burlin"
 msgstr "Burlin, pán zvířat"
 
 #. [message]: speaker=unit
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:428
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:444
 msgid "Raag!"
 msgstr "Rág!"
 
 #. [message]: speaker=Lisar
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:435
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:451
 msgid ""
 "That orc’s keep will make a perfect staging ground for our attack on the "
 "city, Konrad. I’ll move forward and recruit from there once it’s clear. "
@@ -21771,22 +21771,22 @@ msgstr ""
 "bojovníky. Samozřejmě se můžeš přidat."
 
 #. [event]: id=sapper_ability_object
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1217
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1218
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1219
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1220
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1221
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1222
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1297
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1298
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1299
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1300
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1301
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1302
 msgid "Bridge Guard"
 msgstr "Stráž mostu"
 
 #. [dummy]: id=sapper
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1300
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1380
 msgid "sapper"
 msgstr "ženista"
 
 #. [dummy]: id=sapper
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1301
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1381
 msgid ""
 "This unit is carrying explosives. When defeated, it will destroy whatever "
 "terrain it is standing on."
@@ -21795,7 +21795,7 @@ msgstr ""
 "kterém stojí."
 
 #. [dummy]: id=sapper
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1303
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1383
 msgid ""
 "This unit will not detonate if overkilled by 25 hitpoints or more, as long "
 "as the vanquishing damage type is not fire."
@@ -21805,12 +21805,12 @@ msgstr ""
 "oheň."
 
 #. [message]: speaker=unit
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1358
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1438
 msgid "Ack!"
 msgstr "Ááá!"
 
 #. [message]: speaker=Konrad
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1364
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1444
 msgid ""
 "That guard was carrying some kind of strange device! Whatever it was, we "
 "slew him with such a mighty blow that he had not the chance to use it."
@@ -21819,7 +21819,7 @@ msgstr ""
 "jsme ji tak mocným úderem, že neměla šanci ho použít."
 
 #. [message]: speaker=Konrad
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1369
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1449
 msgid ""
 "Well done! We slew this guard with such a mighty blow that he had not a "
 "chance to destroy his bridge."
@@ -21828,39 +21828,39 @@ msgstr ""
 "svůj most."
 
 #. [message]: speaker=unit
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1388
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1468
 msgid "The fire is getting to the explosive powder! Your Majesty—"
 msgstr "Oheň se šíří k výbušnému prachu! Vaše Veličenstvo —"
 
 #. [message]: speaker=unit
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1397
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1477
 msgid "Argh! Your Majesty... it doesn’t even need to walk..."
 msgstr "Argh! Vaše Veličenstvo... ono to nemusí ani chodit..."
 
 #. [message]: speaker=unit
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1402
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1482
 msgid "Argh! Your Majesty... the plan..."
 msgstr "Argh! Vaše Veličenstvo... ten plán..."
 
 #. [message]: speaker=Asheviere
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1407
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1487
 msgid "Carry out your orders. Do not disappoint me."
 msgstr "Splň své rozkazy. Nezklam mě."
 
 #. [message]: speaker=Asheviere
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1488
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1568
 msgid "So. After burning half my fields, these rebels come at last to face me."
 msgstr ""
 "Takže. Poté, co mi tihle povstalci vypálili polovinu polí, se mi konečně "
 "odvážili postavit."
 
 #. [message]: speaker=Asheviere
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1493
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1573
 msgid "So, these rebels come at last to face me."
 msgstr "Tak se tedy tito povstalci konečně odhodlali postavit se mně."
 
 #. [message]: speaker=Lisar {LISAR_VARIATION mad}
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1498
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1578
 msgid ""
 "Surrender, Mother. The land’s blood is spent. I have come to take my "
 "rightful place."
@@ -21869,7 +21869,7 @@ msgstr ""
 "místo, které mi právem náleží."
 
 #. [message]: speaker=Asheviere
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1502
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1582
 msgid ""
 "Ahh. My own daughter, a turncoat. Such treason my reign must endure! But "
 "endure it will."
@@ -21878,7 +21878,7 @@ msgstr ""
 "Ale přestojí to."
 
 #. [message]: speaker=Asheviere
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1506
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1586
 msgid ""
 "The walls of Weldyn are strong. And her allies are many. They will arrive in "
 "days — and then you will die."
@@ -21887,7 +21887,7 @@ msgstr ""
 "zemřeš."
 
 #. [event]
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1526
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1606
 msgid ""
 "Knights from the Horse Clans, footmen from Dan’Tonk, and orcish hordes from "
 "the north now swollen even further with your mage Mirya’s new recruits. We "
@@ -21898,7 +21898,7 @@ msgstr ""
 "o tom a jsme připraveni."
 
 #. [event]
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1528
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1608
 msgid ""
 "Knights from the Horse Clans, footmen from Dan’Tonk, and orcish hordes from "
 "the north. We know, and we are prepared."
@@ -21907,7 +21907,7 @@ msgstr ""
 "o tom a jsme připraveni."
 
 #. [event]
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1529
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1609
 msgid ""
 "Knights from the Horse Clans, footmen from Dan’Tonk, and your mage Mirya "
 "with her newly-recruited grunts. We know, and we are prepared."
@@ -21916,7 +21916,7 @@ msgstr ""
 "nově naverbovanými skřetími vojáky. Víme o tom a jsme připraveni."
 
 #. [event]
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1530
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1610
 msgid ""
 "Footmen from Dan’Tonk, orcish hordes from the north, and your mage Mirya "
 "with her newly-recruited grunts. We know, and we are prepared."
@@ -21925,7 +21925,7 @@ msgstr ""
 "čerstvě naverbovanými skřetími vojáky. Víme o tom a jsme připraveni."
 
 #. [event]
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1531
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1611
 msgid ""
 "Knights from the Horse Clans and orcish hordes from the north, now swollen "
 "even further with your mage Mirya’s new recruits. We know, and we are "
@@ -21936,7 +21936,7 @@ msgstr ""
 "připraveni."
 
 #. [event]
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1533
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1613
 msgid ""
 "Knights from the Horse Clans and footmen from Dan’Tonk. We know, and we are "
 "prepared."
@@ -21944,7 +21944,7 @@ msgstr ""
 "Rytíři z klanů jezdců a pěšáci z Dan’Tonku. Víme o tom a jsme připraveni."
 
 #. [event]
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1534
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1614
 msgid ""
 "Footmen from Dan’Tonk and orcish hordes from the north. We know, and we are "
 "prepared."
@@ -21952,7 +21952,7 @@ msgstr ""
 "Pěšáci z Dan’Tonku a hordy skřetů ze severu. Víme o tom a jsme připraveni."
 
 #. [event]
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1535
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1615
 msgid ""
 "Knights from Horse Clans and orcish hordes from the north. We know, and we "
 "are prepared."
@@ -21960,7 +21960,7 @@ msgstr ""
 "Rytíři z klanů jezdců a hordy skřetů ze severu. Víme o tom a jsme připraveni."
 
 #. [event]
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1536
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1616
 msgid ""
 "Footmen from Dan’Tonk and your mage Mirya with her newly-recruited orcs. We "
 "know, and we are prepared."
@@ -21969,7 +21969,7 @@ msgstr ""
 "skřety. Víme o tom a jsme připraveni."
 
 #. [event]
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1537
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1617
 msgid ""
 "Knights from the Horse Clans and your mage Mirya with her newly-recruited "
 "orcs. We know, and we are prepared."
@@ -21978,7 +21978,7 @@ msgstr ""
 "skřety. Víme o tom a jsme připraveni."
 
 #. [event]
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1538
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1618
 msgid ""
 "Orcish hordes from the north, now swollen even further with your mage "
 "Mirya’s new recruits. We know, and we are prepared."
@@ -21987,7 +21987,7 @@ msgstr ""
 "rekruty vaší čarodějky Miryi. Víme o tom a jsme připraveni."
 
 #. [event]
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1540
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1620
 msgid ""
 "Fewer than there might have been. Of all your allies, only your mage Mirya "
 "and her newly-recruited orcs are still ready to aid you. We did not come "
@@ -21998,7 +21998,7 @@ msgstr ""
 "jsme sem nepřipraveni."
 
 #. [event]
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1541
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1621
 msgid ""
 "Fewer than there might have been. Of all your allies, only the orcish hordes "
 "of the north still stand ready to aid you. We did not come here unprepared."
@@ -22007,7 +22007,7 @@ msgstr ""
 "jen hordy skřetů ze severu. Nepřišli jsme sem nepřipraveni."
 
 #. [event]
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1542
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1622
 msgid ""
 "Fewer than there might have been. Of all your allies, only the Horse Clans "
 "still stand ready to aid you. We did not come here unprepared."
@@ -22016,7 +22016,7 @@ msgstr ""
 "jen klany jezdců. Nepřišli jsme sem nepřipraveni."
 
 #. [event]
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1543
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1623
 msgid ""
 "Fewer than there might have been. Of all your allies, only the footmen of "
 "Dan’Tonk still stand ready to aid you. We did not come here unprepared."
@@ -22025,7 +22025,7 @@ msgstr ""
 "jen pěšáci z Dan’Tonku. Nepřišli jsme sem nepřipraveni."
 
 #. [event]
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1545
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1625
 msgid ""
 "What allies, Your Grace? The Horse Clans have turned their backs; Dan’Tonk "
 "is barricaded; the orcish clans are embroiled in civil war. Even your mage "
@@ -22037,7 +22037,7 @@ msgstr ""
 "stojí."
 
 #. [message]: speaker=Delfador
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1552
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1632
 msgid ""
 "How long must the people endure your rule, woman? Give the throne to your "
 "daughter. She is the rightful heir. We even hold the Sceptre to prove it!"
@@ -22046,7 +22046,7 @@ msgstr ""
 "Ona je právoplatnou dědičkou. Máme dokonce i žezlo, které to dokazuje!"
 
 #. [message]: speaker=Asheviere
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1556
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1636
 msgid ""
 "Delfador! My old tormentor! Treason! Men! Seize them! Kill them! Kill them "
 "all!"
@@ -22055,12 +22055,12 @@ msgstr ""
 "je všechny!"
 
 #. [objective]: condition=win
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1564
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1644
 msgid "Defeat Asheviere"
 msgstr "Poraz Ašvíru"
 
 #. [message]: speaker=Konrad
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1583
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1663
 msgid ""
 "It’s you! The dwarf from Gryphon Mountain! I thought you were merely "
 "delivering eggs to Asheviere, not fighting for her."
@@ -22069,12 +22069,12 @@ msgstr ""
 "vejce, ne že za ni bojuješ."
 
 #. [message]: speaker=Burlin
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1587
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1667
 msgid "Well, you know what they say: money talks. It’s nothing personal."
 msgstr "No, víš, jak se říká: kdo maže, ten jede. Není to nic osobního."
 
 #. [message]: speaker=Delfador {DELFADOR_VARIATION mentoring}
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1622
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1702
 msgid ""
 "Their initial attack will be especially powerful, but they will continue "
 "reinforcing Asheviere every day or two until she is defeated — or we are."
@@ -22083,7 +22083,7 @@ msgstr ""
 "den či dva, dokud nebude poražena – nebo dokud nebudeme poraženi my."
 
 #. [message]: speaker=Delfador {DELFADOR_VARIATION mentoring}
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1626
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1706
 msgid ""
 "Each wave of attackers will be ready to move and fight the instant they "
 "arrive, so we should be careful not to leave our soldiers exposed near the "
@@ -22094,7 +22094,7 @@ msgstr ""
 "v blízkosti přístupových bodů útočníků."
 
 #. [message]: speaker=Delfador
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1634
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1714
 msgid ""
 "Konrad, Asheviere’s allies have prepared a follow-up attack! This wave is "
 "not especially powerful, but I suspect that each subsequent follow-up will "
@@ -22105,7 +22105,7 @@ msgstr ""
 "předchozí."
 
 #. [message]: speaker=Delfador
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1784
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1864
 msgid ""
 "Konrad, I sense a current of magic approaching along the north road. I "
 "suspect we will soon encounter that teleporting mage of Asheviere’s, along "
@@ -22116,12 +22116,12 @@ msgstr ""
 "skřetími spojenci a čarodějnickými stoupenci."
 
 #. [message]: speaker=Mirya
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1801
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1881
 msgid "Ah, we’ve arrived at the perfect time."
 msgstr "Ach, dorazili jsme v ten nejvhodnější okamžik."
 
 #. [message]: speaker=Mirya
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1828
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1908
 msgid ""
 "Congratulations on your entry into the queen’s service, orcs. To earn your "
 "first payment, bring me the heads of the rebel leaders."
@@ -22130,12 +22130,12 @@ msgstr ""
 "svou první odměnu, přineste mi hlavy vůdců povstalců."
 
 #. [message]: speaker=Lisar
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1837
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1917
 msgid "You’re a good mage, Mirya. It’s a shame you’re a bad person."
 msgstr "Jsi dobrá čarodějka, Miryo. Škoda, že jsi špatný člověk."
 
 #. [message]: speaker=Mirya
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1845
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1925
 msgid ""
 "Ow! I think it’s time to take my leave. No point dying for the cause when I "
 "could live for it instead."
@@ -22145,17 +22145,17 @@ msgstr ""
 
 #. [message]: speaker=Delfador {DELFADOR_VARIATION mad}
 #. "Morium libre vintis" doesn't mean anything. It's just some gibberish that sounds like a magic spell.
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1851
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1931
 msgid "You will not leave. Morium libre vintis!"
 msgstr "Neodejdeš. Morium libre vintis!"
 
 #. [message]: speaker=Mirya
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1859
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1939
 msgid "My spell is broken!"
 msgstr "Kouzlo pominulo!"
 
 #. [message]: speaker=Lisar
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1886
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1966
 msgid ""
 "Look, to the west! There is a great plume of dust visible just over the "
 "horizon."
@@ -22163,7 +22163,7 @@ msgstr ""
 "Podívejte se na západ! Těsně nad obzorem je vidět obrovský oblak prachu."
 
 #. [message]: speaker=Lisar
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1891
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1971
 msgid ""
 "That road leads to Dan’Tonk — there must be a column of soldiers marching to "
 "my mother’s aid. They’ll be here any moment."
@@ -22172,7 +22172,7 @@ msgstr ""
 "spěchají na pomoc mé matce. Budou tu každou chvíli."
 
 #. [message]: speaker=Isolde
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1905
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1985
 msgid ""
 "Your Majesty! So Konrad has come, just as you said he would. My army will "
 "make short work of him."
@@ -22181,22 +22181,22 @@ msgstr ""
 "vojsko si s ním rychle poradí."
 
 #. [message]: speaker=Lisar
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1938
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2018
 msgid "I’m sorry it had to come to this, Isolde. I respected you."
 msgstr "Je mi líto, že to muselo dojít až sem, Isoldo. Vážila jsem si tě."
 
 #. [message]: speaker=Isolde
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1942
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2022
 msgid "You picked the wrong side, princess. I’ll try to capture you alive."
 msgstr "Vybrala sis špatnou stranu, princezno. Pokusím se tě zajmout živou."
 
 #. [message]: speaker=Isolde
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1950
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2030
 msgid "Don’t surrender, my queen! Do not let my death be in vain!"
 msgstr "Nevzdávejte se, má královno! Ať moje smrt není zbytečná!"
 
 #. [message]: speaker=Konrad
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1969
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2049
 msgid ""
 "I hear the rhythmic beat of war-drums. There is a vast orcish host "
 "approaching from the northeast, behind us! They must have come a long way to "
@@ -22206,7 +22206,7 @@ msgstr ""
 "blíží obrovské skřetí vojsko! Museli urazit dlouhou cestu, aby si zaválčili."
 
 #. [message]: speaker=Faghmok
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:1985
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2065
 msgid ""
 "Should’ve taken me up on my offer when you had the chance, Konrad. If I "
 "can’t kill the chief, maybe I can still win his favor by killing you!"
@@ -22215,7 +22215,7 @@ msgstr ""
 "zabít náčelníka, možná si jeho přízeň získám tím, že zabiju tebe!"
 
 #. [message]: speaker=Konrad
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2015
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2095
 msgid ""
 "Coming here was a poor decision, orc. The dark queen’s reign is at an end. "
 "You lash yourself to a sinking ship."
@@ -22224,24 +22224,24 @@ msgstr ""
 "se chýlí ke konci. Připoutáváš se k potápějící se lodi."
 
 #. [message]: speaker=Faghmok
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2019
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2099
 msgid "Yeah yeah. Let’s get on with the fighting!"
 msgstr "Jo, jo. Tak se pusťme do boje!"
 
 #. [message]: speaker=Faghmok
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2027
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2107
 msgid "Arrrgh! What a waste..."
 msgstr "Arrrgh! To je ale škoda..."
 
 #. [message]: speaker=Konrad
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2046
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2126
 msgid ""
 "There is a thunder of approaching hooves in the south! The Horse Clans have "
 "come."
 msgstr "Z jihu se ozývá dunění blížících se kopyt! Přijely klany jezdců."
 
 #. [message]: speaker=Bayar
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2064
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2144
 msgid ""
 "Hail, good Asheviere! We have taken the long road and come around by the "
 "south to surprise the rebels!"
@@ -22250,7 +22250,7 @@ msgstr ""
 "abychom povstalce překvapili!"
 
 #. [message]: speaker=Asheviere
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2068
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2148
 msgid ""
 "More likely you took the long road hoping to miss the worst of the fighting. "
 "I expected better, Bayar. We will discuss this after the battle."
@@ -22259,28 +22259,28 @@ msgstr ""
 "Čekala jsem víc, Bayare. Probereme to po bitvě."
 
 #. [message]: speaker=Asheviere
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2106
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2186
 msgid "Ignore him. Run them down like dogs."
 msgstr "Nevšímej si ho. Rozneste je na kopytech jako psy."
 
 #. [message]: speaker=Bayar
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2114
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2194
 msgid "No! I am beaten! Perhaps the dark queen truly can be bested..."
 msgstr "Ne! Jsem poražen! Možná se na temnou královnu skutečně dá vyzrát..."
 
 #. [message]: speaker=Lisar
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2153
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2233
 msgid "Mother, I swore to end your reign of evil, and now I shall."
 msgstr "Matko, přísahala jsem, že ukončím tvou vládu zla, a teď to udělám."
 
 #. [message]: speaker=Asheviere {ASHEVIERE_VARIATION defeated}
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2157
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2237
 msgid "Daughter, I built this kingdom for you. It has all been for you!"
 msgstr ""
 "Dcero, toto království jsem vybudovala pro tebe. Vše bylo jen pro tebe!"
 
 #. [message]: speaker=Lisar {LISAR_VARIATION mad}
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2161
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2241
 msgid ""
 "Even now, can you not tell the truth? Your greed has corrupted your soul. "
 "You are a monster! A murderess! It pains me to kill you, Mother, but you "
@@ -22291,7 +22291,7 @@ msgstr ""
 "zvolila sama. Za Wesnoth!"
 
 #. [message]: speaker=Konrad
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2179
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2259
 msgid ""
 "You have hunted me across the countryside, indeed across the years. Here I "
 "am, Dark Queen."
@@ -22300,7 +22300,7 @@ msgstr ""
 "temná královno."
 
 #. [message]: speaker=Asheviere {ASHEVIERE_VARIATION defeated}
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2183
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2263
 msgid ""
 "I was sure I had killed you, yet you haunt me still. Be gone, demon! I "
 "banish you, ghost!"
@@ -22309,7 +22309,7 @@ msgstr ""
 "Ztrať se, démone! Vyháním tě, duchu!"
 
 #. [message]: speaker=Konrad {KONRAD_VARIATION mad}
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2187
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2267
 msgid ""
 "Oh, wretched lady, I am very real. The land has suffered from your greed and "
 "ambition. You will now be held to account for your misdeeds. For the young "
@@ -22320,12 +22320,12 @@ msgstr ""
 "Za mladého prince Konráda! Za WESNOTH!"
 
 #. [message]: speaker=Delfador
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2205
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2285
 msgid "As I destroyed your son, I now destroy you."
 msgstr "Stejně jako jsem zničil tvého syna, tak nyní zničím i tebe."
 
 #. [message]: speaker=Asheviere {ASHEVIERE_VARIATION defeated}
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2209
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2289
 msgid ""
 "You were always defiant, wizard, and no one has thwarted my plans as "
 "determinedly as you."
@@ -22334,13 +22334,13 @@ msgstr ""
 "ty."
 
 #. [message]: speaker=Delfador
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2213
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2293
 msgid ""
 "I have always been a humble servant of the Crown, and remain such even now."
 msgstr "Vždy jsem byl pokorným služebníkem koruny a zůstávám jím i nyní."
 
 #. [message]: speaker=Asheviere {ASHEVIERE_VARIATION defeated}
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2217
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2297
 msgid ""
 "Delfador! You utterly disgust me, you sniveling worm. How dare you confront "
 "me, your queen?"
@@ -22349,18 +22349,18 @@ msgstr ""
 "postavit se mi, své královně?"
 
 #. [message]: speaker=Delfador {DELFADOR_VARIATION mad}
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2221
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2301
 msgid "How dare I? I, High Provost of the Council of Archmagi..."
 msgstr "Jak se opovažuji? Já, vrchní představený Rady arcimágů..."
 
 #. [message]: speaker=Delfador {DELFADOR_VARIATION mad}
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2223
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2303
 msgid ""
 "... bearer of the staff of An-Usrukhar, guardian of the book of Crelanu ..."
 msgstr "... nositel An-Ušrukarovy hole, strážce Krelanovy knihy..."
 
 #. [message]: speaker=Delfador {DELFADOR_VARIATION mad}
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2225
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2305
 msgid ""
 "... Mage Protector of The Kingdom Of The Peoples Of The West-North, Chief "
 "Advisor to the Crown..."
@@ -22368,7 +22368,7 @@ msgstr ""
 "... čaroděj ochránce království národů severozápadu, hlavní poradce koruny..."
 
 #. [message]: speaker=Delfador {DELFADOR_VARIATION mad}
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2227
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2307
 msgid ""
 "... and personal counselor to my King and my friend, Garard the Second, whom "
 "you most foully betrayed..."
@@ -22377,30 +22377,30 @@ msgstr ""
 "tak hanebně zradila..."
 
 #. [message]: speaker=Delfador {DELFADOR_VARIATION mad}
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2229
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2309
 msgid "I am Delfador the Great and TODAY YOU MEET YOUR ATONEMENT!"
 msgstr "Jsem Delfador Veliký a DNES PŘICHÁZÍ TVÉ POKÁNÍ!"
 
 #. [message]: speaker=Asheviere {ASHEVIERE_VARIATION defeated}
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2260
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2340
 msgid "Treason! The evil ones have slain me!"
 msgstr "Zrada! Ti zlí mě zabili!"
 
 #. [event]
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2265
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2345
 msgid ""
 "For too long has your darkness troubled the world, Asheviere. Your time has "
 "come!"
 msgstr "Tvá temnota už příliš dlouho sužuje svět, Ašvíro. Tvá hodina nadešla!"
 
 #. [event]
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2266
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2346
 msgid "Vengeance for the fallen! Vengeance for Deoran!"
 msgstr "Pomsta za padlé! Pomsta za Deorana!"
 
 #. [event]
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2267
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2268
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2347
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2348
 msgid ""
 "The hand of the Clans strikes you down, witch! Vengeance for my king! "
 "Vengeance for Garard!"
@@ -22409,7 +22409,7 @@ msgstr ""
 "Gararda!"
 
 #. [event]
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2269
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2349
 msgid ""
 "Dark queen, your evil ends this day. In the name of the Light, I purge you "
 "from this world!"
@@ -22417,12 +22417,12 @@ msgstr ""
 "Temná královno, dnes končí tvé zlo. Ve jménu Světla tě vyženu z tohoto světa!"
 
 #. [event]
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2270
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2350
 msgid "Here’s for Baldras! Here’s for Delwyn and Dallben!"
 msgstr "Tumáš za Baldra! Tumáš za Delwyn a za Dalben!"
 
 #. [event]
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2271
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2351
 msgid ""
 "Dinnae recognize me, do ye? You sent me to the gibbet, ye milksop, ye "
 "coward! Ah’ll cut that lubberworting head right off yer steamin’ corpse!"
@@ -22431,44 +22431,44 @@ msgstr ""
 "pápěro! Uříznu ti tu tvou nablblou hlavu přímo z tvý ještě teplý mrtvoly!"
 
 #. [event]
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2272
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2352
 msgid "Sorry about this! Oh, how did I get caught up in all this?"
 msgstr "Tohle mě mrzí! Ach jo, jak jsem se do toho všeho vůbec zapletla?"
 
 #. [event]
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2273
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2353
 msgid "For Alduin! For my friends, my apprentices, and my home! Now burn!"
 msgstr "Za Alduin! Za mé přátele, mé učedníky a můj domov! Teď shoř!"
 
 #. [event]
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2274
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2354
 msgid "For Alduin! For my friends, my family, and my home! Now burn!"
 msgstr "Za Alduin! Za mé přátele, mou rodinu a můj domov! Teď shoř!"
 
 #. [event]
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2275
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2355
 msgid "Dis not personal, queen. But Dosh gonna squash you like frog."
 msgstr "Neber to osobně, královno. Ale Doš tě rozmáčkne jako žábu."
 
 #. [message]: speaker=Asheviere {ASHEVIERE_VARIATION defeated}
 #. "struck by some lowborn grunt" hints to the player that there's messages if Konrad/Lisar/Delfador get the kill
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2280
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2360
 msgid ""
 "Oh, such indignity to have the final blow struck by some lowborn grunt..."
 msgstr "Ach, jaká potupa – dostat poslední ránu od nějakého prostého pěšáka..."
 
 #. [message]: speaker=Delfador
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2288
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2368
 msgid "And so passes Asheviere, queen of Wesnoth."
 msgstr "A tak odchází Ašvíra, královna Wesnothu."
 
 #. [message]: speaker=Konrad {KONRAD_VARIATION glad}
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2292
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2372
 msgid "We have won at last! Li’sar! You will be queen!"
 msgstr "Konečně jsme zvítězili! Lisar! Budeš královnou!"
 
 #. [message]: speaker=Lisar {LISAR_VARIATION glad}
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2296
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2376
 msgid ""
 "Yes, but I won’t ever forget what you have done for me, Konrad. And you, "
 "Delfador."
@@ -22477,12 +22477,12 @@ msgstr ""
 "Delfadore."
 
 #. [message]: speaker=Kalenz
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2301
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2381
 msgid "So much blood. So much death. For what? A title?"
 msgstr "Tolik krve. Tolik smrti. A kvůli čemu? Kvůli titulu?"
 
 #. [message]: speaker=Lisar
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2305
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2385
 msgid ""
 "For justice, Elf Lord. We fight because if we do not, evil would prevail. "
 "But, I implore you to let the dead have their rest. We have taken victory. "
@@ -22494,7 +22494,7 @@ msgstr ""
 "vybudovat znovu."
 
 #. [message]: speaker=Lisar
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2310
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2390
 msgid ""
 "We have taken victory. Tomorrow is a new day, friends... let us build this "
 "kingdom anew."
@@ -22503,12 +22503,12 @@ msgstr ""
 "vybudovat znovu."
 
 #. [message]: speaker=narrator
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2404
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2484
 msgid "And so the Dark Queen’s reign was ended."
 msgstr "A tak skončila vláda temné královny."
 
 #. [message]: speaker=narrator
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2408
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2488
 msgid ""
 "Li’sar, daughter of Garard II and Heir to the Throne of Wesnoth, was crowned "
 "Queen and Bearer of the Sceptre of Fire, which she would pass on to all her "
@@ -22520,7 +22520,7 @@ msgstr ""
 "nástupcům. Její panování bylo dlouhé a napravila mnoho zlých činů své matky."
 
 #. [event]
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2410
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2490
 msgid ""
 "Delfador became Li’sar’s High Counselor, advising her in the most important "
 "matters of state. He lived until a ripe old age and was granted a royal "
@@ -22531,7 +22531,7 @@ msgstr ""
 "pohřeb, po kterém byl uložen v královské kryptě ve Weldynu."
 
 #. [event]
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2415
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2495
 msgid ""
 "Chantal ventured into the palace dungeons, where she found her great-"
 "grandfather Kalenz among many other prisoners. Together they returned to "
@@ -22542,7 +22542,7 @@ msgstr ""
 "nikdy se do zemí lidí nevrátili."
 
 #. [event]
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2416
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2496
 msgid ""
 "Kalenz and Chantal returned to their homes in the north, and never again "
 "came to the lands of men."
@@ -22551,7 +22551,7 @@ msgstr ""
 "nevrátili."
 
 #. [event]
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2417
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2497
 msgid ""
 "Kalenz returned to his home in the north and never again came to the lands "
 "of men."
@@ -22559,7 +22559,7 @@ msgstr ""
 "Kalenz odešel do svého domova na severu a už nikdy se do zemí lidí nevrátil."
 
 #. [event]
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2418
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2498
 msgid ""
 "Haldiel — and Kaylan — returned to the Horse Plains. With the queen defeated "
 "and her supporters among the the Horse Lords disgraced, the returnees gained "
@@ -22570,7 +22570,7 @@ msgstr ""
 "navrátilci v klanech jezdců značný vliv a prosadili reformy."
 
 #. [event]
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2419
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2499
 msgid ""
 "Haldiel returned to the Horse Plains. The queen’s supporters were "
 "embarrassed by her defeat, but Kaylan’s death left Konrad’s allies with no "
@@ -22581,7 +22581,7 @@ msgstr ""
 "neměli nikoho, za kým by mohli stát. Změna bude pomalá."
 
 #. [event]
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2420
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2500
 msgid ""
 "Moremirmu lived the rest of his days as a wandering warrior, bringing light "
 "and hope wherever he went. When at last he fell, he was buried with honors "
@@ -22592,7 +22592,7 @@ msgstr ""
 "a spočinul mezi ostatními hrdiny svého řádu."
 
 #. [event]
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2421
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2501
 msgid ""
 "Harper returned to the Three Sisters, where she led her people back to the "
 "mainland, to reclaim their ruined hometowns. Delwyn and Dallben were "
@@ -22603,7 +22603,7 @@ msgstr ""
 "a vzkvétaly."
 
 #. [event]
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2422
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2502
 msgid ""
 "With Konrad’s blessing, Ulfdain rallied a company of soldiers — dwarves and "
 "men both — and set out to fight for Knalga. They were never heard from again."
@@ -22612,7 +22612,7 @@ msgstr ""
 "a vydal se bojovat za Knalgu. Od té doby o nich už nikdo neslyšel."
 
 #. [event]
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2423
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2503
 msgid ""
 "Jeniver swallowed her pride and traveled to Alduin. At Delfador’s insistence "
 "she was awarded a professorship, and would go on to contribute greatly to "
@@ -22623,7 +22623,7 @@ msgstr ""
 "o pokrok v alchymii a o vzdělávání mladých lidí."
 
 #. [event]
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2424
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2504
 msgid ""
 "Seimus returned to Alduin, where he was hailed as a hero by many (and "
 "reviled by a few). He presided over the academy for many years, where he was "
@@ -22634,14 +22634,14 @@ msgstr ""
 "navštěvoval jeho přítel Delfador."
 
 #. [then]
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2428
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2508
 msgid "His grandparents’ loan was repaid in full, plus interest."
 msgstr "Půjčka jeho prarodičů byla splacena v plné výši včetně úroků."
 
 #. [then]
 #. [else]
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2428
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2431
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2508
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2511
 msgid ""
 "Inspired by Konrad’s leadership, Elrian forwent his study of magic and "
 "instead devoted himself to the study of strategy. In time, he would become "
@@ -22652,7 +22652,7 @@ msgstr ""
 "koruny."
 
 #. [event]
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2434
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2514
 msgid ""
 "Dosh returned to the north, where stories of his battle-feats and "
 "exceptional intelligence (for a troll) made him a figure of some renown. In "
@@ -22665,7 +22665,7 @@ msgstr ""
 "náčelník moudře vládl."
 
 #. [event]
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2435
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2515
 msgid ""
 "Konrad kept his promise to Merle, channeling gold and attention towards the "
 "Dulatus hills. That place became known as a home of great craftsmen."
@@ -22675,7 +22675,7 @@ msgstr ""
 "řemeslníků."
 
 #. [event]
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2436
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2516
 msgid ""
 "Jotha eventually returned to his home in the north, this time alongside many "
 "other merfolk. The Bay of Jotha (so it came to be called) would grow into a "
@@ -22688,7 +22688,7 @@ msgstr ""
 "divočiny."
 
 #. [event]
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2437
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2517
 msgid ""
 "Warven, now elevated to Grand Marshal, continued to serve Li’sar loyally for "
 "many years. He would one day be crippled in battle, and would retire to "
@@ -22699,7 +22699,7 @@ msgstr ""
 "aby učil na weldynské vojenské akademii."
 
 #. [event]
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2438
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2518
 msgid ""
 "Blackwing the raven, already advanced in age, passed away soon after "
 "Asheviere’s demise. He was laid to rest at the Royal Library, in a glass "
@@ -22710,7 +22710,7 @@ msgstr ""
 "zdobené nejrůznějšími drobnostmi a cetkami."
 
 #. [message]: speaker=narrator
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2451
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2531
 msgid ""
 "The prisoners Asheviere had threatened were found and freed, none the worse "
 "for their ordeal. Most returned to their homes, singing the new Queen’s "
@@ -22721,7 +22721,7 @@ msgstr ""
 "královnu."
 
 #. [message]: speaker=narrator
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2457
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2537
 msgid ""
 "The bones of the infant Prince Konrad were retrieved from the elves and "
 "buried in the Royal Crypt in Weldyn, which our Konrad visited to pay homage "
@@ -22731,7 +22731,7 @@ msgstr ""
 "kryptě ve Weldynu, kam náš Konrád každý týden chodil vzdávat hold."
 
 #. [event]
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2459
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2539
 msgid ""
 "And as for our Konrad himself... the foundling prince became a noble in "
 "Li’sar’s court."
@@ -22740,7 +22740,7 @@ msgstr ""
 "Lisařině dvoře."
 
 #. [message]: speaker=narrator
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2466
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2546
 msgid ""
 "The prince and the queen’s mutual respect grew into friendship, trust, and "
 "eventually something more. They were married, and together they had two sons "
@@ -22750,7 +22750,7 @@ msgstr ""
 "a nakonec i v něco víc. Vzali se a měli spolu dva syny a jednu dceru."
 
 #. [message]: speaker=narrator
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2470
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2550
 msgid ""
 "They ruled wisely, but some wounds are slow to heal. The croplands "
 "surrounding Weldyn would never entirely recover from their razing. The "
@@ -22761,12 +22761,12 @@ msgstr ""
 "země zplodila mnoho psanců."
 
 #. [message]: speaker=narrator
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2474
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2554
 msgid "But such was the cost of victory, wasn’t it?"
 msgstr "Ale taková byla cena vítězství, že ano?"
 
 #. [message]: speaker=narrator
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2482
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2562
 msgid ""
 "The prince and the queen’s mutual respect grew into friendship, trust, and "
 "eventually something more. They were married, and together they had two sons "
@@ -22777,12 +22777,12 @@ msgstr ""
 "jejich vládou království opět vzkvétalo."
 
 #. [message]: speaker=narrator
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2486
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2566
 msgid "All was well."
 msgstr "Všechno bylo v pořádku."
 
 #. [scenario]
-#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2495
+#: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2575
 msgid ""
 "How unfortunate, for both you and your loved ones. I shall have to make an "
 "example of you."
@@ -22855,7 +22855,7 @@ msgstr ""
 
 #. [message]: speaker=Lisar
 #. this is a lead-in to the main conversation, but also explains to the player why we start the battle next to the river, even though we approached from a different direction on the overworld.
-#: data/campaigns/Heir_To_The_Throne/scenarios/50x_Overlook.cfg:87
+#: data/campaigns/Heir_To_The_Throne/scenarios/50x_Overlook.cfg:88
 msgid ""
 "—and the outskirts are barely a day’s march away. We should approach along "
 "the river, to make use of our merfolk and to cover our flank. She’ll cut off "
@@ -22868,7 +22868,7 @@ msgstr ""
 #. [message]: speaker=Lisar
 #. this is a lead-in to the main conversation, but also explains to the player why we start the battle next to the river, even though we approached from a different direction on the overworld.
 #. out of character, we start next to the river so that the player has a chance to use their merfolk, if any
-#: data/campaigns/Heir_To_The_Throne/scenarios/50x_Overlook.cfg:94
+#: data/campaigns/Heir_To_The_Throne/scenarios/50x_Overlook.cfg:95
 msgid ""
 "—and the outskirts are barely a day’s march away. We should approach from "
 "the northeast, using the river to cover our flank. She’ll cut off our supply "
@@ -22879,7 +22879,7 @@ msgstr ""
 "dáme příležitost, přeruší nám zásobovací trasu."
 
 #. [message]: speaker=Lisar
-#: data/campaigns/Heir_To_The_Throne/scenarios/50x_Overlook.cfg:100
+#: data/campaigns/Heir_To_The_Throne/scenarios/50x_Overlook.cfg:101
 msgid ""
 "The prisoners could be a problem, if she threatens them to try to force our "
 "surrender. But I don’t think it will come to that. She knows we’re not so "
@@ -22890,12 +22890,12 @@ msgstr ""
 "hloupí, abychom se vzdali."
 
 #. [message]: speaker=Konrad
-#: data/campaigns/Heir_To_The_Throne/scenarios/50x_Overlook.cfg:112
+#: data/campaigns/Heir_To_The_Throne/scenarios/50x_Overlook.cfg:113
 msgid "Delfador, what do you think? You’ve been very quiet recently."
 msgstr "Delfadore, co si o tom myslíš? Poslední dobou jsi nějak moc potichu."
 
 #. [message]: speaker=Delfador
-#: data/campaigns/Heir_To_The_Throne/scenarios/50x_Overlook.cfg:116
+#: data/campaigns/Heir_To_The_Throne/scenarios/50x_Overlook.cfg:117
 msgid ""
 "Weldyn. The great city. The ancient city. The city of evil. The city of "
 "good. The city of men."
@@ -22903,7 +22903,7 @@ msgstr ""
 "Weldyn. Velké město. Starobylé město. Město zla. Město dobra. Město lidí."
 
 #. [message]: speaker=Delfador
-#: data/campaigns/Heir_To_The_Throne/scenarios/50x_Overlook.cfg:124
+#: data/campaigns/Heir_To_The_Throne/scenarios/50x_Overlook.cfg:125
 msgid ""
 "I have not looked upon that city for seventeen years, Konrad. Seventeen "
 "years ago, when I should have been at the height of my power. But my "
@@ -22914,7 +22914,7 @@ msgstr ""
 "odčinit."
 
 #. [message]: speaker=Konrad {KONRAD_VARIATION concerned}
-#: data/campaigns/Heir_To_The_Throne/scenarios/50x_Overlook.cfg:129
+#: data/campaigns/Heir_To_The_Throne/scenarios/50x_Overlook.cfg:130
 msgid ""
 "You could not defeat Asheviere, I know. But you rescued me. That was no "
 "failure."
@@ -22923,12 +22923,12 @@ msgstr ""
 "selhání."
 
 #. [message]: speaker=Delfador
-#: data/campaigns/Heir_To_The_Throne/scenarios/50x_Overlook.cfg:133
+#: data/campaigns/Heir_To_The_Throne/scenarios/50x_Overlook.cfg:134
 msgid "You do not understand."
 msgstr "Nerozumíš tomu."
 
 #. [message]: speaker=Delfador
-#: data/campaigns/Heir_To_The_Throne/scenarios/50x_Overlook.cfg:145
+#: data/campaigns/Heir_To_The_Throne/scenarios/50x_Overlook.cfg:146
 msgid ""
 "The battle had been long and hard. We had been defeated. Eldred was slain, "
 "but I knew that Asheviere’s wrath would be great. That many innocents would "
@@ -22938,7 +22938,7 @@ msgstr ""
 "věděl, že Ašvířin hněv bude obrovský. Že bude zabito mnoho nevinných lidí."
 
 #. [message]: speaker=Delfador
-#: data/campaigns/Heir_To_The_Throne/scenarios/50x_Overlook.cfg:147
+#: data/campaigns/Heir_To_The_Throne/scenarios/50x_Overlook.cfg:148
 msgid ""
 "I had to save the monarchy. I had to save the princes. I made haste to "
 "Weldyn, before the guards of Asheviere could get there, to carry out their "
@@ -22949,7 +22949,7 @@ msgstr ""
 "zlé rozkazy."
 
 #. [message]: speaker=Delfador
-#: data/campaigns/Heir_To_The_Throne/scenarios/50x_Overlook.cfg:151
+#: data/campaigns/Heir_To_The_Throne/scenarios/50x_Overlook.cfg:152
 msgid ""
 "But I failed. I was too late. I entered the chambers of the youngest prince, "
 "Prince Konrad, just as one of the evil ones ran him through."
@@ -22958,7 +22958,7 @@ msgstr ""
 "prince, prince Konráda, právě ve chvíli, kdy ho jeden z těch zlých probodl."
 
 #. [message]: speaker=Delfador
-#: data/campaigns/Heir_To_The_Throne/scenarios/50x_Overlook.cfg:153
+#: data/campaigns/Heir_To_The_Throne/scenarios/50x_Overlook.cfg:154
 msgid ""
 "All was lost. The heirs were slain. Only Asheviere and her daughter had any "
 "claim to the throne."
@@ -22967,12 +22967,12 @@ msgstr ""
 "měly nárok na trůn."
 
 #. [message]: speaker=Konrad {KONRAD_VARIATION concerned}
-#: data/campaigns/Heir_To_The_Throne/scenarios/50x_Overlook.cfg:157
+#: data/campaigns/Heir_To_The_Throne/scenarios/50x_Overlook.cfg:158
 msgid "I am not dead, Delfador. What is this you’re saying!?"
 msgstr "Nejsem mrtvý, Delfadore. O čem to mluvíš!?"
 
 #. [message]: speaker=Delfador
-#: data/campaigns/Heir_To_The_Throne/scenarios/50x_Overlook.cfg:161
+#: data/campaigns/Heir_To_The_Throne/scenarios/50x_Overlook.cfg:162
 msgid ""
 "Of course, you are surprised by this, but it is the truth. In haste, I "
 "vanquished the evil ones who had committed this foul deed. Then I took the "
@@ -22984,7 +22984,7 @@ msgstr ""
 "prince a odjel pryč. Daleko pryč, do země elfů."
 
 #. [message]: speaker=Delfador
-#: data/campaigns/Heir_To_The_Throne/scenarios/50x_Overlook.cfg:165
+#: data/campaigns/Heir_To_The_Throne/scenarios/50x_Overlook.cfg:166
 msgid ""
 "By strange and mysterious fortune, the Elf Lady Parandra had come across a "
 "human child. She knew not where he had come from, only that the orcs would "
@@ -22995,7 +22995,7 @@ msgstr ""
 "skřeti."
 
 #. [message]: speaker=Delfador
-#: data/campaigns/Heir_To_The_Throne/scenarios/50x_Overlook.cfg:167
+#: data/campaigns/Heir_To_The_Throne/scenarios/50x_Overlook.cfg:168
 msgid ""
 "The elves felt that great fortune smiled upon this nameless child. Perhaps "
 "that is why this most truthful of peoples agreed to my plan."
@@ -23004,7 +23004,7 @@ msgstr ""
 "právě proto tento nejupřímnější ze všech národů souhlasil s mým plánem."
 
 #. [message]: speaker=Delfador
-#: data/campaigns/Heir_To_The_Throne/scenarios/50x_Overlook.cfg:171
+#: data/campaigns/Heir_To_The_Throne/scenarios/50x_Overlook.cfg:172
 msgid ""
 "After burying the little prince, we agreed never to speak of him again. "
 "Instead, this orphan child we would call Konrad, and he would be brought up "
@@ -23015,7 +23015,7 @@ msgstr ""
 "aby se stal králem."
 
 #. [message]: speaker=Delfador
-#: data/campaigns/Heir_To_The_Throne/scenarios/50x_Overlook.cfg:173
+#: data/campaigns/Heir_To_The_Throne/scenarios/50x_Overlook.cfg:174
 msgid ""
 "I would say that I had slain the guards before they had carried out their "
 "evil deed, instead of after. No one would ever have to know. And no one did "
@@ -23026,7 +23026,7 @@ msgstr ""
 "s jistotou nevěděl – až dosud."
 
 #. [message]: speaker=Delfador
-#: data/campaigns/Heir_To_The_Throne/scenarios/50x_Overlook.cfg:183
+#: data/campaigns/Heir_To_The_Throne/scenarios/50x_Overlook.cfg:184
 msgid ""
 "I had thought that we could one day make you king, Konrad. But now I see "
 "that fate has made a different choice. That despite all of Asheviere’s evil, "
@@ -23037,7 +23037,7 @@ msgstr ""
 "zlovolnosti je právě tato Lisar hodna trůnu."
 
 #. [message]: speaker=Delfador
-#: data/campaigns/Heir_To_The_Throne/scenarios/50x_Overlook.cfg:188
+#: data/campaigns/Heir_To_The_Throne/scenarios/50x_Overlook.cfg:189
 msgid ""
 "Parandra was right. Li’sar... Li’sar is the rightful queen. From a long line "
 "of kings, stretching all the way back to the seafarers of old from the west."
@@ -23046,7 +23046,7 @@ msgstr ""
 "z dlouhé řady králů, jejíž kořeny sahají až k dávným mořeplavcům ze západu."
 
 #. [message]: speaker=Delfador
-#: data/campaigns/Heir_To_The_Throne/scenarios/50x_Overlook.cfg:193
+#: data/campaigns/Heir_To_The_Throne/scenarios/50x_Overlook.cfg:194
 msgid ""
 "Li’sar... Li’sar is the rightful queen. From a long line of kings, "
 "stretching all the way back to the seafarers of old from the west."
@@ -23055,12 +23055,12 @@ msgstr ""
 "kořeny sahají až k dávným mořeplavcům ze západu."
 
 #. [message]: speaker=Konrad
-#: data/campaigns/Heir_To_The_Throne/scenarios/50x_Overlook.cfg:199
+#: data/campaigns/Heir_To_The_Throne/scenarios/50x_Overlook.cfg:200
 msgid "Li’sar... The rightful queen..."
 msgstr "Lisar... Právoplatná královna..."
 
 #. [message]: speaker=Lisar
-#: data/campaigns/Heir_To_The_Throne/scenarios/50x_Overlook.cfg:203
+#: data/campaigns/Heir_To_The_Throne/scenarios/50x_Overlook.cfg:204
 msgid ""
 "Delfador, I am honored. And Konrad... I’m just as surprised by this "
 "revelation as are you. In truth, you’d nearly had me convinced we were of "
@@ -23071,7 +23071,7 @@ msgstr ""
 "už tě nemůžu nazývat svým bratrancem."
 
 #. [message]: speaker=Konrad
-#: data/campaigns/Heir_To_The_Throne/scenarios/50x_Overlook.cfg:211
+#: data/campaigns/Heir_To_The_Throne/scenarios/50x_Overlook.cfg:212
 msgid ""
 "Then call me a friend. I was ready to be king. But in our time together I "
 "have come to agree with Delfador — you will make a good queen."
@@ -23081,12 +23081,12 @@ msgstr ""
 "budeš dobrou královnou."
 
 #. [message]: speaker=Delfador
-#: data/campaigns/Heir_To_The_Throne/scenarios/50x_Overlook.cfg:215
+#: data/campaigns/Heir_To_The_Throne/scenarios/50x_Overlook.cfg:216
 msgid "It is decided."
 msgstr "Je rozhodnuto."
 
 #. [message]: speaker=Delfador
-#: data/campaigns/Heir_To_The_Throne/scenarios/50x_Overlook.cfg:220
+#: data/campaigns/Heir_To_The_Throne/scenarios/50x_Overlook.cfg:221
 msgid ""
 "Now, let us not tarry here any longer! The dawn breaks! The time has come "
 "for the heir to the throne to claim it!"

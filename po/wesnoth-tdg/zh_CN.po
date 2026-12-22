@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.wesnoth.org/\n"
-"POT-Creation-Date: 2026-11-20 00:47 UTC\n"
+"POT-Creation-Date: 2026-12-22 05:46 UTC\n"
 "PO-Revision-Date: 2026-12-18 00:05+0800\n"
 "Last-Translator: vimacs <vimacs.hacks@gmail.com>\n"
 "Language-Team: none\n"
@@ -547,7 +547,7 @@ msgstr ""
 
 #. [floating_text]
 #: data/campaigns/The_Deceivers_Gambit/lua/skill_set.lua:208
-#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:475
+#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:476
 #: data/campaigns/The_Deceivers_Gambit/utils/spellcasting.cfg:1823
 msgid "Contingency"
 msgstr "应急预案"
@@ -689,9 +689,9 @@ msgstr "毕业"
 #. [leader]: type=Delfador L1
 #. [event]
 #: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:20
-#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:208
-#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:210
-#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:213
+#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:209
+#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:211
+#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:214
 msgid "Apprentice"
 msgstr "学徒"
 
@@ -715,7 +715,7 @@ msgstr "被召唤的怪物"
 
 #. [message]
 #. an informational plaque on a statue of a female arch-mage
-#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:84
+#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:85
 msgid ""
 "<i>In honor of master Heryera, who gave her life in defense of Elensefar "
 "against the lich Ras-Tabahn.</i>"
@@ -725,24 +725,24 @@ msgstr ""
 
 #. [unit]: id=Leollyn
 #. [event]
-#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:182
-#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:249
+#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:183
+#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:250
 msgid "Leollyn"
 msgstr "利欧林"
 
 #. [unit]: id=Saegwylyn, gender=female
-#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:200
+#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:201
 msgid "Saegwylyn"
 msgstr "赛格维林"
 
 #. [event]
-#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:234
+#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:235
 msgid "The Author"
 msgstr "作者"
 
 #. [message]
 #. notice that appears at the beginning of the scenario if you select Deadly difficulty
-#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:239
+#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:240
 msgid ""
 "NOTE: ‘Deadly’ difficulty is intended to be a frighteningly difficult "
 "challenge even for experienced players! If you’re new to Wesnoth, I strongly "
@@ -753,7 +753,7 @@ msgstr ""
 
 #. [message]
 #. notice that appears at the beginning of the scenario if you select Hard difficulty
-#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:246
+#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:247
 msgid ""
 "NOTE: ‘Hard’ difficulty is intended to be a serious challenge even for "
 "experienced players! If you’re new to Wesnoth, you may want to try a lower "
@@ -764,13 +764,13 @@ msgstr ""
 
 #. [message]: speaker=Methor
 #. the fire wraiths are not visible yet. Delfador is about to appear on the left edge of the map
-#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:255
+#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:256
 msgid "Faster, faster! The wraiths will soon be upon you!"
 msgstr "快点，快点！幽魂很快就会追上你了！"
 
 #. [message]: speaker=Delfador
 #. referencing events that happened minutes before the beginning of the campaign
-#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:270
+#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:271
 msgid ""
 "Hey, how was I supposed to know the halfway cave was warded! All I did was "
 "throw a few celebratory firebolts! For the spectators, you know?"
@@ -780,24 +780,24 @@ msgstr ""
 
 #. [message]: speaker=Methor
 #. there's a blue orb at the east edge of the map, which will dispel the fire guardians that will soon appear to chase Delfador
-#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:275
+#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:276
 msgid "Just hurry and get to the dispel orb!"
 msgstr "赶紧到驱散之球那儿去！"
 
 #. [objective]: condition=win
-#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:283
+#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:284
 msgid "Reach the blue orb at the east edge of the map"
 msgstr "抵达地图东端的蓝色球体"
 
 #. [objective]: condition=lose
 #. Delfador is currently just named "apprentice". He doesn't get his name until scenario 2
-#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:288
+#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:289
 msgid "Death of the Apprentice"
 msgstr "学徒死亡"
 
 #. [message]: speaker=Methor
 #. this tells the player that 1) Delfador is Methor's apprentice, and 2) Delfador is very reckless
-#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:306
+#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:307
 msgid ""
 "Out of all the masters in Alduin, why did the sages curse me with the most "
 "reckless apprentice in all Wesnoth?"
@@ -805,19 +805,19 @@ msgstr "奥渡因那么多导师里，贤者们为什么偏要让我摊上全韦
 
 #. [message]: speaker=Methor
 #. this line is spoken as soon as the fire guardians enter the map
-#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:324
+#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:325
 msgid "The wraiths are catching up! Keep moving!"
 msgstr "幽魂正在追上来！继续前进！"
 
 #. [message]: speaker=Saegwylyn
 #. another of Delfador's instructors; implying Delfador has attempted to firebolt the fire guardians before, and it ended badly
-#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:329
+#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:330
 msgid "10 copper says he tries to firebolt them again..."
 msgstr "我赌10个铜子，他待会儿肯定还想用火球轰它们……"
 
 #. [message]: speaker=Methor
 #. Levitate is one of many spells that Delfador will have access to throughout this scenario. It grants him flight and skirmisher, which
-#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:334
+#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:335
 msgid ""
 "Ignore her. You’re making good time so far — now cast Levitate and slip past "
 "the eyestalks! You may need to cast it several turns in a row to keep ahead "
@@ -827,47 +827,47 @@ msgstr ""
 "回合施展它，以保持在幽魂前面。"
 
 #. [message]: speaker=Delfador
-#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:338
+#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:339
 msgid "Levitate? Master, are you sure?"
 msgstr "浮空术？大师，您确定吗？"
 
 #. [message]: speaker=Methor
-#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:342
+#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:343
 msgid ""
 "Oh for the love of— remember what happened last time you tried to fight? "
 "Just do it!"
 msgstr "噢，看在——的份上，还记得你上次想动手时发生了什么吗？照做就是了！"
 
 #. [object]
-#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:347
+#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:348
 msgid "Casting Spells:"
 msgstr "施法："
 
 #. [object]
-#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:348
+#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:349
 msgid "Double- or right-click on the apprentice to cast spells."
 msgstr "双击或右键点击学徒以施放法术。"
 
 #. [message]: speaker=Methor
 #. spoken after Delfador attacks the fire guardians, referencing the "10 copper" bet from earlier. Since there are 3 guardians and they have 50% fire resistance, this is not a wise move by Delfador.
-#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:365
+#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:366
 msgid "All right, all right! It’s just as you said."
 msgstr "行吧，行吧！你说的没错。"
 
 #. [message]: speaker=Saegwylyn
-#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:370
+#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:371
 msgid "10 more copper for me!"
 msgstr "再多给我10个铜钱！"
 
 #. [message]: speaker=Saegwylyn
-#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:383
+#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:384
 msgid ""
 "So he does know proper magic after all. It only took four failed exams..."
 msgstr "看来这家伙终究还是懂点正统魔法的。光是这四次挂科就开窍了……"
 
 #. [message]: speaker=Methor
 #. if the levitate spell ends over impassable terrain (like lava), Delfador dies
-#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:397
+#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:398
 msgid ""
 "Almost there! Just fly across the chasm and touch the orb — and make sure "
 "your levitate spell doesn’t end over lava!"
@@ -875,33 +875,33 @@ msgstr ""
 "就快到了！飞越深渊，触摸法球——同时确保你的浮空术的效果不要在熔岩上方结束！"
 
 #. [message]: speaker=Delfador
-#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:411
+#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:412
 msgid "Hello, my adoring fans!"
 msgstr "大家好，我亲爱的粉丝们！"
 
 #. [message]: speaker=Mirya
-#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:415
+#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:416
 msgid "Hey, what’re you doing! This isn’t the normal route!"
 msgstr "嘿，你们在干什么！这不是正常路线！"
 
 #. [message]: speaker=Rolyn
-#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:419
+#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:420
 msgid "We’d better get out of here. Remember what happened on his last exam?"
 msgstr "我们最好赶紧离开这里。还记得他上次考试发生了什么吗？"
 
 #. [message]: speaker=Delfador
 #. Delfador has just reached the end of the obstacle course / final exam (and the end of the scenario0
-#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:539
+#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:540
 msgid "Yes! I’ve made it! This time has to be good enough."
 msgstr "是的！我成功了！这次必须足够好了。"
 
 #. [message]: speaker=Leollyn
-#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:544
+#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:545
 msgid "Well, what do you think?"
 msgstr "那么，您觉得如何？"
 
 #. [message]: speaker=Saegwylyn
-#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:550
+#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:551
 msgid ""
 "I say no. A mage needs wisdom; this apprentice cares only for his own "
 "amusement. This one is a petty magician, not a wise sage or advisor of kings."
@@ -910,7 +910,7 @@ msgstr ""
 "非睿智的贤者，或者君王的顾问。"
 
 #. [message]: speaker=Methor
-#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:554
+#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:555
 msgid ""
 "I say yes. I admit my apprentice enjoys the spotlight more than most, but "
 "with this much magical aptitude who wouldn’t want to show off?"
@@ -919,7 +919,7 @@ msgstr ""
 "耀一番呢？"
 
 #. [message]: speaker=Methor
-#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:558
+#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:559
 msgid ""
 "I think it’s obvious this is one of the most gifted magi we’ve trained in "
 "years. The skill is innate; the wisdom will come with time."
@@ -928,27 +928,27 @@ msgstr ""
 "假以时日。"
 
 #. [message]: speaker=Leollyn
-#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:563
+#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:564
 msgid "So mine is the deciding vote. Very well, I’ve made up my mind."
 msgstr "那么我这一票是决定性的一票。很好，我已经做好决定了。"
 
 #. [message]: speaker=narrator
 #. non sequitur. The screen has faded to black, and Delfador is hearing a voice with no apparent origin. In scenario 4, this is later revealed to be the elvish seer Elende, prophesying about Delfador's future.
-#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:590
+#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:591
 msgid ""
 "<i>The Deceiver weaves the twine encircling the puppets in the court of "
 "royals.</i>"
 msgstr "<b>欺天者捻线为网，缚朝堂众傀儡于股掌。</b>"
 
 #. [message]: speaker=narrator
-#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:594
+#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:595
 msgid ""
 "<i>Fatherless prince and sovereignless king, the balance of man hangs upon "
 "this thread.</i>"
 msgstr "<b>无父之子，失邦之王，人族之衡悬于此线。</b>"
 
 #. [message]: speaker=narrator
-#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:598
+#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:599
 msgid ""
 "<i>Should force and fire brandish themselves where wisdom and pity are left "
 "wanting, this string of fate shall inexorably be sundered.</i>"
@@ -956,17 +956,17 @@ msgstr "<b>若以力与火逞威，而置智与悯于不顾，则天命之弦，
 
 #. [message]: speaker=Leollyn
 #. the screen has faded back to normal, and master Leollyn is annoyed that Delfador wasn't paying attention
-#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:611
+#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:612
 msgid "Apprentice! Are you listening? I’m trying to congratulate you!"
 msgstr "学徒！你在听吗？我正想恭喜你！"
 
 #. [message]: speaker=Delfador
-#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:615
+#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:616
 msgid "But who— what— um, yes, I must have drifted off."
 msgstr "不过，是谁—什么—嗯，对，我刚才一定是走神了。"
 
 #. [message]: speaker=Leollyn
-#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:619
+#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:620
 msgid ""
 "...as I was saying... apprentice, congratulations on your successful "
 "completion of the practical portion of your graduation exam! Now we proceed "
@@ -977,18 +977,18 @@ msgstr ""
 
 #. [message]: speaker=Delfador
 #. Delfador has just taken lethal damage
-#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:639
+#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:640
 msgid "Oh no! Master, help!"
 msgstr "不！大师，救我！"
 
 #. [message]: speaker=Methor
 #. Methor casts a spell to save Delfador
-#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:644
+#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:645
 msgid "I’ll save you!"
 msgstr "我会救你！"
 
 #. [message]: speaker=Methor
-#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:659
+#: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:660
 msgid ""
 "(sigh) Not again! I suppose you’ll have to retry the exam next year... for "
 "the sixth time."
@@ -1761,7 +1761,7 @@ msgstr ""
 #: data/campaigns/The_Deceivers_Gambit/scenarios/04_The_Sylvan_Seer.cfg:1819
 #: data/campaigns/The_Deceivers_Gambit/scenarios/07_The_Great_River.cfg:339
 #: data/campaigns/The_Deceivers_Gambit/scenarios/10_Houses_of_the_Dead.cfg:23
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:1031
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:1032
 #: data/campaigns/The_Deceivers_Gambit/scenarios/12_The_Traitor.cfg:373
 #: data/campaigns/The_Deceivers_Gambit/utils/spellcasting.cfg:1210
 #: data/campaigns/The_Deceivers_Gambit/utils/unified_characters.cfg:15
@@ -1950,7 +1950,7 @@ msgstr "击败敌方首领"
 #: data/campaigns/The_Deceivers_Gambit/scenarios/08_Ruins_of_Saurgrath.cfg:609
 #: data/campaigns/The_Deceivers_Gambit/scenarios/08_Ruins_of_Saurgrath.cfg:665
 #: data/campaigns/The_Deceivers_Gambit/scenarios/09_Omaranth.cfg:183
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:497
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:498
 #: data/campaigns/The_Deceivers_Gambit/scenarios/12_The_Traitor.cfg:438
 #: data/campaigns/The_Deceivers_Gambit/scenarios/14_Long_Live_the_Queen.cfg:498
 #: data/campaigns/The_Deceivers_Gambit/scenarios/14_Long_Live_the_Queen.cfg:863
@@ -2963,7 +2963,7 @@ msgstr "击败兽人军阀阔瓦克"
 #. [objective]: condition=lose
 #: data/campaigns/The_Deceivers_Gambit/scenarios/05_The_Deceiver.cfg:424
 #: data/campaigns/The_Deceivers_Gambit/scenarios/06_Ring_of_Swords.cfg:583
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:504
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:505
 msgid "Death of Delfador or Deoran"
 msgstr "德法多或德欧兰死亡"
 
@@ -3642,7 +3642,7 @@ msgstr "伊萨克希斯"
 #: data/campaigns/The_Deceivers_Gambit/scenarios/07_The_Great_River.cfg:102
 #: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:111
 #: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:176
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:615
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:616
 #: data/campaigns/The_Deceivers_Gambit/scenarios/13_Revelry_Revisited.cfg:107
 #: data/campaigns/The_Deceivers_Gambit/scenarios/13_Revelry_Revisited.cfg:114
 msgid "Clan Blackcrest"
@@ -4760,9 +4760,9 @@ msgstr ""
 #: data/campaigns/The_Deceivers_Gambit/scenarios/10_Houses_of_the_Dead.cfg:136
 #: data/campaigns/The_Deceivers_Gambit/scenarios/10_Houses_of_the_Dead.cfg:311
 #: data/campaigns/The_Deceivers_Gambit/scenarios/10_Houses_of_the_Dead.cfg:762
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:282
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:338
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:406
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:283
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:339
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:407
 #: data/campaigns/The_Deceivers_Gambit/scenarios/13_Revelry_Revisited.cfg:287
 #: data/campaigns/The_Deceivers_Gambit/scenarios/13_Revelry_Revisited.cfg:857
 #: data/campaigns/The_Deceivers_Gambit/scenarios/13_Revelry_Revisited.cfg:1471
@@ -4780,8 +4780,8 @@ msgstr "我是忠诚的，梅瑟。始终如此，亦将永远如此。"
 #. [event]
 #: data/campaigns/The_Deceivers_Gambit/scenarios/09_Omaranth.cfg:13
 #: data/campaigns/The_Deceivers_Gambit/scenarios/10_Houses_of_the_Dead.cfg:822
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:332
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:419
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:333
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:420
 #: data/campaigns/The_Deceivers_Gambit/utils/unified_characters.cfg:197
 msgid "Omaranth"
 msgstr "奥玛兰斯"
@@ -5736,7 +5736,7 @@ msgid "Elensefar Outskirts"
 msgstr "埃仁撒伐城郊"
 
 #. [message]: speaker=Maddock
-#: data/campaigns/The_Deceivers_Gambit/scenarios/10x_Elensefar_Outskirts.cfg:99
+#: data/campaigns/The_Deceivers_Gambit/scenarios/10x_Elensefar_Outskirts.cfg:100
 msgid ""
 "The answer is no. Garard, Elensefar has no interest in joining your little "
 "war-clique. You’ve already stirred up enough trouble; trade up the river is "
@@ -5746,7 +5746,7 @@ msgstr ""
 "沿河贸易每况愈下，地精又在我的北部边境劫掠。"
 
 #. [message]: speaker=Garard
-#: data/campaigns/The_Deceivers_Gambit/scenarios/10x_Elensefar_Outskirts.cfg:103
+#: data/campaigns/The_Deceivers_Gambit/scenarios/10x_Elensefar_Outskirts.cfg:104
 msgid ""
 "All the more reason to join forces and wipe the orcs out! Think how much "
 "territory we could command if the Northlands were fully open to human "
@@ -5756,7 +5756,7 @@ msgstr ""
 "掌控多少领土。"
 
 #. [message]: speaker=Maddock
-#: data/campaigns/The_Deceivers_Gambit/scenarios/10x_Elensefar_Outskirts.cfg:107
+#: data/campaigns/The_Deceivers_Gambit/scenarios/10x_Elensefar_Outskirts.cfg:108
 msgid ""
 "If you were <i>winning</i>, certainly, but then we wouldn’t be speaking "
 "together here, would we? You’ve never been one for sharing the spoils."
@@ -5765,32 +5765,32 @@ msgstr ""
 "吗？你从来都不是愿意分享战利品的人。"
 
 #. [message]: speaker=Maddock
-#: data/campaigns/The_Deceivers_Gambit/scenarios/10x_Elensefar_Outskirts.cfg:111
+#: data/campaigns/The_Deceivers_Gambit/scenarios/10x_Elensefar_Outskirts.cfg:112
 msgid "Now if you’ll excuse me, warmonger, I have a city to govern."
 msgstr "那么恕我失陪，好战分子，我还有一座城市要治理。"
 
 #. [message]: speaker=Garard
-#: data/campaigns/The_Deceivers_Gambit/scenarios/10x_Elensefar_Outskirts.cfg:124
+#: data/campaigns/The_Deceivers_Gambit/scenarios/10x_Elensefar_Outskirts.cfg:125
 msgid "Damn his cowardice! Still no word from Lionel?"
 msgstr "该死的懦夫！莱昂内尔还是毫无音讯？"
 
 #. [message]: speaker=Eldred
-#: data/campaigns/The_Deceivers_Gambit/scenarios/10x_Elensefar_Outskirts.cfg:128
+#: data/campaigns/The_Deceivers_Gambit/scenarios/10x_Elensefar_Outskirts.cfg:129
 msgid "(stares)"
 msgstr "（凝视）"
 
 #. [message]: speaker=Garard
-#: data/campaigns/The_Deceivers_Gambit/scenarios/10x_Elensefar_Outskirts.cfg:132
+#: data/campaigns/The_Deceivers_Gambit/scenarios/10x_Elensefar_Outskirts.cfg:133
 msgid "Speak UP, boy! I raised you to be a killer, not a coward!"
 msgstr "大声点，小子！我养大你，是要你成为杀手，而不是懦夫！"
 
 #. [message]: speaker=Eldred
-#: data/campaigns/The_Deceivers_Gambit/scenarios/10x_Elensefar_Outskirts.cfg:136
+#: data/campaigns/The_Deceivers_Gambit/scenarios/10x_Elensefar_Outskirts.cfg:137
 msgid "You hardly raised me at all..."
 msgstr "你根本就没怎么养育过我……"
 
 #. [message]: speaker=Garard
-#: data/campaigns/The_Deceivers_Gambit/scenarios/10x_Elensefar_Outskirts.cfg:140
+#: data/campaigns/The_Deceivers_Gambit/scenarios/10x_Elensefar_Outskirts.cfg:141
 msgid ""
 "Oh, confound it. Why did I let those infernal rumors convince me to send "
 "away my best general and most loyal soldiers?\n"
@@ -5806,7 +5806,7 @@ msgstr ""
 "战争——韦诺需要一位战士王子。"
 
 #. [message]: speaker=Garard
-#: data/campaigns/The_Deceivers_Gambit/scenarios/10x_Elensefar_Outskirts.cfg:146
+#: data/campaigns/The_Deceivers_Gambit/scenarios/10x_Elensefar_Outskirts.cfg:147
 msgid ""
 "Even reliable Delfador took off months ago on some wild goose chase in the "
 "Northlands. Some days it feels like the whole world is moving against me... "
@@ -5816,7 +5816,7 @@ msgstr ""
 "我觉得整个世界都在与我为敌……也许，这是未来之事的预兆。"
 
 #. [message]: speaker=Garard
-#: data/campaigns/The_Deceivers_Gambit/scenarios/10x_Elensefar_Outskirts.cfg:153
+#: data/campaigns/The_Deceivers_Gambit/scenarios/10x_Elensefar_Outskirts.cfg:154
 msgid ""
 "The coward’s option once more rears its ugly head. Negotiate, capitulate; "
 "yield the border to the butchers. Give unto the orcs their pound of flesh."
@@ -5825,7 +5825,7 @@ msgstr ""
 "人奉上他们索要的那一磅肉。"
 
 #. [message]: speaker=Garard
-#: data/campaigns/The_Deceivers_Gambit/scenarios/10x_Elensefar_Outskirts.cfg:157
+#: data/campaigns/The_Deceivers_Gambit/scenarios/10x_Elensefar_Outskirts.cfg:158
 msgid ""
 "How many would die? How many have already died to this problem of my own "
 "making? I can already feel the kings of old judging me in my failure, my "
@@ -5835,7 +5835,7 @@ msgstr ""
 "先王在审判我的失败，审判我如何挥霍了他们浴血缔造的一切……"
 
 #. [message]: speaker=Garard
-#: data/campaigns/The_Deceivers_Gambit/scenarios/10x_Elensefar_Outskirts.cfg:162
+#: data/campaigns/The_Deceivers_Gambit/scenarios/10x_Elensefar_Outskirts.cfg:163
 msgid ""
 "No. I will not go down in history as a failed king; a weakling, a coward "
 "powerless to protect his people against the savages beyond. I have chosen "
@@ -5845,7 +5845,7 @@ msgstr ""
 "族的懦夫。我已选择战争之路，定要走到它血流成河的尽头。"
 
 #. [message]: speaker=Garard
-#: data/campaigns/The_Deceivers_Gambit/scenarios/10x_Elensefar_Outskirts.cfg:167
+#: data/campaigns/The_Deceivers_Gambit/scenarios/10x_Elensefar_Outskirts.cfg:168
 msgid ""
 "Riders, summon the reserves. Empty Halstead! Empty Weldyn! I want every "
 "child old enough to walk and every elder young enough to stand!\n"
@@ -5876,14 +5876,14 @@ msgid "Chief Ghuvog"
 msgstr "酋长古沃格"
 
 #. [message]: speaker=Drakefador
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:338
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:339
 msgid ""
 "Saurians of Saurgrath! It is I, your Great One, bringing an even greater "
 "warning!"
 msgstr "索格拉斯的蜥蜴人！正是我，你们的伟大者，带来了更重大的警告！"
 
 #. [message]: speaker=Drakefador
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:342
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:343
 msgid ""
 "These orcs have, umm, conspired to betray you! You must strike first and "
 "kill them all — now hear me and obey!"
@@ -5892,7 +5892,7 @@ msgstr ""
 "令，服从我！"
 
 #. [message]: speaker=defector4
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:347
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:348
 msgid ""
 "Can it be? The Great One ssspeaksss to usss! I am not worthy! I am blessed "
 "to hear your great voice, unusssual though it may be!"
@@ -5901,7 +5901,7 @@ msgstr ""
 "分，虽然它听起来不太寻常嘶嘶！"
 
 #. [message]: speaker=defector3
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:355
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:356
 msgid ""
 "Yesss, the great fiery one has sssaved usss! If the orcsss will betray us, "
 "then we mussst ssstrike firssst!"
@@ -5910,7 +5910,7 @@ msgstr ""
 "强嘶嘶！"
 
 #. [message]: speaker=defector2
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:359
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:360
 msgid ""
 "...caution, caution, ssomething isss not right! Where are the ssseven "
 "matriarchsss? Why does the Great One ssspeak ssso nasssally?"
@@ -5919,14 +5919,14 @@ msgstr ""
 "话鼻音这么重嘶嘶？"
 
 #. [message]: speaker=defector3
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:364
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:365
 msgid ""
 "Do you not sssee her majesssty? It isss not our place to quessstion the "
 "great fiery one!"
 msgstr "你们难道没看见女王陛下吗嘶嘶？质疑伟大的烈焰者可不是咱们该做的事嘶嘶！"
 
 #. [message]: speaker=Ghuvog
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:368
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:369
 msgid ""
 "Shut it, all of you! I don’t know why any of youse care what some off-brand "
 "dragon says, but don’t forget that you lizards made a deal to fight with us "
@@ -5942,7 +5942,7 @@ msgstr ""
 "现在给我列队站好，别逼我把纪律揍进你们骨头里！"
 
 #. [message]: speaker=defector1
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:378
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:379
 msgid ""
 "You insssult usss! Worssse, you dare insssult the Great One! Curssses upon "
 "you, cursses upon you! We ssshall fight you, we mussst fight you!"
@@ -5951,12 +5951,12 @@ msgstr ""
 "我们要打你们嘶嘶，我们必须打你们嘶嘶！"
 
 #. [message]: speaker=defector3
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:386
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:387
 msgid "Yesss, we mussst fight! Fight the orcsss!"
 msgstr "是的嘶嘶，我们必须打嘶嘶！打兽人嘶嘶！"
 
 #. [message]: speaker=Ghuvog
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:390
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:391
 msgid ""
 "Oh yeah? Try me, you filthy sacks of lizard slime; I’ll teach youse your "
 "proper place! To arms, Blackcrests!!"
@@ -5965,7 +5965,7 @@ msgstr ""
 "抄家伙，黑冠！！"
 
 #. [message]: speaker=Delfador
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:462
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:463
 msgid ""
 "Wesnoth’s foes are thrown into chaos! Iliah-Malal’s illusion magic has done "
 "much harm. In my hands, perhaps it can do some good."
@@ -5974,7 +5974,7 @@ msgstr ""
 "来做些好事。"
 
 #. [message]: speaker=Delfador
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:466
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:467
 msgid ""
 "This is the great western horde — these tents have been a staging ground for "
 "every Blackcrest attack on Wesnoth since they first entered the war, so many "
@@ -5984,7 +5984,7 @@ msgstr ""
 "的集结地。"
 
 #. [message]: speaker=Delfador
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:470
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:471
 msgid ""
 "Every time I tried to lead soldiers across the river, it was these "
 "fortifications that pushed me back. ’tis a funny feeling to finally see them "
@@ -5994,14 +5994,14 @@ msgstr ""
 "真是奇妙。"
 
 #. [message]: speaker=Delfador
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:474
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:475
 msgid ""
 "But more importantly, this is where the Blackcrest war-chief commands his "
 "clan."
 msgstr "但更重要的是，黑冠的战酋长就在这里统领他的氏族。"
 
 #. [message]: speaker=Delfador
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:480
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:481
 msgid ""
 "With most of the saurians defecting, this is our chance to kill the "
 "Blackcrest chief and break their grip on the Abez once and for all. It’s all "
@@ -6011,24 +6011,24 @@ msgstr ""
 "一切都已经到了这一步！我们可以在此地此刻了结一切！"
 
 #. [message]: speaker=Delfador
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:484
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:485
 msgid ""
 "For the sake of all Wesnoth, for the sake of King Garard, we cannot fail."
 msgstr "为了整个韦诺，为了伽拉德国王，我们绝不能失败。"
 
 #. [objective]: condition=win
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:493
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:494
 msgid "Defeat Ghuvog, the Blackcrest war-chief"
 msgstr "击败黑冠氏族战酋长古沃格"
 
 #. [objective]: condition=lose
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:511
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:512
 msgid "Death of Garard"
 msgstr "伽拉德死亡"
 
 #. [message]: speaker=Delfador
 #. in this string, $companion_name is female (probably "Lynyan")
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:538
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:539
 msgid ""
 "female^Are you certain you’re prepared for this fight, $companion_name? "
 "You’re an outlaw, not a soldier, and your posse has already bled more than I "
@@ -6041,7 +6041,7 @@ msgstr ""
 
 #. [message]: speaker=Delfador
 #. in this string, $companion_name is male
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:544
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:545
 msgid ""
 "Are you certain you’re prepared for this fight, $companion_name? You’re an "
 "outlaw, not a soldier, and your posse has already bled more than I paid you "
@@ -6053,7 +6053,7 @@ msgstr ""
 "不该把它视作理所当然。"
 
 #. [message]: speaker=$companion_id
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:549
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:550
 msgid ""
 "...fighting a whole orcish army is a bit more than I signed on for, but you "
 "say this is important and I trust you. I’m ready for this if you are."
@@ -6062,7 +6062,7 @@ msgstr ""
 "相信你。只要你准备好了，我就准备好了。"
 
 #. [message]: speaker=$companion_id
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:550
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:551
 msgid ""
 "female^...fighting a whole orcish army is a bit more than I signed on for, "
 "but you say this is important and I trust you. I’m ready for this if you are."
@@ -6071,7 +6071,7 @@ msgstr ""
 "相信你。只要你准备好了，我就准备好了。"
 
 #. [message]: speaker=$companion_id
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:556
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:557
 msgid ""
 "And hey, if nothing else, at least I’ve got to admit that adventuring with "
 "you pays a lot better than skulkin’ around picking pockets."
@@ -6080,7 +6080,7 @@ msgstr ""
 "了。"
 
 #. [message]: speaker=$companion_id
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:557
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:558
 msgid ""
 "female^And hey, if nothing else, at least I’ve got to admit that adventuring "
 "with you pays a lot better than skulkin’ around picking pockets."
@@ -6089,7 +6089,7 @@ msgstr ""
 "了。"
 
 #. [message]: speaker=$companion_id
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:563
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:564
 msgid ""
 "And hey, if nothing else, at least I’ve got to admit that adventuring with "
 "you pays a lot better than runnin’ errands for some thug."
@@ -6097,7 +6097,7 @@ msgstr ""
 "而且嘿，别的不说，至少我得承认，跟你一起冒险，可比给某个暴徒跑腿赚得多多了。"
 
 #. [message]: speaker=$companion_id
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:564
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:565
 msgid ""
 "female^And hey, if nothing else, at least I’ve got to admit that adventuring "
 "with you pays a lot better than runnin’ errands for some thug."
@@ -6105,7 +6105,7 @@ msgstr ""
 "而且嘿，别的不说，至少我得承认，跟你一起冒险，可比给某个暴徒跑腿赚得多多了。"
 
 #. [message]: speaker=$companion_id
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:570
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:571
 msgid ""
 "And hey, if nothing else, at least I’ve got to admit that adventuring with "
 "you pays a lot better than castin’ cantrips for some thug."
@@ -6114,7 +6114,7 @@ msgstr ""
 "了。"
 
 #. [message]: speaker=$companion_id
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:571
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:572
 msgid ""
 "female^And hey, if nothing else, at least I’ve got to admit that adventuring "
 "with you pays a lot better than castin’ cantrips for some thug."
@@ -6123,7 +6123,7 @@ msgstr ""
 "了。"
 
 #. [message]: speaker=$companion_id
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:577
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:578
 msgid ""
 "And hey, if nothing else, at least I’ve got to admit that adventuring with "
 "you pays a lot better than muckin’ around in swamps all night."
@@ -6132,7 +6132,7 @@ msgstr ""
 "多了。"
 
 #. [message]: speaker=$companion_id
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:578
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:579
 msgid ""
 "female^And hey, if nothing else, at least I’ve got to admit that adventuring "
 "with you pays a lot better than muckin’ around in swamps all night."
@@ -6141,7 +6141,7 @@ msgstr ""
 "多了。"
 
 #. [message]: speaker=narrator
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:591
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:592
 msgid ""
 "Welcome to the Ford of Abez\n"
 "South: Tath\n"
@@ -6152,7 +6152,7 @@ msgstr ""
 "北：<span strikethrough='true'> 矮人之门 </span>"
 
 #. [message]: speaker=$unit.id
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:609
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:610
 msgid ""
 "I sssurrender, I sssurrender! Chief Ghuvog is the true Great One; my "
 "allegiance isss only to you, great chief! Pleassse, ssspare me and my kin!"
@@ -6161,42 +6161,42 @@ msgstr ""
 "酋长！求您饶了我和我的族人嘶嘶！"
 
 #. [message]: speaker=Ghuvog
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:619
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:620
 msgid "Now that’s more like it! Fall into line and get ready to fight."
 msgstr "这才像话！列好队，准备开打。"
 
 #. [message]: speaker=$unit.id
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:633
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:634
 msgid "You betray the Great One... the stars shall bring your doom..."
 msgstr "你背叛了伟大者……星辰必将降下你的末日……"
 
 #. [message]: speaker=Ghuvog
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:646
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:647
 msgid ""
 "Graahh!! Get out of here, you stinking pink-skins! Now is not a good time!"
 msgstr "嘎啊啊！！滚开，你们这帮臭烘烘的粉皮佬！现在不是时候！"
 
 #. [message]: speaker=Ghuvog
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:659
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:660
 msgid ""
 "Hey, lay off my Shamans! Do you have any idea how hard it is to find those!?"
 msgstr "嘿，别碰老子的萨满！你知道找这帮家伙有多难吗！？"
 
 #. [message]: speaker=Ghuvog
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:671
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:672
 msgid "Out of my face, worms!"
 msgstr "滚开，蛆虫！"
 
 #. [message]: speaker=Garard
 #. yes yes, Delfador probably hasn't attacked any orcs by now (and he might not be using fire). But it's a cool line.
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:736
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:737
 msgid ""
 "Ah-ha! I’d recognize that smell of burning orc-flesh anywhere – Delfador has "
 "returned!"
 msgstr "啊哈！这股烧焦兽人肉的气味，我在哪儿都认得出来——德法多回来了！"
 
 #. [message]: speaker=Garard
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:745
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:746
 msgid ""
 "This is the chance I’ve been waiting for; my golden, desperate opportunity "
 "to crush the orcs now and forever! Once more unto the breach – captain, "
@@ -6206,18 +6206,18 @@ msgstr ""
 "搏！再度冲向突破口——队长，替我撕开敌军阵线！"
 
 #. [message]: speaker=Deoran
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:819
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:820
 msgid "You heard the king; form up, and prepare to storm the front!"
 msgstr "你们都听见国王的话了；列队，准备强攻前线！"
 
 #. [object]
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:914
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:915
 msgid ""
 "Deoran has rejoined Delfador’s party, and you have gained 100 extra gold!"
 msgstr "德欧兰已重新加入德法多的队伍，你额外获得了 100 金币！"
 
 #. [object]
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:916
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:917
 msgid ""
 "For the remainder of this campaign, Deoran is a leader — he can recruit "
 "fresh royal soldiers (Spearmen, Bowmen, etc.) while standing on his keep."
@@ -6226,14 +6226,14 @@ msgstr ""
 "募新的皇家士兵（矛兵、弓手等）。"
 
 #. [message]: speaker=Garard
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:945
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:946
 msgid ""
 "For Wesnoth! For victory! By battle and blood, for fury and flame, and the "
 "triumph of my people!"
 msgstr "为了韦诺！为了胜利！凭战斗与鲜血，为了怒火与烈焰，为了我子民的凯旋！"
 
 #. [message]: speaker=Ghuvog
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:963
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:964
 msgid ""
 "All right, all right, I know when I’m beat! Let’s not be hasty, there’s no "
 "need for more death and violence. <span size='x-small'>Against me, anyhow. "
@@ -6243,7 +6243,7 @@ msgstr ""
 "size='x-small'>至少别冲我来就是了。恶心的粉皮崽子。</span>"
 
 #. [message]: speaker=Garard
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:974
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:975
 msgid ""
 "Watch your tongue, vermin! I am no ’whelp’, but King Garard of Wesnoth, "
 "second of his name!\n"
@@ -6258,7 +6258,7 @@ msgstr ""
 "些兽人，将在我们的剑下如镰刀前的麦子般倒下！"
 
 #. [message]: speaker=Garard
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:980
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:981
 msgid ""
 "...but I am no fool. Wesnoth is tired of war, and your lord Garard is "
 "nothing if not merciful. I will spare your life and the life of your "
@@ -6275,7 +6275,7 @@ msgstr ""
 "集起来。你们要离开这片土地，只要我一息尚存，就永远不得返回，违者处死！"
 
 #. [message]: speaker=Ghuvog
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:986
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:987
 msgid ""
 "Yeah yeah yeah, whatever you say. We was just leaving; isn’t that right, "
 "boys? <span size='x-small'>Nasty filthy pink-skins.</span>"
@@ -6284,14 +6284,14 @@ msgstr ""
 "心的粉皮鬼。</span>"
 
 #. [message]: speaker=Delfador
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:1003
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:1004
 msgid ""
 "After all this time... Wesnoth is finally at peace. It is as if a veil of "
 "shadows has been lifted from upon my eyes!"
 msgstr "过了这么久……韦诺终于迎来了和平。仿佛蒙住我双眼的阴影之幕终于被揭去了！"
 
 #. [message]: speaker=Garard
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:1007
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:1008
 msgid ""
 "Delfador, you rascal, you’ve truly outdone yourself this time. They tell me "
 "how you turned the saurians against the orcs, sowed chaos from behind; truly "
@@ -6301,14 +6301,14 @@ msgstr ""
 "人，从敌后播撒混乱；真是不可思议！"
 
 #. [message]: speaker=Garard
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:1011
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:1012
 msgid ""
 "Delfador the “Great One”, hah! Now that’s the stuff legends are made of. So "
 "legendary, in fact..."
 msgstr "德法多“大师”，哈！这才叫传奇的素材。事实上，简直太传奇了……"
 
 #. [message]: speaker=Garard
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:1021
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:1022
 msgid ""
 "“The Great” you were called by the enemy, and “The Great” you shall be "
 "called until the end of your days. Kneel, Delfador, war-mage of Wesnoth. And "
@@ -6318,7 +6318,7 @@ msgstr ""
 "战法师。然后平身，“德法多大师”，王室高级顾问！"
 
 #. [message]: speaker=Garard
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:1039
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:1040
 msgid ""
 "Now come, let us celebrate my— our— ...all right, <i><b>your</b></i> "
 "success! Victory! Victory! Victory by the name of Delfador!!"
@@ -6327,17 +6327,17 @@ msgstr ""
 "德法多之名的胜利！！"
 
 #. [message]: speaker=Delfador
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:1066
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:1067
 msgid "Huh."
 msgstr "哈。"
 
 #. [message]: speaker=$companion_id
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:1071
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:1072
 msgid "Whaddid you say, boss?"
 msgstr "你说啥，老大？"
 
 #. [message]: speaker=Delfador
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:1075
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:1076
 msgid ""
 "Oh, nothing. I feel like something bad normally happens if we take this long "
 "to finish a battle, but right now everything seems fine."
@@ -6346,7 +6346,7 @@ msgstr ""
 "眼下看起来一切正常。"
 
 #. [message]: speaker=Delfador
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:1079
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:1080
 msgid ""
 "We’re <i>definitely not</i> missing out on significant events happening "
 "elsewhere... events that we really should have been present for..."
@@ -6364,39 +6364,39 @@ msgid "Moreth"
 msgstr "莫雷斯"
 
 #. [message]: speaker=Deoran
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:124
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:125
 msgid "Three cheers for Delfador, hero of the Abez!"
 msgstr "为德法多，雅碧滩的英雄，三呼万岁！"
 
 #. [message]: speaker=Garard
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:128
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:129
 msgid "Three cheers— three cheers for Delfador the Great! Hurrah!"
 msgstr "三呼万岁——为德法多大师三呼万岁！万岁！"
 
 #. [message]
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:134
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:135
 msgid "Hurrah for Delfador!"
 msgstr "德法多万岁！"
 
 #. [message]
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:141
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:142
 msgid "Hooray for Delfador!"
 msgstr "为德法多喝彩！"
 
 #. [message]
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:148
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:149
 msgid "Hurrah for Del— *hic* Delfador!"
 msgstr "为德——*嗝*——德法多欢呼！"
 
 #. [message]: speaker=Garard
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:157
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:158
 msgid ""
 "Oh ho, someone fetch me more wine! The night’s still young; I’m ready for a "
 "proper CELEBRATION!!"
 msgstr "哦嚯，谁去给我再拿些酒来！长夜未央；我准备好来一场像样的庆典了！！"
 
 #. [message]: speaker=Delfador
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:161
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:162
 msgid ""
 "I started as an inglorious apprentice, without even a name to call my own. "
 "And now I have saved Wesnoth from war, and in the process become the king’s "
@@ -6406,12 +6406,12 @@ msgstr ""
 "火，也由此成为国王最信任的顾问！说真的，这远超我平生所望。"
 
 #. [message]: speaker=Delfador
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:165
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:166
 msgid "I’m giddy with joy... or perhaps ’tis also the wine, heh."
 msgstr "我高兴得有些飘飘然……或许这也多亏了这酒，嘿嘿。"
 
 #. [message]: speaker=Deoran
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:169
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:170
 msgid ""
 "My friend, you deserve it. Without their saurian allies Clan Blackcrest is "
 "on the run, and Clan Whitefang is falling back out of the eastern hills."
@@ -6420,7 +6420,7 @@ msgstr ""
 "陵撤退。"
 
 #. [message]: speaker=Deoran
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:173
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:174
 msgid ""
 "At long last lift the shadows of war; the realm is finally at peace. "
 "Perchance the coming days will bring laughter to the streets of Weldyn once "
@@ -6428,24 +6428,24 @@ msgid ""
 msgstr "战争阴霾终于消散；王国终归安宁。或许来日，维尔帝的街头将再次回荡笑声。"
 
 #. [message]: speaker=Delfador
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:177
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:178
 msgid "For the first time in a long time, all is finally well with the world."
 msgstr "许久以来第一次，世间终于一切安好。"
 
 #. [message]: speaker=Delfador
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:223
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:224
 msgid "(<i>Yawn</i>)"
 msgstr "（<b>哈欠</b>）"
 
 #. [message]: speaker=Delfador
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:227
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:228
 msgid ""
 "Ugh, what a headache. I shouldn’t have drunk so much... now nature calls."
 msgstr "呃，头好痛。我不该喝那么多……现在得去方便一下了。"
 
 #. [message]: speaker=Delfador
 #. Delfador's woken up in the middle of the night to go use the latrines
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:243
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:244
 msgid ""
 "Disgusting. Alduin really needs to invent a spell for cleaning latrines.\n"
 "\n"
@@ -6457,12 +6457,12 @@ msgstr ""
 "或许身为高级顾问，我终于能找人研究这个了……（<b>哈欠</b>）"
 
 #. [message]: speaker=Delfador
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:265
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:266
 msgid "Oh!"
 msgstr "哦！"
 
 #. [message]: speaker=Delfador
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:269
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:270
 msgid ""
 "You have startled me, Your Majesty. The darkest hour of night is hardly a "
 "queenly time to be about — should you not be asleep with Garard? ’tis not "
@@ -6472,12 +6472,12 @@ msgstr ""
 "该和伽拉德一同安寝吗？韦诺打赢一场仗可不是天天都有的事。"
 
 #. [message]: speaker=Asheviere
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:274
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:275
 msgid "Hello Delfador — or should I say, “Delfador the Great.”"
 msgstr "你好啊，德法多——或者我该说，“德法多大师”。"
 
 #. [message]: speaker=Asheviere
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:278
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:279
 msgid ""
 "Such pleasure to once more speak with my husband’s famous right hand. I "
 "never did properly thank you for returning me back to him, all those years "
@@ -6487,7 +6487,7 @@ msgstr ""
 "边，我却始终未能好好向您道谢。"
 
 #. [message]: speaker=Asheviere
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:286
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:287
 msgid ""
 "You’re a powerful man, a <i>dangerous</i> man, Delfador. I pity the fool who "
 "finds themselves on the wrong end of your staff... yet I oft pity even more "
@@ -6497,18 +6497,18 @@ msgstr ""
 "杖前的人……但我更常怜悯的，是那在法杖背后掌权、被战争琐细耗尽心神的愚人。"
 
 #. [message]: speaker=Delfador
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:291
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:292
 msgid "Err... I’m not sure I follow, Your Highness—"
 msgstr "呃……殿下，我不太明白您的意思——"
 
 #. [message]: speaker=Garard
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:304
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:305
 msgid ""
 "What’s going on here? Careful, Delfador — don’t believe a word she says."
 msgstr "这里出了什么事？当心，德法多——她的话一个字都别信。"
 
 #. [message]: speaker=Garard
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:308
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:309
 msgid ""
 "Woman, are you not satisfied with my son; you must have my wizard too!? Away "
 "with you, wench, and save your lacquered tongue for another day!"
@@ -6517,13 +6517,13 @@ msgstr ""
 "那套花言巧语，改日再使吧！"
 
 #. [message]: speaker=Delfador
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:312
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:313
 msgid ""
 "Peace, peace! Wesnoth stands triumphant; there’s no need for quarreling!"
 msgstr "息怒，息怒！韦诺已然凯旋，何必争吵！"
 
 #. [message]: speaker=Asheviere
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:316
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:317
 msgid ""
 "It’s quite all right, Delfador; I take no offense at my husband’s cruel "
 "words. Far be it from me to interfere in military matters — the king and his "
@@ -6533,7 +6533,7 @@ msgstr ""
 "位新顾问无疑有许多事要谈。我这就体面地告退了。"
 
 #. [message]: speaker=Delfador
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:329
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:330
 msgid ""
 "That seemed a little extreme, m’lord! Surely a little politeness would not "
 "go amiss, especially with regards to your own blood! I’ve heard nothing but "
@@ -6543,14 +6543,14 @@ msgstr ""
 "大多数人提起王后时，我听到的全是赞美。"
 
 #. [message]: speaker=Garard
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:333
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:334
 msgid ""
 "They don’t know her. You don’t know her. All is not well with my family, "
 "Delfador."
 msgstr "他们不了解她。你也不了解她。我的家庭并不安宁，德法多。"
 
 #. [message]: speaker=Garard
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:342
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:343
 msgid ""
 "My ancestors — the first king and the first queen — led the entire race of "
 "men across the ocean to found Wesnoth. Those two understood each other. They "
@@ -6562,7 +6562,7 @@ msgstr ""
 "好儿子。"
 
 #. [message]: speaker=Garard
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:346
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:347
 msgid ""
 "And what of I? This ruinous war, just to satisfy my own ambition? All was "
 "nearly lost. Without your magic, all might have been. I’ve made so many "
@@ -6572,7 +6572,7 @@ msgstr ""
 "有你的魔法，或许早已无可挽回。我犯了太多错误，我的朋友。"
 
 #. [message]: speaker=Delfador
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:354
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:355
 msgid ""
 "No man is without flaws, Your Highness. Certainly not you and I. But I’ve "
 "followed you through thick and thin, and together we have always emerged "
@@ -6582,13 +6582,13 @@ msgstr ""
 "能一同凯旋。"
 
 #. [message]: speaker=Eldred
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:383
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:384
 #: data/campaigns/The_Deceivers_Gambit/scenarios/13_Revelry_Revisited.cfg:336
 msgid "Father."
 msgstr "父亲。"
 
 #. [message]: speaker=Garard
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:388
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:389
 msgid ""
 "Boy? This is a pleasant surprise; I thought you were with your uncle, "
 "guarding Fort Garard. Come to celebrate the war’s end with us, did you? It "
@@ -6598,7 +6598,7 @@ msgstr ""
 "起庆祝战争结束的吗？很高兴再次见到你。"
 
 #. [message]: speaker=Garard
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:394
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:395
 msgid ""
 "Hold on, what’s the matter with— you’re <b><i>injured</i></b>!? What "
 "happened! Where’s that useless Methor when you need him?!"
@@ -6607,18 +6607,18 @@ msgstr ""
 "要他的时候跑哪去了？！"
 
 #. [message]: speaker=Eldred
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:402
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:403
 msgid "It’s about your—"
 msgstr "是关于您的——"
 
 #. [message]: speaker=Eldred
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:410
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:411
 msgid "...Father, it’s Uncle. Prince Arand."
 msgstr "……父亲，是叔父。阿兰德亲王。"
 
 #. [message]: speaker=Eldred
 #. Eldred doesn’t show a lot of emotion here. He's lying, and not very good at it
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:416
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:417
 msgid ""
 "He’s found the Sceptre of Fire. He declared his claim to the throne, and "
 "seized control of Fort Garard. My bodyguards and I tried to stop him, but we "
@@ -6628,28 +6628,28 @@ msgstr ""
 "的护卫试图阻止他，可我们连靠近都做不到。我好不容易才活着逃出来。"
 
 #. [message]: speaker=Eldred
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:420
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:421
 msgid "Arand tried to kill me, Father. He’s coming for you next."
 msgstr "阿兰德试图杀我，父亲。他下一个就轮到您了。"
 
 #. [message]: speaker=Eldred
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:426
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:427
 msgid "Garard—?"
 msgstr "伽拉德——？"
 
 #. [message]: speaker=Garard
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:430
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:431
 msgid "WHAT!?"
 msgstr "什么！？"
 
 #. [message]: speaker=Garard
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:440
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:441
 msgid ""
 "That TREASONOUS son-of-a, son-of— I knew something felt suspicious lately."
 msgstr "那个叛国的狗娘养的，狗娘养——我最近就觉得有些不对劲。"
 
 #. [message]: speaker=Garard
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:444
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:445
 msgid ""
 "It all makes sense now. Arand is my spymaster — of course the spies told me "
 "nothing. And Arand warned me that others were searching for the Sceptre... "
@@ -6660,14 +6660,14 @@ msgstr ""
 "军！"
 
 #. [message]: speaker=Garard
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:449
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:450
 msgid ""
 "How DARE he threaten me? How dare he lay a FINGER on my son? I’ll see him "
 "hang for this."
 msgstr "他竟敢威胁我？他竟敢动我儿子一根手指？我一定要让他为此上绞架。"
 
 #. [message]: speaker=Garard
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:453
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:454
 msgid ""
 "Delfador, take command of the cavalry; my personal royal cavalry — they’re "
 "the only ones I still trust. Ride to Fort Garard and burn it to the ground!"
@@ -6676,7 +6676,7 @@ msgstr ""
 "往伽拉德要塞，把它烧成灰烬！"
 
 #. [message]: speaker=Garard
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:457
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:458
 msgid ""
 "I want every one of those traitors dead! Return with Arand’s head— his HEAD! "
 "Or don’t return at all. Do you understand!?"
@@ -6685,19 +6685,19 @@ msgstr ""
 "吗！？"
 
 #. [message]: speaker=Delfador
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:461
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:462
 msgid "Yes, Your Majesty!"
 msgstr "遵命，陛下！"
 
 #. [message]: speaker=Deoran
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:477
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:478
 msgid ""
 "Delfador, I couldn’t help but overhear. Prince Arand, the king’s brother?? "
 "That can’t be."
 msgstr "德法多，我无意中听到了。阿兰德亲王，国王的兄弟？？这不可能。"
 
 #. [message]: speaker=Delfador
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:481
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:482
 msgid ""
 "The young Prince Eldred’s wounds are clear as day, Deoran. Will you ride "
 "with us? Every moment we delay is another chance for Arand to rally more "
@@ -6707,7 +6707,7 @@ msgstr ""
 "德就多一分机会召集更多叛军追随他。"
 
 #. [message]: speaker=Deoran
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:485
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:486
 msgid ""
 "But a sentence of death, without even trial? Arand is thoughtful and quiet, "
 "and not known to be ambitious."
@@ -6716,7 +6716,7 @@ msgstr ""
 
 #. [message]: speaker=Deoran
 #. this mirrors Methor's request to Lionel in S10x
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:490
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:491
 msgid ""
 "The king has commanded his death, yes. But you are the one sent to carry it "
 "out. You don’t... <b><i>have</i></b> to go, you know. At least not so "
@@ -6726,7 +6726,7 @@ msgstr ""
 "至少不必这么仓促。"
 
 #. [message]: speaker=Deoran
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:494
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:495
 msgid ""
 "Refuse Garard’s order. Hold back, dispatch scouts, and gather more "
 "information before committing so much of the army to this attack. Wesnoth "
@@ -6736,7 +6736,7 @@ msgstr ""
 "更多情报。韦诺几乎经不起一场内战，更不用说在刚同兽人交战之后这么快又打一场！"
 
 #. [message]: speaker=Delfador
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:498
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:499
 msgid ""
 "Are you mad?! It’s neither your place nor mine to second-guess His Majesty. "
 "Especially not now, when he needs loyalty more than ever."
@@ -6745,12 +6745,12 @@ msgstr ""
 "任何时候都更需要忠诚的时候。"
 
 #. [message]: speaker=Deoran
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:502
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:503
 msgid "Delfador, I really worry—"
 msgstr "德法多，我真的很担心——"
 
 #. [message]: speaker=Delfador
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:506
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:507
 msgid ""
 "And... besides, I’ve lived half my life fighting alongside the king, "
 "fighting to gain his favor. Today I’m “The Great”, but I didn’t even have a "
@@ -6760,19 +6760,19 @@ msgstr ""
 "可在我初次踏上战场之前，我甚至连名字都没有。"
 
 #. [message]: speaker=Delfador
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:510
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:511
 msgid "Without that, who am I? I don’t want to end up exiled, like you were..."
 msgstr "没了这些，我又是谁？我不想最后落得被流放的下场，像你当年那样……"
 
 #. [unit]: type=Knight, id=Kaylan
 #. [event]: id=Kaylan
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:523
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:524
 #: data/campaigns/The_Deceivers_Gambit/scenarios/12_The_Traitor.cfg:408
 msgid "Sir Kaylan"
 msgstr "凯兰爵士"
 
 #. [message]: speaker=Delfador
-#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:542
+#: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:543
 msgid "Royal cavalry, form up on me! We go at once!"
 msgstr "皇家骑兵，到我身边列队！立刻出发！"
 

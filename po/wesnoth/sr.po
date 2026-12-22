@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: wesnoth\n"
 "Report-Msgid-Bugs-To: https://bugs.wesnoth.org/\n"
-"POT-Creation-Date: 2026-11-19 18:47-0600\n"
+"POT-Creation-Date: 2026-12-21 23:46-0600\n"
 "PO-Revision-Date: 2026-12-19 00:40+0000\n"
 "Last-Translator: Вуја <Byja@protonmail.com>\n"
 "Language-Team: Serbian\n"
@@ -285,7 +285,7 @@ msgstr "олујни трозубац"
 
 #. [objectives]
 #. [lua]: generate_objectives
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/15_A_New_Land.cfg:236
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/15_A_New_Land.cfg:237
 #: data/lua/wml/objectives.lua:38
 msgid "Gold carryover:"
 msgstr "Пренос злата:"
@@ -293,7 +293,7 @@ msgstr "Пренос злата:"
 #. #-#-#-#-#  wesnoth.wml.pot (PACKAGE VERSION)  #-#-#-#-#
 #. [note]
 #. [lua]: generate_objectives
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/15_A_New_Land.cfg:248
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/15_A_New_Land.cfg:249
 #: data/lua/wml/objectives.lua:39 src/map_command_handler.hpp:390
 msgid "Notes:"
 msgstr "Напомене:"
@@ -646,54 +646,54 @@ msgid "Serbian Translation"
 msgstr "Превод на српски"
 
 #. [about]
-#: data/core/about_i18n.cfg:1704
+#: data/core/about_i18n.cfg:1708
 msgid "Slovak Translation"
 msgstr "Превод на словачки"
 
 #. [about]
-#: data/core/about_i18n.cfg:1739
+#: data/core/about_i18n.cfg:1743
 msgid "Slovenian Translation"
 msgstr "Превод на словеначки"
 
 #. [about]
-#: data/core/about_i18n.cfg:1755
+#: data/core/about_i18n.cfg:1759
 msgid "Spanish Translation"
 msgstr "Превод на шпански"
 
 #. [about]
-#: data/core/about_i18n.cfg:1849
+#: data/core/about_i18n.cfg:1853
 msgid "Swedish Translation"
 msgstr "Превод на шведски"
 
 #. [about]
-#: data/core/about_i18n.cfg:1894
+#: data/core/about_i18n.cfg:1898
 msgid "Turkish Translation"
 msgstr "Превод на турски"
 
 #. [about]
-#: data/core/about_i18n.cfg:1919
+#: data/core/about_i18n.cfg:1923
 msgid "Ukrainian Translation"
 msgstr "Превод на украјински"
 
 # well-spelled: јужнокаталонски
 #. [about]
-#: data/core/about_i18n.cfg:1953
+#: data/core/about_i18n.cfg:1957
 msgid "Valencian (southern Catalan) Translation"
 msgstr "Превод на валенсијски (јужни каталонски)"
 
 #. [about]
-#: data/core/about_i18n.cfg:1966
+#: data/core/about_i18n.cfg:1970
 msgid "Vietnamese Translation"
 msgstr "Превод на вијетнамски"
 
 #. [about]
-#: data/core/about_i18n.cfg:1985
+#: data/core/about_i18n.cfg:1989
 msgid "Welsh Translation"
 msgstr "Превод на велшки"
 
 #. [about]
 #. Real Acadèmia de Cultura Valenciana
-#: data/core/about_i18n.cfg:1994
+#: data/core/about_i18n.cfg:1998
 msgid "RACV’s Translation"
 msgstr "Превод Краљевске академије валенсијске културе (RACV)"
 
@@ -3064,7 +3064,7 @@ msgstr "Путујући свирачи"
 
 #. [music]
 #. [time]: id=underground_noweather
-#: data/core/macros/sound-utils.cfg:336 data/internal/Weather/_main.cfg:300
+#: data/core/macros/sound-utils.cfg:336 data/internal/Weather/_main.cfg:384
 msgid "Underground"
 msgstr "Под земљом"
 
@@ -3704,57 +3704,60 @@ msgid "Screenshot"
 msgstr "Снимак екрана"
 
 #. [fonts]
-#: data/hardwired/fonts.cfg:18
+#. This is a font family name Wesnoth uses to render text, not text to translate. Leave it unchanged for Latin, Greek and Cyrillic character sets; add a suitable GPL-compatible font to fonts/ and use that font name here instead for scripts not covered by this font.
+#: data/hardwired/fonts.cfg:19
 msgid "Lato"
 msgstr "Lato"
 
 #. [fonts]
-#: data/hardwired/fonts.cfg:19
+#. This is a font family name Wesnoth uses to render monospace text, not text to translate. DejaVu Sans Mono covers Latin, Greek, Cyrillic, Armenian, Georgian and Arabic; add a suitable GPL-compatible font to fonts/ and use that font name here instead for scripts not covered by this font.
+#: data/hardwired/fonts.cfg:21
 msgid "DejaVu Sans Mono"
 msgstr "DejaVu Sans Mono"
 
 #. [fonts]
-#: data/hardwired/fonts.cfg:20
+#. This is a font family name Wesnoth uses to render calligraphic text, not text to translate. WesScript was derived from Oldania (a Gothic-style font) and covers only Western European Latin (no Greek or Cyrillic, and no letters commonly used in Eastern European languages); add a suitable GPL-compatible font to fonts/ and use that font name here instead for scripts not covered by this font.
+#: data/hardwired/fonts.cfg:23
 msgid "WesScript"
 msgstr "WesScript"
 
 #. [time]: id=dawn_noweather
-#: data/internal/Weather/_main.cfg:221
+#: data/internal/Weather/_main.cfg:305
 msgid "Dawn"
 msgstr "Зора"
 
 #. [time]: id=morning_noweather
-#: data/internal/Weather/_main.cfg:232
+#: data/internal/Weather/_main.cfg:316
 msgid "Morning"
 msgstr "Јутро"
 
 #. [time]: id=midday_noweather
-#: data/internal/Weather/_main.cfg:240
+#: data/internal/Weather/_main.cfg:324
 msgid "Midday"
 msgstr "Подне"
 
 #. [time]: id=afternoon_noweather
-#: data/internal/Weather/_main.cfg:248
+#: data/internal/Weather/_main.cfg:332
 msgid "Afternoon"
 msgstr "Поподне"
 
 #. [time]: id=dusk_noweather
-#: data/internal/Weather/_main.cfg:256
+#: data/internal/Weather/_main.cfg:340
 msgid "Dusk"
 msgstr "Сумрак"
 
 #. [time]: id=first_watch_noweather
-#: data/internal/Weather/_main.cfg:267
+#: data/internal/Weather/_main.cfg:351
 msgid "First Watch"
 msgstr "Прва стража"
 
 #. [time]: id=midnight_noweather
-#: data/internal/Weather/_main.cfg:278
+#: data/internal/Weather/_main.cfg:362
 msgid "Midnight"
 msgstr "Поноћ"
 
 #. [time]: id=second_watch_noweather
-#: data/internal/Weather/_main.cfg:289
+#: data/internal/Weather/_main.cfg:373
 msgid "Second Watch"
 msgstr "Друга стража"
 
@@ -5700,15 +5703,15 @@ msgid ""
 "Could not find add-ons matching the ids $addon_ids on the add-on server."
 msgstr "На серверу додатака не могу да нађем додатке са ИД-овима $addon_ids|."
 
-#: src/addon/validation.cpp:392
+#: src/addon/validation.cpp:393
 msgid "Success."
 msgstr "Успешно."
 
-#: src/addon/validation.cpp:396
+#: src/addon/validation.cpp:397
 msgid "Incorrect add-on passphrase."
 msgstr "Погрешна лозинка додатка."
 
-#: src/addon/validation.cpp:400
+#: src/addon/validation.cpp:401
 msgid ""
 "Forum authentication was requested for a user that is not registered on the "
 "forums."
@@ -5716,31 +5719,31 @@ msgstr ""
 "Затражена је провера преко форума за корисника који није регистрован на "
 "форумима."
 
-#: src/addon/validation.cpp:404
+#: src/addon/validation.cpp:405
 msgid "Upload denied. Please contact the server administration for assistance."
 msgstr "Отпремање је одбијено. Обрати се администратору сервера за помоћ."
 
-#: src/addon/validation.cpp:408
+#: src/addon/validation.cpp:409
 msgid "Attempted to upload an update pack for a non-existent add-on."
 msgstr "Покушано је отпремање пакета ажурирања за додатак који не постоји."
 
-#: src/addon/validation.cpp:417
+#: src/addon/validation.cpp:418
 msgid "No add-on data was supplied by the client."
 msgstr "Клијент није доставио податке о додатку."
 
-#: src/addon/validation.cpp:421
+#: src/addon/validation.cpp:422
 msgid "Invalid upload pack."
 msgstr "Неисправан пакет за отпремање."
 
-#: src/addon/validation.cpp:425
+#: src/addon/validation.cpp:426
 msgid "Invalid add-on name."
 msgstr "Неисправно име додатка."
 
-#: src/addon/validation.cpp:429
+#: src/addon/validation.cpp:430
 msgid "Formatting character in add-on name."
 msgstr "Име додатка садржи знак за обликовање текста."
 
-#: src/addon/validation.cpp:433
+#: src/addon/validation.cpp:434
 msgid ""
 "The add-on contains files or directories with illegal names.\n"
 "\n"
@@ -5762,7 +5765,7 @@ msgstr ""
 "Осим тога, имена не смеју да буду дужа од 255 знакова, да садрже „..“ ни да "
 "се завршавају тачком."
 
-#: src/addon/validation.cpp:443
+#: src/addon/validation.cpp:444
 msgid ""
 "The add-on contains files or directories with case conflicts.\n"
 "\n"
@@ -5774,90 +5777,90 @@ msgstr ""
 "\n"
 "Имена у истом директоријуму не смеју да се разликују само по величини слова."
 
-#: src/addon/validation.cpp:449
+#: src/addon/validation.cpp:450
 msgid "The add-on name contains an invalid UTF-8 sequence."
 msgstr "Име додатка садржи неисправан UTF-8 низ."
 
-#: src/addon/validation.cpp:458
+#: src/addon/validation.cpp:459
 msgid "No add-on title specified."
 msgstr "Додатак нема наслов."
 
-#: src/addon/validation.cpp:462
+#: src/addon/validation.cpp:463
 msgid "No add-on author/maintainer name specified."
 msgstr "Додатак нема аутора ни одржаваоца."
 
-#: src/addon/validation.cpp:466
+#: src/addon/validation.cpp:467
 msgid "No add-on version specified."
 msgstr "Додатак нема верзију."
 
-#: src/addon/validation.cpp:470
+#: src/addon/validation.cpp:471
 msgid "No add-on description specified."
 msgstr "Додатак нема опис."
 
-#: src/addon/validation.cpp:474
+#: src/addon/validation.cpp:475
 msgid "No add-on author/maintainer email specified."
 msgstr "Додатак нема адресу е-поште аутора ни одржаваоца."
 
-#: src/addon/validation.cpp:478
+#: src/addon/validation.cpp:479
 msgid "Missing passphrase."
 msgstr "Недостаје лозинка."
 
-#: src/addon/validation.cpp:482
+#: src/addon/validation.cpp:483
 msgid "Formatting character in add-on title."
 msgstr "Наслов додатка садржи знак за обликовање текста."
 
-#: src/addon/validation.cpp:486
+#: src/addon/validation.cpp:487
 msgid "Invalid or unspecified add-on type."
 msgstr "Врста додатка је неисправна или није задата."
 
-#: src/addon/validation.cpp:490
+#: src/addon/validation.cpp:491
 msgid "Version number not greater than the latest uploaded version."
 msgstr "Број верзије није већи од последње отпремљене верзије."
 
-#: src/addon/validation.cpp:494
+#: src/addon/validation.cpp:495
 msgid "Feedback topic id is not a number."
 msgstr "ИД теме за утиске није број."
 
-#: src/addon/validation.cpp:498
+#: src/addon/validation.cpp:499
 msgid "Feedback topic does not exist."
 msgstr "Тема за утиске не постоји."
 
-#: src/addon/validation.cpp:502
+#: src/addon/validation.cpp:503
 msgid "The add-on publish information contains an invalid UTF-8 sequence."
 msgstr "Подаци за објаву додатка садрже неисправан UTF-8 низ."
 
-#: src/addon/validation.cpp:506
+#: src/addon/validation.cpp:507
 msgid ""
 "The add-on’s forum_auth attribute does not match what was previously "
 "uploaded."
 msgstr "Кључ ‚forum_auth‘ у додатку не одговара оном који је раније отпремљен."
 
-#: src/addon/validation.cpp:510
+#: src/addon/validation.cpp:511
 msgid "The add-on’s icon’s file size is too large."
 msgstr "Датотека иконе додатка је превелика."
 
-#: src/addon/validation.cpp:519
+#: src/addon/validation.cpp:520
 msgid "Unspecified server error."
 msgstr "Непозната грешка сервера."
 
-#: src/addon/validation.cpp:523
+#: src/addon/validation.cpp:524
 msgid "Server is in read-only mode."
 msgstr "Сервер је у режиму само за читање."
 
-#: src/addon/validation.cpp:527
+#: src/addon/validation.cpp:528
 msgid "Corrupted server add-ons list."
 msgstr "Оштећен списак додатака на серверу."
 
-#: src/addon/validation.cpp:531
+#: src/addon/validation.cpp:532
 msgid "Empty add-on version list on the server."
 msgstr "Списак верзија додатка на серверу је празан."
 
-#: src/addon/validation.cpp:535
+#: src/addon/validation.cpp:536
 msgid ""
 "This server does not support using the forum_auth attribute in your pbl."
 msgstr "Овај сервер не подржава кључ ‚forum_auth‘ у твојој .pbl датотеци."
 
-#: src/addon/validation.cpp:545
+#: src/addon/validation.cpp:546
 msgid "Unspecified validation failure."
 msgstr "Непозната грешка при провери."
 
@@ -5907,7 +5910,7 @@ msgid "(A) — admin command"
 msgstr "(A) – администраторска наредба (admin)"
 
 # well-spelled: админ
-#: src/chat_command_handler.hpp:58 src/menu_events.cpp:1216
+#: src/chat_command_handler.hpp:58 src/menu_events.cpp:1219
 msgid "(admin only)"
 msgstr "(само администратор)"
 
@@ -6025,7 +6028,7 @@ msgstr "Прикажи податке о верзији."
 msgid "Request information about a nickname."
 msgstr "Затражи податке о надимку."
 
-#: src/chat_command_handler.hpp:121 src/menu_events.cpp:1266
+#: src/chat_command_handler.hpp:121 src/menu_events.cpp:1269
 msgid "Clear chat history."
 msgstr "Обриши историју ћаскања."
 
@@ -6302,7 +6305,7 @@ msgstr[1] "Пријави ово ауторима или одржаваоцим�
 msgstr[2] "Пријави ово ауторима или одржаваоцима ових додатака."
 msgstr[3] "Пријави ово аутору или одржаваоцу овог додатка."
 
-#: src/game_events/pump.cpp:389 src/game_launcher.cpp:948
+#: src/game_events/pump.cpp:389 src/game_launcher.cpp:950
 msgid "Error: "
 msgstr "Грешка: "
 
@@ -6646,20 +6649,20 @@ msgstr "Превише неуспелих покушаја пријављива�
 msgid "Password hashing failed."
 msgstr "Не могу да хеширам лозинку."
 
-#: src/game_initialization/playcampaign.cpp:150 src/game_launcher.cpp:901
+#: src/game_initialization/playcampaign.cpp:150 src/game_launcher.cpp:903
 msgid "The game could not be loaded: "
 msgstr "Не могу да учитам игру: "
 
-#: src/game_initialization/playcampaign.cpp:156 src/game_launcher.cpp:903
+#: src/game_initialization/playcampaign.cpp:156 src/game_launcher.cpp:905
 msgid "Error while playing the game: "
 msgstr "Грешка током игре: "
 
-#: src/game_initialization/playcampaign.cpp:159 src/game_launcher.cpp:940
+#: src/game_initialization/playcampaign.cpp:159 src/game_launcher.cpp:942
 msgid "The game map could not be loaded: "
 msgstr "Не могу да учитам мапу: "
 
-#: src/game_initialization/playcampaign.cpp:162 src/game_launcher.cpp:905
-#: src/game_launcher.cpp:1026
+#: src/game_initialization/playcampaign.cpp:162 src/game_launcher.cpp:907
+#: src/game_launcher.cpp:1028
 msgid "Map generator error: "
 msgstr "Грешка генератора мапа: "
 
@@ -6684,28 +6687,28 @@ msgstr "Непозната битка: ‚$scenario|‘"
 msgid "No campaigns are available."
 msgstr "Нема доступних похода."
 
-#: src/game_launcher.cpp:683 src/game_launcher.cpp:702
+#: src/game_launcher.cpp:685 src/game_launcher.cpp:704
 #: src/hotkey/hotkey_handler_sp.cpp:324 src/replay.cpp:664 src/savegame.cpp:167
 msgid "The file you have tried to load is corrupt"
 msgstr "Датотека коју покушаваш да учиташ је оштећена"
 
-#: src/game_launcher.cpp:685 src/game_launcher.cpp:704
+#: src/game_launcher.cpp:687 src/game_launcher.cpp:706
 msgid "The file you have tried to load is corrupt: '"
 msgstr "Датотека коју покушаваш да учиташ је оштећена: '"
 
-#: src/game_launcher.cpp:694
+#: src/game_launcher.cpp:696
 msgid "File I/O Error while reading the game"
 msgstr "Грешка при читању датотеке игре"
 
-#: src/game_launcher.cpp:696
+#: src/game_launcher.cpp:698
 msgid "File I/O Error while reading the game: '"
 msgstr "Грешка при читању датотеке игре: '"
 
-#: src/game_launcher.cpp:899
+#: src/game_launcher.cpp:901
 msgid "Error while starting server: "
 msgstr "Грешка при покретању сервера: "
 
-#: src/game_launcher.cpp:921
+#: src/game_launcher.cpp:923
 msgid "Connection failed: "
 msgstr "Не могу да се повежем: "
 
@@ -6925,7 +6928,7 @@ msgstr "Претходни"
 msgid "Next"
 msgstr "Следећи"
 
-#: src/help/help_impl.cpp:751 src/units/types.cpp:450
+#: src/help/help_impl.cpp:751 src/units/types.cpp:449
 msgid "No description available."
 msgstr "Опис није доступан."
 
@@ -7018,11 +7021,11 @@ msgstr "Пусти снимак од почетка"
 msgid "(press $hotkey to deactivate)"
 msgstr "(притисни $hotkey да искључиш)"
 
-#: src/hotkey/hotkey_handler_sp.cpp:156 src/menu_events.cpp:2105
+#: src/hotkey/hotkey_handler_sp.cpp:156 src/menu_events.cpp:2108
 msgid "Planning mode activated!"
 msgstr "Режим планирања укључен!"
 
-#: src/hotkey/hotkey_handler_sp.cpp:158 src/menu_events.cpp:2108
+#: src/hotkey/hotkey_handler_sp.cpp:158 src/menu_events.cpp:2111
 msgid "Planning mode deactivated!"
 msgstr "Режим планирања искључен!"
 
@@ -7150,31 +7153,31 @@ msgstr[3] "Друго име:"
 msgid "$login|’s game"
 msgstr "Игра коју води $login"
 
-#: src/menu_events.cpp:185
+#: src/menu_events.cpp:184
 msgid "Save Map As"
 msgstr "Сачувај мапу као"
 
-#: src/menu_events.cpp:196
+#: src/menu_events.cpp:195
 msgid "Map saved."
 msgstr "Мапа је сачувана."
 
-#: src/menu_events.cpp:200
+#: src/menu_events.cpp:199
 msgid "Could not save the map: $msg"
 msgstr "Не могу да сачувам мапу: $msg"
 
-#: src/menu_events.cpp:227
+#: src/menu_events.cpp:226
 msgid "Message:"
 msgstr "Порука:"
 
-#: src/menu_events.cpp:229
+#: src/menu_events.cpp:228
 msgid "Send to observers only"
 msgstr "Пошаљи само посматрачима"
 
-#: src/menu_events.cpp:230
+#: src/menu_events.cpp:229
 msgid "Send to allies only"
 msgstr "Пошаљи само савезницима"
 
-#: src/menu_events.cpp:303
+#: src/menu_events.cpp:302
 msgid "Error: there’s an unknown unit type on your recruit list: $unknown_ids"
 msgid_plural ""
 "Error: there are several unknown unit types on your recruit list: "
@@ -7191,15 +7194,15 @@ msgstr[2] ""
 msgstr[3] ""
 "Грешка: на твом списку за обуку је непозната врста јединице: $unknown_ids"
 
-#: src/menu_events.cpp:311
+#: src/menu_events.cpp:310
 msgid "You have no units available to recruit."
 msgstr "Немаш јединица које можеш да обучиш."
 
-#: src/menu_events.cpp:392
+#: src/menu_events.cpp:391
 msgid "You are separated from your soldiers and may not recall them."
 msgstr "Ти и твоји војници сте раздвојени, па не можеш да их позовеш."
 
-#: src/menu_events.cpp:411
+#: src/menu_events.cpp:410
 msgid ""
 "There are no troops available to recall.\n"
 "(You must have veteran survivors from a previous scenario.)"
@@ -7207,11 +7210,11 @@ msgstr ""
 "Нема војника које можеш да позовеш.\n"
 "(Мораш да имаш ветеране који су преживели претходну битку.)"
 
-#: src/menu_events.cpp:416
+#: src/menu_events.cpp:415
 msgid "You currently can’t recall at the highlighted location."
 msgstr "Тренутно не можеш никога да позовеш на то поље."
 
-#: src/menu_events.cpp:447
+#: src/menu_events.cpp:446
 msgid "You must have at least 1 gold piece to recall a unit."
 msgid_plural "You must have at least $cost gold pieces to recall this unit."
 msgstr[0] "За позивање ове јединице треба ти бар $cost златник."
@@ -7219,75 +7222,75 @@ msgstr[1] "За позивање ове јединице треба ти бар 
 msgstr[2] "За позивање ове јединице треба ти бар $cost златника."
 msgstr[3] "За позивање јединице треба ти бар 1 златник."
 
-#: src/menu_events.cpp:592
+#: src/menu_events.cpp:591
 msgid "You cannot end your turn yet!"
 msgstr "Још не можеш да завршиш потез!"
 
-#: src/menu_events.cpp:607
+#: src/menu_events.cpp:606
 msgid ""
 "You have not started your turn yet. Do you really want to end your turn?"
 msgstr "Твој потез још није ни почео. Да ли заиста желиш да га завршиш?"
 
-#: src/menu_events.cpp:616
+#: src/menu_events.cpp:615
 msgid "Some units have movement left. Do you really want to end your turn?"
 msgstr ""
 "Неке јединице још могу да се крећу. Да ли заиста желиш да завршиш потез?"
 
-#: src/menu_events.cpp:625
+#: src/menu_events.cpp:624
 msgid "Some units have not moved. Do you really want to end your turn?"
 msgstr "Неке јединице се нису помериле. Да ли заиста желиш да завршиш потез?"
 
-#: src/menu_events.cpp:681
+#: src/menu_events.cpp:680
 msgid "Rename Unit"
 msgstr "Промена имена јединице"
 
-#: src/menu_events.cpp:682 src/reports.cpp:176
+#: src/menu_events.cpp:681 src/reports.cpp:176
 msgid "Name:"
 msgstr "Име:"
 
-#: src/menu_events.cpp:862
+#: src/menu_events.cpp:865
 msgid "Clear Labels"
 msgstr "Обриши натписе"
 
-#: src/menu_events.cpp:863
+#: src/menu_events.cpp:866
 msgid "Are you sure you want to clear map labels?"
 msgstr "Да ли заиста желиш да обришеш све натписе са мапе?"
 
-#: src/menu_events.cpp:1067
+#: src/menu_events.cpp:1070
 msgid "Search"
 msgstr "Претражи"
 
 # well-spelled: админ
-#: src/menu_events.cpp:1207
+#: src/menu_events.cpp:1210
 msgid "(D) — debug only, (N) — network only, (A) — admin only"
 msgstr ""
 "(D) – само за отклањање грешака (debug), (N) – само у мрежној игри "
 "(network), (A) – само администратор (admin)"
 
-#: src/menu_events.cpp:1214
+#: src/menu_events.cpp:1217
 msgid "(debug command)"
 msgstr "(наредба за отклањање грешака)"
 
-#: src/menu_events.cpp:1215
+#: src/menu_events.cpp:1218
 msgid "(network only)"
 msgstr "(само у мрежној игри)"
 
-#: src/menu_events.cpp:1217
+#: src/menu_events.cpp:1220
 msgid "(not during other events)"
 msgstr "(не током других догађаја)"
 
-#: src/menu_events.cpp:1247
+#: src/menu_events.cpp:1250
 msgid "Refresh gui."
 msgstr "Освежи интерфејс."
 
-#: src/menu_events.cpp:1248
+#: src/menu_events.cpp:1251
 msgid "Switch a side to/from AI control."
 msgstr "Укључи или искључи да страном управља ВИ."
 
 #. TRANSLATORS: These are the arguments accepted by the "droid" command,
 #. which must be a side-number and then optionally one of "on", "off" or "full".
 #. As with the command's name, "on", "off" and "full" are hardcoded, and shouldn't change in the translation.
-#: src/menu_events.cpp:1252
+#: src/menu_events.cpp:1255
 msgid ""
 "[<side> [on/off/full]]\n"
 "“on” = enable but retain vision, “full” = as if it’s controlled by another "
@@ -7296,59 +7299,59 @@ msgstr ""
 "[<страна> [on/off/full]]\n"
 "„on“ = укључи, али задржи видокруг, „full“ = као да њоме управља други играч"
 
-#: src/menu_events.cpp:1253
+#: src/menu_events.cpp:1256
 msgid "Change terrain type of current hex"
 msgstr "Промени врсту терена на тренутном пољу"
 
 #. TRANSLATORS: [both|base|overlay] are hardcoded literal arguments and shouldn't be translated.
-#: src/menu_events.cpp:1255
+#: src/menu_events.cpp:1258
 msgid "<terrain type> [both|base|overlay]"
 msgstr "<врста терена> [both|base|overlay]"
 
-#: src/menu_events.cpp:1256
+#: src/menu_events.cpp:1259
 msgid "Switch a side to/from idle state."
 msgstr "Укључи или искључи стање мировања стране."
 
 #. TRANSLATORS: These are the arguments accepted by the "idle" command,
 #. which must be a side-number and then optionally "on" or "off".
 #. As with the command's name, "on" and "off" are hardcoded, and shouldn't change in the translation.
-#: src/menu_events.cpp:1260
+#: src/menu_events.cpp:1263
 msgid "command_idle^[<side> [on/off]]"
 msgstr "[<страна> [on/off]]"
 
-#: src/menu_events.cpp:1261
+#: src/menu_events.cpp:1264
 msgid "Change the in-game theme."
 msgstr "Промени тему у игри."
 
-#: src/menu_events.cpp:1263
+#: src/menu_events.cpp:1266
 msgid "<side> <nickname>"
 msgstr "<страна> <надимак>"
 
-#: src/menu_events.cpp:1263
+#: src/menu_events.cpp:1266
 msgid "Assign control of a side to a different player or observer."
 msgstr "Додели управљање страном другом играчу или посматрачу."
 
-#: src/menu_events.cpp:1264
+#: src/menu_events.cpp:1267
 msgid "Query the controller status of a side."
 msgstr "Провери ко управља страном."
 
-#: src/menu_events.cpp:1265
+#: src/menu_events.cpp:1268
 msgid "<side>"
 msgstr "<страна>"
 
-#: src/menu_events.cpp:1267
+#: src/menu_events.cpp:1270
 msgid "Debug foreground terrain."
 msgstr "Отклањање грешака у предњем слоју терена."
 
-#: src/menu_events.cpp:1269
+#: src/menu_events.cpp:1272
 msgid "Debug layers from terrain under the mouse."
 msgstr "Отклањање грешака у слојевима терена испод показивача миша."
 
-#: src/menu_events.cpp:1270
+#: src/menu_events.cpp:1273
 msgid "Display and log fps (Frames Per Second)."
 msgstr "Прикажи и бележи fps (слике у секунди)."
 
-#: src/menu_events.cpp:1271
+#: src/menu_events.cpp:1274
 msgid ""
 "Similar to the ‘fps’ command, but also forces everything to redraw instead "
 "of only things that have changed."
@@ -7356,39 +7359,39 @@ msgstr ""
 "Слично наредби ‚fps‘, али се све поново исцртава, а не само оно што се "
 "променило."
 
-#: src/menu_events.cpp:1272
+#: src/menu_events.cpp:1275
 msgid "Save game."
 msgstr "Сачувај игру."
 
-#: src/menu_events.cpp:1274
+#: src/menu_events.cpp:1277
 msgid "Quit game."
 msgstr "Напусти игру."
 
-#: src/menu_events.cpp:1277
+#: src/menu_events.cpp:1280
 msgid "Save and quit."
 msgstr "Сачувај и напусти."
 
-#: src/menu_events.cpp:1279
+#: src/menu_events.cpp:1282
 msgid "Ignore replay errors."
 msgstr "Занемари грешке у снимку."
 
-#: src/menu_events.cpp:1280
+#: src/menu_events.cpp:1283
 msgid "Disable autosaves."
 msgstr "Искључи аутоматско чување."
 
-#: src/menu_events.cpp:1282
+#: src/menu_events.cpp:1285
 msgid "<id>"
 msgstr "<id>"
 
-#: src/menu_events.cpp:1282
+#: src/menu_events.cpp:1285
 msgid "Advance to the next scenario, or scenario identified by ‘id’"
 msgstr "Пређи на следећу битку или на битку са ИД-ом ‚id‘"
 
-#: src/menu_events.cpp:1284
+#: src/menu_events.cpp:1287
 msgid "Choose next scenario"
 msgstr "Изабери следећу битку"
 
-#: src/menu_events.cpp:1287
+#: src/menu_events.cpp:1290
 msgid ""
 "Change turn number (and time of day), or increase by one if no number is "
 "specified."
@@ -7396,79 +7399,79 @@ msgstr ""
 "Промени број потеза (и доба дана) или га повећај за један ако број није "
 "наведен."
 
-#: src/menu_events.cpp:1287
+#: src/menu_events.cpp:1290
 msgid "[turn]"
 msgstr "[потез]"
 
-#: src/menu_events.cpp:1290
+#: src/menu_events.cpp:1293
 msgid ""
 "Change turn limit, or turn the turn limit off if no number is specified or "
 "it’s −1."
 msgstr ""
 "Промени ограничење потеза или га искључи ако број није наведен или је −1."
 
-#: src/menu_events.cpp:1290
+#: src/menu_events.cpp:1293
 msgid "[limit]"
 msgstr "[ограничење]"
 
-#: src/menu_events.cpp:1292
+#: src/menu_events.cpp:1295
 msgid "Turn debug mode on."
 msgstr "Укључи режим за отклањање грешака."
 
-#: src/menu_events.cpp:1293
+#: src/menu_events.cpp:1296
 msgid "Turn debug mode off."
 msgstr "Искључи режим за отклањање грешака."
 
-#: src/menu_events.cpp:1295 src/menu_events.cpp:1299
+#: src/menu_events.cpp:1298 src/menu_events.cpp:1302
 msgid "<command>[;<command>...]"
 msgstr "<наредба>[;<наредба>...]"
 
-#: src/menu_events.cpp:1295
+#: src/menu_events.cpp:1298
 msgid "Execute a Lua statement."
 msgstr "Изврши Lua наредбу."
 
-#: src/menu_events.cpp:1297
+#: src/menu_events.cpp:1300
 msgid "Grant higher privileges to Lua scripts."
 msgstr "Дај Lua скриптама већа овлашћења."
 
-#: src/menu_events.cpp:1298
+#: src/menu_events.cpp:1301
 msgid "Set the command used by the custom command hotkey"
 msgstr "Задај наредбу коју ће покретати пречица за посебну наредбу"
 
-#: src/menu_events.cpp:1301
+#: src/menu_events.cpp:1304
 msgid "Invoke a dialog allowing changing control of MP sides."
 msgstr "Отвори прозор за промену управљања странама у игри више играча."
 
-#: src/menu_events.cpp:1302
+#: src/menu_events.cpp:1305
 msgid "Launch the gamestate inspector"
 msgstr "Покрени прегледач стања игре"
 
-#: src/menu_events.cpp:1304
+#: src/menu_events.cpp:1307
 msgid "<name>[=<command>]"
 msgstr "<име>[=<наредба>]"
 
-#: src/menu_events.cpp:1304
+#: src/menu_events.cpp:1307
 msgid "Set or show alias to a command"
 msgstr "Задај или прикажи друго име за наредбу"
 
-#: src/menu_events.cpp:1306 src/menu_events.cpp:1311
+#: src/menu_events.cpp:1309 src/menu_events.cpp:1314
 msgid "<var>=<value>"
 msgstr "<променљива>=<вредност>"
 
-#: src/menu_events.cpp:1306
+#: src/menu_events.cpp:1309
 msgid "Set a scenario variable."
 msgstr "Задај променљиву битке."
 
-#: src/menu_events.cpp:1307
+#: src/menu_events.cpp:1310
 msgid "<var>"
 msgstr "<променљива>"
 
-#: src/menu_events.cpp:1307
+#: src/menu_events.cpp:1310
 msgid "Show a scenario variable."
 msgstr "Прикажи променљиву битке."
 
 #. TRANSLATORS: Do not translate the word "advances"; it is a hardcoded literal argument.
-#: src/menu_events.cpp:1310
+#: src/menu_events.cpp:1313
 msgid ""
 "Modify a unit variable. (Only top level keys are supported, and "
 "advances=<number>.)"
@@ -7476,82 +7479,82 @@ msgstr ""
 "Измени променљиву јединице. (Подржани су само кључеви првог степена и "
 "advances=<број>.)"
 
-#: src/menu_events.cpp:1317
+#: src/menu_events.cpp:1320
 msgid "Discover all units in help."
 msgstr "Откриј све јединице у помоћи."
 
 # well-spelled: Одоткрива
-#: src/menu_events.cpp:1318
+#: src/menu_events.cpp:1321
 msgid "‘Undiscover’ all units in help."
 msgstr "Поништи откривање свих јединица у помоћи."
 
-#: src/menu_events.cpp:1319
+#: src/menu_events.cpp:1322
 msgid "<unit type id>"
 msgstr "<ИД врсте јединице>"
 
-#: src/menu_events.cpp:1319
+#: src/menu_events.cpp:1322
 msgid "Create a unit."
 msgstr "Направи јединицу."
 
-#: src/menu_events.cpp:1320
+#: src/menu_events.cpp:1323
 msgid "Toggle fog for the current player."
 msgstr "Укључи или искључи маглу за тренутног играча."
 
-#: src/menu_events.cpp:1321
+#: src/menu_events.cpp:1324
 msgid "Toggle shroud for the current player."
 msgstr "Укључи или искључи покров за тренутног играча."
 
-#: src/menu_events.cpp:1322
+#: src/menu_events.cpp:1325
 msgid "<amount>"
 msgstr "<износ>"
 
-#: src/menu_events.cpp:1322
+#: src/menu_events.cpp:1325
 msgid "Give gold to the current player."
 msgstr "Дај злато тренутном играчу."
 
-#: src/menu_events.cpp:1323
+#: src/menu_events.cpp:1326
 msgid "<event name>"
 msgstr "<име догађаја>"
 
-#: src/menu_events.cpp:1323
+#: src/menu_events.cpp:1326
 msgid "Fire a game event."
 msgstr "Покрени догађај у игри."
 
-#: src/menu_events.cpp:1326
+#: src/menu_events.cpp:1329
 msgid "Toggle overlaying of x,y coordinates on hexes."
 msgstr "Укључи или искључи приказ координата x,y на пољима."
 
-#: src/menu_events.cpp:1329
+#: src/menu_events.cpp:1332
 msgid "Toggle overlaying of terrain codes on hexes."
 msgstr "Укључи или искључи приказ кодова терена на пољима."
 
-#: src/menu_events.cpp:1332
+#: src/menu_events.cpp:1335
 msgid "Toggle overlaying of number of bitmaps on hexes."
 msgstr "Укључи или искључи приказ броја слика на пољима."
 
-#: src/menu_events.cpp:1334
+#: src/menu_events.cpp:1337
 msgid "Toggle planning mode."
 msgstr "Укључи или искључи режим планирања."
 
-#: src/menu_events.cpp:1337
+#: src/menu_events.cpp:1340
 msgid "Access whiteboard options dialog."
 msgstr "Отвори подешавања режима планирања."
 
-#: src/menu_events.cpp:1450
+#: src/menu_events.cpp:1453
 msgid "Could not find label or unit containing the string ‘$search’."
 msgstr "Не могу да нађем натпис ни јединицу која садржи ‚$search‘."
 
 # well-spelled: дроидовати
-#: src/menu_events.cpp:1498
+#: src/menu_events.cpp:1501
 msgid "Can’t droid invalid side: ‘$side’."
 msgstr "Не могу да предам ВИ неисправну страну: ‚$side‘."
 
 # well-spelled: дроидовати
-#: src/menu_events.cpp:1501
+#: src/menu_events.cpp:1504
 msgid "Can’t droid networked side: ‘$side’."
 msgstr "Не могу да предам ВИ мрежну страну: ‚$side‘."
 
-#: src/menu_events.cpp:1513 src/menu_events.cpp:1529 src/menu_events.cpp:1561
+#: src/menu_events.cpp:1516 src/menu_events.cpp:1532 src/menu_events.cpp:1564
 msgid ""
 "It is not allowed to change a side from AI to human control when it’s not "
 "your turn."
@@ -7559,23 +7562,23 @@ msgstr ""
 "Не можеш да пребациш страну са управљања ВИ на људско управљање када ниси на "
 "потезу."
 
-#: src/menu_events.cpp:1523 src/menu_events.cpp:1579
+#: src/menu_events.cpp:1526 src/menu_events.cpp:1582
 msgid "Side ‘$side’ controller is now controlled by: AI."
 msgstr "Страном ‚$side‘ сада управља: ВИ."
 
-#: src/menu_events.cpp:1525
+#: src/menu_events.cpp:1528
 msgid "Side ‘$side’ is already droided."
 msgstr "Страном ‚$side‘ већ управља ВИ."
 
-#: src/menu_events.cpp:1539 src/menu_events.cpp:1571
+#: src/menu_events.cpp:1542 src/menu_events.cpp:1574
 msgid "Side ‘$side’ controller is now controlled by: human."
 msgstr "Страном ‚$side‘ сада управља: човек."
 
-#: src/menu_events.cpp:1541
+#: src/menu_events.cpp:1544
 msgid "Side ‘$side’ is already not droided."
 msgstr "Страном ‚$side‘ и није управљала ВИ."
 
-#: src/menu_events.cpp:1545
+#: src/menu_events.cpp:1548
 msgid ""
 "It is not allowed to change a side from human to AI control when it’s not "
 "your turn."
@@ -7583,75 +7586,75 @@ msgstr ""
 "Не можеш да пребациш страну са људског управљања на управљање ВИ када ниси "
 "на потезу."
 
-#: src/menu_events.cpp:1555
+#: src/menu_events.cpp:1558
 msgid "Side ‘$side’ controller is now fully controlled by: AI."
 msgstr "Страном ‚$side‘ сада у потпуности управља: ВИ."
 
-#: src/menu_events.cpp:1557
+#: src/menu_events.cpp:1560
 msgid "Side ‘$side’ is already fully AI controlled."
 msgstr "Страном ‚$side‘ већ у потпуности управља ВИ."
 
-#: src/menu_events.cpp:1582
+#: src/menu_events.cpp:1585
 msgid ""
 "Invalid action provided for side ‘$side’. Valid actions are: on, off, full."
 msgstr "Неисправна радња за страну ‚$side‘. Исправне радње су: on, off, full."
 
-#: src/menu_events.cpp:1591
+#: src/menu_events.cpp:1594
 msgid "Side ‘$side’ is not a human or AI player."
 msgstr "Страна ‚$side‘ није ни људски играч ни ВИ."
 
 # well-spelled: дроидовати
-#: src/menu_events.cpp:1628
+#: src/menu_events.cpp:1631
 msgid "Can’t idle invalid side: ‘$side’."
 msgstr "Не могу да пребацим у мировање неисправну страну: ‚$side‘."
 
 # well-spelled: дроидовати
-#: src/menu_events.cpp:1633
+#: src/menu_events.cpp:1636
 msgid "Can’t idle networked side: ‘$side’."
 msgstr "Не могу да пребацим у мировање мрежну страну: ‚$side‘."
 
 # well-spelled: дроидовати
-#: src/menu_events.cpp:1638
+#: src/menu_events.cpp:1641
 msgid "Can’t idle local ai side: ‘$side’."
 msgstr "Не могу да пребацим у мировање локалну страну под ВИ: ‚$side‘."
 
-#: src/menu_events.cpp:1684
+#: src/menu_events.cpp:1687
 msgid "Can’t change control of invalid side: ‘$side’."
 msgstr "Не можеш да промениш ко управља неисправном страном: ‚$side‘."
 
-#: src/menu_events.cpp:1694
+#: src/menu_events.cpp:1697
 msgid "Can’t change control of out-of-bounds side: ‘$side’."
 msgstr "Не можеш да промениш ко управља страном ван опсега: ‚$side‘."
 
-#: src/menu_events.cpp:1711
+#: src/menu_events.cpp:1714
 msgid "Can’t query control of invalid side: ‘$side’."
 msgstr "Не можеш да провериш ко управља неисправном страном: ‚$side‘."
 
-#: src/menu_events.cpp:1718
+#: src/menu_events.cpp:1721
 msgid "Can’t query control of out-of-bounds side: ‘$side’."
 msgstr "Не можеш да провериш ко управља страном ван опсега: ‚$side‘."
 
-#: src/menu_events.cpp:1840
+#: src/menu_events.cpp:1843
 msgid "Choose Scenario (Debug!)"
 msgstr "Избор битке (отклањање грешака!)"
 
-#: src/menu_events.cpp:1876
+#: src/menu_events.cpp:1879
 msgid "Debug mode activated!"
 msgstr "Режим за отклањање грешака укључен!"
 
-#: src/menu_events.cpp:1879
+#: src/menu_events.cpp:1882
 msgid "Debug mode not available in network games"
 msgstr "Режим за отклањање грешака није доступан у мрежним играма"
 
-#: src/menu_events.cpp:1886
+#: src/menu_events.cpp:1889
 msgid "Debug mode deactivated!"
 msgstr "Режим за отклањање грешака искључен!"
 
-#: src/menu_events.cpp:1906
+#: src/menu_events.cpp:1909
 msgid "WARNING! Unsafe Lua Mode"
 msgstr "УПОЗОРЕЊЕ! Небезбедан Lua режим"
 
-#: src/menu_events.cpp:1907
+#: src/menu_events.cpp:1910
 msgid ""
 "Executing Lua code in in this manner opens your computer to potential "
 "security breaches from any malicious add-ons or other programs you may have "
@@ -7664,21 +7667,21 @@ msgstr ""
 "\n"
 "Настави само ако заиста знаш шта радиш."
 
-#: src/menu_events.cpp:1912
+#: src/menu_events.cpp:1915
 msgid "Unsafe mode enabled!"
 msgstr "Небезбедан режим укључен!"
 
-#: src/menu_events.cpp:1961
+#: src/menu_events.cpp:1964
 msgid "Variable not found"
 msgstr "Не могу да нађем променљиву"
 
-#: src/menu_events.cpp:1994
+#: src/menu_events.cpp:1997
 msgid "Debug command ‘unit: $unit’ failed: no unit selected or hovered over."
 msgstr ""
 "Наредба за отклањање грешака ‚unit: $unit‘ није успела: ниједна јединица "
 "није изабрана нити је показивач миша изнад ње."
 
-#: src/menu_events.cpp:2012
+#: src/menu_events.cpp:2015
 msgid ""
 "Invalid alignment: ‘$alignment’, needs to be one of lawful, neutral, "
 "chaotic, or liminal."
@@ -7686,23 +7689,23 @@ msgstr ""
 "Неисправан ритам: ‚$alignment‘, мора да буде lawful (дневни), neutral "
 "(неутрални), chaotic (ноћни) или liminal (сумрачни)."
 
-#: src/menu_events.cpp:2038
+#: src/menu_events.cpp:2041
 msgid "Do you wish to clear all of your discovered units from help?"
 msgstr "Да ли желиш да из помоћи уклониш све откривене јединице?"
 
-#: src/menu_events.cpp:2052
+#: src/menu_events.cpp:2055
 msgid "Invalid unit type"
 msgstr "Неисправна врста јединице"
 
-#: src/menu_events.cpp:2059
+#: src/menu_events.cpp:2062
 msgid "Invalid location"
 msgstr "Неисправно место"
 
-#: src/menu_events.cpp:2134
+#: src/menu_events.cpp:2137
 msgid "prompt^Command:"
 msgstr "Наредба:"
 
-#: src/menu_events.cpp:2160
+#: src/menu_events.cpp:2163
 msgid "prompt^Formula:"
 msgstr "Формула:"
 
@@ -7777,31 +7780,31 @@ msgstr "$name је сада на потезу"
 msgid "Turn changed"
 msgstr "Нови потез"
 
-#: src/network_download_file.cpp:50
+#: src/network_download_file.cpp:47
 msgid "Download unavailable"
 msgstr "Преузимање није доступно"
 
-#: src/network_download_file.cpp:50
+#: src/network_download_file.cpp:47
 msgid "Standalone file downloads are not currently supported on iOS."
 msgstr "Преузимање засебних датотека тренутно није подржано на iOS-у."
 
-#: src/network_download_file.cpp:55
+#: src/network_download_file.cpp:52
 msgid "Confirm overwrite"
 msgstr "Потврда замене"
 
-#: src/network_download_file.cpp:55
+#: src/network_download_file.cpp:52
 msgid "Overwrite existing file?"
 msgstr "Да ли желиш да обришеш постојећу датотеку и замениш је новом?"
 
-#: src/network_download_file.cpp:61
+#: src/network_download_file.cpp:58
 msgid "Download complete"
 msgstr "Преузимање је завршено"
 
-#: src/network_download_file.cpp:61
+#: src/network_download_file.cpp:58
 msgid "The file has been downloaded."
 msgstr "Датотека је преузета."
 
-#: src/network_download_file.cpp:63
+#: src/network_download_file.cpp:60
 msgid ""
 "An error occurred when downloading the file. Check the game logs for more "
 "information."
@@ -7809,7 +7812,7 @@ msgstr ""
 "Дошло је до грешке при преузимању датотеке. Више података има у дневнику "
 "игре."
 
-#: src/network_download_file.cpp:63
+#: src/network_download_file.cpp:60
 msgid "Download error"
 msgstr "Грешка при преузимању"
 
@@ -7895,7 +7898,7 @@ msgstr[3] ""
 msgid "Once this is fixed, you will need to restart this scenario."
 msgstr "Када се то поправи, мораћеш поново да почнеш ову битку."
 
-#: src/play_controller.cpp:1343
+#: src/play_controller.cpp:1348
 msgid "No objectives available"
 msgstr "Нема циљева"
 
@@ -8583,77 +8586,77 @@ msgstr "на $pos"
 msgid "Value: ‘$value’ Previous: ‘$previous_value’"
 msgstr "Вредност: ‚$value‘ Претходна: ‚$previous_value‘"
 
-#: src/serialization/string_utils.cpp:569
+#: src/serialization/string_utils.cpp:549
 msgid "prefix_milli^m"
 msgstr "м"
 
-#: src/serialization/string_utils.cpp:570
+#: src/serialization/string_utils.cpp:550
 msgid "prefix_micro^µ"
 msgstr "µ"
 
-#: src/serialization/string_utils.cpp:571
+#: src/serialization/string_utils.cpp:551
 msgid "prefix_nano^n"
 msgstr "н"
 
-#: src/serialization/string_utils.cpp:572
+#: src/serialization/string_utils.cpp:552
 msgid "prefix_pico^p"
 msgstr "п"
 
-#: src/serialization/string_utils.cpp:573
+#: src/serialization/string_utils.cpp:553
 msgid "prefix_femto^f"
 msgstr "ф"
 
-#: src/serialization/string_utils.cpp:574
+#: src/serialization/string_utils.cpp:554
 msgid "prefix_atto^a"
 msgstr "а"
 
-#: src/serialization/string_utils.cpp:575
+#: src/serialization/string_utils.cpp:555
 msgid "prefix_zepto^z"
 msgstr "з"
 
-#: src/serialization/string_utils.cpp:576
+#: src/serialization/string_utils.cpp:556
 msgid "prefix_yocto^y"
 msgstr "ј"
 
 #. TRANSLATORS: Translate the K in KiB only
-#: src/serialization/string_utils.cpp:589
+#: src/serialization/string_utils.cpp:569
 msgid "prefix_kibi^K"
 msgstr "К"
 
-#: src/serialization/string_utils.cpp:590
+#: src/serialization/string_utils.cpp:570
 msgid "prefix_kilo^k"
 msgstr "к"
 
-#: src/serialization/string_utils.cpp:592
+#: src/serialization/string_utils.cpp:572
 msgid "prefix_mega^M"
 msgstr "М"
 
-#: src/serialization/string_utils.cpp:593
+#: src/serialization/string_utils.cpp:573
 msgid "prefix_giga^G"
 msgstr "Г"
 
-#: src/serialization/string_utils.cpp:594
+#: src/serialization/string_utils.cpp:574
 msgid "prefix_tera^T"
 msgstr "Т"
 
-#: src/serialization/string_utils.cpp:595
+#: src/serialization/string_utils.cpp:575
 msgid "prefix_peta^P"
 msgstr "П"
 
-#: src/serialization/string_utils.cpp:596
+#: src/serialization/string_utils.cpp:576
 msgid "prefix_exa^E"
 msgstr "Е"
 
-#: src/serialization/string_utils.cpp:597
+#: src/serialization/string_utils.cpp:577
 msgid "prefix_zetta^Z"
 msgstr "З"
 
-#: src/serialization/string_utils.cpp:598
+#: src/serialization/string_utils.cpp:578
 msgid "prefix_yotta^Y"
 msgstr "Ј"
 
 #. TRANSLATORS: Translate the i in (for example) KiB only
-#: src/serialization/string_utils.cpp:613
+#: src/serialization/string_utils.cpp:593
 msgid "infix_binary^i"
 msgstr "и"
 
@@ -8907,35 +8910,35 @@ msgstr "Немаш довољно злата да обучиш ову једин
 msgid "The $unit_type is not available to recruit."
 msgstr "$unit_type овде не може да се обучи."
 
-#: src/units/types.cpp:785 src/units/types.cpp:793
+#: src/units/types.cpp:784 src/units/types.cpp:792
 msgid "female^lawful"
 msgstr "дневна"
 
-#: src/units/types.cpp:787
+#: src/units/types.cpp:786
 msgid "female^neutral"
 msgstr "неутрална"
 
-#: src/units/types.cpp:789
+#: src/units/types.cpp:788
 msgid "female^chaotic"
 msgstr "ноћна"
 
-#: src/units/types.cpp:791
+#: src/units/types.cpp:790
 msgid "female^liminal"
 msgstr "сумрачна"
 
-#: src/units/types.cpp:799 src/units/types.cpp:807
+#: src/units/types.cpp:798 src/units/types.cpp:806
 msgid "lawful"
 msgstr "дневни"
 
-#: src/units/types.cpp:801
+#: src/units/types.cpp:800
 msgid "neutral"
 msgstr "неутрални"
 
-#: src/units/types.cpp:803
+#: src/units/types.cpp:802
 msgid "chaotic"
 msgstr "ноћни"
 
-#: src/units/types.cpp:805
+#: src/units/types.cpp:804
 msgid "liminal"
 msgstr "сумрачни"
 
@@ -9012,7 +9015,7 @@ msgstr "$year|. п.п."
 msgid "$year AF"
 msgstr "$year|. н.п."
 
-#: src/wesnoth.cpp:808
+#: src/wesnoth.cpp:810
 msgid ""
 "Unable to create log files in directory $logdir. This is often caused by "
 "incorrect folder permissions, anti-virus software restricting folder access, "
@@ -9023,7 +9026,7 @@ msgstr ""
 "програма који ограничава приступ директоријуму или због тога што "
 "директоријумом „Моји документи“ управља OneDrive."
 
-#: src/wesnoth.cpp:809
+#: src/wesnoth.cpp:811
 msgid "Logging Failure"
 msgstr "Бележење у дневник није успело"
 

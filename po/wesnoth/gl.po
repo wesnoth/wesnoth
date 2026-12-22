@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Wesnoth\n"
 "Report-Msgid-Bugs-To: https://bugs.wesnoth.org/\n"
-"POT-Creation-Date: 2026-11-19 18:47-0600\n"
+"POT-Creation-Date: 2026-12-21 23:46-0600\n"
 "PO-Revision-Date: 2026-11-22 23:43+0100\n"
 "Last-Translator: Adrian Chaves <adrian@chaves.io>\n"
 "Language-Team: Galician <kde-i18n-doc@kde.org>\n"
@@ -293,7 +293,7 @@ msgstr "tridente da tormenta"
 
 #. [objectives]
 #. [lua]: generate_objectives
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/15_A_New_Land.cfg:236
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/15_A_New_Land.cfg:237
 #: data/lua/wml/objectives.lua:38
 msgid "Gold carryover:"
 msgstr "Ouro transferido:"
@@ -301,7 +301,7 @@ msgstr "Ouro transferido:"
 #. #-#-#-#-#  wesnoth.wml.pot (PACKAGE VERSION)  #-#-#-#-#
 #. [note]
 #. [lua]: generate_objectives
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/15_A_New_Land.cfg:248
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/15_A_New_Land.cfg:249
 #: data/lua/wml/objectives.lua:39 src/map_command_handler.hpp:390
 msgid "Notes:"
 msgstr "Notas:"
@@ -649,53 +649,53 @@ msgid "Serbian Translation"
 msgstr "Tradución ao serbio"
 
 #. [about]
-#: data/core/about_i18n.cfg:1704
+#: data/core/about_i18n.cfg:1708
 msgid "Slovak Translation"
 msgstr "Tradución ao eslovaco"
 
 #. [about]
-#: data/core/about_i18n.cfg:1739
+#: data/core/about_i18n.cfg:1743
 msgid "Slovenian Translation"
 msgstr "Tradución ao esloveno"
 
 #. [about]
-#: data/core/about_i18n.cfg:1755
+#: data/core/about_i18n.cfg:1759
 msgid "Spanish Translation"
 msgstr "Tradución ao castelán"
 
 #. [about]
-#: data/core/about_i18n.cfg:1849
+#: data/core/about_i18n.cfg:1853
 msgid "Swedish Translation"
 msgstr "Tradución ao sueco"
 
 #. [about]
-#: data/core/about_i18n.cfg:1894
+#: data/core/about_i18n.cfg:1898
 msgid "Turkish Translation"
 msgstr "Tradución ao turco"
 
 #. [about]
-#: data/core/about_i18n.cfg:1919
+#: data/core/about_i18n.cfg:1923
 msgid "Ukrainian Translation"
 msgstr "Tradución ao ucraíno"
 
 #. [about]
-#: data/core/about_i18n.cfg:1953
+#: data/core/about_i18n.cfg:1957
 msgid "Valencian (southern Catalan) Translation"
 msgstr "Tradución ao valenciano"
 
 #. [about]
-#: data/core/about_i18n.cfg:1966
+#: data/core/about_i18n.cfg:1970
 msgid "Vietnamese Translation"
 msgstr "Tradución ao vietnamita"
 
 #. [about]
-#: data/core/about_i18n.cfg:1985
+#: data/core/about_i18n.cfg:1989
 msgid "Welsh Translation"
 msgstr "Tradución ao galés"
 
 #. [about]
 #. Real Acadèmia de Cultura Valenciana
-#: data/core/about_i18n.cfg:1994
+#: data/core/about_i18n.cfg:1998
 msgid "RACV’s Translation"
 msgstr "Tradución do RACV"
 
@@ -3095,7 +3095,7 @@ msgstr "Os trobadores itinerantes"
 
 #. [music]
 #. [time]: id=underground_noweather
-#: data/core/macros/sound-utils.cfg:336 data/internal/Weather/_main.cfg:300
+#: data/core/macros/sound-utils.cfg:336 data/internal/Weather/_main.cfg:384
 msgid "Underground"
 msgstr "Baixo a terra"
 
@@ -3731,57 +3731,60 @@ msgid "Screenshot"
 msgstr "Captura de pantalla"
 
 #. [fonts]
-#: data/hardwired/fonts.cfg:18
+#. This is a font family name Wesnoth uses to render text, not text to translate. Leave it unchanged for Latin, Greek and Cyrillic character sets; add a suitable GPL-compatible font to fonts/ and use that font name here instead for scripts not covered by this font.
+#: data/hardwired/fonts.cfg:19
 msgid "Lato"
 msgstr "Lato"
 
 #. [fonts]
-#: data/hardwired/fonts.cfg:19
+#. This is a font family name Wesnoth uses to render monospace text, not text to translate. DejaVu Sans Mono covers Latin, Greek, Cyrillic, Armenian, Georgian and Arabic; add a suitable GPL-compatible font to fonts/ and use that font name here instead for scripts not covered by this font.
+#: data/hardwired/fonts.cfg:21
 msgid "DejaVu Sans Mono"
 msgstr "DejaVu Sans Mono"
 
 #. [fonts]
-#: data/hardwired/fonts.cfg:20
+#. This is a font family name Wesnoth uses to render calligraphic text, not text to translate. WesScript was derived from Oldania (a Gothic-style font) and covers only Western European Latin (no Greek or Cyrillic, and no letters commonly used in Eastern European languages); add a suitable GPL-compatible font to fonts/ and use that font name here instead for scripts not covered by this font.
+#: data/hardwired/fonts.cfg:23
 msgid "WesScript"
 msgstr "Scripts do Noroeste"
 
 #. [time]: id=dawn_noweather
-#: data/internal/Weather/_main.cfg:221
+#: data/internal/Weather/_main.cfg:305
 msgid "Dawn"
 msgstr "Amencer"
 
 #. [time]: id=morning_noweather
-#: data/internal/Weather/_main.cfg:232
+#: data/internal/Weather/_main.cfg:316
 msgid "Morning"
 msgstr "Mañá"
 
 #. [time]: id=midday_noweather
-#: data/internal/Weather/_main.cfg:240
+#: data/internal/Weather/_main.cfg:324
 msgid "Midday"
 msgstr "Mediodía"
 
 #. [time]: id=afternoon_noweather
-#: data/internal/Weather/_main.cfg:248
+#: data/internal/Weather/_main.cfg:332
 msgid "Afternoon"
 msgstr "Tarde"
 
 #. [time]: id=dusk_noweather
-#: data/internal/Weather/_main.cfg:256
+#: data/internal/Weather/_main.cfg:340
 msgid "Dusk"
 msgstr "Anoitecer"
 
 #. [time]: id=first_watch_noweather
-#: data/internal/Weather/_main.cfg:267
+#: data/internal/Weather/_main.cfg:351
 msgid "First Watch"
 msgstr "Primeira vixilia"
 
 #. [time]: id=midnight_noweather
-#: data/internal/Weather/_main.cfg:278
+#: data/internal/Weather/_main.cfg:362
 msgid "Midnight"
 msgstr "Medianoite"
 
 #. [time]: id=second_watch_noweather
-#: data/internal/Weather/_main.cfg:289
+#: data/internal/Weather/_main.cfg:373
 msgid "Second Watch"
 msgstr "Segunda vixilia"
 
@@ -5722,15 +5725,15 @@ msgstr ""
 "Non se puideron atopar complementos que coincidan cos identificadores "
 "$addon_ids no servidor de complementos."
 
-#: src/addon/validation.cpp:392
+#: src/addon/validation.cpp:393
 msgid "Success."
 msgstr "Éxito."
 
-#: src/addon/validation.cpp:396
+#: src/addon/validation.cpp:397
 msgid "Incorrect add-on passphrase."
 msgstr "Frase de acceso do complemento incorrecta."
 
-#: src/addon/validation.cpp:400
+#: src/addon/validation.cpp:401
 msgid ""
 "Forum authentication was requested for a user that is not registered on the "
 "forums."
@@ -5738,34 +5741,34 @@ msgstr ""
 "A autenticación do foro foi solicitada para un usuario que non está "
 "rexistrado nos foros."
 
-#: src/addon/validation.cpp:404
+#: src/addon/validation.cpp:405
 msgid "Upload denied. Please contact the server administration for assistance."
 msgstr ""
 "Carga denegada. Póñase en contacto coa administración do servidor para obter "
 "axuda."
 
-#: src/addon/validation.cpp:408
+#: src/addon/validation.cpp:409
 msgid "Attempted to upload an update pack for a non-existent add-on."
 msgstr ""
 "Tentouse cargar un paquete de actualizacións para un complemento inexistente."
 
-#: src/addon/validation.cpp:417
+#: src/addon/validation.cpp:418
 msgid "No add-on data was supplied by the client."
 msgstr "O cliente non proporcionou ningún dato adicional."
 
-#: src/addon/validation.cpp:421
+#: src/addon/validation.cpp:422
 msgid "Invalid upload pack."
 msgstr "Paquete de carga non válido."
 
-#: src/addon/validation.cpp:425
+#: src/addon/validation.cpp:426
 msgid "Invalid add-on name."
 msgstr "Nome de complemento non válido."
 
-#: src/addon/validation.cpp:429
+#: src/addon/validation.cpp:430
 msgid "Formatting character in add-on name."
 msgstr "Formatando o carácter no nome do complemento."
 
-#: src/addon/validation.cpp:433
+#: src/addon/validation.cpp:434
 msgid ""
 "The add-on contains files or directories with illegal names.\n"
 "\n"
@@ -5787,7 +5790,7 @@ msgstr ""
 "Ademais, os nomes non poden ter máis de 255 caracteres, conter '..' ou "
 "rematar con '.'."
 
-#: src/addon/validation.cpp:443
+#: src/addon/validation.cpp:444
 msgid ""
 "The add-on contains files or directories with case conflicts.\n"
 "\n"
@@ -5800,63 +5803,63 @@ msgstr ""
 "Os nomes do mesmo directorio non poden ser versións con maiúsculas e "
 "minúsculas diferentes entre si."
 
-#: src/addon/validation.cpp:449
+#: src/addon/validation.cpp:450
 msgid "The add-on name contains an invalid UTF-8 sequence."
 msgstr "O nome do complemento contén unha secuencia UTF-8 non válida."
 
-#: src/addon/validation.cpp:458
+#: src/addon/validation.cpp:459
 msgid "No add-on title specified."
 msgstr "Non se especificou ningún título do complemento."
 
-#: src/addon/validation.cpp:462
+#: src/addon/validation.cpp:463
 msgid "No add-on author/maintainer name specified."
 msgstr "Non se especificou ningún nome de autor/mantedor do complemento."
 
-#: src/addon/validation.cpp:466
+#: src/addon/validation.cpp:467
 msgid "No add-on version specified."
 msgstr "Non se especificou ningunha versión do complemento."
 
-#: src/addon/validation.cpp:470
+#: src/addon/validation.cpp:471
 msgid "No add-on description specified."
 msgstr "Non se especificou ningunha descrición do complemento."
 
-#: src/addon/validation.cpp:474
+#: src/addon/validation.cpp:475
 msgid "No add-on author/maintainer email specified."
 msgstr ""
 "Non se especificou ningún correo electrónico do autor/mantedor do "
 "complemento."
 
-#: src/addon/validation.cpp:478
+#: src/addon/validation.cpp:479
 msgid "Missing passphrase."
 msgstr "Falta a frase de acceso."
 
-#: src/addon/validation.cpp:482
+#: src/addon/validation.cpp:483
 msgid "Formatting character in add-on title."
 msgstr "Formatando o carácter no título do complemento."
 
-#: src/addon/validation.cpp:486
+#: src/addon/validation.cpp:487
 msgid "Invalid or unspecified add-on type."
 msgstr "Tipo de complemento non válido ou non especificado."
 
-#: src/addon/validation.cpp:490
+#: src/addon/validation.cpp:491
 msgid "Version number not greater than the latest uploaded version."
 msgstr "O número de versión non é maior que a última versión cargada."
 
-#: src/addon/validation.cpp:494
+#: src/addon/validation.cpp:495
 msgid "Feedback topic id is not a number."
 msgstr "O ID do tema de comentarios non é un número."
 
-#: src/addon/validation.cpp:498
+#: src/addon/validation.cpp:499
 msgid "Feedback topic does not exist."
 msgstr "O tema de comentarios non existe."
 
-#: src/addon/validation.cpp:502
+#: src/addon/validation.cpp:503
 msgid "The add-on publish information contains an invalid UTF-8 sequence."
 msgstr ""
 "A información de publicación do complemento contén unha secuencia UTF-8 non "
 "válida."
 
-#: src/addon/validation.cpp:506
+#: src/addon/validation.cpp:507
 msgid ""
 "The add-on’s forum_auth attribute does not match what was previously "
 "uploaded."
@@ -5864,32 +5867,32 @@ msgstr ""
 "O atributo forum_auth do complemento non coincide co que se cargou "
 "previamente."
 
-#: src/addon/validation.cpp:510
+#: src/addon/validation.cpp:511
 msgid "The add-on’s icon’s file size is too large."
 msgstr "O tamaño do ficheiro da icona do complemento é demasiado grande."
 
-#: src/addon/validation.cpp:519
+#: src/addon/validation.cpp:520
 msgid "Unspecified server error."
 msgstr "Erro do servidor non especificado."
 
-#: src/addon/validation.cpp:523
+#: src/addon/validation.cpp:524
 msgid "Server is in read-only mode."
 msgstr "O servidor está en modo de só lectura."
 
-#: src/addon/validation.cpp:527
+#: src/addon/validation.cpp:528
 msgid "Corrupted server add-ons list."
 msgstr "Lista de complementos do servidor corrompida."
 
-#: src/addon/validation.cpp:531
+#: src/addon/validation.cpp:532
 msgid "Empty add-on version list on the server."
 msgstr "Lista de versións de complementos baleira no servidor."
 
-#: src/addon/validation.cpp:535
+#: src/addon/validation.cpp:536
 msgid ""
 "This server does not support using the forum_auth attribute in your pbl."
 msgstr "Este servidor non admite o uso do atributo forum_auth no teu pbl."
 
-#: src/addon/validation.cpp:545
+#: src/addon/validation.cpp:546
 msgid "Unspecified validation failure."
 msgstr "Fallo de validación non especificado."
 
@@ -5937,7 +5940,7 @@ msgstr "solicitando información do usuario $nick"
 msgid "(A) — admin command"
 msgstr "(A) — comando de administrador"
 
-#: src/chat_command_handler.hpp:58 src/menu_events.cpp:1216
+#: src/chat_command_handler.hpp:58 src/menu_events.cpp:1219
 msgid "(admin only)"
 msgstr "(só para administradores)"
 
@@ -6063,7 +6066,7 @@ msgstr "Mostrar información da versión."
 msgid "Request information about a nickname."
 msgstr "Solicitar información sobre un alcume."
 
-#: src/chat_command_handler.hpp:121 src/menu_events.cpp:1266
+#: src/chat_command_handler.hpp:121 src/menu_events.cpp:1269
 msgid "Clear chat history."
 msgstr "Limpar o historial de conversas."
 
@@ -6323,7 +6326,7 @@ msgid_plural ""
 msgstr[0] "Informe disto ao autor ou ao mantedor do complemento."
 msgstr[1] "Informe disto aos autores ou aos mantedores dos complementos."
 
-#: src/game_events/pump.cpp:389 src/game_launcher.cpp:948
+#: src/game_events/pump.cpp:389 src/game_launcher.cpp:950
 msgid "Error: "
 msgstr "Erro: "
 
@@ -6672,20 +6675,20 @@ msgstr "Intentou identificarse demasiadas veces sen conseguilo."
 msgid "Password hashing failed."
 msgstr "Produciuse un erro no hash do contrasinal."
 
-#: src/game_initialization/playcampaign.cpp:150 src/game_launcher.cpp:901
+#: src/game_initialization/playcampaign.cpp:150 src/game_launcher.cpp:903
 msgid "The game could not be loaded: "
 msgstr "Non foi posíbel cargar a partida: "
 
-#: src/game_initialization/playcampaign.cpp:156 src/game_launcher.cpp:903
+#: src/game_initialization/playcampaign.cpp:156 src/game_launcher.cpp:905
 msgid "Error while playing the game: "
 msgstr "Houbo un erro mentres se xogaba a partida: "
 
-#: src/game_initialization/playcampaign.cpp:159 src/game_launcher.cpp:940
+#: src/game_initialization/playcampaign.cpp:159 src/game_launcher.cpp:942
 msgid "The game map could not be loaded: "
 msgstr "Non foi posíbel cargar o mapa da partida: "
 
-#: src/game_initialization/playcampaign.cpp:162 src/game_launcher.cpp:905
-#: src/game_launcher.cpp:1026
+#: src/game_initialization/playcampaign.cpp:162 src/game_launcher.cpp:907
+#: src/game_launcher.cpp:1028
 msgid "Map generator error: "
 msgstr "Erro do xerador de mapas: "
 
@@ -6710,28 +6713,28 @@ msgstr "Escenario descoñecido: ‘$scenario|’"
 msgid "No campaigns are available."
 msgstr "Non hai campañas dispoñíbeis."
 
-#: src/game_launcher.cpp:683 src/game_launcher.cpp:702
+#: src/game_launcher.cpp:685 src/game_launcher.cpp:704
 #: src/hotkey/hotkey_handler_sp.cpp:324 src/replay.cpp:664 src/savegame.cpp:167
 msgid "The file you have tried to load is corrupt"
 msgstr "O ficheiro que intentaches cargar non está ben"
 
-#: src/game_launcher.cpp:685 src/game_launcher.cpp:704
+#: src/game_launcher.cpp:687 src/game_launcher.cpp:706
 msgid "The file you have tried to load is corrupt: '"
 msgstr "O ficheiro que intentaches cargar non está ben: '"
 
-#: src/game_launcher.cpp:694
+#: src/game_launcher.cpp:696
 msgid "File I/O Error while reading the game"
 msgstr "Erro de E/S de ficheiro ao ler o xogo"
 
-#: src/game_launcher.cpp:696
+#: src/game_launcher.cpp:698
 msgid "File I/O Error while reading the game: '"
 msgstr "Erro de E/S de ficheiro ao ler o xogo: '"
 
-#: src/game_launcher.cpp:899
+#: src/game_launcher.cpp:901
 msgid "Error while starting server: "
 msgstr "Erro ao iniciar o servidor: "
 
-#: src/game_launcher.cpp:921
+#: src/game_launcher.cpp:923
 msgid "Connection failed: "
 msgstr "Fallou a conexión: "
 
@@ -6947,7 +6950,7 @@ msgstr "Anterior"
 msgid "Next"
 msgstr "Seguinte"
 
-#: src/help/help_impl.cpp:751 src/units/types.cpp:450
+#: src/help/help_impl.cpp:751 src/units/types.cpp:449
 msgid "No description available."
 msgstr "Sen descrición."
 
@@ -7041,11 +7044,11 @@ msgstr "Repetir dende o comezo"
 msgid "(press $hotkey to deactivate)"
 msgstr "(preme $hotkey para desactivar)"
 
-#: src/hotkey/hotkey_handler_sp.cpp:156 src/menu_events.cpp:2105
+#: src/hotkey/hotkey_handler_sp.cpp:156 src/menu_events.cpp:2108
 msgid "Planning mode activated!"
 msgstr "Activouse o modo de planificación!"
 
-#: src/hotkey/hotkey_handler_sp.cpp:158 src/menu_events.cpp:2108
+#: src/hotkey/hotkey_handler_sp.cpp:158 src/menu_events.cpp:2111
 msgid "Planning mode deactivated!"
 msgstr "Desactivouse o modo de planificación!"
 
@@ -7171,31 +7174,31 @@ msgstr[1] "Alcumes:"
 msgid "$login|’s game"
 msgstr "Partida de $login"
 
-#: src/menu_events.cpp:185
+#: src/menu_events.cpp:184
 msgid "Save Map As"
 msgstr "Gardar o mapa como"
 
-#: src/menu_events.cpp:196
+#: src/menu_events.cpp:195
 msgid "Map saved."
 msgstr "Gardouse o mapa."
 
-#: src/menu_events.cpp:200
+#: src/menu_events.cpp:199
 msgid "Could not save the map: $msg"
 msgstr "Non foi posíbel gardar o mapa: $msg"
 
-#: src/menu_events.cpp:227
+#: src/menu_events.cpp:226
 msgid "Message:"
 msgstr "Mensaxe:"
 
-#: src/menu_events.cpp:229
+#: src/menu_events.cpp:228
 msgid "Send to observers only"
 msgstr "Enviar só aos observadores"
 
-#: src/menu_events.cpp:230
+#: src/menu_events.cpp:229
 msgid "Send to allies only"
 msgstr "Enviar só aos aliados"
 
-#: src/menu_events.cpp:303
+#: src/menu_events.cpp:302
 msgid "Error: there’s an unknown unit type on your recruit list: $unknown_ids"
 msgid_plural ""
 "Error: there are several unknown unit types on your recruit list: "
@@ -7207,15 +7210,15 @@ msgstr[1] ""
 "Erro: hai varios tipos de unidades descoñecidas na túa lista de recrutados: "
 "$unknown_ids"
 
-#: src/menu_events.cpp:311
+#: src/menu_events.cpp:310
 msgid "You have no units available to recruit."
 msgstr "Non tes unidades dispoñíbeis para recrutar."
 
-#: src/menu_events.cpp:392
+#: src/menu_events.cpp:391
 msgid "You are separated from your soldiers and may not recall them."
 msgstr "Estás separado das túas tropas e non podes reincorporalas."
 
-#: src/menu_events.cpp:411
+#: src/menu_events.cpp:410
 msgid ""
 "There are no troops available to recall.\n"
 "(You must have veteran survivors from a previous scenario.)"
@@ -7223,11 +7226,11 @@ msgstr ""
 "Non hai tropas dispoñibles para chamar.\n"
 "(Debes ter sobreviventes veteranos dun escenario anterior.)"
 
-#: src/menu_events.cpp:416
+#: src/menu_events.cpp:415
 msgid "You currently can’t recall at the highlighted location."
 msgstr "Actualmente non podes reincorporar a localización destacada."
 
-#: src/menu_events.cpp:447
+#: src/menu_events.cpp:446
 msgid "You must have at least 1 gold piece to recall a unit."
 msgid_plural "You must have at least $cost gold pieces to recall this unit."
 msgstr[0] ""
@@ -7235,73 +7238,73 @@ msgstr[0] ""
 msgstr[1] ""
 "Debes ter polo menos $cost moedas de ouro para reincorporar esta unidade."
 
-#: src/menu_events.cpp:592
+#: src/menu_events.cpp:591
 msgid "You cannot end your turn yet!"
 msgstr "Aínda non podes rematar a quenda!"
 
-#: src/menu_events.cpp:607
+#: src/menu_events.cpp:606
 msgid ""
 "You have not started your turn yet. Do you really want to end your turn?"
 msgstr "Aínda non comezaches a quenda. Seguro que queres rematala?"
 
-#: src/menu_events.cpp:616
+#: src/menu_events.cpp:615
 msgid "Some units have movement left. Do you really want to end your turn?"
 msgstr ""
 "A algunhas unidades aínda lles quedan movementos. Seguro que queres rematar "
 "a quenda?"
 
-#: src/menu_events.cpp:625
+#: src/menu_events.cpp:624
 msgid "Some units have not moved. Do you really want to end your turn?"
 msgstr "Algunhas unidades non se moveron. Seguro que queres rematar a quenda?"
 
-#: src/menu_events.cpp:681
+#: src/menu_events.cpp:680
 msgid "Rename Unit"
 msgstr "Renomear unidade"
 
-#: src/menu_events.cpp:682 src/reports.cpp:176
+#: src/menu_events.cpp:681 src/reports.cpp:176
 msgid "Name:"
 msgstr "Nome:"
 
-#: src/menu_events.cpp:862
+#: src/menu_events.cpp:865
 msgid "Clear Labels"
 msgstr "Quitar as etiquetas"
 
-#: src/menu_events.cpp:863
+#: src/menu_events.cpp:866
 msgid "Are you sure you want to clear map labels?"
 msgstr "Seguro que queres retirar as etiquetas do mapa?"
 
-#: src/menu_events.cpp:1067
+#: src/menu_events.cpp:1070
 msgid "Search"
 msgstr "Buscar"
 
-#: src/menu_events.cpp:1207
+#: src/menu_events.cpp:1210
 msgid "(D) — debug only, (N) — network only, (A) — admin only"
 msgstr "(D) — só depuración, (N) — só rede, (A) — só administrador"
 
-#: src/menu_events.cpp:1214
+#: src/menu_events.cpp:1217
 msgid "(debug command)"
 msgstr "(orde de depuración)"
 
-#: src/menu_events.cpp:1215
+#: src/menu_events.cpp:1218
 msgid "(network only)"
 msgstr "(só para rede)"
 
-#: src/menu_events.cpp:1217
+#: src/menu_events.cpp:1220
 msgid "(not during other events)"
 msgstr "(non durante outros acontecementos)"
 
-#: src/menu_events.cpp:1247
+#: src/menu_events.cpp:1250
 msgid "Refresh gui."
 msgstr "Actualizar a interface gráfica."
 
-#: src/menu_events.cpp:1248
+#: src/menu_events.cpp:1251
 msgid "Switch a side to/from AI control."
 msgstr "Dar ou quitar o control dun bando a IA."
 
 #. TRANSLATORS: These are the arguments accepted by the "droid" command,
 #. which must be a side-number and then optionally one of "on", "off" or "full".
 #. As with the command's name, "on", "off" and "full" are hardcoded, and shouldn't change in the translation.
-#: src/menu_events.cpp:1252
+#: src/menu_events.cpp:1255
 msgid ""
 "[<side> [on/off/full]]\n"
 "“on” = enable but retain vision, “full” = as if it’s controlled by another "
@@ -7311,59 +7314,59 @@ msgstr ""
 "\"on\" = activar pero conservar a visión, \"full\" = coma se fose controlado "
 "por outro xogador"
 
-#: src/menu_events.cpp:1253
+#: src/menu_events.cpp:1256
 msgid "Change terrain type of current hex"
 msgstr "Cambia o tipo de terreo do hexágono actual"
 
 #. TRANSLATORS: [both|base|overlay] are hardcoded literal arguments and shouldn't be translated.
-#: src/menu_events.cpp:1255
+#: src/menu_events.cpp:1258
 msgid "<terrain type> [both|base|overlay]"
 msgstr "<tipo de terreo> [both|base|overlay]"
 
-#: src/menu_events.cpp:1256
+#: src/menu_events.cpp:1259
 msgid "Switch a side to/from idle state."
 msgstr "Activar ou desactivar o estado de inactividade dun bando."
 
 #. TRANSLATORS: These are the arguments accepted by the "idle" command,
 #. which must be a side-number and then optionally "on" or "off".
 #. As with the command's name, "on" and "off" are hardcoded, and shouldn't change in the translation.
-#: src/menu_events.cpp:1260
+#: src/menu_events.cpp:1263
 msgid "command_idle^[<side> [on/off]]"
 msgstr "[<bando> [on/off]]"
 
-#: src/menu_events.cpp:1261
+#: src/menu_events.cpp:1264
 msgid "Change the in-game theme."
 msgstr "Cambia o tema do xogo."
 
-#: src/menu_events.cpp:1263
+#: src/menu_events.cpp:1266
 msgid "<side> <nickname>"
 msgstr "<bando> <alcume>"
 
-#: src/menu_events.cpp:1263
+#: src/menu_events.cpp:1266
 msgid "Assign control of a side to a different player or observer."
 msgstr "Asignar o control dun bando a un xogador ou observador diferente."
 
-#: src/menu_events.cpp:1264
+#: src/menu_events.cpp:1267
 msgid "Query the controller status of a side."
 msgstr "Consultar o estado do controlador dun bando."
 
-#: src/menu_events.cpp:1265
+#: src/menu_events.cpp:1268
 msgid "<side>"
 msgstr "<bando>"
 
-#: src/menu_events.cpp:1267
+#: src/menu_events.cpp:1270
 msgid "Debug foreground terrain."
 msgstr "Depurar o terreo en primeiro plano."
 
-#: src/menu_events.cpp:1269
+#: src/menu_events.cpp:1272
 msgid "Debug layers from terrain under the mouse."
 msgstr "Depurar as capas do terreo baixo o rato."
 
-#: src/menu_events.cpp:1270
+#: src/menu_events.cpp:1273
 msgid "Display and log fps (Frames Per Second)."
 msgstr "Mostra e rexistra os fps (fotogramas por segundo)."
 
-#: src/menu_events.cpp:1271
+#: src/menu_events.cpp:1274
 msgid ""
 "Similar to the ‘fps’ command, but also forces everything to redraw instead "
 "of only things that have changed."
@@ -7371,39 +7374,39 @@ msgstr ""
 "Semellante ao comando 'fps', pero tamén forza a que todo se rediseñe en "
 "lugar de só as cousas que cambiaron."
 
-#: src/menu_events.cpp:1272
+#: src/menu_events.cpp:1275
 msgid "Save game."
 msgstr "Gardar a partida."
 
-#: src/menu_events.cpp:1274
+#: src/menu_events.cpp:1277
 msgid "Quit game."
 msgstr "Saír da partida."
 
-#: src/menu_events.cpp:1277
+#: src/menu_events.cpp:1280
 msgid "Save and quit."
 msgstr "Gardar e saír."
 
-#: src/menu_events.cpp:1279
+#: src/menu_events.cpp:1282
 msgid "Ignore replay errors."
 msgstr "Ignorar os erros da repetición."
 
-#: src/menu_events.cpp:1280
+#: src/menu_events.cpp:1283
 msgid "Disable autosaves."
 msgstr "Desactivar os gardados automáticos."
 
-#: src/menu_events.cpp:1282
+#: src/menu_events.cpp:1285
 msgid "<id>"
 msgstr "<id>"
 
-#: src/menu_events.cpp:1282
+#: src/menu_events.cpp:1285
 msgid "Advance to the next scenario, or scenario identified by ‘id’"
 msgstr "Avanzar ao seguinte escenario ou escenario identificado por ‘id’"
 
-#: src/menu_events.cpp:1284
+#: src/menu_events.cpp:1287
 msgid "Choose next scenario"
 msgstr "Escoller o seguinte escenario"
 
-#: src/menu_events.cpp:1287
+#: src/menu_events.cpp:1290
 msgid ""
 "Change turn number (and time of day), or increase by one if no number is "
 "specified."
@@ -7411,11 +7414,11 @@ msgstr ""
 "Cambiar o número da quenda (e o momento do día), ou aumentar en un de non "
 "indicarse un número."
 
-#: src/menu_events.cpp:1287
+#: src/menu_events.cpp:1290
 msgid "[turn]"
 msgstr "[quenda]"
 
-#: src/menu_events.cpp:1290
+#: src/menu_events.cpp:1293
 msgid ""
 "Change turn limit, or turn the turn limit off if no number is specified or "
 "it’s −1."
@@ -7423,70 +7426,70 @@ msgstr ""
 "Cambiar o límite de quendas, ou desactivalo se non se indica ningún número "
 "ou o que se indica é −1."
 
-#: src/menu_events.cpp:1290
+#: src/menu_events.cpp:1293
 msgid "[limit]"
 msgstr "[límite]"
 
-#: src/menu_events.cpp:1292
+#: src/menu_events.cpp:1295
 msgid "Turn debug mode on."
 msgstr "Activar o modo de depuración."
 
-#: src/menu_events.cpp:1293
+#: src/menu_events.cpp:1296
 msgid "Turn debug mode off."
 msgstr "Desactivar o modo de depuración."
 
-#: src/menu_events.cpp:1295 src/menu_events.cpp:1299
+#: src/menu_events.cpp:1298 src/menu_events.cpp:1302
 msgid "<command>[;<command>...]"
 msgstr "<orde>[;<orde>…]"
 
-#: src/menu_events.cpp:1295
+#: src/menu_events.cpp:1298
 msgid "Execute a Lua statement."
 msgstr "Executar unha instrución en Lua."
 
-#: src/menu_events.cpp:1297
+#: src/menu_events.cpp:1300
 msgid "Grant higher privileges to Lua scripts."
 msgstr "Darlle máis privilexios aos scripts Lua."
 
-#: src/menu_events.cpp:1298
+#: src/menu_events.cpp:1301
 msgid "Set the command used by the custom command hotkey"
 msgstr "Definir a orde que vai executar o atallo de orde personalizada"
 
-#: src/menu_events.cpp:1301
+#: src/menu_events.cpp:1304
 msgid "Invoke a dialog allowing changing control of MP sides."
 msgstr ""
 "Abre un diálogo desde o que cambiar os controis dos bandos nas partidas "
 "multixogador."
 
-#: src/menu_events.cpp:1302
+#: src/menu_events.cpp:1305
 msgid "Launch the gamestate inspector"
 msgstr "Iniciar o inspector do estado da partida"
 
-#: src/menu_events.cpp:1304
+#: src/menu_events.cpp:1307
 msgid "<name>[=<command>]"
 msgstr "<nome>[=<orde>]"
 
-#: src/menu_events.cpp:1304
+#: src/menu_events.cpp:1307
 msgid "Set or show alias to a command"
 msgstr "Definir ou mostrar os alcumes dunha orde."
 
-#: src/menu_events.cpp:1306 src/menu_events.cpp:1311
+#: src/menu_events.cpp:1309 src/menu_events.cpp:1314
 msgid "<var>=<value>"
 msgstr "<var>=<valor>"
 
-#: src/menu_events.cpp:1306
+#: src/menu_events.cpp:1309
 msgid "Set a scenario variable."
 msgstr "Definir unha variábel do escenario."
 
-#: src/menu_events.cpp:1307
+#: src/menu_events.cpp:1310
 msgid "<var>"
 msgstr "<var>"
 
-#: src/menu_events.cpp:1307
+#: src/menu_events.cpp:1310
 msgid "Show a scenario variable."
 msgstr "Mostrar unha variábel do escenario."
 
 #. TRANSLATORS: Do not translate the word "advances"; it is a hardcoded literal argument.
-#: src/menu_events.cpp:1310
+#: src/menu_events.cpp:1313
 msgid ""
 "Modify a unit variable. (Only top level keys are supported, and "
 "advances=<number>.)"
@@ -7494,83 +7497,83 @@ msgstr ""
 "Modificar unha unidade variable. (Só se admiten as teclas de nivel superior "
 "e advances=<number>.)"
 
-#: src/menu_events.cpp:1317
+#: src/menu_events.cpp:1320
 msgid "Discover all units in help."
 msgstr "Descubrir todas as unidades na axuda."
 
-#: src/menu_events.cpp:1318
+#: src/menu_events.cpp:1321
 msgid "‘Undiscover’ all units in help."
 msgstr "‘Descobre’ todas as unidades na axuda."
 
-#: src/menu_events.cpp:1319
+#: src/menu_events.cpp:1322
 msgid "<unit type id>"
 msgstr "<id do tipo de unidade>"
 
-#: src/menu_events.cpp:1319
+#: src/menu_events.cpp:1322
 msgid "Create a unit."
 msgstr "Crear unha unidade."
 
-#: src/menu_events.cpp:1320
+#: src/menu_events.cpp:1323
 msgid "Toggle fog for the current player."
 msgstr "Activar/desactivar a néboa para o xogador actual."
 
-#: src/menu_events.cpp:1321
+#: src/menu_events.cpp:1324
 msgid "Toggle shroud for the current player."
 msgstr "Activar/desactivar o manto para o xogador actual."
 
-#: src/menu_events.cpp:1322
+#: src/menu_events.cpp:1325
 msgid "<amount>"
 msgstr "<cantidade>"
 
-#: src/menu_events.cpp:1322
+#: src/menu_events.cpp:1325
 msgid "Give gold to the current player."
 msgstr "Dalle ouro ao xogador actual."
 
-#: src/menu_events.cpp:1323
+#: src/menu_events.cpp:1326
 msgid "<event name>"
 msgstr "<nome do evento>"
 
-#: src/menu_events.cpp:1323
+#: src/menu_events.cpp:1326
 msgid "Fire a game event."
 msgstr "Activar un evento da partida."
 
-#: src/menu_events.cpp:1326
+#: src/menu_events.cpp:1329
 msgid "Toggle overlaying of x,y coordinates on hexes."
 msgstr "Cambiar a superposición das coordenadas X,Y nos hexágonos."
 
-#: src/menu_events.cpp:1329
+#: src/menu_events.cpp:1332
 msgid "Toggle overlaying of terrain codes on hexes."
 msgstr "Cambiar a superposición dos códigos de terreo nos hexágonos."
 
-#: src/menu_events.cpp:1332
+#: src/menu_events.cpp:1335
 msgid "Toggle overlaying of number of bitmaps on hexes."
 msgstr "Cambiar a superposición do número de mapas de bits nos hexágonos."
 
-#: src/menu_events.cpp:1334
+#: src/menu_events.cpp:1337
 msgid "Toggle planning mode."
 msgstr "Activar/desactivar o modo de planificación."
 
-#: src/menu_events.cpp:1337
+#: src/menu_events.cpp:1340
 msgid "Access whiteboard options dialog."
 msgstr "Acceder ao diálogo de opcións da táboa branca."
 
-#: src/menu_events.cpp:1450
+#: src/menu_events.cpp:1453
 msgid "Could not find label or unit containing the string ‘$search’."
 msgstr ""
 "Non foi posíbel atopar ningunha etiqueta ou unidade que conteña a cadea "
 "‘$search’."
 
 # droid???
-#: src/menu_events.cpp:1498
+#: src/menu_events.cpp:1501
 msgid "Can’t droid invalid side: ‘$side’."
 msgstr "Non se pode automatizar bando non válido: ‘$side’."
 
 # droid???
-#: src/menu_events.cpp:1501
+#: src/menu_events.cpp:1504
 msgid "Can’t droid networked side: ‘$side’."
 msgstr "Non se pode automatizar bando conectado en rede: ‘$side’."
 
-#: src/menu_events.cpp:1513 src/menu_events.cpp:1529 src/menu_events.cpp:1561
+#: src/menu_events.cpp:1516 src/menu_events.cpp:1532 src/menu_events.cpp:1564
 msgid ""
 "It is not allowed to change a side from AI to human control when it’s not "
 "your turn."
@@ -7578,23 +7581,23 @@ msgstr ""
 "Non está permitido cambiar un bando de control da IA ​​a humano cando non é a "
 "túa quenda."
 
-#: src/menu_events.cpp:1523 src/menu_events.cpp:1579
+#: src/menu_events.cpp:1526 src/menu_events.cpp:1582
 msgid "Side ‘$side’ controller is now controlled by: AI."
 msgstr "O bando ‘$side’ agora está controlado pola IA."
 
-#: src/menu_events.cpp:1525
+#: src/menu_events.cpp:1528
 msgid "Side ‘$side’ is already droided."
 msgstr "O bando ‘$side’ xa está automatizado."
 
-#: src/menu_events.cpp:1539 src/menu_events.cpp:1571
+#: src/menu_events.cpp:1542 src/menu_events.cpp:1574
 msgid "Side ‘$side’ controller is now controlled by: human."
 msgstr "O bando ‘$side’ agora está controlado por un humano."
 
-#: src/menu_events.cpp:1541
+#: src/menu_events.cpp:1544
 msgid "Side ‘$side’ is already not droided."
 msgstr "O bando ‘$side’ xa non está automatizado."
 
-#: src/menu_events.cpp:1545
+#: src/menu_events.cpp:1548
 msgid ""
 "It is not allowed to change a side from human to AI control when it’s not "
 "your turn."
@@ -7602,77 +7605,77 @@ msgstr ""
 "Non está permitido cambiar un bando de control humano a IA cando non é a túa "
 "quenda."
 
-#: src/menu_events.cpp:1555
+#: src/menu_events.cpp:1558
 msgid "Side ‘$side’ controller is now fully controlled by: AI."
 msgstr "O bando ‘$side’ agora está totalmente controlado pola IA."
 
-#: src/menu_events.cpp:1557
+#: src/menu_events.cpp:1560
 msgid "Side ‘$side’ is already fully AI controlled."
 msgstr "O bando ‘$side’ xa está completamente controlado pola IA."
 
-#: src/menu_events.cpp:1582
+#: src/menu_events.cpp:1585
 msgid ""
 "Invalid action provided for side ‘$side’. Valid actions are: on, off, full."
 msgstr ""
 "Acción non válida proporcionada para o bando ‘$side’. As accións válidas "
 "son: on, off, full."
 
-#: src/menu_events.cpp:1591
+#: src/menu_events.cpp:1594
 msgid "Side ‘$side’ is not a human or AI player."
 msgstr "O bando '$side' non é un xogador humano nin de IA."
 
 # droid???
-#: src/menu_events.cpp:1628
+#: src/menu_events.cpp:1631
 msgid "Can’t idle invalid side: ‘$side’."
 msgstr "Non se pode desactivar o bando non válido: '$side'."
 
 # droid???
-#: src/menu_events.cpp:1633
+#: src/menu_events.cpp:1636
 msgid "Can’t idle networked side: ‘$side’."
 msgstr "Non se pode poñer en espera o bando en rede: ‘$side’."
 
 # droid???
-#: src/menu_events.cpp:1638
+#: src/menu_events.cpp:1641
 msgid "Can’t idle local ai side: ‘$side’."
 msgstr "Non se pode desactivar o bando da IA local: '$side'."
 
-#: src/menu_events.cpp:1684
+#: src/menu_events.cpp:1687
 msgid "Can’t change control of invalid side: ‘$side’."
 msgstr "Non se pode cambiar o control do bando non válido: '$side'."
 
-#: src/menu_events.cpp:1694
+#: src/menu_events.cpp:1697
 msgid "Can’t change control of out-of-bounds side: ‘$side’."
 msgstr "Non se pode cambiar o control do bando sen vincular: '$side'."
 
-#: src/menu_events.cpp:1711
+#: src/menu_events.cpp:1714
 msgid "Can’t query control of invalid side: ‘$side’."
 msgstr "Non se pode consultar o control do bando non válido: '$side'."
 
-#: src/menu_events.cpp:1718
+#: src/menu_events.cpp:1721
 msgid "Can’t query control of out-of-bounds side: ‘$side’."
 msgstr "Non se pode consultar o control do bando sen vincular: '$side'."
 
-#: src/menu_events.cpp:1840
+#: src/menu_events.cpp:1843
 msgid "Choose Scenario (Debug!)"
 msgstr "Escolle un escenario (depuración!)"
 
-#: src/menu_events.cpp:1876
+#: src/menu_events.cpp:1879
 msgid "Debug mode activated!"
 msgstr "Activouse o modo de depuración!"
 
-#: src/menu_events.cpp:1879
+#: src/menu_events.cpp:1882
 msgid "Debug mode not available in network games"
 msgstr "O modo de depuración non está dispoñíbeis nas partidas en rede"
 
-#: src/menu_events.cpp:1886
+#: src/menu_events.cpp:1889
 msgid "Debug mode deactivated!"
 msgstr "Desactivouse o modo de depuración!"
 
-#: src/menu_events.cpp:1906
+#: src/menu_events.cpp:1909
 msgid "WARNING! Unsafe Lua Mode"
 msgstr "AVISO! Modo inseguro de Lua"
 
-#: src/menu_events.cpp:1907
+#: src/menu_events.cpp:1910
 msgid ""
 "Executing Lua code in in this manner opens your computer to potential "
 "security breaches from any malicious add-ons or other programs you may have "
@@ -7686,21 +7689,21 @@ msgstr ""
 "\n"
 "Non continúe salvo que saiba o que está a facer."
 
-#: src/menu_events.cpp:1912
+#: src/menu_events.cpp:1915
 msgid "Unsafe mode enabled!"
 msgstr "Activouse o modo inseguro!"
 
-#: src/menu_events.cpp:1961
+#: src/menu_events.cpp:1964
 msgid "Variable not found"
 msgstr "Non se atopou a variábel."
 
-#: src/menu_events.cpp:1994
+#: src/menu_events.cpp:1997
 msgid "Debug command ‘unit: $unit’ failed: no unit selected or hovered over."
 msgstr ""
 "A orde de depuración 'unit: $unit' fallou: non hai unidade seleccionada ou "
 "baixo o punteiro."
 
-#: src/menu_events.cpp:2012
+#: src/menu_events.cpp:2015
 msgid ""
 "Invalid alignment: ‘$alignment’, needs to be one of lawful, neutral, "
 "chaotic, or liminal."
@@ -7708,23 +7711,23 @@ msgstr ""
 "Aliñamento non válido: '$alignment'. Debe ser legal, neutral, caótico ou "
 "crepuscular."
 
-#: src/menu_events.cpp:2038
+#: src/menu_events.cpp:2041
 msgid "Do you wish to clear all of your discovered units from help?"
 msgstr "Queres quitar todas as unidades descubertas da axuda?"
 
-#: src/menu_events.cpp:2052
+#: src/menu_events.cpp:2055
 msgid "Invalid unit type"
 msgstr "Tipo de unidade invalido"
 
-#: src/menu_events.cpp:2059
+#: src/menu_events.cpp:2062
 msgid "Invalid location"
 msgstr "Localización incorrecta"
 
-#: src/menu_events.cpp:2134
+#: src/menu_events.cpp:2137
 msgid "prompt^Command:"
 msgstr "Orde:"
 
-#: src/menu_events.cpp:2160
+#: src/menu_events.cpp:2163
 msgid "prompt^Formula:"
 msgstr "Fórmula:"
 
@@ -7802,34 +7805,34 @@ msgstr "$name tomou o control"
 msgid "Turn changed"
 msgstr "Cambiou a quenda"
 
-#: src/network_download_file.cpp:50
+#: src/network_download_file.cpp:47
 msgid "Download unavailable"
 msgstr "Descarga non dispoñíbel"
 
-#: src/network_download_file.cpp:50
+#: src/network_download_file.cpp:47
 msgid "Standalone file downloads are not currently supported on iOS."
 msgstr ""
 "Actualmente as descargas de ficheiros independentes non son compatibles con "
 "iOS."
 
-#: src/network_download_file.cpp:55
+#: src/network_download_file.cpp:52
 msgid "Confirm overwrite"
 msgstr "Confirmar a sobrescribir"
 
-#: src/network_download_file.cpp:55
+#: src/network_download_file.cpp:52
 msgid "Overwrite existing file?"
 msgstr "Queres sobrescribir o ficheiro existente?"
 
 # Optimizado para baixas resolucións.
-#: src/network_download_file.cpp:61
+#: src/network_download_file.cpp:58
 msgid "Download complete"
 msgstr "Descarga completa"
 
-#: src/network_download_file.cpp:61
+#: src/network_download_file.cpp:58
 msgid "The file has been downloaded."
 msgstr "Descargouse o ficheiro."
 
-#: src/network_download_file.cpp:63
+#: src/network_download_file.cpp:60
 msgid ""
 "An error occurred when downloading the file. Check the game logs for more "
 "information."
@@ -7838,7 +7841,7 @@ msgstr ""
 "para obter máis información."
 
 # Optimizado para baixas resolucións.
-#: src/network_download_file.cpp:63
+#: src/network_download_file.cpp:60
 msgid "Download error"
 msgstr "Erro na descarga"
 
@@ -7912,7 +7915,7 @@ msgstr[1] ""
 msgid "Once this is fixed, you will need to restart this scenario."
 msgstr "Unha vez solucionado isto, terás que reiniciar este escenario."
 
-#: src/play_controller.cpp:1343
+#: src/play_controller.cpp:1348
 msgid "No objectives available"
 msgstr "Non hai obxectivos dispoñíbeis"
 
@@ -8612,77 +8615,77 @@ msgstr "na posición $pos"
 msgid "Value: ‘$value’ Previous: ‘$previous_value’"
 msgstr "Valor: ‘$value’ anterior: ‘$previous_value’"
 
-#: src/serialization/string_utils.cpp:569
+#: src/serialization/string_utils.cpp:549
 msgid "prefix_milli^m"
 msgstr "m"
 
-#: src/serialization/string_utils.cpp:570
+#: src/serialization/string_utils.cpp:550
 msgid "prefix_micro^µ"
 msgstr "µ"
 
-#: src/serialization/string_utils.cpp:571
+#: src/serialization/string_utils.cpp:551
 msgid "prefix_nano^n"
 msgstr "n"
 
-#: src/serialization/string_utils.cpp:572
+#: src/serialization/string_utils.cpp:552
 msgid "prefix_pico^p"
 msgstr "p"
 
-#: src/serialization/string_utils.cpp:573
+#: src/serialization/string_utils.cpp:553
 msgid "prefix_femto^f"
 msgstr "f"
 
-#: src/serialization/string_utils.cpp:574
+#: src/serialization/string_utils.cpp:554
 msgid "prefix_atto^a"
 msgstr "a"
 
-#: src/serialization/string_utils.cpp:575
+#: src/serialization/string_utils.cpp:555
 msgid "prefix_zepto^z"
 msgstr "z"
 
-#: src/serialization/string_utils.cpp:576
+#: src/serialization/string_utils.cpp:556
 msgid "prefix_yocto^y"
 msgstr "y"
 
 #. TRANSLATORS: Translate the K in KiB only
-#: src/serialization/string_utils.cpp:589
+#: src/serialization/string_utils.cpp:569
 msgid "prefix_kibi^K"
 msgstr "K"
 
-#: src/serialization/string_utils.cpp:590
+#: src/serialization/string_utils.cpp:570
 msgid "prefix_kilo^k"
 msgstr "k"
 
-#: src/serialization/string_utils.cpp:592
+#: src/serialization/string_utils.cpp:572
 msgid "prefix_mega^M"
 msgstr "M"
 
-#: src/serialization/string_utils.cpp:593
+#: src/serialization/string_utils.cpp:573
 msgid "prefix_giga^G"
 msgstr "G"
 
-#: src/serialization/string_utils.cpp:594
+#: src/serialization/string_utils.cpp:574
 msgid "prefix_tera^T"
 msgstr "T"
 
-#: src/serialization/string_utils.cpp:595
+#: src/serialization/string_utils.cpp:575
 msgid "prefix_peta^P"
 msgstr "P"
 
-#: src/serialization/string_utils.cpp:596
+#: src/serialization/string_utils.cpp:576
 msgid "prefix_exa^E"
 msgstr "E"
 
-#: src/serialization/string_utils.cpp:597
+#: src/serialization/string_utils.cpp:577
 msgid "prefix_zetta^Z"
 msgstr "Z"
 
-#: src/serialization/string_utils.cpp:598
+#: src/serialization/string_utils.cpp:578
 msgid "prefix_yotta^Y"
 msgstr "Y"
 
 #. TRANSLATORS: Translate the i in (for example) KiB only
-#: src/serialization/string_utils.cpp:613
+#: src/serialization/string_utils.cpp:593
 msgid "infix_binary^i"
 msgstr "i"
 
@@ -8917,35 +8920,35 @@ msgstr "Non tes ouro dabondo para recrutar esa unidade."
 msgid "The $unit_type is not available to recruit."
 msgstr "A $unit_type non está dispoñible para recrutar."
 
-#: src/units/types.cpp:785 src/units/types.cpp:793
+#: src/units/types.cpp:784 src/units/types.cpp:792
 msgid "female^lawful"
 msgstr "legal"
 
-#: src/units/types.cpp:787
+#: src/units/types.cpp:786
 msgid "female^neutral"
 msgstr "neutral"
 
-#: src/units/types.cpp:789
+#: src/units/types.cpp:788
 msgid "female^chaotic"
 msgstr "caótica"
 
-#: src/units/types.cpp:791
+#: src/units/types.cpp:790
 msgid "female^liminal"
 msgstr "crepuscular"
 
-#: src/units/types.cpp:799 src/units/types.cpp:807
+#: src/units/types.cpp:798 src/units/types.cpp:806
 msgid "lawful"
 msgstr "legal"
 
-#: src/units/types.cpp:801
+#: src/units/types.cpp:800
 msgid "neutral"
 msgstr "neutral"
 
-#: src/units/types.cpp:803
+#: src/units/types.cpp:802
 msgid "chaotic"
 msgstr "caótico"
 
-#: src/units/types.cpp:805
+#: src/units/types.cpp:804
 msgid "liminal"
 msgstr "crepuscular"
 
@@ -9020,7 +9023,7 @@ msgstr "$year A.C."
 msgid "$year AF"
 msgstr "$year D.C."
 
-#: src/wesnoth.cpp:808
+#: src/wesnoth.cpp:810
 msgid ""
 "Unable to create log files in directory $logdir. This is often caused by "
 "incorrect folder permissions, anti-virus software restricting folder access, "
@@ -9031,7 +9034,7 @@ msgstr ""
 "restrinxe o acceso ao cartafol ou uso de OneDrive para xestionar o cartafol "
 "Os meus documentos."
 
-#: src/wesnoth.cpp:809
+#: src/wesnoth.cpp:811
 msgid "Logging Failure"
 msgstr "Fallo de rexistro"
 
