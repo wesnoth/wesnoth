@@ -807,6 +807,7 @@ void sdl_event_handler::long_press_callback(const point& position)
 	if(long_press_timer_id_ != 0) {
 		// Fire long touch event
 		mouse(SDL_LONG_TOUCH, position);
+		long_press_timer_id_ = 0;
 	}
 }
 
