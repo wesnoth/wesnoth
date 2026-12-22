@@ -334,6 +334,18 @@ void attack_type::remove_special_by_filter(const config& filter)
 	}
 }
 
+bool attack_type::has_special_by_ability_ptr(const ability_ptr& spec) const
+{
+	for(const ability_ptr& ab : specials_) {
+		if(ab->tag() == spec->tag() && ab->cfg() == spec->cfg()) {
+			return true;
+		}
+	}
+
+	return false;
+}
+
+
 void attack_type::apply_effect(const config& cfg)
 {
 	set_changed(true);
@@ -404,6 +416,7 @@ void attack_type::apply_effect(const config& cfg)
 
 	if(set_specials) {
 		const std::string &mode = set_specials["mode"];
+		const bool cumulative = set_specials["cumulative"].to_bool(false);
 		if(mode.empty()){
 			deprecated_message("[set_specials]mode=<unset>", DEP_LEVEL::INDEFINITE, "",
 				"The mode defaults to 'replace', but should often be 'append' instead. The default may change in a future version, or the attribute may become mandatory.");
@@ -416,11 +429,17 @@ void attack_type::apply_effect(const config& cfg)
 		config registry_specials = unit_type_data::add_registry_entries(
 					config{"specials_list", set_specials["specials_list"]}, "specials", unit_types.specials());
 		for(const auto [key, cfg] : registry_specials.all_children_view()) {
-			specials_.push_back(unit_ability_t::create(key, cfg, true));
+			const ability_ptr& spec = unit_ability_t::create(key, cfg, true);
+			if(cumulative || !has_special_by_ability_ptr(spec)) {
+				specials_.push_back(spec);
+			}
 		}
 
 		for(const auto [key, cfg] : set_specials->all_children_view()) {
-			specials_.push_back(unit_ability_t::create(key, cfg, true));
+			const ability_ptr& spec = unit_ability_t::create(key, cfg, true);
+			if(cumulative || !has_special_by_ability_ptr(spec)) {
+				specials_.push_back(spec);
+			}
 		}
 	}
 
