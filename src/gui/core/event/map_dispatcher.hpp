@@ -31,6 +31,7 @@ namespace gui2::event
 class map_dispatcher : public gui2::widget {
 private:
 	play_controller& controller_;
+	bool is_touch_;
 
 public:
 	map_dispatcher(play_controller& controller);
