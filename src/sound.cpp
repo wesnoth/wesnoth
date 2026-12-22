@@ -202,13 +202,16 @@ utils::optional<std::size_t> get_current_track_index()
 		return utils::nullopt;
 	}
 
-	// The current track could be incidental music and not in the playlist
-	auto iter = utils::ranges::find(playlist, current_track);
+	// The current track could be incidental music and not in the playlist.
+	// Compare by value, as find_track() and commit_music_changes() do: the
+	// playlist entry may be a different object for the same track, for
+	// example after set_track() replaced it with a copy.
+	auto iter = find_track(*current_track);
 	if(iter == playlist.end()) {
 		return utils::nullopt;
 	}
 
-	return std::distance(playlist.begin(), iter);
+	return std::distance(playlist.cbegin(), iter);
 }
 
 std::shared_ptr<music_track> get_current_track()
@@ -258,7 +261,7 @@ void remove_track(unsigned int i)
 	}
 
 	// Let the track finish playing
-	if(current_track && current_track == playlist[i]) {
+	if(current_track && *current_track == *playlist[i]) {
 		current_track->set_play_once(true);
 	}
 

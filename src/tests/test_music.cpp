@@ -34,7 +34,7 @@ namespace
  * [binary_path]s the track lookup falls back to that directory, so the names
  * are given relative to it. A title is set so the .ogg files aren't opened.
  */
-void set_playlist(const std::vector<std::string>& names)
+void set_playlist(const std::vector<std::string>& names, bool shuffle = true)
 {
 	bool append = false;
 	for(const auto& name : names) {
@@ -42,6 +42,7 @@ void set_playlist(const std::vector<std::string>& names)
 			"name", "data/core/music/" + name,
 			"title", name,
 			"append", append,
+			"shuffle", shuffle,
 		});
 		append = true;
 	}
@@ -58,6 +59,22 @@ std::string next_track()
 	sound::play_track(sound::get_num_tracks());
 	return sound::get_current_track()->id();
 }
+
+/**
+ * Starts a track that is already in the playlist, as [music] with
+ * append=yes and immediate=yes does. The playlist rejects the duplicate.
+ */
+void play_immediately(const std::string& name)
+{
+	sound::play_music_config(config{
+		"name", "data/core/music/" + name,
+		"title", name,
+		"append", true,
+		"immediate", true,
+	});
+}
+
+const std::vector<std::string> four_tracks{"battle.ogg", "elf-land.ogg", "frantic.ogg", "heroes_rite.ogg"};
 } // namespace
 
 BOOST_AUTO_TEST_SUITE(sound_music)
@@ -74,7 +91,7 @@ BOOST_AUTO_TEST_SUITE(sound_music)
  */
 BOOST_AUTO_TEST_CASE(shuffle_does_not_repeat_recent_tracks)
 {
-	set_playlist({"battle.ogg", "elf-land.ogg", "frantic.ogg", "heroes_rite.ogg"});
+	set_playlist(four_tracks);
 
 	std::vector<std::string> played{sound::get_current_track()->id()};
 	for(int i = 0; i < 200; ++i) {
@@ -90,6 +107,52 @@ BOOST_AUTO_TEST_CASE(shuffle_does_not_repeat_recent_tracks)
 		}
 	}
 
+	sound::empty_playlist();
+}
+
+/*
+ * Starting a track that is already in the playlist with immediate=yes should
+ * play the playlist's entry, so the playlist still knows its position: a
+ * non-shuffled playlist then carries on in order from there.
+ */
+BOOST_AUTO_TEST_CASE(immediate_duplicate_keeps_playlist_position)
+{
+	set_playlist(four_tracks, false);
+	sound::play_track(0);
+
+	play_immediately("frantic.ogg");
+	BOOST_CHECK_EQUAL(sound::get_num_tracks(), four_tracks.size());
+
+	const auto index = sound::get_current_track_index();
+	BOOST_REQUIRE(index);
+	BOOST_CHECK_EQUAL(*index, 2u);
+
+	BOOST_CHECK_EQUAL(next_track(), "data/core/music/heroes_rite.ogg");
+
+	sound::empty_playlist();
+}
+
+/*
+ * The current track should still be recognised after its playlist entry is
+ * replaced by an equal copy, as wesnoth.music_list[i] = track does through
+ * set_track(). Removing it from the playlist then lets it finish playing.
+ */
+BOOST_AUTO_TEST_CASE(current_track_recognised_after_set_track)
+{
+	set_playlist(four_tracks);
+	sound::play_track(2);
+
+	sound::set_track(2, sound::get_track(2));
+
+	const auto index = sound::get_current_track_index();
+	BOOST_REQUIRE(index);
+	BOOST_CHECK_EQUAL(*index, 2u);
+
+	sound::remove_track(2);
+	BOOST_CHECK(sound::get_current_track()->play_once());
+
+	// Don't leave a play-once track current for later tests.
+	sound::play_track(0);
 	sound::empty_playlist();
 }
 
