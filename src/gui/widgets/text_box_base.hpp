@@ -604,6 +604,12 @@ protected:
 								int32_t length);
 
 private:
+	/** The font settings are copied from the resolution when the widget is built. */
+	bool can_update_definition_resolution() const override
+	{
+		return false;
+	}
+
 	/***** ***** ***** signal handlers ***** ****** *****/
 
 	void signal_handler_middle_button_click(const event::ui_event event,

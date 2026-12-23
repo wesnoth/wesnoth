@@ -125,6 +125,24 @@ extern gui_theme_map_t::iterator default_gui;
  */
 resolution_definition_ptr get_control(const std::string& control_type, const std::string& definition);
 
+/**
+ * Returns the definition data for a widget instance from the active GUI
+ * definition, with all of its resolutions.
+ *
+ * The look-up is the same as @ref get_control, including the fallbacks to the
+ * default GUI and to the "default" definition.
+ *
+ * @param control_type        The widget type.
+ * @param definition          The definition ID.
+ */
+styled_widget_definition_ptr get_control_definition(const std::string& control_type, const std::string& definition);
+
+/**
+ * Returns the resolution of a widget definition that best fits the current
+ * screen size.
+ */
+resolution_definition_ptr get_best_control_resolution(const styled_widget_definition& definition);
+
 /** Helper struct to signal that get_window_builder failed. */
 struct window_builder_invalid_id : std::exception
 {
