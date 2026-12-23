@@ -102,7 +102,7 @@ public:
 			= 0;
 
 	virtual void mouse_press(const SDL_MouseButtonEvent& event, const bool browse);
-	virtual bool mouse_button_event(uint8_t button, map_location loc, bool click = false, bool down = false);
+	virtual bool mouse_button_event(uint8_t button, map_location loc, bool click, bool down);
 	bool is_left_click(const SDL_MouseButtonEvent& event) const;
 	bool is_middle_click(const SDL_MouseButtonEvent& event) const;
 	bool is_right_click(const SDL_MouseButtonEvent& event) const;

@@ -130,7 +130,7 @@ protected:
 
 	int drag_threshold() const override;
 
-	bool mouse_button_event(uint8_t button, map_location loc, bool click = false, bool down = true) override;
+	bool mouse_button_event(uint8_t button, map_location loc, bool click, bool down) override;
 	bool right_click_show_menu(int x, int y, const bool browse) override;
 //	bool left_click(int x, int y, const bool browse);
 	bool move_unit_along_current_route();
