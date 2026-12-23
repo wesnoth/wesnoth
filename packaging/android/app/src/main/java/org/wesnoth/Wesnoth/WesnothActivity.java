@@ -38,21 +38,21 @@ import org.libsdl.app.SDLActivity;
 public class WesnothActivity extends SDLActivity
 {
 	/** Whether the game activity exists in this process (see InitActivity.onCreate). */
-	private static volatile boolean sRunning;
+	private static volatile boolean running;
 
 	static boolean isRunning() {
-		return sRunning;
+		return running;
 	}
 
 	@Override
 	protected void onCreate(Bundle savedInstanceState) {
 		super.onCreate(savedInstanceState);
-		sRunning = !isFinishing();
+		running = !isFinishing();
 	}
 
 	@Override
 	protected void onDestroy() {
-		sRunning = false;
+		running = false;
 		super.onDestroy();
 	}
 
