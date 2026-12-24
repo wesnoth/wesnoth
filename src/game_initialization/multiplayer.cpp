@@ -821,6 +821,8 @@ void start_local_game_commandline(const commandline_options& cmdline_opts)
 		resources::recorder->add_log_data("ai_log","ai_label",label);
 	}
 
+	// Each repeated game starts from a copy of this state.
+	state.set_skip_story(cmdline_opts.campaign_skip_story);
 	unsigned int repeat = (cmdline_opts.multiplayer_repeat) ? *cmdline_opts.multiplayer_repeat : 1;
 	for(unsigned int i = 0; i < repeat; i++){
 		saved_game state_copy(state);

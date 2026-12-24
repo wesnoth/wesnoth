@@ -59,7 +59,7 @@ public:
 	utils::optional<int> campaign_difficulty;
 	/** Non-empty if --campaign-scenario was given on the command line. Chooses starting scenario in the campaign to be played. Dependent on --campaign. */
 	utils::optional<std::string> campaign_scenario;
-	/** True if --skip-story was given on the command line. Skips [story] and [message]s through the end of the "start" event. Dependent on --campaign. */
+	/** --campaign-skip-story skips [story] and [message]s through the end of the "start" event with --campaign or --multiplayer. */
 	bool campaign_skip_story;
 	/** True if --clock was given on the command line. Enables */
 	bool clock;
