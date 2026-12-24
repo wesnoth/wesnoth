@@ -21,7 +21,6 @@
 #include "serialization/parser.hpp"
 #include "tls_root_store.hpp"
 
-#include <boost/asio/connect.hpp>
 #include <boost/asio/read.hpp>
 
 #include <algorithm>
@@ -109,8 +108,15 @@ void connection::handle_resolve(const boost::system::error_code& ec, const resul
 		throw system_error(ec);
 	}
 
-	boost::asio::async_connect(*utils::get<raw_socket>(socket_), results,
-		std::bind(&connection::handle_connect, this, std::placeholders::_1, std::placeholders::_2));
+	connect_race_ = std::make_shared<connect_race>(io_context_, results,
+		[this](const boost::system::error_code& ec, raw_socket socket, endpoint endpoint) {
+			if(!ec) {
+				socket_ = std::move(socket);
+			}
+			connect_race_.reset();
+			handle_connect(ec, endpoint);
+		});
+	connect_race_->start();
 }
 
 void connection::handle_connect(const boost::system::error_code& ec, endpoint endpoint)
@@ -257,6 +263,10 @@ void connection::transfer(const config& request, config& response)
 
 void connection::cancel()
 {
+	if(connect_race_) {
+		connect_race_->cancel();
+	}
+
 	utils::visit([](auto&& socket) {
 		if(socket->lowest_layer().is_open()) {
 			boost::system::error_code ec;

@@ -32,6 +32,7 @@
 #endif
 
 #include "exceptions.hpp"
+#include "network_connect_race.hpp"
 #include "utils/variant.hpp"
 
 #include <boost/asio/io_context.hpp>
@@ -141,6 +142,9 @@ private:
 	typedef utils::variant<raw_socket, tls_socket> any_socket;
 	bool use_tls_;
 	any_socket socket_;
+
+	/** Only set while connecting. */
+	std::shared_ptr<connect_race> connect_race_;
 
 	bool done_;
 
