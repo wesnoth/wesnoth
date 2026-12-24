@@ -198,6 +198,13 @@ public:
 
 	bool special_active(const unit_ability_t& ab, AFFECTS whom) const;
 
+	/**
+	 * Check if the attack has already the same special what intented to add.
+	 * @param spec the special who intent to be added.
+	 * @returns true if the special is present
+	 */
+	bool has_special_by_ability_ptr(const ability_ptr& spec) const;
+
 	// make more functions proivate after refactoring finished.
 
 	// Used via specials_context() to control which specials are
