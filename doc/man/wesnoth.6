@@ -43,12 +43,15 @@ campaigns, and share them with others.
 .SH OPTIONS
 .
 .TP
-.B --addon-info
+.B --addon-server-info
 Shows a button on the add-ons manager to query the add-ons server for various information.
 .TP
 .B --all-translations
 Show all translations in the in-game language selection list,
 even if they are deemed insufficiently complete.
+.TP
+.B --allow-insecure
+Allows sending a plaintext password over an unencrypted connection. Should only ever be used for local testing.
 .TP
 .BI -c[ id_campaign ],\ --campaign[ =id_campaign ]
 goes directly to the campaign with id
@@ -111,6 +114,9 @@ in the userdata directory.
 .B -f, --fullscreen
 runs the game in full screen mode.
 .TP
+.BI --generate-spritesheet \ path
+generates a spritesheet from all png images in the given path, recursively (one sheet per directory).
+.TP
 .B -h, --help
 displays a summary of command line options to standard output, and exits.
 .TP
@@ -131,6 +137,9 @@ uses language
 (symbol) this session.
 Example:
 .B --language ang_GB@latin
+.TP
+.B --list-wml-tests
+lists the scenario IDs of every WML test.
 .TP
 .BI --log- level = domain1 , domain2 , ...
 sets the severity level of the log domains. The wildcard
@@ -203,6 +212,9 @@ disables loading of user addons.
 .B --nocache
 disables caching of game data.
 .TP
+.B --no-simd
+disables SIMD hardware acceleration.
+.TP
 .B --nogui
 runs the game without the GUI. Only available in combination with
 .B --multiplayer
@@ -224,7 +236,7 @@ don't try to validate replay of unit test. Only relevant when used with
 .B --nosound
 runs the game without sounds and music.
 .TP
-.BI --output \ file
+.BI -o,\ --output \ file
 output to the specified file. Applicable to diffing operations.
 .TP
 .BI --password \ password
@@ -352,6 +364,16 @@ package available to lua scripts, so that they can load arbitrary packages. Do n
 sets the WML schema for use with
 .BR -V,\ --validate .
 .TP
+.BI --usercache-dir \ path
+sets the path of the cache directory to
+.I path
+under $HOME or "My Documents\\My Games" for Windows.
+You can also specify an absolute path outside these directories.
+Defaults to $HOME/.cache/wesnoth on X11 and to the userdata directory on other systems.
+.TP
+.B --usercache-path
+prints the path of the cache directory and exits.
+.TP
 .BI --userdata-dir \ name
 sets the userdata directory to
 .I name
@@ -369,7 +391,7 @@ uses
 .I username
 when connecting to a server, ignoring other preferences.
 .TP
-.BI --validate \ path
+.BI -V,\ --validate \ path
 validates a file against the WML schema.
 .TP
 .BI --validate-addon \ addon_id
