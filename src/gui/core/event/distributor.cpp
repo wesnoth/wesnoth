@@ -486,12 +486,22 @@ void mouse_button<I>::signal_handler_sdl_button_down(
 			return;
 		}
 
-		if(mouse_over != mouse_focus_) {
+		// Track focus on the focusable ancestor like the motion handler does,
+		// otherwise the parent never gets MOUSE_LEAVE (visible with touch input).
+		widget* focus_candidate = mouse_over;
+		while(!focus_candidate->can_mouse_focus() && focus_candidate->parent()) {
+			focus_candidate = focus_candidate->parent();
+		}
+
+		if(focus_candidate != mouse_focus_) {
 #ifdef GUI2_SHOW_UNHANDLED_EVENT_WARNINGS
 			WRN_GUI_E << LOG_HEADER << ". Mouse down on non focused widget "
 					  << "and mouse not captured, we missed events.";
 #endif
-			mouse_focus_ = mouse_over;
+			if(mouse_focus_) {
+				mouse_leave();
+			}
+			mouse_enter(focus_candidate);
 		}
 
 		focus_ = mouse_over;
