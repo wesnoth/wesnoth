@@ -89,6 +89,7 @@ prefs::prefs()
 {
 	load_preferences();
 	load_credentials();
+	translation::set_player_gender(player_gender());
 
 	// make sure this has a default set
 	if(!preferences_.has_attribute("scroll_threshold")) {
@@ -251,6 +252,21 @@ void prefs::reload_preferences()
 	clear_preferences();
 	load_preferences();
 	load_credentials();
+	translation::set_player_gender(player_gender());
+}
+
+std::string prefs::player_gender() const
+{
+	return translation::player_gender_to_string(
+		translation::string_to_player_gender(preferences_[prefs_list::player_gender].str()));
+}
+
+void prefs::set_player_gender(const std::string& value)
+{
+	const std::string normalized = translation::player_gender_to_string(
+		translation::string_to_player_gender(value));
+	preferences_[prefs_list::player_gender] = normalized;
+	translation::set_player_gender(normalized);
 }
 
 std::set<std::string> prefs::all_attributes()

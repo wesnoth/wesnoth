@@ -527,6 +527,8 @@ public:
 	PREF_GETTER_SETTER(idle_anim, bool, true)
 	PREF_GETTER_SETTER(idle_anim_rate, int, 0)
 	PREF_GETTER_SETTER(locale, std::string, std::string(""))
+	std::string player_gender() const;
+	void set_player_gender(const std::string& value);
 	PREF_GETTER_SETTER(gui2_theme, std::string, std::string(""))
 	PREF_GETTER_SETTER(show_tips, bool, true)
 	PREF_GETTER_SETTER(stop_music_in_background, bool, false)
@@ -767,6 +769,7 @@ private:
 		prefs_list::lobby_joins,
 		prefs_list::lobby_whisper_friends_only,
 		prefs_list::locale,
+		prefs_list::player_gender,
 		prefs_list::login,
 		prefs_list::message_bell,
 		prefs_list::minimap_draw_terrain,
@@ -909,6 +912,10 @@ struct preferences_dialog_friend
 	}
 	static void set(const std::string& pref, const std::string& value)
 	{
+		if(pref == prefs_list::player_gender) {
+			prefs::get().set_player_gender(value);
+			return;
+		}
 		prefs::get().preferences_[pref] = value;
 	}
 

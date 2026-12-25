@@ -112,10 +112,22 @@ function carryover.get_popup_text_basic()
 		title = _("Scenario Report")
 	elseif is_victory then
 		title = _("Victory")
-		report = report .. "<b>" .. _("You have emerged victorious!") .. "</b>"
+		report = report .. "<b>" .. stringx.format_player_gender(
+			_("You have emerged victorious!"),
+			-- po: Used when the player sets "Address me as: Male" in Preferences.
+			_("player_male^You have emerged victorious!"),
+			-- po: Used when the player sets "Address me as: Female" in Preferences.
+			_("player_female^You have emerged victorious!")
+		) .. "</b>"
 	else
 		title = _("Defeat")
-		report = report .. _("You have been defeated!")
+		report = report .. stringx.format_player_gender(
+			_("You have been defeated!"),
+			-- po: Used when the player sets "Address me as: Male" in Preferences.
+			_("player_male^You have been defeated!"),
+			-- po: Used when the player sets "Address me as: Female" in Preferences.
+			_("player_female^You have been defeated!")
+		)
 	end
 	return title, report
 end
@@ -172,17 +184,48 @@ function carryover.carryover_mesage(side, info)
 	-- want to translate them differently.
 	if side.carryover_add then
 		if side.carryover_gold > 0 then
-			goldmsg = goldmsg .. _("You will start the next scenario with $gold on top of the defined minimum starting gold.",
-				"You will start the next scenario with $gold on top of the defined minimum starting gold.", side.carryover_gold)
-
+			goldmsg = goldmsg .. stringx.format_player_gender(
+				_(
+					"You will start the next scenario with $gold on top of the defined minimum starting gold.",
+					"You will start the next scenario with $gold on top of the defined minimum starting gold.",
+					side.carryover_gold),
+				-- po: Used when the player sets "Address me as: Male" in Preferences.
+				_(
+					"player_male^You will start the next scenario with $gold on top of the defined minimum starting gold.",
+					"player_male^You will start the next scenario with $gold on top of the defined minimum starting gold.",
+					side.carryover_gold),
+				-- po: Used when the player sets "Address me as: Female" in Preferences.
+				_(
+					"player_female^You will start the next scenario with $gold on top of the defined minimum starting gold.",
+					"player_female^You will start the next scenario with $gold on top of the defined minimum starting gold.",
+					side.carryover_gold)
+			)
 		else
-			goldmsg = goldmsg .. _("You will start the next scenario with the defined minimum starting gold.")
+			goldmsg = goldmsg .. stringx.format_player_gender(
+				_("You will start the next scenario with the defined minimum starting gold."),
+				-- po: Used when the player sets "Address me as: Male" in Preferences.
+				_("player_male^You will start the next scenario with the defined minimum starting gold."),
+				-- po: Used when the player sets "Address me as: Female" in Preferences.
+				_("player_female^You will start the next scenario with the defined minimum starting gold.")
+			)
 		end
 	else
-		goldmsg = goldmsg .. _(
-			"You will start the next scenario with $gold or its defined minimum starting gold, whichever is higher.",
-			"You will start the next scenario with $gold or its defined minimum starting gold, whichever is higher.",
-			side.carryover_gold)
+		goldmsg = goldmsg .. stringx.format_player_gender(
+			_(
+				"You will start the next scenario with $gold or its defined minimum starting gold, whichever is higher.",
+				"You will start the next scenario with $gold or its defined minimum starting gold, whichever is higher.",
+				side.carryover_gold),
+			-- po: Used when the player sets "Address me as: Male" in Preferences.
+			_(
+				"player_male^You will start the next scenario with $gold or its defined minimum starting gold, whichever is higher.",
+				"player_male^You will start the next scenario with $gold or its defined minimum starting gold, whichever is higher.",
+				side.carryover_gold),
+			-- po: Used when the player sets "Address me as: Female" in Preferences.
+			_(
+				"player_female^You will start the next scenario with $gold or its defined minimum starting gold, whichever is higher.",
+				"player_female^You will start the next scenario with $gold or its defined minimum starting gold, whichever is higher.",
+				side.carryover_gold)
+		)
 	end
 
 	return goldmsg:vformat{ gold = tostring(side.carryover_gold) }

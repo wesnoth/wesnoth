@@ -267,6 +267,23 @@ local function message_user_choice(cfg, speaker, options, text_input, sound)
 		end
 	end
 
+	local player_gender = wesnoth.get_player_gender()
+	if player_gender == "male" then
+		if cfg.player_male_message ~= nil then
+			msg_cfg.message = cfg.player_male_message
+		end
+		if cfg.player_male_voice ~= nil then
+			voice = cfg.player_male_voice
+		end
+	elseif player_gender == "female" then
+		if cfg.player_female_message ~= nil then
+			msg_cfg.message = cfg.player_female_message
+		end
+		if cfg.player_female_voice ~= nil then
+			voice = cfg.player_female_voice
+		end
+	end
+
 	-- add formatting
 	msg_cfg.message = add_formatting(cfg, msg_cfg.message)
 
@@ -343,6 +360,7 @@ function wesnoth.wml_actions.message(cfg)
 		text_input = text_input_cfg
 	end
 
+	local player_gender = wesnoth.get_player_gender()
 	local options, option_events = {}, {}
 	for option in wml.child_range(cfg, "option") do
 		local condition = wml.get_child(option, "show_if") or {}
@@ -359,8 +377,25 @@ function wesnoth.wml_actions.message(cfg)
 				msg_text = tostring(option.description)
 			end
 
+			local opt_label = option.label
+			if player_gender == "male" then
+				if option.player_male_label ~= nil then
+					opt_label = option.player_male_label
+				end
+				if option.player_male_description ~= nil then
+					msg_text = tostring(option.player_male_description)
+				end
+			elseif player_gender == "female" then
+				if option.player_female_label ~= nil then
+					opt_label = option.player_female_label
+				end
+				if option.player_female_description ~= nil then
+					msg_text = tostring(option.player_female_description)
+				end
+			end
+
 			local opt = {
-				label = option.label,
+				label = opt_label,
 				description = msg_text,
 				image = option.image,
 				default = option.default,

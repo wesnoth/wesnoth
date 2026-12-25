@@ -21,6 +21,7 @@
 #include "storyscreen/part.hpp"
 
 #include "config.hpp"
+#include "gettext.hpp"
 #include "variable.hpp"
 
 namespace storyscreen
@@ -173,6 +174,13 @@ void part::resolve_wml(const vconfig& cfg)
 
 	if(cfg.has_attribute("story")) {
 		text_ = cfg["story"].str();
+	}
+
+	const auto player_gender = translation::get_player_gender();
+	if(player_gender == translation::player_gender::male && cfg.has_attribute("player_male_story")) {
+		text_ = cfg["player_male_story"].str();
+	} else if(player_gender == translation::player_gender::female && cfg.has_attribute("player_female_story")) {
+		text_ = cfg["player_female_story"].str();
 	}
 
 	if(cfg.has_attribute("title")) {

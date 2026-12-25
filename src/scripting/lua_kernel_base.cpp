@@ -17,6 +17,7 @@
 
 #include "game_config.hpp"
 #include "game_errors.hpp"
+#include "gettext.hpp"
 #include "gui/core/gui_definition.hpp" // for remove_single_widget_definition
 #include "log.hpp"
 #include "lua_jailbreak_exception.hpp"  // for lua_jailbreak_exception
@@ -602,6 +603,12 @@ static int intf_get_language(lua_State* L)
 	return 1;
 }
 
+static int intf_get_player_gender(lua_State* L)
+{
+	lua_push(L, translation::player_gender_to_string(translation::get_player_gender()));
+	return 1;
+}
+
 static void dir_meta_helper(lua_State* L, std::vector<std::string>& keys)
 {
 	switch(luaL_getmetafield(L, -1, "__dir")) {
@@ -904,6 +911,7 @@ lua_kernel_base::lua_kernel_base()
 		{ "log",                      &intf_log                      },
 		{ "ms_since_init",            &intf_ms_since_init           },
 		{ "get_language",             &intf_get_language             },
+		{ "get_player_gender",        &intf_get_player_gender        },
 		{ "version",                  &intf_make_version       },
 		{ "current_version",          &intf_current_version    },
 		{ "print_attributes",         &intf_object_dir         },

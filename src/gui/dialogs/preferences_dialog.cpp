@@ -62,6 +62,7 @@
 #include "serialization/markup.hpp"
 #include "wml_exception.hpp"
 
+#include <array>
 #include <functional>
 #include <numeric>
 
@@ -447,6 +448,33 @@ void preferences_dialog::initialize_callbacks()
 	register_integer("max_saves_slider", true,
 		[]() {return prefs::get().auto_save_max();},
 		[](int v) {prefs::get().set_auto_save_max(v);});
+
+	/* PLAYER GENDER */
+	static const std::array<std::string, 3> player_gender_ids {
+		translation::player_gender_unspecified,
+		translation::player_gender_male,
+		translation::player_gender_female,
+	};
+	std::vector<config> gender_options;
+	// TRANSLATORS: Option for the "Address me as:" preference (default; uses neutral/impersonal translations).
+	gender_options.emplace_back("label", _("player_gender^Not specified"));
+	// TRANSLATORS: Option for the "Address me as:" preference (addresses the player with masculine grammatical forms).
+	gender_options.emplace_back("label", _("player_gender^Male"));
+	// TRANSLATORS: Option for the "Address me as:" preference (addresses the player with feminine grammatical forms).
+	gender_options.emplace_back("label", _("player_gender^Female"));
+
+	const std::string current_gender = prefs::get().player_gender();
+	const auto gender_it = std::find(player_gender_ids.begin(), player_gender_ids.end(), current_gender);
+	const unsigned gender_idx = gender_it != player_gender_ids.end()
+		? static_cast<unsigned>(std::distance(player_gender_ids.begin(), gender_it))
+		: 0;
+
+	menu_button& gender_list = find_widget<menu_button>("player_gender");
+	gender_list.set_values(gender_options, gender_idx);
+	connect_signal_notify_modified(gender_list, [&gender_list, this](auto&&...) {
+		prefs::get().set_player_gender(player_gender_ids.at(gender_list.get_value()));
+		is_reload_needed_ = true;
+	});
 
 	/* CACHE MANAGE */
 	connect_signal_mouse_left_click(find_widget<button>("cachemg"),

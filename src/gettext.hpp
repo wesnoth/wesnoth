@@ -36,6 +36,7 @@
 // gettext-related declarations
 #include "wesconfig.h"
 #include <string>
+#include <string_view>
 #include <vector>
 #include <ctime>
 #include <boost/locale/info.hpp>
@@ -71,6 +72,49 @@ namespace translation
 	void set_default_textdomain(const char* domain);
 
 	void set_language(const std::string& language, const std::vector<std::string>* alternates);
+
+	enum class player_gender { unspecified, male, female };
+
+	inline constexpr const char* player_gender_unspecified = "unspecified";
+	inline constexpr const char* player_gender_male = "male";
+	inline constexpr const char* player_gender_female = "female";
+
+	player_gender string_to_player_gender(std::string_view str);
+	const char* player_gender_to_string(player_gender gender);
+
+	void set_player_gender(player_gender gender);
+	void set_player_gender(std::string_view gender);
+	player_gender get_player_gender();
+
+	/**
+	 * Selects one of the passed values depending on the player's chosen gender preference.
+	 */
+	inline const char* select_player_gender(const char* unspecified_val, const char* male_val, const char* female_val)
+	{
+		switch(get_player_gender()) {
+		case player_gender::male:
+			return male_val;
+		case player_gender::female:
+			return female_val;
+		case player_gender::unspecified:
+		default:
+			return unspecified_val;
+		}
+	}
+
+	template<typename T>
+	T select_player_gender(const T& unspecified_val, const T& male_val, const T& female_val)
+	{
+		switch(get_player_gender()) {
+		case player_gender::male:
+			return male_val;
+		case player_gender::female:
+			return female_val;
+		case player_gender::unspecified:
+		default:
+			return unspecified_val;
+		}
+	}
 
 	/** Case-sensitive lexicographical comparison. */
 	int compare(const std::string& s1,const std::string& s2);

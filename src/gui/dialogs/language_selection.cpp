@@ -18,6 +18,7 @@
 #include "gui/dialogs/language_selection.hpp"
 
 #include "gui/widgets/listbox.hpp"
+#include "gui/widgets/menu_button.hpp"
 #include "gui/widgets/toggle_button.hpp"
 #include "gui/widgets/window.hpp"
 #include "game_config.hpp"
@@ -25,6 +26,9 @@
 #include "language.hpp"
 #include "preferences/preferences.hpp"
 #include "serialization/markup.hpp"
+
+#include <algorithm>
+#include <array>
 
 namespace gui2::dialogs
 {
@@ -35,6 +39,12 @@ namespace
 const std::string translations_wiki_url = "https://wiki.wesnoth.org/WesnothTranslations";
 
 const std::string translations_stats_url = "https://gettext.wesnoth.org/";
+
+const std::array<std::string, 3> player_gender_ids {
+	translation::player_gender_unspecified,
+	translation::player_gender_male,
+	translation::player_gender_female,
+};
 
 }
 
@@ -130,6 +140,19 @@ void language_selection::pre_show()
 	// The view filter needs to be set after building the list to take the Show
 	// All toggle value + language completion stats into account as needed.
 	shown_filter_callback();
+
+	std::vector<config> gender_options;
+	gender_options.emplace_back("label", _("player_gender^Not specified"));
+	gender_options.emplace_back("label", _("player_gender^Male"));
+	gender_options.emplace_back("label", _("player_gender^Female"));
+
+	const std::string current_gender = prefs::get().player_gender();
+	const auto gender_it = std::find(player_gender_ids.begin(), player_gender_ids.end(), current_gender);
+	const unsigned gender_idx = gender_it != player_gender_ids.end()
+		? static_cast<unsigned>(std::distance(player_gender_ids.begin(), gender_it))
+		: 0;
+
+	find_widget<menu_button>("player_gender").set_values(gender_options, gender_idx);
 }
 
 void language_selection::post_show()
@@ -142,6 +165,9 @@ void language_selection::post_show()
 
 		::set_language(langs_[res]);
 		prefs::get().set_locale(langs_[res].localename);
+
+		const unsigned gender_sel = find_widget<menu_button>("player_gender").get_value();
+		prefs::get().set_player_gender(player_gender_ids.at(gender_sel));
 	}
 }
 

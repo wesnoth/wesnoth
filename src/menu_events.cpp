@@ -389,7 +389,12 @@ bool menu_handler::do_recruit(const std::string& type, int side_num, const map_l
 void menu_handler::recall(int side_num, const map_location& last_hex)
 {
 	if(pc_.get_disallow_recall()) {
-		gui2::show_transient_message("", _("You are separated from your soldiers and may not recall them."));
+		gui2::show_transient_message("", _(translation::select_player_gender(
+			N_("You are separated from your soldiers and may not recall them."),
+			// TRANSLATORS: Used when the player sets "Address me as: Male" in Preferences.
+			N_("player_male^You are separated from your soldiers and may not recall them."),
+			// TRANSLATORS: Used when the player sets "Address me as: Female" in Preferences.
+			N_("player_female^You are separated from your soldiers and may not recall them."))));
 		return;
 	}
 
@@ -604,7 +609,12 @@ bool menu_handler::end_turn(int side_num)
 			&& (!pc_.get_whiteboard() || !pc_.get_whiteboard()->current_side_has_actions())
 			&& units_alive(side_num, pc_.get_units())) {
 		const int res = gui2::show_message("",
-				_("You have not started your turn yet. Do you really want to end your turn?"),
+				_(translation::select_player_gender(
+					N_("You have not started your turn yet. Do you really want to end your turn?"),
+					// TRANSLATORS: Used when the player sets "Address me as: Male" in Preferences.
+					N_("player_male^You have not started your turn yet. Do you really want to end your turn?"),
+					// TRANSLATORS: Used when the player sets "Address me as: Female" in Preferences.
+					N_("player_female^You have not started your turn yet. Do you really want to end your turn?"))),
 				message::yes_no_buttons);
 		if(res == gui2::retval::CANCEL) {
 			return false;

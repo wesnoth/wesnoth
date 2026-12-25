@@ -18,9 +18,12 @@
 #include <array>
 #include <vector>
 #include <string>
+#include "filesystem.hpp"
+#include "gettext.hpp"
 #include "serialization/base64.hpp"
 #include "serialization/string_utils.hpp"
 #include "serialization/unicode.hpp"
+#include "tstring.hpp"
 #include <boost/test/unit_test.hpp>
 
 namespace std {
@@ -680,6 +683,104 @@ BOOST_AUTO_TEST_CASE( test_base64_encodings )
 
 	BOOST_CHECK(base64::decode(base64::encode(many_bytes)) == many_bytes);
 	BOOST_CHECK(crypt64::decode(crypt64::encode(many_bytes)) == many_bytes);
+}
+
+BOOST_AUTO_TEST_CASE( test_player_gender_translation )
+{
+	const std::string po_root = filesystem::get_user_data_dir() + "/test_player_gender_po";
+	const std::string domain = "wesnoth-gender-test";
+	const std::string domain_dir = po_root + "/" + domain;
+
+	struct cleanup_guard
+	{
+		std::string dir;
+		~cleanup_guard()
+		{
+			translation::set_player_gender(translation::player_gender::unspecified);
+			translation::set_language("", nullptr);
+			t_string::reset_translations();
+			if(!dir.empty() && filesystem::file_exists(dir)) {
+				filesystem::delete_directory(dir);
+			}
+		}
+	} guard{po_root};
+
+	// Default state and string conversions
+	BOOST_CHECK(translation::get_player_gender() == translation::player_gender::unspecified);
+	BOOST_CHECK_EQUAL(translation::player_gender_to_string(translation::get_player_gender()), "unspecified");
+	BOOST_CHECK(translation::string_to_player_gender("male") == translation::player_gender::male);
+	BOOST_CHECK(translation::string_to_player_gender("female") == translation::player_gender::female);
+	BOOST_CHECK(translation::string_to_player_gender("unspecified") == translation::player_gender::unspecified);
+	BOOST_CHECK(translation::string_to_player_gender("") == translation::player_gender::unspecified);
+	BOOST_CHECK(translation::string_to_player_gender("invalid") == translation::player_gender::unspecified);
+
+	// select_player_gender helper across all 3 settings
+	BOOST_CHECK_EQUAL(translation::select_player_gender("def", "m", "f"), "def");
+	translation::set_player_gender("male");
+	BOOST_CHECK(translation::get_player_gender() == translation::player_gender::male);
+	BOOST_CHECK_EQUAL(translation::select_player_gender("def", "m", "f"), "m");
+	translation::set_player_gender("female");
+	BOOST_CHECK(translation::get_player_gender() == translation::player_gender::female);
+	BOOST_CHECK_EQUAL(translation::select_player_gender("def", "m", "f"), "f");
+	translation::set_player_gender("unspecified");
+	BOOST_CHECK_EQUAL(translation::select_player_gender("def", "m", "f"), "def");
+
+	// Context prefix stripping when no catalog exists
+	BOOST_CHECK_EQUAL(translation::dsgettext("wesnoth-no-such-domain", "player_male^You have been defeated!"), "You have been defeated!");
+	BOOST_CHECK_EQUAL(translation::dsgettext("wesnoth-no-such-domain", "player_female^You have been defeated!"), "You have been defeated!");
+	BOOST_CHECK_EQUAL(t_string("player_female^You have been defeated!", "wesnoth-no-such-domain").str(), "You have been defeated!");
+
+	// PO catalog test for gendered translation and fallback to normal translation
+	filesystem::create_directory_if_missing_recursive(domain_dir);
+	const std::string po_content =
+		"msgid \"\"\n"
+		"msgstr \"\"\n"
+		"\"Content-Type: text/plain; charset=UTF-8\\n\"\n"
+		"\"Plural-Forms: nplurals=2; plural=(n != 1);\\n\"\n\n"
+		"msgid \"You have been defeated!\"\n"
+		"msgstr \"Neutral defeat\"\n\n"
+		"msgid \"player_male^You have been defeated!\"\n"
+		"msgstr \"Male defeat\"\n\n"
+		"msgid \"player_female^You have been defeated!\"\n"
+		"msgstr \"Female defeat\"\n\n"
+		"msgid \"You have emerged victorious!\"\n"
+		"msgstr \"Normal victory\"\n\n"
+		"msgid \"player_male^You have emerged victorious!\"\n"
+		"msgstr \"\"\n\n"
+		"msgid \"player_female^You have emerged victorious!\"\n"
+		"msgstr \"\"\n\n"
+		"msgid \"Normal\"\n"
+		"msgstr \"Translated Normal\"\n\n"
+		"msgid \"1 coin\"\n"
+		"msgid_plural \"$n coins\"\n"
+		"msgstr[0] \"1 normal coin\"\n"
+		"msgstr[1] \"$n normal coins\"\n";
+
+	filesystem::write_file(domain_dir + "/en.po", po_content);
+	t_string::add_textdomain(domain, po_root);
+	translation::set_language("en_US", nullptr);
+	t_string::reset_translations();
+
+	if(translation::get_effective_locale_info().language() == "en") {
+		// Separate male and female translations provided
+		BOOST_CHECK_EQUAL(translation::dsgettext(domain.c_str(), "You have been defeated!"), "Neutral defeat");
+		BOOST_CHECK_EQUAL(translation::dsgettext(domain.c_str(), "player_male^You have been defeated!"), "Male defeat");
+		BOOST_CHECK_EQUAL(translation::dsgettext(domain.c_str(), "player_female^You have been defeated!"), "Female defeat");
+
+		// Gendered variants left untranslated -> falls back to normal translation
+		BOOST_CHECK_EQUAL(translation::dsgettext(domain.c_str(), "player_male^You have emerged victorious!"), "Normal victory");
+		BOOST_CHECK_EQUAL(translation::dsgettext(domain.c_str(), "player_female^You have emerged victorious!"), "Normal victory");
+
+		// Completely untranslated string -> strips context prefix and returns English
+		BOOST_CHECK_EQUAL(translation::dsgettext(domain.c_str(), "player_female^Untranslated string"), "Untranslated string");
+
+		// Non-gender context prefix does not fall back to uncontextualized translation
+		BOOST_CHECK_EQUAL(translation::dsgettext(domain.c_str(), "other_ctx^Normal"), "Normal");
+
+		// Plural string fallback when gendered plural is untranslated
+		BOOST_CHECK_EQUAL(translation::dsngettext(domain.c_str(), "player_female^1 coin", "player_female^$n coins", 1), "1 normal coin");
+		BOOST_CHECK_EQUAL(translation::dsngettext(domain.c_str(), "player_female^1 coin", "player_female^$n coins", 5), "$n normal coins");
+	}
 }
 
 BOOST_AUTO_TEST_SUITE_END()

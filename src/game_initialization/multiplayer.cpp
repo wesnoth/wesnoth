@@ -464,9 +464,19 @@ std::unique_ptr<wesnothd_connection> mp_manager::open_connection(const std::stri
 							+ "\n\n" + _("WARNING: There is already a client using this nickname, "
 							"logging in will cause that client to be kicked!");
 				} else if(ec == MP_INCORRECT_PASSWORD_ERROR) {
-					error_message = _("The password you provided was incorrect.");
+					error_message = _(translation::select_player_gender(
+						N_("The password you provided was incorrect."),
+						// TRANSLATORS: Used when the player sets "Address me as: Male" in Preferences.
+						N_("player_male^The password you provided was incorrect."),
+						// TRANSLATORS: Used when the player sets "Address me as: Female" in Preferences.
+						N_("player_female^The password you provided was incorrect.")));
 				} else if(ec == MP_TOO_MANY_ATTEMPTS_ERROR) {
-					error_message = _("You have made too many login attempts.");
+					error_message = _(translation::select_player_gender(
+						N_("You have made too many login attempts."),
+						// TRANSLATORS: Used when the player sets "Address me as: Male" in Preferences.
+						N_("player_male^You have made too many login attempts."),
+						// TRANSLATORS: Used when the player sets "Address me as: Female" in Preferences.
+						N_("player_female^You have made too many login attempts.")));
 				} else if(ec == MP_HASHING_PASSWORD_FAILED) {
 					error_message = _("Password hashing failed.");
 				} else {

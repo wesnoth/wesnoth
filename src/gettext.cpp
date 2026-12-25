@@ -13,8 +13,9 @@
 	See the COPYING file for more details.
 */
 #include "gettext.hpp"
-#include "log.hpp"
 #include "filesystem.hpp"
+#include "log.hpp"
+#include "tstring.hpp"
 
 #include <algorithm>
 #include <iterator>
@@ -215,6 +216,7 @@ namespace
 			, current_language_(default_utf8_locale_name::name())
 			, generator_()
 			, current_locale_()
+			, player_gender_(translation::player_gender::unspecified)
 			, is_dirty_(true)
 		{
 			const bl::localization_backend_manager& g_mgr = bl::localization_backend_manager::global();
@@ -391,12 +393,23 @@ namespace
 			return current_locale_;
 		}
 
+		void set_player_gender(translation::player_gender gender)
+		{
+			player_gender_ = gender;
+		}
+
+		translation::player_gender get_player_gender() const
+		{
+			return player_gender_;
+		}
+
 	private:
 		std::set<std::string> loaded_paths_;
 		std::set<std::string> loaded_domains_;
 		std::string current_language_;
 		bl::generator generator_;
 		std::locale current_locale_;
+		translation::player_gender player_gender_;
 		bool is_dirty_;
 	};
 
@@ -417,6 +430,11 @@ namespace
 		});
 		return result;
 	}
+	bool has_gender_prefix(const char* str, const char* firsthat)
+	{
+		const std::string_view prefix(str, static_cast<std::size_t>(firsthat - str));
+		return prefix == "player_male" || prefix == "player_female" || prefix == "male" || prefix == "female";
+	}
 }
 
 namespace translation
@@ -436,10 +454,13 @@ std::string dsgettext (const char * domainname, const char *msgid)
 	std::string msgval = dgettext (domainname, msgid);
 	if (msgval == msgid) {
 		const char* firsthat = std::strchr (msgid, '^');
-		if (firsthat == nullptr)
+		if (firsthat == nullptr) {
 			msgval = msgid;
-		else
+		} else if (has_gender_prefix(msgid, firsthat)) {
+			msgval = dsgettext(domainname, firsthat + 1);
+		} else {
 			msgval = firsthat + 1;
+		}
 	}
 	return msgval;
 }
@@ -467,6 +488,15 @@ std::string dsngettext (const char * domainname, const char *singular, const cha
 
 	auto original = is_unlocalized_string2(msgval, singular, plural);
 	if (original) {
+		const char* firsthat_sing = std::strchr (singular, '^');
+		if (firsthat_sing != nullptr && has_gender_prefix(singular, firsthat_sing)) {
+			const char* firsthat_plur = std::strchr (plural, '^');
+			const char* base_plur = (firsthat_plur != nullptr && has_gender_prefix(plural, firsthat_plur))
+				? (firsthat_plur + 1)
+				: plural;
+			return dsngettext(domainname, firsthat_sing + 1, base_plur, n);
+		}
+
 		const char* firsthat = std::strchr (original, '^');
 		if (firsthat == nullptr)
 			msgval = original;
@@ -497,6 +527,49 @@ void set_language(const std::string& language, const std::vector<std::string>* /
 	// to which languages we ship with and not which the os supports
 	LOG_G << "setting language to  '" << language << "'";
 	get_manager().set_language(language);
+}
+
+player_gender string_to_player_gender(std::string_view str)
+{
+	if(str == player_gender_male) {
+		return player_gender::male;
+	}
+	if(str == player_gender_female) {
+		return player_gender::female;
+	}
+	return player_gender::unspecified;
+}
+
+const char* player_gender_to_string(player_gender gender)
+{
+	switch(gender) {
+	case player_gender::male:
+		return player_gender_male;
+	case player_gender::female:
+		return player_gender_female;
+	case player_gender::unspecified:
+	default:
+		return player_gender_unspecified;
+	}
+}
+
+void set_player_gender(player_gender gender)
+{
+	if(get_manager().get_player_gender() != gender) {
+		LOG_G << "setting player gender to '" << player_gender_to_string(gender) << "'";
+		get_manager().set_player_gender(gender);
+		t_string::reset_translations();
+	}
+}
+
+void set_player_gender(std::string_view gender)
+{
+	set_player_gender(string_to_player_gender(gender));
+}
+
+player_gender get_player_gender()
+{
+	return get_manager().get_player_gender();
 }
 
 int compare(const std::string& s1, const std::string& s2)
