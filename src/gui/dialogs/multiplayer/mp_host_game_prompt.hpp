@@ -29,6 +29,14 @@ public:
 	/** The execute function. See @ref modal_dialog for more information. */
 	DEFINE_SIMPLE_EXECUTE_WRAPPER(mp_host_game_prompt)
 
+	/**
+	 * Shows the prompt unless the player has disabled it.
+	 *
+	 * @returns true if hosting should go ahead, i.e. the prompt is
+	 *          disabled or the player accepted it.
+	 */
+	static bool execute_if_enabled();
+
 private:
 	virtual const std::string& window_id() const override;
 };

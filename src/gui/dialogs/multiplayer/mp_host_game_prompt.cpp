@@ -23,20 +23,32 @@ namespace gui2::dialogs
 
 REGISTER_DIALOG(mp_host_game_prompt)
 
+// The default (0) means the prompt has never been answered: it is shown, with the checkbox ticked.
+constexpr int ENABLED  = 1;  /**< Shown before, "do not show again" left unticked. */
+constexpr int DISABLED = 2;  /**< "Do not show again" was ticked. */
+
 /**
- * Helper for @ref prefs::get().ask_delete_saves.
+ * Initial state of the "do not show again" checkbox.
+ *
+ * It starts out ticked unless the player explicitly unticked it before.
  */
 static bool get_do_not_show_again()
 {
-	return prefs::get().mp_server_warning_disabled() != 1;
+	return prefs::get().mp_server_warning_disabled() != ENABLED;
 }
 
-/**
- * Helper for @ref prefs::get().set_ask_delete_saves.
- */
 static void set_do_not_show_again(const bool do_not_show_again)
 {
-	prefs::get().set_mp_server_warning_disabled(do_not_show_again ? 2 : 1);
+	prefs::get().set_mp_server_warning_disabled(do_not_show_again ? DISABLED : ENABLED);
+}
+
+bool mp_host_game_prompt::execute_if_enabled()
+{
+	if(prefs::get().mp_server_warning_disabled() >= DISABLED) {
+		return true;
+	}
+
+	return execute();
 }
 
 mp_host_game_prompt::mp_host_game_prompt()

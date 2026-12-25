@@ -25,6 +25,7 @@
 #include "game_config_view.hpp"
 #include "gettext.hpp"
 #include "log.hpp"
+#include "platform.hpp"
 #include "serialization/base64.hpp"
 #include "serialization/chrono.hpp"
 #include "serialization/string_utils.hpp"
@@ -77,12 +78,8 @@
 #include <set>
 #include <utility>
 
-// Copied from boost::predef, as it's there only since 1.55.
-#if defined(__APPLE__) && defined(__MACH__) && defined(__ENVIRONMENT_IPHONE_OS_VERSION_MIN_REQUIRED__)
-
-#define WESNOTH_BOOST_OS_IOS (__ENVIRONMENT_IPHONE_OS_VERSION_MIN_REQUIRED__*1000)
+#if WESNOTH_PLATFORM(IOS)
 #include <SDL3/SDL_filesystem.h>
-
 #endif
 
 
@@ -650,7 +647,7 @@ const std::string& get_version_path_suffix()
 	return suffix;
 }
 
-#if defined(__APPLE__) && !defined(SDL_PLATFORM_IOS)
+#if WESNOTH_PLATFORM(MACOS)
 	// Starting from Wesnoth 1.14.6, we have to use sandboxing function on macOS
 	// The problem is, that only signed builds can use sandbox. Unsigned builds
 	// would use other config directory then signed ones. So if we don't want
@@ -682,7 +679,7 @@ const std::string& get_version_path_suffix()
 
 static void setup_user_data_dir()
 {
-#if defined(__APPLE__) && !defined(SDL_PLATFORM_IOS)
+#if WESNOTH_PLATFORM(MACOS)
 	migrate_apple_config_directory_for_unsandboxed_builds();
 #endif
 
@@ -751,9 +748,9 @@ void set_user_data_dir(std::string newprefdir)
 	if(newprefdir.empty()) {
 #ifdef _WIN32
 		newprefdir = "~/Wesnoth" + get_version_path_suffix();
-#elif defined(__APPLE__)
+#elif WESNOTH_PLATFORM(MACOS)
 		newprefdir = "~/Library/Application Support/Wesnoth_"+get_version_path_suffix();
-#elif defined(WESNOTH_BOOST_OS_IOS)
+#elif WESNOTH_PLATFORM(IOS)
 		char* sdl_pref_path = SDL_GetPrefPath("wesnoth.org", "iWesnoth");
 		if(sdl_pref_path) {
 			newprefdir = std::string(sdl_pref_path);

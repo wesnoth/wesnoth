@@ -4,50 +4,49 @@
 # Chusslove Illich <caslav.ilic@gmx.net>, 2007, 2008, 2009, 2010, 2011.
 # Dalibor Djuric <dalibor.djuric@mozilla-srbija.org>, 2010.
 # Branko Kokanovic, 2006.
+# Вуја <Byja@protonmail.com>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: wesnoth-editor\n"
 "Report-Msgid-Bugs-To: https://bugs.wesnoth.org/\n"
 "POT-Creation-Date: 2026-06-22 22:15-0500\n"
-"PO-Revision-Date: 2011-11-30 16:10+0100\n"
-"Last-Translator: Chusslove Illich <caslav.ilic@gmx.net>\n"
+"PO-Revision-Date: 2026-12-02 17:31+0000\n"
+"Last-Translator: Вуја <Byja@protonmail.com>\n"
 "Language-Team: Serbian\n"
 "Language: sr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: KBabel 1.11.4\n"
 "Plural-Forms: nplurals=4; plural=n==1 ? 3 : n%10==1 && n%100!=11 ? 0 : "
 "n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
 "X-Environment: wesnoth, wesnoth/noent\n"
+"X-Generator: KBabel 1.11.4\n"
 "X-Wrapping: fine\n"
 
 #. [brush]: id=brush-1
 #: data/core/editor/brushes.cfg:6
 msgid "Single Hex"
-msgstr "једно поље"
+msgstr "Једно поље"
 
 #. [brush]: id=brush-2
 #: data/core/editor/brushes.cfg:16
 msgid "Radius 1 Hex"
-msgstr "полупречник једно поље"
+msgstr "Полупречник једно поље"
 
 #. [brush]: id=brush-3
 #: data/core/editor/brushes.cfg:26
 msgid "Radius 2 Hex"
-msgstr "полупречник два поља"
+msgstr "Полупречник два поља"
 
 #. [brush]: id=brush-nw-se
 #: data/core/editor/brushes.cfg:47
 msgid "Hex Line NW-SE"
-msgstr "линија поља СЗ-ЈИ"
+msgstr "Линија поља СЗ-ЈИ"
 
 #. [brush]: id=brush-sw-ne
 #: data/core/editor/brushes.cfg:63
-#, fuzzy
-#| msgid "Hex Line NW-SE"
 msgid "Hex Line SW-NE"
-msgstr "линија поља СЗ-ЈИ"
+msgstr "Линија поља ЈЗ-СИ"
 
 #. [editor_group]: id=all
 #: data/core/editor/terrain-groups.cfg:11
@@ -62,7 +61,7 @@ msgstr "вода"
 #. [editor_group]: id=flat
 #: data/core/editor/terrain-groups.cfg:24
 msgid "flat"
-msgstr "равно"
+msgstr "равница"
 
 #. [editor_group]: id=desert
 #: data/core/editor/terrain-groups.cfg:31
@@ -72,7 +71,7 @@ msgstr "пустиња"
 #. [editor_group]: id=embellishments
 #: data/core/editor/terrain-groups.cfg:38
 msgid "embellishments"
-msgstr "орнамент"
+msgstr "украси"
 
 #. [editor_group]: id=forest
 #: data/core/editor/terrain-groups.cfg:45
@@ -82,17 +81,17 @@ msgstr "шума"
 #. [editor_group]: id=fall
 #: data/core/editor/terrain-groups.cfg:52
 msgid "fall"
-msgstr ""
+msgstr "јесен"
 
 #. [editor_group]: id=frozen
 #: data/core/editor/terrain-groups.cfg:59
 msgid "frozen"
-msgstr "смрзнуто"
+msgstr "снег и лед"
 
 #. [editor_group]: id=rough
 #: data/core/editor/terrain-groups.cfg:66
 msgid "rough"
-msgstr "крш"
+msgstr "брда и планине"
 
 #. [editor_group]: id=cave
 #: data/core/editor/terrain-groups.cfg:73
@@ -122,60 +121,58 @@ msgstr "мост"
 #. [editor_group]: id=special
 #: data/core/editor/terrain-groups.cfg:108
 msgid "special"
-msgstr "специјално"
+msgstr "посебно"
 
 #. [editor_group]: id=elevation
 #: data/core/editor/terrain-groups.cfg:115
 msgid "elevation"
-msgstr ""
+msgstr "узвишења"
 
 #. [editor_times]: id=empty
 #. Describes a scenario in the editor that has not set a time of day schedule
 #: data/core/editor/time-of-day.cfg:6
 msgid "time of day^None"
-msgstr ""
+msgstr "Без распореда"
 
 #. [editor_times]: id=test
 #: data/core/editor/time-of-day.cfg:11
 msgid "Test"
-msgstr ""
+msgstr "Проба"
 
 #. [editor_times]: id=default
 #: data/core/editor/time-of-day.cfg:22
 msgid "Default"
-msgstr ""
+msgstr "Подразумевани"
 
 #. [editor_times]: id=summer
 #: data/core/editor/time-of-day.cfg:28
 msgid "Summer"
-msgstr ""
+msgstr "Лето"
 
 #. [editor_times]: id=winter
 #: data/core/editor/time-of-day.cfg:34
 msgid "Winter"
-msgstr ""
+msgstr "Зима"
 
 #. [editor_times]: id=24
 #: data/core/editor/time-of-day.cfg:60
 msgid "24 Hour Schedule"
-msgstr ""
+msgstr "Дан од 24 сата"
 
 #. [editor_times]: id=after_the_fall
 #: data/core/editor/time-of-day.cfg:66
 msgid "After the Fall"
-msgstr ""
+msgstr "Након Пада"
 
 #. [editor_group]: id=urban_jungle
 #: data/internal/Urban_Jungle/terrain-groups.cfg:5
 msgid "Urban Jungle (Internal)"
-msgstr ""
+msgstr "Градска џунгла (интерно)"
 
 #. [theme]: id=editor
 #: data/themes/editor.cfg:11
-#, fuzzy
-#| msgid "Quit Editor"
 msgid "theme^Editor"
-msgstr "Напусти уређивач"
+msgstr "Уређивач"
 
 #. [menu]: id=menu-editor-file, type=turbo
 #: data/themes/editor.cfg:61
@@ -185,7 +182,7 @@ msgstr "Датотека"
 #. [menu]: id=menu-editor-recent
 #: data/themes/editor.cfg:72
 msgid "Load Recent"
-msgstr ""
+msgstr "Недавне датотеке"
 
 #. [menu]: id=menu-editor-map
 #: data/themes/editor.cfg:80
@@ -195,12 +192,12 @@ msgstr "Мапа"
 #. [menu]: id=menu-unit-facing
 #: data/themes/editor.cfg:88
 msgid "Unit Facing"
-msgstr ""
+msgstr "Смер јединице"
 
 #. [menu]: id=menu-editor-transitions
 #: data/themes/editor.cfg:94
 msgid "Transition Update"
-msgstr ""
+msgstr "Прелази терена"
 
 #. [menu]: id=menu-editor-window
 #: data/themes/editor.cfg:101
@@ -210,32 +207,32 @@ msgstr "Прозор"
 #. [menu]: id=menu-editor-addon
 #: data/themes/editor.cfg:110
 msgid "Add-on"
-msgstr ""
+msgstr "Додатак"
 
 #. [menu]: id=menu-editor-areas
 #: data/themes/editor.cfg:119
 msgid "Areas"
-msgstr ""
+msgstr "Области"
 
 #. [menu]: id=menu-editor-local-time
 #: data/themes/editor.cfg:127
 msgid "Assign Local Time"
-msgstr ""
+msgstr "Додели посебно доба дана"
 
 #. [menu]: id=menu-editor-local-schedule
 #: data/themes/editor.cfg:133
 msgid "Assign Local Time Schedule"
-msgstr ""
+msgstr "Додели посебан распоред доба дана"
 
 #. [menu]: id=menu-editor-unit
 #: data/themes/editor.cfg:141
 msgid "Unit"
-msgstr ""
+msgstr "Јединица"
 
 #. [menu]: id=menu-editor-side
 #: data/themes/editor.cfg:151
 msgid "Side"
-msgstr ""
+msgstr "Страна"
 
 #. [label]: id=villages-icon
 #: data/themes/editor.cfg:168
@@ -245,61 +242,57 @@ msgstr "села"
 #. [label]: id=units-icon
 #: data/themes/editor.cfg:184
 msgid "units"
-msgstr ""
+msgstr "јединице"
 
 #. [menu]: id=switch_time
 #: data/themes/editor.cfg:479
 msgid "Time Schedule Menu"
-msgstr ""
+msgstr "Мени распореда доба дана"
 
 #. [menu]: id=menu-playlist
 #: data/themes/editor.cfg:489
 msgid "Playlist"
-msgstr ""
+msgstr "Списак музике"
 
 #. [menu]: id=menu-editor-schedule
 #: data/themes/editor.cfg:495
 msgid "Assign Time Schedule"
-msgstr ""
+msgstr "Додели распоред доба дана"
 
 #: src/editor/action/mouse/mouse_action_unit.cpp:58
 msgid "Identifier: "
-msgstr ""
+msgstr "Идентификатор: "
 
 #: src/editor/action/mouse/mouse_action_unit.cpp:60
 msgid "Name: "
-msgstr ""
+msgstr "Име: "
 
 #: src/editor/action/mouse/mouse_action_unit.cpp:62
 msgid "Type: "
-msgstr ""
+msgstr "Врста: "
 
 #: src/editor/action/mouse/mouse_action_unit.cpp:63
 msgid "Level: "
-msgstr ""
+msgstr "Степен: "
 
 #: src/editor/action/mouse/mouse_action_unit.cpp:64
 msgid "Cost: "
-msgstr ""
+msgstr "Цена: "
 
 #: src/editor/controller/editor_controller.cpp:204
 msgid "Fatal error"
-msgstr "Кобна грешка"
+msgstr "Непоправљива грешка"
 
 #: src/editor/controller/editor_controller.cpp:234
 msgid "Do you really want to quit?"
-msgstr "Желите ли заиста да напустите?"
+msgstr "Да ли стварно желиш да изађеш?"
 
 #: src/editor/controller/editor_controller.cpp:236
-#, fuzzy
-#| msgid ""
-#| "Do you really want to quit? Changes in the map since the last save will "
-#| "be lost."
 msgid ""
 "Do you really want to quit? Changes to this map since the last save will be "
 "lost."
 msgstr ""
-"Желите ли заиста да напустите? Измене на мапи од последњег уписа биће "
+"Да ли стварно желиш да изађеш? Измене на овој мапи од последњег чувања биће "
 "изгубљене."
 
 #: src/editor/controller/editor_controller.cpp:238
@@ -307,83 +300,75 @@ msgid ""
 "Do you really want to quit? The following maps were modified and all changes "
 "since the last save will be lost:"
 msgstr ""
-"Желите ли заиста да напустите? Следеће мапе су измењене и све измене од "
-"последњег уписа биће изгубљене:"
+"Да ли стварно желиш да изађеш? Следеће мапе су измењене и све измене од "
+"последњег чувања биће изгубљене:"
 
 #: src/editor/controller/editor_controller.cpp:255
 msgid "No editor time-of-day found."
-msgstr "Нема доба дана у уређивачу."
+msgstr "Не могу да нађем ниједно доба дана за уређивач."
 
 #: src/editor/controller/editor_controller.cpp:886
 msgid "Add-on Files"
-msgstr ""
+msgstr "Датотеке додатка"
 
 #: src/editor/controller/editor_controller.cpp:899
 msgid "Opening files is not supported, contact your packager"
 msgstr ""
+"Отварање датотека није подржано; обрати се онима који су направили пакет "
+"игре за твој систем"
 
 #: src/editor/controller/editor_controller.cpp:1343
 msgid "Change Unit ID"
-msgstr ""
+msgstr "Промена ИД-а јединице"
 
 #: src/editor/controller/editor_controller.cpp:1344
 msgid "ID:"
-msgstr ""
+msgstr "ИД:"
 
 #: src/editor/controller/editor_controller.cpp:1360
 msgid "Rename Unit"
-msgstr ""
+msgstr "Промена имена јединице"
 
 #: src/editor/controller/editor_controller.cpp:1361
 msgid "Name:"
-msgstr ""
+msgstr "Име:"
 
 #: src/editor/editor_display.cpp:170
 msgid "<span color='#66ff00'><span face='DejaVuSans'>✔</span> $msg</span>"
-msgstr ""
+msgstr "<span color='#66ff00'><span face='DejaVuSans'>✔</span> $msg</span>"
 
 #: src/editor/editor_display.cpp:172
 msgid "<span color='red'><span face='DejaVuSans'>✘</span> $msg</span>"
-msgstr ""
+msgstr "<span color='red'><span face='DejaVuSans'>✘</span> $msg</span>"
 
 # >> @title:window
 #: src/editor/map/context_manager.cpp:217
-#, fuzzy
-#| msgid "Map loaded from scenario"
 msgid "Load Map or Scenario"
-msgstr "Мапа учитана из сценарија"
+msgstr "Учитавање мапе или битке"
 
 #: src/editor/map/context_manager.cpp:313 src/editor/map/map_context.cpp:1141
-#, fuzzy
-#| msgid "(New Map)"
 msgid "New Map"
-msgstr "(нова мапа)"
+msgstr "Нова мапа"
 
 #: src/editor/map/context_manager.cpp:326 src/editor/map/map_context.cpp:1141
-#, fuzzy
-#| msgid "(New Map)"
 msgid "New Scenario"
-msgstr "(нова мапа)"
+msgstr "Нова битка"
 
 #: src/editor/map/context_manager.cpp:371
 msgid "No Recent Files"
-msgstr ""
+msgstr "Нема недавних датотека"
 
 #: src/editor/map/context_manager.cpp:399
-#, fuzzy
-#| msgid "(New Map)"
 msgid "Unnamed Area"
-msgstr "(нова мапа)"
+msgstr "Неименована област"
 
 #: src/editor/map/context_manager.cpp:422
-#, fuzzy
-#| msgid "(New Map)"
 msgid "New Side"
-msgstr "(нова мапа)"
+msgstr "Нова страна"
 
 #: src/editor/map/context_manager.cpp:461
 msgid "Apply Mask"
-msgstr ""
+msgstr "Примена маске"
 
 #: src/editor/map/context_manager.cpp:470
 msgid "Error loading mask"
@@ -391,11 +376,11 @@ msgstr "Грешка при учитавању маске"
 
 #: src/editor/map/context_manager.cpp:490
 msgid "Identifier:"
-msgstr ""
+msgstr "Идентификатор:"
 
 #: src/editor/map/context_manager.cpp:490
 msgid "Rename Area"
-msgstr ""
+msgstr "Преименовање области"
 
 # наслов
 #: src/editor/map/context_manager.cpp:504
@@ -408,8 +393,6 @@ msgid "Error loading map"
 msgstr "Грешка при учитавању мапе"
 
 #: src/editor/map/context_manager.cpp:687
-#, fuzzy
-#| msgid "Save the Map As"
 msgid "Save Map As"
 msgstr "Сачувај мапу као"
 
@@ -417,13 +400,11 @@ msgstr "Сачувај мапу као"
 #: src/editor/map/context_manager.cpp:753 src/editor/map/map_context.cpp:228
 #: src/editor/palette/location_palette.cpp:263
 msgid "Error"
-msgstr ""
+msgstr "Грешка"
 
 #: src/editor/map/context_manager.cpp:705
-#, fuzzy
-#| msgid "Do you really want to quit?"
 msgid "Do you really want to save a map in the scenarios folder?"
-msgstr "Желите ли заиста да напустите?"
+msgstr "Да ли стварно желиш да сачуваш мапу у директоријум за битке?"
 
 #: src/editor/map/context_manager.cpp:713
 #: src/editor/map/context_manager.cpp:905
@@ -431,100 +412,76 @@ msgid "This map is already open."
 msgstr "Ова мапа је већ отворена."
 
 #: src/editor/map/context_manager.cpp:736
-#, fuzzy
-#| msgid "Save the Map As"
 msgid "Save Scenario As"
-msgstr "Сачувај мапу као"
+msgstr "Сачувај битку као"
 
 #: src/editor/map/context_manager.cpp:754
-#, fuzzy
-#| msgid "Do you really want to quit?"
 msgid "Do you really want to save a scenario in the maps folder?"
-msgstr "Желите ли заиста да напустите?"
+msgstr "Да ли стварно желиш да сачуваш битку у директоријум за мапе?"
 
 #: src/editor/map/context_manager.cpp:762
-#, fuzzy
-#| msgid "This map is already open."
 msgid "This scenario is already open."
-msgstr "Ова мапа је већ отворена."
+msgstr "Ова битка је већ отворена."
 
 #: src/editor/map/context_manager.cpp:779
 msgid "No random map generators found."
-msgstr "Нема ниједног генератора насумичних мапа."
+msgstr "Не могу да нађем ниједан генератор насумичних мапа."
 
 #: src/editor/map/context_manager.cpp:792
 #: src/editor/map/context_manager.cpp:797
 msgid "Map creation failed."
-msgstr "Стварање мапе није успело."
+msgstr "Не могу да направим мапу."
 
 #: src/editor/map/context_manager.cpp:812
 msgid "Unsaved Changes"
 msgstr "Несачуване измене"
 
 #: src/editor/map/context_manager.cpp:813
-#, fuzzy
-#| msgid ""
-#| "Do you want to discard all changes you made to the map since the last "
-#| "save?"
 msgid "Do you want to discard all changes made to the map since the last save?"
-msgstr "Желите ли да одбаците све измене над мапом од последњег уписа?"
+msgstr "Да ли желиш да одбациш све измене на мапи од последњег чувања?"
 
 #: src/editor/map/context_manager.cpp:866
-#, fuzzy
-#| msgid "Map saved."
 msgid "Scenario saved."
-msgstr "Мапа је сачувана."
+msgstr "Битка је сачувана."
 
 #: src/editor/map/context_manager.cpp:881
-#, fuzzy
-#| msgid "Map saved."
 msgid "Map saved"
-msgstr "Мапа је сачувана."
+msgstr "Мапа је сачувана"
 
 #: src/editor/map/context_manager.cpp:956
 msgid "Loaded embedded map data"
-msgstr "Учитани угнежђени подаци мапе."
+msgstr "Учитани су уграђени подаци мапе"
 
 # >> @title:window
 #: src/editor/map/context_manager.cpp:957
 #: src/editor/map/context_manager.cpp:960
 msgid "Map loaded from scenario"
-msgstr "Мапа учитана из сценарија"
+msgstr "Мапа је учитана из битке"
 
 #: src/editor/map/context_manager.cpp:960
-#, fuzzy
-#| msgid ""
-#| "Loaded referenced map file:\n"
-#| "$new"
 msgid "Loaded referenced map file:"
-msgstr ""
-"Учитана поменута датотека мапе:\n"
-"$new"
+msgstr "Учитана је датотека мапе на коју битка упућује:"
 
 #: src/editor/map/editor_map.cpp:110
 #: src/editor/palette/location_palette.cpp:118
-#, fuzzy
-#| msgid "Player $player_number"
 msgid "Player $side_num"
-msgstr "Играч $player_number"
+msgstr "Играч $side_num"
 
 #: src/editor/map/editor_map.cpp:266
 msgid "The size of the target map is different from the current map"
-msgstr "Величина циљне мапе је различита од текуће"
+msgstr "Величина циљне мапе разликује се од тренутне мапе"
 
 #: src/editor/map/map_context.cpp:188
 msgid "File not found"
-msgstr "Датотека није нађена."
+msgstr "Не могу да нађем датотеку"
 
 #: src/editor/map/map_context.cpp:195
-#, fuzzy
-#| msgid "Empty map file"
 msgid "Empty file"
-msgstr "Празна датотека мапе."
+msgstr "Празна датотека"
 
 #: src/editor/map/map_context.cpp:204
 msgid "File does not have .map, .cfg, or .mask extension"
-msgstr ""
+msgstr "Датотека нема наставак .map, .cfg или .mask"
 
 #: src/editor/map/map_context.cpp:227
 msgid ""
@@ -532,54 +489,45 @@ msgid ""
 "\n"
 "Attempting to load only the map."
 msgstr ""
+"Не могу да учитам битку: $error\n"
+"\n"
+"Покушавам да учитам само мапу."
 
 #: src/editor/map/map_context.cpp:253
-#, fuzzy
-#| msgid ""
-#| "The map file looks like a scenario, but the map_data value does not point "
-#| "to an existing file"
 msgid ""
 "The file looks like a scenario, but the map_data attribute does not point to "
 "an existing file"
 msgstr ""
-"Датотека мапе личи на сценарио, али вредност map_data не показује на "
-"постојећу датотеку."
+"Датотека изгледа као битка, али атрибут map_data не упућује на постојећу "
+"датотеку"
 
 #: src/editor/map/map_context.cpp:268
-#, fuzzy
-#| msgid ""
-#| "The map file looks like a scenario, but the map_data value does not point "
-#| "to an existing file"
 msgid ""
 "The file looks like a scenario, but the map_file attribute does not point to "
 "an existing file"
 msgstr ""
-"Датотека мапе личи на сценарио, али вредност map_data не показује на "
-"постојећу датотеку."
+"Датотека изгледа као битка, али атрибут map_file не упућује на постојећу "
+"датотеку"
 
 #: src/editor/map/map_context.cpp:448
 msgid "Confirm"
-msgstr ""
+msgstr "Потврди"
 
 #: src/editor/map/map_context.cpp:835 src/editor/map/map_context.cpp:875
-#, fuzzy
-#| msgid "Could not save the map: $msg"
 msgid "Could not save time schedule: $msg"
-msgstr "Не могу да сачувам мапу: $msg"
+msgstr "Не могу да сачувам распоред доба дана: $msg"
 
 #: src/editor/map/map_context.cpp:869
 msgid "Time schedule saved."
-msgstr ""
+msgstr "Распоред доба дана је сачуван."
 
 #: src/editor/map/map_context.cpp:915
-#, fuzzy
-#| msgid "Could not save the map: $msg"
 msgid "Could not save the scenario: $msg"
-msgstr "Не могу да сачувам мапу: $msg"
+msgstr "Не могу да сачувам битку: $msg"
 
 #: src/editor/map/map_context.cpp:946
 msgid "Could not save into scenario"
-msgstr "Не могу да сачувам у сценарио."
+msgstr "Не могу да сачувам у битку"
 
 #: src/editor/map/map_context.cpp:956
 msgid "Could not save the map: $msg"
@@ -587,168 +535,64 @@ msgstr "Не могу да сачувам мапу: $msg"
 
 #: src/editor/palette/editor_palettes.cpp:47
 msgid "(Unknown Group)"
-msgstr ""
+msgstr "(Непозната група)"
 
 # >> non-core terrain
 #: src/editor/palette/editor_palettes.cpp:300
 msgid "(non-core)"
-msgstr "(спољашњи)"
+msgstr "(није из основне игре)"
 
 #: src/editor/palette/editor_palettes.cpp:301
 msgid "Will not work in game without extra care."
-msgstr "Неће радити у игри без додатне бриге."
+msgstr "У игри неће радити без додатних подешавања."
 
 #: src/editor/palette/item_palette.cpp:33
 msgid "Left-click: Place item $item | Right-click to remove"
-msgstr ""
+msgstr "Леви клик: постави предмет $item | Десни клик: уклони"
 
 #: src/editor/palette/location_palette.cpp:247
 msgid "Go To"
-msgstr ""
+msgstr "Иди на..."
 
 #: src/editor/palette/location_palette.cpp:254
 msgid "Add"
-msgstr ""
+msgstr "Додај"
 
 #: src/editor/palette/location_palette.cpp:256
 msgid "New Location Identifier"
-msgstr ""
+msgstr "Идентификатор новог места"
 
 #: src/editor/palette/location_palette.cpp:264
 msgid "Invalid location id"
-msgstr ""
+msgstr "Неисправан ИД места"
 
 #: src/editor/palette/location_palette.cpp:271
 msgid "Delete"
-msgstr ""
+msgstr "Обриши"
 
 #: src/editor/palette/terrain_palettes.cpp:224
 msgid "Left-click: "
-msgstr ""
+msgstr "Леви клик: "
 
 #: src/editor/palette/terrain_palettes.cpp:225
 msgid "Right-click: "
-msgstr ""
+msgstr "Десни клик: "
 
 #. TRANSLATORS: Similar behavior applies to shift + right-click. This message specifies left-click
 #. because the logic of whether to show the "overlay only" or "base only" version depends on the
 #. terrain currently selected for the left button.
 #: src/editor/palette/terrain_palettes.cpp:230
 msgid "Shift + left-click: paint overlay layer only"
-msgstr ""
+msgstr "Shift + леви клик: поставља само слој"
 
 #: src/editor/palette/terrain_palettes.cpp:232
 msgid "Shift + left-click: paint base layer only"
-msgstr ""
+msgstr "Shift + леви клик: поставља само основни слој"
 
 #: src/editor/palette/terrain_palettes.cpp:235
 msgid "Cmd + click: copy terrain"
-msgstr ""
+msgstr "Cmd + клик: копира терен"
 
 #: src/editor/palette/terrain_palettes.cpp:237
 msgid "Ctrl + click: copy terrain"
-msgstr ""
-
-#~ msgid "player^None"
-#~ msgstr "ниједан"
-
-#~ msgid "Player $player_number"
-#~ msgstr "Играч $player_number"
-
-# |, no-check-spell
-#~ msgid "FG: "
-#~ msgstr "Пред: "
-
-# |, no-check-spell
-#~ msgid "BG: "
-#~ msgstr "Поз: "
-
-#~ msgid "(New Map)"
-#~ msgstr "(нова мапа)"
-
-#, fuzzy
-#~| msgid "(New Map)"
-#~ msgid "(New Scenario)"
-#~ msgstr "(нова мапа)"
-
-# наслов
-#, fuzzy
-#~| msgid "Choose a Map to Open"
-#~ msgid "Choose a File to Open"
-#~ msgstr "Избор мапе за отварање"
-
-# наслов
-#~ msgid "Choose a Mask to Apply"
-#~ msgstr "Избор маске за примењивање"
-
-#~ msgid "The file already exists. Do you want to overwrite it?"
-#~ msgstr "Датотека већ постоји. Желите ли да је пребришете?"
-
-#~ msgid "Player"
-#~ msgstr "Играч"
-
-# наслов
-#~ msgid "Quit"
-#~ msgstr "Напуштање"
-
-#~ msgid ""
-#~ "Use left/right mouse button to draw fore-/background terrain. Hold Shift "
-#~ "to paint base layer only. Ctrl+click to sample terrain under cursor."
-#~ msgstr ""
-#~ "Левим/десним дугметом миша цртате терен спреда/у позадини. Држите Shift "
-#~ "за сликање само по основном слоју. Ctrl+кликом узимате узорак терена "
-#~ "испод показивача."
-
-#~ msgid ""
-#~ "Left mouse button selects, right deselects. Hold Shift for magic-wand "
-#~ "selection of tiles with same terrain."
-#~ msgstr ""
-#~ "Лево дугме миша бира, десно поништава. Држите Shift за избор магичним "
-#~ "штапићем плочица са истим тереном."
-
-#~ msgid ""
-#~ "Left mouse button displays player selection, right clears. Number keys "
-#~ "scroll to the starting position, alt+number sets respective starting "
-#~ "position under cursor, delete clears."
-#~ msgstr ""
-#~ "Лево дугме миша приказује избор играча, десно уклања. Тастери бројева "
-#~ "клизају до почетних положаја, Alt+број поставља тај почетни положај под "
-#~ "показивач, Delete уклања."
-
-#~ msgid ""
-#~ "Click to paste, zoom out for more accuracy when pasting large areas. Use "
-#~ "the edit menu to transform the clipboard (rotate, mirror)."
-#~ msgstr ""
-#~ "Кликом налепљујете; умањите приказ за више прецизности при налепљивању "
-#~ "већих подручја. Кроз мени „Уређивање“ обрађујете оставу (заокретање, "
-#~ "превртање)."
-
-#~ msgid "Empty map file"
-#~ msgstr "Празна датотека мапе."
-
-#~ msgid "Custom setting"
-#~ msgstr "Посебна поставка"
-
-#~ msgid "Edit"
-#~ msgstr "Уређивање"
-
-#~ msgid "Undo"
-#~ msgstr "Опозови"
-
-#~ msgid "Can’t Undo"
-#~ msgstr "Опозив неизводљив"
-
-#~ msgid "Redo"
-#~ msgstr "Понови"
-
-#~ msgid "Can’t Redo"
-#~ msgstr "Понављање неизводљиво"
-
-#~ msgid "Auto-update Terrain Transitions: Yes"
-#~ msgstr "Самоажурирање прелаза терена: да"
-
-#~ msgid "Auto-update Terrain Transitions: Partial"
-#~ msgstr "Самоажурирање прелаза терена: делимично"
-
-#~ msgid "Auto-update Terrain Transitions: No"
-#~ msgstr "Самоажурирање прелаза терена: не"
+msgstr "Ctrl + клик: копира терен"

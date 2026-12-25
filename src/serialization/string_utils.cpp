@@ -26,6 +26,7 @@
 #include "serialization/unicode.hpp"
 #include "utils/charconv.hpp"
 #include "utils/general.hpp"
+#include <algorithm>
 #include <array>
 #include <limits>
 #include "utils/optional_fwd.hpp"
@@ -38,26 +39,6 @@ static lg::log_domain log_engine("engine");
 #define ERR_NG LOG_STREAM(err, log_engine)
 
 namespace utils {
-
-bool isnewline(const char c)
-{
-	return c == '\r' || c == '\n';
-}
-
-// Make sure that we can use Mac, DOS, or Unix style text files on any system
-// and they will work, by making sure the definition of whitespace is consistent
-bool portable_isspace(const char c)
-{
-	// returns true only on ASCII spaces
-	return c == '\r' || c == '\n' || c == ' ' || c == '\t' || c == '\v' || c == '\f';
-}
-
-// Make sure we regard '\r' and '\n' as a space, since Mac, Unix, and DOS
-// all consider these differently.
-bool notspace(const char c)
-{
-	return !portable_isspace(c);
-}
 
 void trim(std::string_view& s)
 {
@@ -413,17 +394,31 @@ std::vector<std::string> parenthetical_split(std::string_view val,
 // Modify a number by string representing integer difference, or optionally %
 int apply_modifier( const int number, const std::string &amount, const int minimum ) {
 	// wassert( amount.empty() == false );
-	int value = 0;
+	// Everything below is done in a wider type than int, and only narrowed (with
+	// saturation) at the very end, so that a huge WML-supplied amount/percentage
+	// or a unit value near INT_MAX/INT_MIN won't silently wrap around to a bogus
+	// (and possibly negative) result.
+	long long value = 0;
 	try {
-		value = std::stoi(amount);
-	} catch(const std::invalid_argument&) {}
+		value = std::stoll(amount);
+	} catch(const std::invalid_argument&) {
+	} catch(const std::out_of_range&) {
+		value = (!amount.empty() && amount.front() == '-')
+			? std::numeric_limits<long long>::min()
+			: std::numeric_limits<long long>::max();
+	}
 	if(amount[amount.size()-1] == '%') {
-		value = div100rounded(number * value);
+		// Clamp first so the multiplication below can't overflow a long long either.
+		constexpr long long pct_limit = 1'000'000'000LL;
+		value = std::clamp(value, -pct_limit, pct_limit);
+		const long long product = static_cast<long long>(number) * value;
+		value = (product < 0) ? -((-product + 50) / 100) : (product + 50) / 100;
 	}
 	value += number;
 	if (( minimum > 0 ) && ( value < minimum ))
 	    value = minimum;
-	return value;
+	value = std::clamp<long long>(value, std::numeric_limits<int>::min(), std::numeric_limits<int>::max());
+	return static_cast<int>(value);
 }
 
 std::string escape(std::string_view str, const char *special_chars)
@@ -624,7 +619,7 @@ static bool is_wildcard_char(char c) {
 }
 
 bool isvalid_username(const std::string& username) {
-	const std::size_t alnum = std::count_if(username.begin(), username.end(), isalnum);
+	const std::size_t alnum = std::count_if(username.begin(), username.end(), portable_isalnum);
 	const std::size_t valid_char =
 			std::count_if(username.begin(), username.end(), is_username_char);
 	if ((alnum + valid_char != username.size())
@@ -636,7 +631,7 @@ bool isvalid_username(const std::string& username) {
 }
 
 bool isvalid_wildcard(const std::string& username) {
-	const std::size_t alnum = std::count_if(username.begin(), username.end(), isalnum);
+	const std::size_t alnum = std::count_if(username.begin(), username.end(), portable_isalnum);
 	const std::size_t valid_char =
 		std::count_if(username.begin(), username.end(), is_username_char);
 	const std::size_t wild_char =

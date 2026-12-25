@@ -19,12 +19,13 @@
 #include "filesystem.hpp"
 #include "gettext.hpp"
 #include "hash.hpp"
+#include "serialization/string_utils.hpp"
 
 #include <algorithm>
 #include <array>
 #include <boost/algorithm/string.hpp>
 
-const unsigned short default_campaignd_port = 15019;
+const unsigned short default_campaignd_port = 15020;
 
 namespace
 {
@@ -46,7 +47,7 @@ struct addon_name_char_illegal
 			case '_':		// low line
 				return false;
 			default:
-				return !isalnum(c);
+				return !utils::portable_isalnum(c);
 		}
 	}
 };

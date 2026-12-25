@@ -21,6 +21,7 @@
 #include "log.hpp"
 #include "lua_jailbreak_exception.hpp"  // for lua_jailbreak_exception
 #include "seed_rng.hpp"
+#include "serialization/string_utils.hpp"
 #include "deprecation.hpp"
 #include "language.hpp"                 // for get_language
 #include "team.hpp" // for shroud_map
@@ -169,7 +170,7 @@ static int intf_make_version(lua_State* L)
 		std::string sep, special;
 		if(lua_type(L, -1) == LUA_TSTRING) {
 			special = lua_tostring(L, -1);
-			if(!special.empty() && std::isalpha(special[0])) {
+			if(!special.empty() && utils::portable_isalpha(special[0])) {
 				sep.push_back('+');
 			} else {
 				sep.push_back(special[0]);
@@ -206,6 +207,70 @@ static int intf_current_version(lua_State* L) {
 	lua_push(L, game_config::wesnoth_version.str());
 	intf_make_version(L);
 	return 1;
+}
+
+static int intf_safe_tostring(lua_State* L)
+{
+	// tostring requires one argument. Report an error when the stack has no first value.
+	luaL_checkany(L, 1);
+
+	// Shared __tostring methods make Lua's standard conversion safe for functions,
+	// threads, and light userdata. Tables and full userdata use individual metatables,
+	// so values without __tostring are handled below instead of passed to luaL_tolstring.
+
+	// If the value defines __tostring, use it exactly as Lua normally would.
+	// The generic type name below is only for values without their own string representation.
+	const int tostring_type = luaL_getmetafield(L, 1, "__tostring");
+	if(tostring_type != LUA_TNIL
+		|| (lua_type(L, 1) != LUA_TTABLE && lua_type(L, 1) != LUA_TUSERDATA)) {
+		if(tostring_type != LUA_TNIL) {
+			lua_pop(L, 1);
+		}
+		luaL_tolstring(L, 1, nullptr);
+		return 1;
+	}
+
+	// Named metatables already provide base descriptions. Reuse them for stringification.
+	const int name_type = luaL_getmetafield(L, 1, "__name");
+	if(name_type == LUA_TSTRING) {
+		return 1;
+	}
+	if(name_type != LUA_TNIL) {
+		lua_pop(L, 1);
+	}
+	lua_pushstring(L, luaL_typename(L, 1));
+	return 1;
+}
+
+static int intf_std_print(lua_State* L)
+{
+	// Lua's print calls luaL_tolstring directly instead of the global
+	// tostring function. Tables and userdata without __tostring would therefore
+	// include memory addresses. Use Wesnoth's replacement without changing the
+	// order in which arguments are converted and written.
+	const int nargs = lua_gettop(L);
+	lua_getglobal(L, "tostring");
+	for(int i = 1; i <= nargs; ++i) {
+		lua_pushvalue(L, -1);
+		lua_pushvalue(L, i);
+		const int status = lua_pcall(L, 1, 1, 0);
+		// A jailbreak exception must not be returned as a normal Lua error.
+		lua_jailbreak_exception::rethrow();
+		if(status != LUA_OK) {
+			return lua_error(L);
+		}
+
+		std::size_t length = 0;
+		const char* string = luaL_checklstring(L, -1, &length);
+		if(i > 1) {
+			lua_writestring("\t", 1);
+		}
+		lua_writestring(string, length);
+		lua_pop(L, 1);
+	}
+	lua_pop(L, 1);
+	lua_writeline();
+	return 0;
 }
 
 /**
@@ -333,14 +398,25 @@ int lua_kernel_base::intf_show_lua_console(lua_State *L)
 
 static int impl_name_generator_call(lua_State *L)
 {
-	name_generator* gen = static_cast<name_generator*>(lua_touserdata(L, 1));
+	name_generator* gen = static_cast<name_generator*>(luaL_checkudata(L, 1, Gen));
 	lua_pushstring(L, gen->generate().c_str());
+	return 1;
+}
+
+static int impl_name_generator_tostring(lua_State *L)
+{
+	name_generator* gen = static_cast<name_generator*>(luaL_checkudata(L, 1, Gen));
+	luaW_getglobal(L, "string", "format");
+	lua_pushstring(L, "%s: %s");
+	lua_pushstring(L, Gen);
+	lua_pushstring(L, gen->type().c_str());
+	lua_call(L, 2, 1);
 	return 1;
 }
 
 static int impl_name_generator_collect(lua_State *L)
 {
-	name_generator* gen = static_cast<name_generator*>(lua_touserdata(L, 1));
+	name_generator* gen = static_cast<name_generator*>(luaL_checkudata(L, 1, Gen));
 	gen->~name_generator();
 	return 0;
 }
@@ -782,6 +858,11 @@ lua_kernel_base::lua_kernel_base()
 		lua_pop(L, 1);  /* remove lib */
 	}
 
+	// luaopen_base installs the standard tostring function, so install the replacement
+	// after library initialization and before any core or scenario Lua code can run.
+	lua_pushcfunction(L, intf_safe_tostring);
+	lua_setglobal(L, "tostring");
+
 	// Disable functions from os which we don't want.
 	lua_getglobal(L, "os");
 	lua_pushnil(L);
@@ -848,8 +929,8 @@ lua_kernel_base::lua_kernel_base()
 	// Override the print function
 	cmd_log_ << "Redirecting print function...\n";
 
-	lua_getglobal(L, "print");
-	lua_setglobal(L, "std_print"); //storing original impl as 'std_print'
+	lua_pushcfunction(L, intf_std_print);
+	lua_setglobal(L, "std_print");
 	lua_settop(L, 0); //clear stack, just to be sure
 
 	lua_setwarnf(L, &::impl_warn, L);
@@ -941,10 +1022,13 @@ lua_kernel_base::lua_kernel_base()
 	luaL_newmetatable(L, Gen);
 	static luaL_Reg const generator[] {
 		{ "__call", &impl_name_generator_call},
+		{ "__tostring", &impl_name_generator_tostring},
 		{ "__gc", &impl_name_generator_collect},
 		{ nullptr, nullptr}
 	};
 	luaL_setfuncs(L, generator, 0);
+	lua_pushstring(L, Gen);
+	lua_setfield(L, -2, "__metatable");
 
 	// Create formula bridge metatables
 	cmd_log_ << lua_formula_bridge::register_metatables(L);
@@ -1472,6 +1556,8 @@ GAME_CONFIG_GETTER("palettes", lua_index_raw, lua_kernel_base) {
 	if(luaL_newmetatable(L, "color palettes")) {
 		lua_pushcfunction(L, impl_palette_get);
 		lua_setfield(L, -2, "__index");
+		lua_pushstring(L, "color palettes");
+		lua_setfield(L, -2, "__metatable");
 	}
 	lua_setmetatable(L, -2);
 	return lua_index_raw(L);
@@ -1629,11 +1715,11 @@ std::vector<std::string> lua_kernel_base::get_attribute_names(const std::string 
 					if(attr.empty()) {
 						continue;
 					}
-					if(!isalpha(attr[0]) && attr[0] != '_') {
+					if(!utils::portable_isalpha(attr[0]) && attr[0] != '_') {
 						continue;
 					}
 					if(std::any_of(attr.begin(), attr.end(), [](char c){
-						return !isalpha(c) && !isdigit(c) && c != '_';
+						return !utils::portable_isalpha(c) && !utils::portable_isdigit(c) && c != '_';
 					})) {
 						continue;
 					}

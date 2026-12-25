@@ -120,6 +120,8 @@ private:
 
 	void update_queue_list();
 
+	void update_queue_buttons();
+
 	void open_match_history();
 
 	void tab_switch_callback();
@@ -131,6 +133,8 @@ private:
 	void game_filter_keypress_callback(const SDL_Keycode key);
 
 	void user_dialog_callback(const mp::user_info* info);
+
+	void select_game_by_player(const mp::user_info* info);
 
 	void skip_replay_changed_callback();
 

@@ -94,6 +94,22 @@ public:
 	 */
 	texture render_and_get_texture();
 
+	/**
+	 * Renders only part of the text.
+	 *
+	 * Use this when only a small part of a large text will be visible, as
+	 * rendering all of it may exceed the maximum size of a cairo surface or
+	 * an SDL texture.
+	 *
+	 * @param viewport The area to render, in drawing co-ordinates relative to
+	 * the text's origin. It is clipped to the extent of the text, so the
+	 * returned texture may be smaller than requested.
+	 *
+	 * @returns A texture whose origin corresponds to viewport.x and
+	 * viewport.y, or an empty texture if nothing is visible.
+	 */
+	texture render_and_get_texture(const rect& viewport);
+
 private:
 	/**
 	 * Wrapper around render_surface which sets texture::w() and texture::h()
@@ -194,6 +210,20 @@ public:
 	 *                            returned.
 	 */
 	point get_cursor_pos_from_index(const unsigned offset) const;
+
+	/**
+	 * Gets where a range of characters lies on each line it spans.
+	 *
+	 * @param start               The character index of the first character.
+	 * @param end                 The character index after the last character.
+	 *
+	 * @returns                   For each line, a pair of the cursor position
+	 *                            before the range's first character on that line
+	 *                            and the x position after its last character,
+	 *                            ignoring whitespace where the line wraps, in
+	 *                            drawing co-ordinates.
+	 */
+	std::vector<std::pair<point, int>> get_line_spans(const unsigned start, const unsigned end) const;
 
 	/**
 	 * Get maximum length.
@@ -360,6 +390,14 @@ public:
 
 private:
 
+	/*
+	 * Const member functions don't change the text or any of its settings,
+	 * but they may lay out the text again if it's out of date. The layout is
+	 * changed through its pointer, and the mutable members are only values
+	 * cached from it, plus the pixel scale, which is read from the video
+	 * settings.
+	 */
+
 	/***** ***** ***** *****  Pango variables ***** ***** ***** *****/
 	std::unique_ptr<PangoContext, std::function<void(void*)>> context_;
 	std::unique_ptr<PangoLayout, std::function<void(void*)>> layout_;
@@ -386,7 +424,7 @@ private:
 	/** The font family class used. */
 	font::family_class font_class_;
 
-	/** The font size to draw. */
+	/** The font size to draw, in draw-space (before pixel scaling). */
 	unsigned font_size_;
 
 	/** The style of the font, this is an orred mask of the font flags. */
@@ -403,6 +441,8 @@ private:
 	 *
 	 * Values less or equal to 0 mean no maximum and are internally stored as
 	 * -1, since that's the value pango uses for it.
+	 *
+	 * This is in draw-space (before pixel scaling).
 	 *
 	 * See @ref characters_per_line_.
 	 */
@@ -431,8 +471,13 @@ private:
 	 *
 	 * Values less or equal to 0 mean no maximum and are internally stored as
 	 * -1, since that's the value pango uses for it.
+	 *
+	 * This is in draw-space (before pixel scaling).
 	 */
 	int maximum_height_;
+
+	/** Whether the maximum height is also passed to the layout. */
+	bool multiline_;
 
 	/** The way too long text is shown depends on this mode. */
 	PangoEllipsizeMode ellipse_mode_;
@@ -453,10 +498,10 @@ private:
 	mutable bool calculation_dirty_;
 
 	/** Length of the text. */
-	mutable std::size_t length_;
+	std::size_t length_;
 
 	/** The pixel scale, used to render high-DPI text. */
-	int pixel_scale_;
+	mutable int pixel_scale_;
 
 	/** Recalculates the text layout. */
 	void recalculate() const;
@@ -518,9 +563,7 @@ private:
 	 */
 	bool set_markup(std::string_view text, PangoLayout& layout);
 
-	bool validate_markup(std::string_view text, char** raw_text, std::string& semi_escaped) const;
-
-	static void copy_layout_properties(PangoLayout& src, PangoLayout& dst);
+	bool validate_markup(std::string_view text, std::string& semi_escaped) const;
 
 	std::string format_links(std::string_view text) const;
 
@@ -540,7 +583,7 @@ private:
 	point to_draw_scale(const point& p) const;
 
 	/** Update pixel scale, if necessary. */
-	void update_pixel_scale();
+	void update_pixel_scale() const;
 };
 
 /**

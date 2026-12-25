@@ -21,6 +21,7 @@
 #include "filesystem.hpp"
 #include "formatter.hpp"
 #include "gettext.hpp"
+#include "platform.hpp"
 #include "serialization/string_utils.hpp"
 #include "serialization/unicode.hpp"
 #include "game_version.hpp"
@@ -43,16 +44,12 @@
 #include <boost/predef.h>
 #include <boost/version.hpp>
 
-#if defined(__APPLE__)
-#include <TargetConditionals.h>
-#endif
-
 #ifndef __APPLE__
 #include <openssl/crypto.h>
 #include <openssl/opensslv.h>
 #endif
 
-#if !(defined(__APPLE__) && TARGET_OS_IPHONE)
+#if !WESNOTH_PLATFORM(IOS)
 #include <curl/curl.h>
 #endif
 
@@ -240,7 +237,7 @@ version_table_manager::version_table_manager()
 	// libcurl
 	//
 
-#if defined(__APPLE__) && TARGET_OS_IPHONE
+#if WESNOTH_PLATFORM(IOS)
 	compiled[LIB_CURL] = "unavailable";
 	linked[LIB_CURL] = "unavailable";
 	names[LIB_CURL] = "libcurl";
@@ -581,7 +578,7 @@ list_formatter video_settings_report_internal(const std::string& heading = "")
 	fmt.insert("SDL video drivers", format_sdl_driver_list(drivers, current_driver));
 	fmt.insert("Window size", geometry_to_string(video::current_resolution()));
 	fmt.insert("Game canvas size", geometry_to_string(video::game_canvas_size()));
-	fmt.insert("Final render target size", geometry_to_string(video::output_size()));
+	fmt.insert("Final render target size", geometry_to_string(video::window_output_size()));
 	fmt.insert("Render refresh rate", std::to_string(video::current_refresh_rate()));
 	fmt.insert("Screen refresh rate", std::to_string(video::native_refresh_rate()));
 	fmt.insert("Content scaling", utils::charconv_buffer(video::content_scaling()).to_string());
@@ -635,7 +632,6 @@ list_formatter sound_settings_report_internal(const std::string& heading = "")
 	fmt.insert("Number of channels", std::to_string(driver_status.channels));
 	fmt.insert("Output rate", std::to_string(driver_status.frequency) + " Hz");
 	fmt.insert("Sample format", fmt_name);
-	fmt.insert("Sample size", std::to_string(driver_status.chunk_size) + " bytes");
 
 	return fmt;
 }

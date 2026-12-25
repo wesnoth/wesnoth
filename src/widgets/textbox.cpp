@@ -22,10 +22,11 @@
 #include "draw.hpp"
 #include "font/sdl_ttf_compat.hpp"
 #include "log.hpp"
+#include "platform.hpp"
 #include "sdl/rect.hpp"
 #include "serialization/string_utils.hpp"
 #include "sdl/input.hpp" // get_mouse_state
-#if defined(__ANDROID__) || defined(__IPHONEOS__)
+#if WESNOTH_PLATFORM(MOBILE)
 #include "video.hpp"
 #endif
 
@@ -101,7 +102,7 @@ void textbox::append_text(const std::string& text, bool auto_scroll, const color
 	}
 
 	//disallow adding multi-line text to a single-line text box
-	if(wrap_ == false && std::find_if(text.begin(),text.end(),utils::isnewline) != text.end()) {
+	if(wrap_ == false && std::find_if(text.begin(),text.end(),utils::portable_isnewline) != text.end()) {
 		return;
 	}
 
@@ -559,7 +560,7 @@ bool textbox::handle_key_down(const SDL_Event &event)
 				std::string str = desktop::clipboard::copy_from_clipboard();
 
 				//cut off anything after the first newline
-				str.erase(std::find_if(str.begin(),str.end(),utils::isnewline),str.end());
+				str.erase(std::find_if(str.begin(),str.end(),utils::portable_isnewline),str.end());
 
 				std::u32string s = unicode_cast<std::u32string>(str);
 
@@ -649,7 +650,7 @@ void textbox::handle_event(const SDL_Event& event, bool was_forwarded)
 
 	const bool mouse_inside = loc.contains(mousex, mousey);
 
-#if defined(__ANDROID__) || defined(__IPHONEOS__)
+#if WESNOTH_PLATFORM(MOBILE)
 	if(mouse_inside) {
 		// Show onscreen keyboard
 		SDL_StartTextInput(video::get_window());

@@ -31,7 +31,6 @@
 #include "serialization/string_utils.hpp"
 #include "serialization/unicode.hpp"
 #include "sound.hpp"
-#include "video.hpp"
 #include "wml_exception.hpp"
 
 #include <boost/format.hpp>
@@ -132,75 +131,81 @@ std::pair<std::size_t, std::size_t> rich_label::add_text_with_attribute(
 	return { start, end };
 }
 
-void rich_label::add_link(
+std::pair<unsigned, unsigned> rich_label::add_link(
 	text_shape& tshape,
 	const std::string& name,
 	const std::string& dest,
 	const point& origin,
 	int img_width)
 {
+	DBG_GUI_RL << "add_link: " << name << "->" << dest;
+
+	const unsigned start = utf8::size(tshape.get_text());
+	std::string link_text = name.empty() ? dest : name;
+	add_text_with_attribute(tshape, link_text, "color", link_color_.to_hex_string());
+	const unsigned end = utf8::size(tshape.get_text());
+
+	add_link_area(tshape, dest, start, end, origin, img_width);
+	return { start, end };
+}
+
+void rich_label::add_link_area(
+	text_shape& tshape,
+	const std::string& dest,
+	const unsigned start,
+	const unsigned end,
+	const point& origin,
+	int img_width)
+{
 	// TODO algorithm needs to be text_alignment independent
 
-	DBG_GUI_RL << "add_link: " << name << "->" << dest;
+	DBG_GUI_RL << "add_link_area: " << dest << " [" << start << "," << end << ")";
 	DBG_GUI_RL << "origin: " << origin;
 	DBG_GUI_RL << "width: " << img_width;
 
-	point t_start, t_end;
-
+	// Measure with the link text added, so a link that wraps as a whole starts on the next line.
 	setup_text_renderer(tshape, init_w_ - origin.x - img_width);
-	t_start = origin + get_xy_from_offset(utf8::size(tshape.get_text()));
-	DBG_GUI_RL << "link text start:" << t_start;
-
-	std::string link_text = name.empty() ? dest : name;
-	add_text_with_attribute(tshape, link_text, "color", link_color_.to_hex_string());
-
-	setup_text_renderer(tshape, init_w_ - origin.x - img_width);
-	t_end.x = origin.x + get_xy_from_offset(utf8::size(tshape.get_text())).x;
-	DBG_GUI_RL << "link text end:" << t_end;
 
 	// TODO link after right aligned images
 
-	// Add link
-	if(t_end.x > t_start.x) {
-		rect link_rect{ t_start, point{t_end.x - t_start.x, font::get_max_height(font_size_) }};
+	// Add a rect for each line of the link text, ending at that line's last character.
+	// Pango's lines are used rather than comparing x positions, since a link starting at
+	// the left edge (eg in a table cell) can wrap and still end to the right of where it started.
+	// GitHub #11718
+	const int text_height = font::get_max_height(font_size_);
+	for(const auto& [line_start, line_end_x] : font::get_text_renderer().get_line_spans(start, end)) {
+		rect link_rect{ origin + line_start, point{ line_end_x - line_start.x, text_height } };
 		links_.emplace_back(link_rect, dest);
-
 		DBG_GUI_RL << "added link at rect: " << link_rect;
-
-	} else {
-		//link straddles two lines, break into two rects
-		int text_height = font::get_max_height(font_size_);
-
-		point t_size(size_.x - t_start.x - (origin.x == 0 ? img_width : 0), t_end.y - t_start.y);
-		point link_start2(origin.x, t_start.y + font::get_line_spacing_factor() * text_height);
-		point t_size2(t_end.x, t_end.y - t_start.y);
-
-		rect link_rect{ t_start, point{ t_size.x, text_height } };
-		rect link_rect2{ link_start2, point{ t_size2.x, text_height } };
-
-		links_.emplace_back(link_rect, dest);
-		links_.emplace_back(link_rect2, dest);
-
-		DBG_GUI_RL << "added link at rect 1: " << link_rect;
-		DBG_GUI_RL << "added link at rect 2: " << link_rect2;
 	}
 }
 
 std::size_t rich_label::get_split_location(std::string_view text, const point& pos)
 {
-	int offset = get_offset_from_xy(pos);
+	const auto [offset, trailing] = get_offset_from_xy(pos);
 	if(offset <= 0) {
 		return 0;
 	}
 
 	std::size_t len = static_cast<size_t>(offset);
+
+	// Past the end of a paragraph's last line, Pango gives the last character with
+	// trailing set, so move after it. Otherwise the word boundary search below would
+	// move that line's last word below the floating image.
+	if(trailing > 0 && len < text.size()) {
+		// Step over the whole UTF-8 character: its continuation bytes have the
+		// form 10xxxxxx, ie (byte & 0xC0) == 0x80.
+		do {
+			len++;
+		} while(len < text.size() && (static_cast<unsigned char>(text[len]) & 0xC0) == 0x80);
+	}
+
 	if (len >= text.size() - 1) {
 		return text.size() - 1;
 	}
 
 	// break only at word boundary
-	char c;
-	while(!std::isspace(c = text[len])) {
+	while(!utils::portable_isspace(text[len])) {
 		len--;
 		if(len == 0) {
 			break;
@@ -275,6 +280,16 @@ std::pair<std::vector<rich_label::shape_ptr>, point> rich_label::get_parsed_text
 	std::vector<shape_ptr> shapes;
 	std::unique_ptr<gui2::text_shape> curr_item = nullptr;
 
+	// Links in curr_item, so their click areas can be moved if its text is split
+	// around a floating image: destination, character range and range in links_.
+	struct item_link
+	{
+		std::string dest;
+		unsigned start, end;
+		std::size_t first_area, last_area;
+	};
+	std::vector<item_link> item_links;
+
 	bool is_text = false;
 	bool is_image = false;
 	bool wrap_mode = false;
@@ -286,7 +301,9 @@ std::pair<std::vector<rich_label::shape_ptr>, point> rich_label::get_parsed_text
 
 	DBG_GUI_RL << parsed_text.debug();
 
-	for(const auto [orig_key, child] : parsed_text.all_children_view()) {
+	auto children = parsed_text.all_children_view();
+	for(auto it = children.begin(); it != children.end(); ++it) {
+		const auto [orig_key, child] = *it;
 
 		const std::string key = (orig_key == "img" && !child["float"].to_bool(false)) ? "inline_image" : orig_key;
 
@@ -538,7 +555,8 @@ std::pair<std::vector<rich_label::shape_ptr>, point> rich_label::get_parsed_text
 					shapes.emplace_back(std::move(curr_item));
 				}
 
-				curr_item = new_text_shape(pos, init_width - pos.x - float_size.x);
+				curr_item = new_text_shape(pos, init_width - (pos.x - origin.x) - float_size.x);
+				item_links.clear();
 				new_text_block = false;
 			}
 
@@ -565,7 +583,9 @@ std::pair<std::vector<rich_label::shape_ptr>, point> rich_label::get_parsed_text
 
 			} else if(key == "ref") {
 
-				add_link(*curr_item, line, child["dst"], point(x + origin.x, prev_blk_height), float_size.x);
+				const std::size_t first_area = links_.size();
+				const auto [start, end] = add_link(*curr_item, line, child["dst"], point(x + origin.x, prev_blk_height), float_size.x);
+				item_links.push_back({ child["dst"].str(), start, end, first_area, links_.size() });
 
 				DBG_GUI_RL << key << ": dst=" << child["dst"];
 
@@ -635,14 +655,31 @@ std::pair<std::vector<rich_label::shape_ptr>, point> rich_label::get_parsed_text
 				is_text = true;
 
 				// Text wrapping around floating images
-				if(wrap_mode && (float_size.y > 0) && (text_size.y > float_size.y)) {
+				// Only split once the last line is complete. Mark-up that follows this text
+				// (eg the italic note after a bullet) is appended to that line, so splitting
+				// before then would push the rest of the line on to a new line. GitHub #11717
+				// The line is also complete if no more text will be appended to it, ie this is
+				// the last tag or the next one starts a new block.
+				const std::string full_text = curr_item->get_text();
+				const auto next = std::next(it);
+				const auto starts_new_block = [](const auto& tag) {
+					const auto [tag_key, tag_child] = tag;
+					return tag_key == "table" || tag_key == "clear"
+						|| (tag_key == "img" && tag_child["float"].to_bool(false));
+				};
+				const bool block_ends = next == children.end() || starts_new_block(*next);
+				const bool line_complete = block_ends || (!full_text.empty() && full_text.back() == '\n');
+
+				if(wrap_mode && line_complete && (float_size.y > 0) && (text_size.y > float_size.y)) {
 					DBG_GUI_RL << "wrap start";
 
-					const std::string full_text = curr_item->get_text();
-
-					std::size_t len = get_split_location(full_text, point(init_width - float_size.x, float_size.y * video::get_pixel_scale()));
+					std::size_t len = get_split_location(full_text, point(init_width - float_size.x, float_size.y));
 
 					DBG_GUI_RL << "wrap around area: " << float_size;
+
+					// Where the links in the first part of the text were positioned
+					const point first_origin(x + origin.x, prev_blk_height);
+					const int first_img_width = float_size.x;
 
 					if(len > 0) {
 						// first part of the text
@@ -653,11 +690,12 @@ std::pair<std::vector<rich_label::shape_ptr>, point> rich_label::get_parsed_text
 					float_size = point(0,0);
 
 					// Height update
+					// The split can fall within text added by an earlier tag (eg a formatting tag),
+					// so the first part may be shorter than tmp_h. text_height already counts tmp_h,
+					// so it must shrink in that case rather than count the first part again.
+					// GitHub #11715
 					int ah = get_text_size(*curr_item, init_width - float_size.x).y;
-					if(tmp_h > ah) {
-						tmp_h = 0;
-					}
-					text_height += ah - tmp_h;
+					text_height = std::max(0, static_cast<int>(text_height) + ah - tmp_h);
 					prev_blk_height += text_height;
 					pos = point(origin.x, prev_blk_height);
 
@@ -670,12 +708,46 @@ std::pair<std::vector<rich_label::shape_ptr>, point> rich_label::get_parsed_text
 
 					if (len > 0) {
 						// layout rest of the text
+						text_shape& first_item = *curr_item;
 						shapes.emplace_back(std::move(curr_item));
 						curr_item = new_text_shape(pos, init_width - pos.x);
 						tmp_h = get_text_size(*curr_item, init_width).y;
 						// get_split_location always splits at word bounds,
 						// so substr(len) will include a space. we skip that.
-						add_text_with_attribute(*curr_item, full_text.substr(len+1));
+						const std::size_t start = curr_item->add_text(full_text.substr(len+1)).first;
+						// carry over formatting (italic, links etc.) for the rest of the text
+						curr_item->add_attributes_from(first_item, start, len+1);
+
+						// The click areas of links that continue past the split were positioned
+						// for the unsplit text, so replace them. Remove them last to first, so the
+						// ranges in links_ of those not yet removed stay valid.
+						const unsigned first_end = utf8::size(std::string_view(full_text).substr(0, len));
+						const unsigned rest_start = first_end + 1;
+						for(auto link = item_links.rbegin(); link != item_links.rend(); ++link) {
+							if(link->end > first_end) {
+								links_.erase(links_.begin() + link->first_area, links_.begin() + link->last_area);
+							}
+						}
+
+						std::vector<item_link> rest_links;
+						for(const item_link& link : item_links) {
+							if(link.end <= first_end) {
+								continue;
+							}
+
+							if(link.start < first_end) {
+								add_link_area(first_item, link.dest, link.start, first_end, first_origin, first_img_width);
+							}
+
+							if(link.end > rest_start) {
+								const unsigned link_start = std::max(link.start, rest_start) - rest_start;
+								const unsigned link_end = link.end - rest_start;
+								const std::size_t first_area = links_.size();
+								add_link_area(*curr_item, link.dest, link_start, link_end, pos, 0);
+								rest_links.push_back({ link.dest, link_start, link_end, first_area, links_.size() });
+							}
+						}
+						item_links = std::move(rest_links);
 					}
 				} else if((float_size.y > 0) && (text_size.y < float_size.y)) {
 					//TODO padding?
@@ -716,7 +788,7 @@ std::pair<std::vector<rich_label::shape_ptr>, point> rich_label::get_parsed_text
 	if(finalize) {
 		for(const auto& entry : links_) {
 			shapes.emplace_back(std::make_unique<rectangle_shape>(
-				entry.first.x, entry.first.y, entry.first.w, entry.first.h,
+				rect{ entry.first.x, entry.first.y, entry.first.w, entry.first.h },
 				color_t(255, 180, 0, 255)));
 		}
 	}

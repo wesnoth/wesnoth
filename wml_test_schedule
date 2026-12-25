@@ -166,6 +166,10 @@
 0 event_test_filter_ability_apply_to_resistance
 0 test_ability_id_active
 0 test_ability_id_not_active
+0 event_in_ability_in_effect
+0 event_in_ability_in_unit
+0 event_in_ability_in_unit_in_side
+0 event_in_ability_in_unit_type
 0 event_test_filter_attack
 0 event_test_filter_attack_no_defense
 0 event_test_filter_attack_type
@@ -240,6 +244,9 @@
 0 test_attacks_used
 0 no_duplicate_advancements
 0 add_advancement
+0 add_advancement_for_all_variations
+0 add_advancement_for_one_variation
+10 add_advancement_for_other_variation
 0 add_or_replace_amla
 0 add_specific_female_amla_on_female
 0 add_specific_female_amla_on_male
@@ -332,7 +339,6 @@
 0 store_locations_one
 0 store_locations_range
 0 simple_find_path
-# This test occasionally takes too long... (FIXME):       0 characterize_pathfinding_one
 0 characterize_pathfinding_reach_1
 0 characterize_pathfinding_reach_2
 0 characterize_pathfinding_reach_3
@@ -442,13 +448,18 @@
 0 affect_adjacent_direction_inactive
 0 affect_distant_direction_active
 0 affect_distant_direction_inactive
-0 filter_adjacent_location_count_three_active
-0 filter_adjacent_location_count_zero_active
-0 filter_adjacent_location_count_zero_inactive
-0 filter_adjacent_active
-0 filter_adjacent_inactive
-0 filter_adjacent_direction_active
-0 filter_adjacent_direction_inactive
+9 filter_adjacent_location_count_three_active
+9 filter_adjacent_location_count_zero_active
+9 filter_adjacent_location_count_zero_inactive
+9 filter_adjacent_location_without_count_active
+9 filter_adjacent_location_count_three_without_direction_active
+9 filter_adjacent_active
+9 filter_adjacent_inactive
+9 filter_adjacent_direction_active
+9 filter_adjacent_direction_inactive
+9 filter_adjacent_without_count_active
+9 filter_adjacent_without_direction_active
+9 filter_adjacent_count_inactive
 0 filter_special_id_active
 0 filter_ability_special_id_active
 0 affect_distant_active
@@ -464,17 +475,22 @@
 0 affect_distant_filter_special_match
 0 affect_distant_filter_special_no_match
 0 filter_filter_adjacent_self_inactive
-0 filter_adjacent_self_inactive
-0 filter_distant_active
-0 filter_distant_inactive
+9 filter_adjacent_self_inactive
+9 filter_distant_active
+9 filter_distant_inactive
 0 filter_filter_distant_active
 0 filter_filter_distant_inactive
-0 filter_distant_direction_active
-0 filter_distant_direction_inactive
+9 filter_distant_direction_active
+9 filter_distant_direction_inactive
 0 filter_filter_distant_direction_active
 0 filter_filter_distant_direction_inactive
 0 filter_special_id_not_exists
 0 special_id_active_lua_function
+0 event_in_special_in_effect
+0 event_in_special_in_unit
+0 event_in_special_in_unit_in_side
+0 event_in_special_in_unit_type
+0 event_in_set_special_in_effect
 0 leadership_when_other_has_special
 0 leadership_when_other_has_no_special
 0 effect_increase_attacks
@@ -555,6 +571,7 @@
 0 forloop_array_reverse
 0 forloop_step_large_positive
 0 forloop_step_large_negative
+0 forloop_array_mutate
 0 for_defaults
 0 for_start2
 0 for_end2
@@ -846,6 +863,7 @@
 0 tunnel_target_teleport_unit_succeed
 0 tunnel_source_teleport_unit_unowned
 0 tunnel_source_teleport_unit_succeed
+0 tunnel_source_target_teleport_unit
 # attacks ability tests
 0 attacks_priority_high
 0 attacks_priority_low
@@ -1056,6 +1074,8 @@
 0 defense_multiply
 0 defense_multiply_divide
 0 defense_no_value
+0 defense_priority_high
+0 defense_priority_low
 0 defense_sub
 0 defense_sub_divide
 0 defense_sub_multiply
@@ -1239,6 +1259,8 @@
 # gold
 0 gold_all_sides
 0 gold_wfl_all_sides
+0 gold_add_non_integer
+0 gold_sub_non_integer
 0 gold_one_side
 # Warnings about WML
 0 unknown_scenario_false_positives

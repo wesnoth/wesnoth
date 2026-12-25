@@ -608,9 +608,13 @@ void text_shape::add_attribute(
 	}
 }
 
-void text_shape::add_attributes_from(text_shape& tshape2, const unsigned attr_start)
+void text_shape::add_attributes_from(const text_shape& tshape2, const unsigned attr_start, const unsigned src_start)
 {
-	text_attributes_.splice_into(tshape2.text_attributes_, attr_start);
+	if(src_start == 0) {
+		text_attributes_.splice_into(tshape2.text_attributes_, attr_start);
+	} else {
+		text_attributes_.splice_into(tshape2.text_attributes_.slice_from(src_start), attr_start);
+	}
 }
 
 void text_shape::draw(wfl::map_formula_callable& variables)
@@ -687,16 +691,29 @@ void text_shape::draw(wfl::map_formula_callable& variables)
 	// Execute the provided actions for this context.
 	wfl::execute_actions(actions_formula_.evaluate(local_variables), wfl::variant(variables.fake_ptr()));
 
-	texture tex = text_renderer.render_and_get_texture();
+	// Only render the part of the text that can actually be seen. Long text,
+	// such as the contents of a scrolled log, can otherwise exceed the maximum
+	// size of a cairo surface or SDL texture (GitHub #10094).
+	rect visible = dst_rect;
+	if(draw::clip_enabled()) {
+		visible.clip(draw::get_clip());
+	}
+
+	if(visible.empty()) {
+		DBG_GUI_D << "Text: no visible area to render, leave.";
+		return;
+	}
+
+	texture tex = text_renderer.render_and_get_texture(visible.shifted_by(-dst_rect.x, -dst_rect.y));
 	if(!tex) {
 		DBG_GUI_D << "Text: Rendering '" << text << "' resulted in an empty canvas, leave.";
 		return;
 	}
 
-	dst_rect.w = std::min(dst_rect.w, tex.w());
-	dst_rect.h = std::min(dst_rect.h, tex.h());
+	visible.w = std::min(visible.w, tex.w());
+	visible.h = std::min(visible.h, tex.h());
 
-	draw::blit(tex, dst_rect);
+	draw::blit(tex, visible);
 }
 
 /***** ***** ***** ***** ***** CANVAS ***** ***** ***** ***** *****/
@@ -765,6 +782,13 @@ bool canvas::update_blur(const rect& screen_region, bool force)
 	rect read_region = screen_region;
 	auto setter = draw::set_render_target({});
 	surface s = video::read_pixels_low_res(&read_region);
+	if (!s) {
+		// Reading pixels can fail for reasons outside our control. The
+		// failure may not be transient, so skip the blur for this frame.
+		ERR_GUI_D << "Failed to read pixels to blur " << screen_region << ", skipping.";
+		deferred_ = false;
+		return true;
+	}
 	blur_surface(s, {0, 0, s->w, s->h}, blur_depth_);
 	blur_texture_ = texture(s);
 	deferred_ = false;

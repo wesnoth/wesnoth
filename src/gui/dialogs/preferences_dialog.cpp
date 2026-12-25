@@ -85,7 +85,7 @@ void disable_widget_on_toggle_inverted(window& window, widget& w, const std::str
 
 REGISTER_DIALOG(preferences_dialog)
 
-preferences_dialog::preferences_dialog(const pref_constants::PREFERENCE_VIEW initial_view)
+preferences_dialog::preferences_dialog(const pref_constants::PREFERENCE_VIEW initial_view, bool allow_gui2_theme_change)
 	: modal_dialog(window_id())
 	, resolutions_() // should be populated by set_resolution_list before use
 	, themes_() // populated by set_theme_list
@@ -93,6 +93,7 @@ preferences_dialog::preferences_dialog(const pref_constants::PREFERENCE_VIEW ini
 	, last_selected_item_(0)
 	, current_gui_theme_(0)
 	, is_reload_needed_(false)
+	, allow_gui2_theme_change_(allow_gui2_theme_change)
 	, accl_speeds_({0.25, 0.5, 0.75, 1, 1.25, 1.5, 1.75, 2, 3, 4, 8, 16})
 	, visible_hotkeys_()
 	, visible_categories_()
@@ -451,6 +452,12 @@ void preferences_dialog::initialize_callbacks()
 	connect_signal_mouse_left_click(find_widget<button>("cachemg"),
 		[](auto&&...) { dialogs::game_cache_options::display(); });
 
+	/* DISPLAY->ACCESSIBILITY */
+	connect_signal_mouse_left_click(find_widget<button>("custom_orb_color"),
+		[](auto&&...) { dialogs::select_orb_colors::display(); });
+	connect_signal_mouse_left_click(find_widget<button>("custom_reach_map"),
+		[](auto&&...) { dialogs::reachmap_options::display(); });
+
 	//
 	// DISPLAY PANEL
 	//
@@ -593,6 +600,14 @@ void preferences_dialog::initialize_callbacks()
 	apply_btn.set_active(false);
 	connect_signal_mouse_left_click(apply_btn,
 		[this](auto&&...) { handle_gui2_theme_select(); });
+
+	if(!allow_gui2_theme_change_) {
+		// Switching the GUI2 theme only affects windows built afterwards, so it's only
+		// useful from the title screen, which rebuilds itself on RELOAD_UI. Elsewhere,
+		// leave the control visible but non-interactive rather than have it silently
+		// do nothing until the next restart.
+		gui2_theme_list.set_active(false);
+	}
 
 	//
 	// SOUND PANEL
@@ -815,7 +830,7 @@ void preferences_dialog::initialize_callbacks()
 	connect_signal_notify_modified(advanced,
 		[this, &advanced](auto&&...) { on_advanced_prefs_list_select(advanced); });
 
-	on_advanced_prefs_list_select(advanced);
+	on_advanced_prefs_list_select(advanced, true);
 
 	//
 	// HOTKEYS PANEL
@@ -1052,18 +1067,17 @@ void preferences_dialog::hotkey_filter_callback()
 	find_widget<listbox>("list_hotkeys").set_row_shown(res);
 }
 
-void preferences_dialog::on_advanced_prefs_list_select(listbox& list)
+void preferences_dialog::on_advanced_prefs_list_select(listbox& list, const bool initial)
 {
 	const int selected_row = list.get_selected_row();
 	const auto& pref = prefs::get().get_advanced_preferences()[selected_row];
 
-	if(pref.type == preferences::option::avd_type::SPECIAL) {
+	// In Japanese language sorting, Reach Map Options becomes the first item and is selected
+	// automatically before the user has made any choice. Skip SPECIAL preferences if
+	// Preferences is still being built (initial == true). GitHub #11136.
+	if(!initial && pref.type == preferences::option::avd_type::SPECIAL) {
 		if(pref.field == "logging") {
 			gui2::dialogs::log_settings::display();
-		} else if(pref.field == "orb_color") {
-			gui2::dialogs::select_orb_colors::display();
-		} else if(pref.field == "reach_map") {
-			gui2::dialogs::reachmap_options::display();
 		} else {
 			WRN_GUI_L << "Invalid or unimplemented custom advanced prefs option: " << pref.field;
 		}

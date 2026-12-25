@@ -10,8 +10,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Wesnoth\n"
 "Report-Msgid-Bugs-To: https://bugs.wesnoth.org/\n"
-"POT-Creation-Date: 2026-06-23 03:16 UTC\n"
-"PO-Revision-Date: 2026-06-23 19:40+0200\n"
+"POT-Creation-Date: 2026-10-21 02:43 UTC\n"
+"PO-Revision-Date: 2026-11-23 11:05+0100\n"
 "Last-Translator: Adrian Chaves <adrian@chaves.io>\n"
 "Language-Team: Galician <kde-i18n-doc@kde.org>\n"
 "Language: gl\n"
@@ -69,9 +69,10 @@ msgid ""
 "\n"
 msgstr ""
 "Mentres a sombra da guerra civil se afonda no Noroeste, unha banda de "
-"resistentes marchlanders revélase contra o goberno da nova raíña. Para gañar "
-"o seu camiño cara á liberdade, deben aprender a usar sombras e enganos para "
+"resistentes das marcas revélase contra o goberno da nova raíña. Para gañar o "
+"seu camiño cara á liberdade, deben aprender a usar sombras e enganos para "
 "derrotar as espadas adestradas do exército do Noroeste.\n"
+"\n"
 
 #. [campaign]: id=Liberty
 #: data/campaigns/Liberty/_main.cfg:27
@@ -117,7 +118,7 @@ msgstr "Dame Liberdade ou Dame Morte!"
 #: data/campaigns/Liberty/achievements.cfg:8
 msgid "Complete <i>Civil Disobedience</i> with at least 3 peasants remaining."
 msgstr ""
-"Completa a </i>Desobediencia Civil</i> con polo menos 3 campesiños restantes."
+"Completa <i>Desobediencia civil</i> con polo menos 3 campesiños restantes."
 
 #. [achievement]: id=liberty_nameless
 #: data/campaigns/Liberty/achievements.cfg:14
@@ -127,7 +128,7 @@ msgstr "A Garda Sen Nome"
 #. [achievement]: id=liberty_nameless
 #: data/campaigns/Liberty/achievements.cfg:15
 msgid "Discover the name of the royal guard in <i>Unlawful Orders</i>."
-msgstr "Descubre o nome da garda real en </i>Ordes ilegais</i>."
+msgstr "Descubre o nome da garda real en <i>Ordes ilegais</i>."
 
 #. [achievement]: id=liberty_iron
 #: data/campaigns/Liberty/achievements.cfg:21
@@ -137,7 +138,7 @@ msgstr "Harper contra Goliat"
 #. [achievement]: id=liberty_iron
 #: data/campaigns/Liberty/achievements.cfg:22
 msgid "Defeat an Iron Mauler with Harper in <i>Hide and Seek</i>."
-msgstr "Derrota un Aplastador de Ferro con Harper en <i>O Escondite</i>."
+msgstr "Derrota un Aplastador de Ferro con Harper en <i>O Agocho</i>."
 
 # labrego cazador FIXADO
 #. [achievement]: id=liberty_hunter
@@ -169,7 +170,7 @@ msgstr "A incursión"
 #. [label]
 #: data/campaigns/Liberty/scenarios/01_The_Raid.cfg:15
 msgid "Dallben"
-msgstr "Deilben"
+msgstr "Dallben"
 
 #. [part]
 #. Baldras is an old man from the country and both speaks and writes with many grammatical errors due to his relative lack of education
@@ -186,10 +187,10 @@ msgid ""
 "orcs just for personal glory and more land for them grubby nobles to lord "
 "over."
 msgstr ""
-"Do diario de Baldras, 21 Scatterseed, 501 YW\n"
+"Do diario de Baldras, 21 Sementes espalladas, 501 D.N.\n"
 "\n"
 "Meses... sete meses pasaron desde que a Coroa enviou un só garda aquí para "
-"axudarnos. Este Garard II será un apestoso apestoso, aínda peor que o seu "
+"axudarnos. Este Garard II será un fedorento fedorento, aínda peor que o seu "
 "pa! Destas cidades fronteirizas Delwyn e Dallben xa somos pobres e "
 "necesitados, aínda que todo o que se lle ocorre á \"Súa Maxestade\" son "
 "impostos, impostos, impostos, quitándonos todo o noso ouro duramente gañado. "
@@ -210,7 +211,7 @@ msgstr ""
 "porras. En toda a provincia de Annuvin, non haberá ninguén que nos supere "
 "nestes pantanos. Somos autosuficientes aquí fóra. Temos as nosas propias "
 "rutas comerciais e pactos de defensa mutua. Non hai necesidade deles "
-"wesnothianos. Nin un pouco."
+"noroccidentais. Nin un pouco."
 
 #. [part]
 #. Some languages, including Norwegian and Old English, don't have a single word for "uncle", dividing it into
@@ -230,14 +231,14 @@ msgstr ""
 "a miña irmá Erwen cando era nova, a pobre non tiña ninguén máis que eu. "
 "Nunca quixen ningún fillo propio, pero... agora é miña para coidar. Boa "
 "rapaza, aquela, un pouco descoidada coma o seu pai. Necesito vixiala agora, "
-"con todos eses orcos correndo por aquí últimamente."
+"con todos eses orcos correndo por aquí ultimamente."
 
 # Existe un libro chamado «Baldrás, o xigante», e pareceume interesante como forma de adaptar o nome.
 #. [side]: type=Bandit_Peasant, id=Baldras
 #: data/campaigns/Liberty/scenarios/01_The_Raid.cfg:47
 #: data/campaigns/Liberty/scenarios/02_Civil_Disobedience.cfg:37
 msgid "Baldras"
-msgstr "Baldrás"
+msgstr "Baldras"
 
 #. [side]: type=Goblin Pillager, id=Fal Khag
 #: data/campaigns/Liberty/scenarios/01_The_Raid.cfg:78
@@ -263,34 +264,34 @@ msgstr "Derrota a todos os trasnos dos arredores"
 #. [objective]: condition=lose
 #: data/campaigns/Liberty/scenarios/01_The_Raid.cfg:112
 msgid "Goblins reach the village of Dallben"
-msgstr "Cos trasnos cheguen á vila de Deilben"
+msgstr "Cos trasnos cheguen á aldea de Dallben"
 
 #. [objective]: condition=lose
 #: data/campaigns/Liberty/scenarios/01_The_Raid.cfg:116
 #: data/campaigns/Liberty/scenarios/02_Civil_Disobedience.cfg:101
-#: data/campaigns/Liberty/scenarios/03_A_Strategy_Of_Hope.cfg:175
+#: data/campaigns/Liberty/scenarios/03_A_Strategy_Of_Hope.cfg:176
 #: data/campaigns/Liberty/scenarios/04_Unlawful_Orders.cfg:198
 #: data/campaigns/Liberty/scenarios/05_Hide_and_Seek.cfg:157
-#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:189
+#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:190
 #: data/campaigns/Liberty/scenarios/07_Glory.cfg:157
 #: data/campaigns/Liberty/scenarios/07_Glory.cfg:231
 #: data/campaigns/Liberty/scenarios/07_Glory.cfg:428
 msgid "Death of Baldras"
-msgstr "Morte de Baldrás"
+msgstr "Morte de Baldras"
 
 # http://www.behindthename.com/name/harper
 #. [objective]: condition=lose
 #: data/campaigns/Liberty/scenarios/01_The_Raid.cfg:120
 #: data/campaigns/Liberty/scenarios/02_Civil_Disobedience.cfg:105
-#: data/campaigns/Liberty/scenarios/03_A_Strategy_Of_Hope.cfg:179
+#: data/campaigns/Liberty/scenarios/03_A_Strategy_Of_Hope.cfg:180
 #: data/campaigns/Liberty/scenarios/04_Unlawful_Orders.cfg:202
 #: data/campaigns/Liberty/scenarios/05_Hide_and_Seek.cfg:161
-#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:193
+#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:194
 #: data/campaigns/Liberty/scenarios/07_Glory.cfg:161
 #: data/campaigns/Liberty/scenarios/07_Glory.cfg:235
 #: data/campaigns/Liberty/scenarios/07_Glory.cfg:432
 msgid "Death of Harper"
-msgstr "Morte de Arpeiro"
+msgstr "Morte de Harper"
 
 #. [event]
 #: data/campaigns/Liberty/scenarios/01_The_Raid.cfg:166
@@ -324,9 +325,9 @@ msgid ""
 "enough for these puny villages. These hapless clods barely have anything, "
 "but at least the witch’s gold is good."
 msgstr ""
-"Anhelo queimar cidades humanas, pero esa meiga comadrega pensa que só somos "
-"o suficientemente bos para estas pequenas aldeas. Estes terróns "
-"desafortunados apenas teñen nada, pero polo menos o ouro da meiga é bo."
+"Anhelo queimar cidades humanas, pero esa meiga donicela pensa que só somos o "
+"suficientemente bos para estas pequenas aldeas. Estes terróns desafortunados "
+"apenas teñen nada, pero polo menos o ouro da meiga é bo."
 
 #. [message]: speaker=Fal Khag
 #: data/campaigns/Liberty/scenarios/01_The_Raid.cfg:199
@@ -379,7 +380,7 @@ msgstr "Trean"
 #. [unit]: type=Footpad_Peasant, id=Harper, gender=female
 #: data/campaigns/Liberty/scenarios/01_The_Raid.cfg:230
 msgid "Harper"
-msgstr "Arpeiro"
+msgstr "Harper"
 
 #. [message]: speaker=Red
 #. Other country folk also have accents
@@ -388,7 +389,7 @@ msgid ""
 "Look, goblin riders approach! You was right, they was going to raid Dallben "
 "while we was gone."
 msgstr ""
-"Mirade, achéganse xinetes de trasnos! Tiñas razón, ían atacar Deilben "
+"Mirade, achéganse xinetes de trasnos! Tiñas razón, ían atacar Dallben "
 "mentres nós non estabamos."
 
 #. [message]: speaker=Baldras
@@ -556,7 +557,7 @@ msgid ""
 "There be a couple guards in the village. Might be able to slow them wolves "
 "down if they gets closer."
 msgstr ""
-"Hai un par de gardas na aldea. Pode ser capaz de ralentizar os lobos se se "
+"Hai un par de gardas na aldea. Pode ser capaz de minorar os lobos se se "
 "achegan."
 
 #. [event]
@@ -586,7 +587,7 @@ msgstr ""
 #: data/campaigns/Liberty/scenarios/01_The_Raid.cfg:520
 msgid "Look! Goblin riders be on the hunt, headed right for Dallben!"
 msgstr ""
-"Mirade! Os xinetes dos trasnos están á caza, E veñen directos a Deilben!"
+"Mirade! Os xinetes dos trasnos están á caza, E veñen directos a Dallben!"
 
 #. [message]: speaker=Remald
 #: data/campaigns/Liberty/scenarios/01_The_Raid.cfg:524
@@ -611,7 +612,7 @@ msgstr "Desobediencia civil"
 #. [label]
 #: data/campaigns/Liberty/scenarios/02_Civil_Disobedience.cfg:16
 msgid "Baldras’ farm"
-msgstr "Granxa de Baldrás"
+msgstr "Granxa de Baldras"
 
 #. [part]
 #: data/campaigns/Liberty/scenarios/02_Civil_Disobedience.cfg:21
@@ -624,10 +625,10 @@ msgid ""
 "much of her ma often times, real bright and brassy, even if she don’t got "
 "the same sense or wits. I’m just hoping she be learning more with time."
 msgstr ""
-"Diario de Baldras, 6 Deeproot, 501 YW:\n"
+"Diario de Baldras, 6 Raíz fonda, 501 D.N.:\n"
 "\n"
 "Harper e eu visitamos hoxe a tumba de Erwen. Axudeille á rapaza a collerlle "
-"un ramo de flores, ata atopamos algúns dos seus lírios azuis favoritos. "
+"un ramo de flores, ata atopamos algúns dos seus lirios azuis favoritos. "
 "Harper non a recorda moito, pero aínda así pensa moito nela. Lassa lémbrame "
 "moitas veces á súa mamá, moi brillante e brava, aínda que non teña o mesmo "
 "sentido ou enxeño. Só espero que aprenda máis co tempo."
@@ -682,7 +683,7 @@ msgstr "Targüen"
 #: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:143
 #: data/campaigns/Liberty/scenarios/07_Glory.cfg:86
 msgid "Weldyn"
-msgstr "Weldyn"
+msgstr "Güedin"
 
 #. [objective]: condition=win
 #: data/campaigns/Liberty/scenarios/02_Civil_Disobedience.cfg:97
@@ -715,9 +716,9 @@ msgid ""
 "countin’ the gold from our taxes to be sending aid against them orcs. Nobody "
 "here be leaving to nowhere."
 msgstr ""
-"A Coroa abandonou a nosa aldea hai tempo. Os wesnothianos estades demasiado "
-"ocupados contando o ouro dos nosos impostos para enviarlles axuda aos orcos. "
-"Aquí ninguén marchará para ningures."
+"A Coroa abandonou a nosa aldea hai tempo. Os noroccidentais estades "
+"demasiado ocupados contando o ouro dos nosos impostos para enviarlles axuda "
+"aos orcos. Aquí ninguén marchará para ningures."
 
 #. [message]: speaker=Tarwen
 #: data/campaigns/Liberty/scenarios/02_Civil_Disobedience.cfg:178
@@ -731,7 +732,7 @@ msgstr ""
 #. [message]: speaker=Baldras
 #: data/campaigns/Liberty/scenarios/02_Civil_Disobedience.cfg:182
 msgid "Try it then, stinker."
-msgstr "Proba entón, apestoso."
+msgstr "Proba entón, fedorento."
 
 #. [message]: speaker=Tarwen
 #: data/campaigns/Liberty/scenarios/02_Civil_Disobedience.cfg:186
@@ -777,7 +778,7 @@ msgstr "<i>Harper, fai o que che digo.</i>"
 #. [message]: speaker=Harper
 #: data/campaigns/Liberty/scenarios/02_Civil_Disobedience.cfg:261
 msgid "We’re in this together. Death to the Wesnothians!"
-msgstr "Nisto estamos xuntos. Morte aos wesnothianos!"
+msgstr "Nisto estamos xuntos. Morte aos noroccidentais!"
 
 #. [message]: speaker=Baldras
 #: data/campaigns/Liberty/scenarios/02_Civil_Disobedience.cfg:265
@@ -813,12 +814,12 @@ msgstr "Atrás, atrás, cans!"
 #. [message]: speaker=Harper
 #: data/campaigns/Liberty/scenarios/02_Civil_Disobedience.cfg:366
 msgid "Take that, you bullies!"
-msgstr "Toma iso, matones!"
+msgstr "Toma iso, matóns!"
 
 #. [message]: speaker=second_unit
 #: data/campaigns/Liberty/scenarios/02_Civil_Disobedience.cfg:380
 msgid "Get out of my village!"
-msgstr "Fóra da miña vila!"
+msgstr "Fóra da miña aldea!"
 
 #. [message]: role=Advisor
 #: data/campaigns/Liberty/scenarios/02_Civil_Disobedience.cfg:414
@@ -864,7 +865,7 @@ msgstr ""
 #. [message]: speaker=Harper
 #: data/campaigns/Liberty/scenarios/02_Civil_Disobedience.cfg:439
 msgid "So we’ll have to fight them Wesnothians again?"
-msgstr "Entón teremos que loitar contra os wesnothianos de novo?"
+msgstr "Entón teremos que loitar contra os noroccidentais de novo?"
 
 #. [message]: speaker=Baldras
 #: data/campaigns/Liberty/scenarios/02_Civil_Disobedience.cfg:444
@@ -925,13 +926,13 @@ msgid ""
 "me. It be a three day journey there for me, but I sended Harper ahead for "
 "Relana first. Said we’d meet her in the usual hiding spot in the swamp."
 msgstr ""
-"Diario de Baldras, 10 Deeproot, 501 YW:\n"
+"Diario de Baldras, 10 Raíz fonda, 501 D.N.:\n"
 "\n"
 "Foron uns días estraños. Tivo que deixar Dallben moi rápido. Collemos todo o "
 "que puidemos nun só día, algo de comida, algo de roupa, a pulseira da sorte "
 "da irmá... e fomos cara a Delwyn tan rápido como me permitían estes vellos "
 "ósos. Será unha viaxe de tres días alí para min, pero primeiro mandei a "
-"Harper por diante para Relana. Dixo que nos atopariamos con ela no escondite "
+"Harper por diante para Relana. Dixo que nos atopariamos con ela no agocho "
 "habitual do pantano."
 
 #. [part]
@@ -943,8 +944,8 @@ msgid ""
 "in Weldyn always be making trouble for us countryfolk."
 msgstr ""
 "Toda esta lea é unha estupidez total. De todas as cousas que nos levarán da "
-"nosa casa, como acabaron sendo eses malditos wesnothianos? Coroa Blasted. "
-"Non importa quen sexa quen lles dea ordes, eses apestados de Weldyn sempre "
+"nosa casa, como acabaron sendo eses malditos noroccidentais? Maldita coroa. "
+"Non importa quen sexa quen lles dea ordes, eses apestados de Güedin sempre "
 "nos están causando problemas aos paisanos."
 
 #. [part]
@@ -956,8 +957,8 @@ msgid ""
 "anyone, and it don’t seem like anyone else in the village be suitable."
 msgstr ""
 "Son demasiado vello para todo isto. Esas incursións de orcos xa son "
-"suficientes coas que tratar. Non me gusta loitar ningunha guerra con "
-"Wesnoth. Pero... supoño que tampouco me queda outra opción. Harper aínda é "
+"suficientes coas que tratar. Non me gusta loitar ningunha guerra co "
+"Noroeste. Pero... supoño que tampouco me queda outra opción. Harper aínda é "
 "demasiado novo para dirixir a ninguén, e non parece que ninguén na aldea "
 "sexa axeitado."
 
@@ -997,23 +998,23 @@ msgid "Relana"
 msgstr "Relana"
 
 #. [objective]: condition=win
-#: data/campaigns/Liberty/scenarios/03_A_Strategy_Of_Hope.cfg:171
+#: data/campaigns/Liberty/scenarios/03_A_Strategy_Of_Hope.cfg:172
 msgid "Defeat both enemy leaders"
 msgstr "Derrota aos dous líderes inimigos"
 
 #. [objective]: condition=lose
-#: data/campaigns/Liberty/scenarios/03_A_Strategy_Of_Hope.cfg:183
+#: data/campaigns/Liberty/scenarios/03_A_Strategy_Of_Hope.cfg:184
 msgid "Death of Relana"
 msgstr "Morte de Relana"
 
 #. [message]: speaker=Relana
-#: data/campaigns/Liberty/scenarios/03_A_Strategy_Of_Hope.cfg:217
+#: data/campaigns/Liberty/scenarios/03_A_Strategy_Of_Hope.cfg:218
 msgid "Baldras! Ya made it! Lil Harper here told me all about what happened."
 msgstr ""
 "Baldras! Xa o fixeches! Aquí Lil Harper contoume todo sobre o que pasou."
 
 #. [message]: speaker=Baldras
-#: data/campaigns/Liberty/scenarios/03_A_Strategy_Of_Hope.cfg:221
+#: data/campaigns/Liberty/scenarios/03_A_Strategy_Of_Hope.cfg:222
 msgid ""
 "Aye, Relana. It were one o’ the Queen’s patrol, strange as it do sound. "
 "Turns out they was itchin’ to attack us soon as I wasn’t willing to leave "
@@ -1024,23 +1025,23 @@ msgstr ""
 "marchar con eles."
 
 #. [message]: speaker=Harper
-#: data/campaigns/Liberty/scenarios/03_A_Strategy_Of_Hope.cfg:225
+#: data/campaigns/Liberty/scenarios/03_A_Strategy_Of_Hope.cfg:226
 msgid "But we fought those ugly scoundrels off!"
 msgstr "Pero loitamos contra eses feos canallas!"
 
 #. [message]: speaker=Relana
-#: data/campaigns/Liberty/scenarios/03_A_Strategy_Of_Hope.cfg:229
+#: data/campaigns/Liberty/scenarios/03_A_Strategy_Of_Hope.cfg:230
 msgid ""
 "Queen’s patrol, ya say? They sent them a messenger our way a couple days "
 "ago, demanding our allegiance to some ‘Asheviere’. Weren’t that Garard’s "
 "young bride or something? Why’s she the one in charge now?"
 msgstr ""
 "Patrulla da raíña, dis? Enviáronlles un mensaxeiro hai un par de días, "
-"esixindo a nosa fidelidade a uns 'Asheviere'. Non era esa a nova noiva de "
+"esixindo a nosa fidelidade a uns 'Axevier'. Non era esa a nova noiva de "
 "Garard ou algo así? Por que é ela a que manda agora?"
 
 #. [message]: speaker=Baldras
-#: data/campaigns/Liberty/scenarios/03_A_Strategy_Of_Hope.cfg:233
+#: data/campaigns/Liberty/scenarios/03_A_Strategy_Of_Hope.cfg:234
 msgid ""
 "I don’t know, but some of them riders escaped us. Bet they’ll report back to "
 "their local garrison, tell them we’re a bunch o’ traitors."
@@ -1049,12 +1050,12 @@ msgstr ""
 "á súa guarnición local, dilles que somos un grupo de traidores."
 
 #. [message]: role=Advisor
-#: data/campaigns/Liberty/scenarios/03_A_Strategy_Of_Hope.cfg:237
+#: data/campaigns/Liberty/scenarios/03_A_Strategy_Of_Hope.cfg:238
 msgid "Then they’ll be comin’ back in force."
 msgstr "Entón volverán con máis forzas."
 
 #. [message]: speaker=Relana
-#: data/campaigns/Liberty/scenarios/03_A_Strategy_Of_Hope.cfg:241
+#: data/campaigns/Liberty/scenarios/03_A_Strategy_Of_Hope.cfg:242
 msgid ""
 "We needs more information. We should consult ourselves with Elensefar. Lord "
 "Maddock surely gots to know more than us."
@@ -1063,83 +1064,83 @@ msgstr ""
 "Maddock seguramente sabe máis ca nós."
 
 #. [message]: speaker=Baldras
-#: data/campaigns/Liberty/scenarios/03_A_Strategy_Of_Hope.cfg:245
+#: data/campaigns/Liberty/scenarios/03_A_Strategy_Of_Hope.cfg:246
 msgid "Elensefar? Why him?"
 msgstr "Elensefar? Por que el?"
 
 #. [message]: speaker=Relana
-#: data/campaigns/Liberty/scenarios/03_A_Strategy_Of_Hope.cfg:249
+#: data/campaigns/Liberty/scenarios/03_A_Strategy_Of_Hope.cfg:250
 msgid ""
 "Well all Annuvin be ruled by Elensefar, right? We don’t gots to heed "
 "anything Wesnoth says. Lord Maddock’s technically the one we answer to."
 msgstr ""
 "Pois todos os Annuvin serán gobernados por Elensefar, non? Non temos que "
-"facer caso de nada que di Wesnoth. Tecnicamente, Lord Maddock é ao que "
+"facer caso de nada que di o Noroeste. Tecnicamente, Lord Maddock é ao que "
 "respondemos."
 
 #. [message]: speaker=Baldras
-#: data/campaigns/Liberty/scenarios/03_A_Strategy_Of_Hope.cfg:253
+#: data/campaigns/Liberty/scenarios/03_A_Strategy_Of_Hope.cfg:254
 msgid ""
 "It don’t matter. Weldyn be doing whatever it likes while Maddock says "
 "nothing. He knows, but he don’t care."
 msgstr ""
-"Non importa. Weldyn fará o que quere mentres Maddock non di nada. El sabe, "
+"Non importa. Güedin fará o que quere mentres Maddock non di nada. El sabe, "
 "pero non lle importa."
 
 #. [message]: speaker=Relana
-#: data/campaigns/Liberty/scenarios/03_A_Strategy_Of_Hope.cfg:257
+#: data/campaigns/Liberty/scenarios/03_A_Strategy_Of_Hope.cfg:258
 msgid ""
 "But we still need that knowledge, Baldras. We can’t be coming up with any "
 "great plan without no information. We both knows that if Weldyn brings one "
 "o’ their armies here, there be no way we can fight them off."
 msgstr ""
 "Pero aínda necesitamos ese coñecemento, Baldras. Non podemos elaborar ningún "
-"gran plan sen ningunha información. Os dous sabemos que se Weldyn trae aquí "
+"gran plan sen ningunha información. Os dous sabemos que se Güedin trae aquí "
 "un dos seus exércitos, non hai maneira de loitar contra eles."
 
 #. [message]: speaker=Baldras
-#: data/campaigns/Liberty/scenarios/03_A_Strategy_Of_Hope.cfg:261
+#: data/campaigns/Liberty/scenarios/03_A_Strategy_Of_Hope.cfg:262
 msgid ""
 "Perhaps, but — hold there. Did ya hear that? Sounded like some wolf howl."
 msgstr "Quizais, pero - mantén aí. Escoitaches iso? Parecía un ouveo de lobo."
 
 #. [message]: speaker=Relana
-#: data/campaigns/Liberty/scenarios/03_A_Strategy_Of_Hope.cfg:265
+#: data/campaigns/Liberty/scenarios/03_A_Strategy_Of_Hope.cfg:266
 msgid "Somethin’ smells like lizard too. We’re not alone here."
 msgstr "Algo tamén cheira a lagarto. Non estamos sós aquí."
 
 #. [message]: speaker=Harper
-#: data/campaigns/Liberty/scenarios/03_A_Strategy_Of_Hope.cfg:269
+#: data/campaigns/Liberty/scenarios/03_A_Strategy_Of_Hope.cfg:270
 msgid "Finally, some action!"
 msgstr "Por fin, algo de acción!"
 
 #. [message]: speaker=Urk Delek
-#: data/campaigns/Liberty/scenarios/03_A_Strategy_Of_Hope.cfg:277
+#: data/campaigns/Liberty/scenarios/03_A_Strategy_Of_Hope.cfg:278
 msgid ""
 "Blasted humans and blasted Fal Khag! Stupid goblin was only supposed to "
 "scout that puny village, not fight it by himself. Then those damned humans "
 "rejected our help and look where that got them."
 msgstr ""
-"Destruíron os humanos e destruíron Fal Khag! O trasno estúpido só debía "
+"Destruíron os humanos e destruíron Falcago! O trasno estúpido só debía "
 "explorar esa insignificante aldea, non combatela por si mesmo. Entón eses "
 "malditos humanos rexeitaron a nosa axuda e mirade onde os conseguiu."
 
 #. [message]: speaker=Urk Delek
-#: data/campaigns/Liberty/scenarios/03_A_Strategy_Of_Hope.cfg:281
+#: data/campaigns/Liberty/scenarios/03_A_Strategy_Of_Hope.cfg:282
 msgid ""
 "“Don’t know why the Queen hired some stinkin’ orcs, we don’t need you here.” "
 "Yeah, well now they’re dead like a bunch of beasts."
 msgstr ""
-"\"Non sei por que a raíña contratou uns orcos fediños, non te necesitamos "
+"\"Non sei por que a raíña contratou uns orcos fedorentos, non te necesitamos "
 "aquí\". Si, agora están mortos coma un montón de bestas."
 
 #. [message]: speaker=Thhsthss
-#: data/campaigns/Liberty/scenarios/03_A_Strategy_Of_Hope.cfg:286
+#: data/campaigns/Liberty/scenarios/03_A_Strategy_Of_Hope.cfg:287
 msgid "Your ordersss mean nothing to usss, orc. You promissed uss gold."
 msgstr "As túas ordes non significan nada para nós, orco. Prometíchesnos ouro."
 
 #. [message]: speaker=Urk Delek
-#: data/campaigns/Liberty/scenarios/03_A_Strategy_Of_Hope.cfg:290
+#: data/campaigns/Liberty/scenarios/03_A_Strategy_Of_Hope.cfg:291
 msgid ""
 "Shut your trap, lizard. You’ll get your gold as soon as my wolves get their "
 "meat."
@@ -1148,60 +1149,60 @@ msgstr ""
 "consigan a súa carne."
 
 #. [message]: speaker=Baldras
-#: data/campaigns/Liberty/scenarios/03_A_Strategy_Of_Hope.cfg:299
+#: data/campaigns/Liberty/scenarios/03_A_Strategy_Of_Hope.cfg:300
 msgid ""
 "We gots to be headin’ for Elensefar soon before them Wesnothians come back."
 msgstr ""
-"Temos que ir cara a Elensefar pouco antes de que volvan os wesnothianos."
+"Temos que ir cara a Elensefar pouco antes de que volvan os noroccidentais."
 
 #. [message]: speaker=unit
 #. fishperson is the same as merfolk
-#: data/campaigns/Liberty/scenarios/03_A_Strategy_Of_Hope.cfg:313
+#: data/campaigns/Liberty/scenarios/03_A_Strategy_Of_Hope.cfg:314
 msgid "Looks like some fishperson used to live here."
 msgstr "Parece que aquí vivía algún peixe."
 
 #. [message]: speaker=Harper
-#: data/campaigns/Liberty/scenarios/03_A_Strategy_Of_Hope.cfg:331
+#: data/campaigns/Liberty/scenarios/03_A_Strategy_Of_Hope.cfg:332
 msgid "Looks like they still do. Ick."
 msgstr "Parece que aínda o fan. Ick."
 
 #. [message]: speaker=Harper
-#: data/campaigns/Liberty/scenarios/03_A_Strategy_Of_Hope.cfg:343
+#: data/campaigns/Liberty/scenarios/03_A_Strategy_Of_Hope.cfg:344
 msgid "Ewww, I think it be smelling even worse now. Least it’s stopped moving."
 msgstr "Ewww, creo que agora cheira aínda peor. Polo menos, deixou de moverse."
 
 #. [message]: speaker=Baldras
-#: data/campaigns/Liberty/scenarios/03_A_Strategy_Of_Hope.cfg:373
+#: data/campaigns/Liberty/scenarios/03_A_Strategy_Of_Hope.cfg:374
 msgid "I don’t likes me the look of that water."
 msgstr "Non me gusta o aspecto desa auga."
 
 #. [message]: speaker=unit
-#: data/campaigns/Liberty/scenarios/03_A_Strategy_Of_Hope.cfg:410
+#: data/campaigns/Liberty/scenarios/03_A_Strategy_Of_Hope.cfg:411
 msgid "Ahh! Help, it’s a tentacle monster!"
 msgstr "Ahh! Axuda, é un monstro tentáculo!"
 
 #. [message]: speaker=unit
-#: data/campaigns/Liberty/scenarios/03_A_Strategy_Of_Hope.cfg:423
+#: data/campaigns/Liberty/scenarios/03_A_Strategy_Of_Hope.cfg:424
 msgid "That’s some fresh tasty water. Mmm!"
 msgstr "Esa é unha auga fresca e saborosa. Mmm!"
 
 #. [message]: speaker=narrator
-#: data/campaigns/Liberty/scenarios/03_A_Strategy_Of_Hope.cfg:444
+#: data/campaigns/Liberty/scenarios/03_A_Strategy_Of_Hope.cfg:445
 msgid "Your unit has gained +1 maximum hitpoints!"
 msgstr "A túa unidade gañou +1 punto máximo de vida!"
 
 #. [message]: speaker=Urk Delek
-#: data/campaigns/Liberty/scenarios/03_A_Strategy_Of_Hope.cfg:460
+#: data/campaigns/Liberty/scenarios/03_A_Strategy_Of_Hope.cfg:461
 msgid "Blasted pinkskins..."
 msgstr "Peles rosas destruídas..."
 
 #. [message]: speaker=Thhsthss
-#: data/campaigns/Liberty/scenarios/03_A_Strategy_Of_Hope.cfg:472
+#: data/campaigns/Liberty/scenarios/03_A_Strategy_Of_Hope.cfg:473
 msgid "Thissss was not part of the deal..."
 msgstr "Istoooo non era parte do acordo..."
 
 #. [message]: speaker=Baldras
-#: data/campaigns/Liberty/scenarios/03_A_Strategy_Of_Hope.cfg:481
+#: data/campaigns/Liberty/scenarios/03_A_Strategy_Of_Hope.cfg:482
 msgid ""
 "Something be very wrong here. These orcs has weapons with army forge-"
 "markings."
@@ -1210,7 +1211,7 @@ msgstr ""
 "exército."
 
 #. [message]: speaker=Relana
-#: data/campaigns/Liberty/scenarios/03_A_Strategy_Of_Hope.cfg:485
+#: data/campaigns/Liberty/scenarios/03_A_Strategy_Of_Hope.cfg:486
 msgid ""
 "Aye, and the gold in their pouches looks new from mint. Could just be "
 "plunder, but..."
@@ -1218,17 +1219,17 @@ msgstr ""
 "Si, e o ouro das súas bolsas parece novo. Poderían ser só botín, pero..."
 
 #. [message]: speaker=Baldras
-#: data/campaigns/Liberty/scenarios/03_A_Strategy_Of_Hope.cfg:489
+#: data/campaigns/Liberty/scenarios/03_A_Strategy_Of_Hope.cfg:490
 msgid ""
 "Don’t seem like it. I be thinking these orcs were hired to scout us. But for "
 "what? Of all the alliances to be making, why would Weldyn be hiring orcs?"
 msgstr ""
 "Non o parece. Estou pensando que estes orcos foron contratados para "
 "buscarnos. Pero para que? De todas as alianzas que hai que facer, por que "
-"Weldyn estaría contratando orcos?"
+"Güedin estaría contratando orcos?"
 
 #. [message]: speaker=Relana
-#: data/campaigns/Liberty/scenarios/03_A_Strategy_Of_Hope.cfg:493
+#: data/campaigns/Liberty/scenarios/03_A_Strategy_Of_Hope.cfg:494
 msgid ""
 "I thinks your mission to Lord Maddock just became even more urgent. We needs "
 "to know the Queen’s motives."
@@ -1237,7 +1238,7 @@ msgstr ""
 "Necesitamos saber os motivos da raíña."
 
 #. [message]: speaker=Baldras
-#: data/campaigns/Liberty/scenarios/03_A_Strategy_Of_Hope.cfg:497
+#: data/campaigns/Liberty/scenarios/03_A_Strategy_Of_Hope.cfg:498
 msgid ""
 "I don’t like leaving our people here alone, but I sees your point. If we "
 "wait, more will be coming."
@@ -1246,36 +1247,36 @@ msgstr ""
 "agardamos, virán máis."
 
 #. [message]: speaker=Relana
-#: data/campaigns/Liberty/scenarios/03_A_Strategy_Of_Hope.cfg:501
+#: data/campaigns/Liberty/scenarios/03_A_Strategy_Of_Hope.cfg:502
 msgid ""
 "For now, I can stay here and perhaps talk them Wesnothians out of attacking "
 "us directly, but I don’t thinks it will work forever. To survive this, we "
 "needs to act quick, Baldras."
 msgstr ""
-"De momento, podo quedarme aquí e quizais convencerlles aos wesnothianos de "
+"De momento, podo quedarme aquí e quizais convencerlles aos noroccidentais de "
 "que nos ataquen directamente, pero non creo que funcione para sempre. Para "
 "sobrevivir a isto, necesitamos actuar rápido, Baldras."
 
 #. [message]: speaker=Baldras
-#: data/campaigns/Liberty/scenarios/03_A_Strategy_Of_Hope.cfg:505
+#: data/campaigns/Liberty/scenarios/03_A_Strategy_Of_Hope.cfg:506
 msgid "Then we’ll go to Elensefar as fast as we can. Luck be with ya, Relana."
 msgstr ""
 "Despois iremos a Elensefar o máis rápido posible. A sorte sexa contigo, "
 "Relana."
 
 #. [message]: speaker=Baldras
-#: data/campaigns/Liberty/scenarios/03_A_Strategy_Of_Hope.cfg:523
+#: data/campaigns/Liberty/scenarios/03_A_Strategy_Of_Hope.cfg:524
 msgid ""
 "We gots no more time to be spending here nor to be traveling to Elensefar... "
 "them Wesnothians probably already be mobilizing against us. We’ve got to "
 "head back to Dallben!"
 msgstr ""
 "Non temos máis tempo para pasar aquí nin para viaxar a Elensefar... eses "
-"wesnothianos probablemente xa se estean mobilizando contra nós. Temos que "
+"noroccidentais probablemente xa se estean mobilizando contra nós. Temos que "
 "volver a Dallben!"
 
 #. [message]: speaker=narrator
-#: data/campaigns/Liberty/scenarios/03_A_Strategy_Of_Hope.cfg:529
+#: data/campaigns/Liberty/scenarios/03_A_Strategy_Of_Hope.cfg:530
 msgid ""
 "Baldras and Relana returned to their villages to find them destroyed, with "
 "any survivors borne away to unknown fates. It was a bitter doom, and as "
@@ -1367,9 +1368,9 @@ msgid ""
 "the throne."
 msgstr ""
 "Oficialmente, un dos seus capitáns cometeu o crime. Extraoficialmente, "
-"rumoréase que a raíña Asheviere e o seu fillo Eldred estiveron implicados. "
-"De calquera xeito, o príncipe Eldred caeu en batalla pouco despois, tras a "
-"cal Asheviere reclamou o trono."
+"rumoréase que a raíña Axevier e o seu fillo Eldred estiveron implicados. De "
+"calquera xeito, o príncipe Eldred caeu en batalla pouco despois, tras a cal "
+"Axevier reclamou o trono."
 
 #. [message]: speaker=Lord Maddock
 #: data/campaigns/Liberty/scenarios/04_Unlawful_Orders.cfg:336
@@ -1388,7 +1389,7 @@ msgstr ""
 msgid "Annuvin province be ruled by Elensefar! We has no duty to Weldyn."
 msgstr ""
 "A provincia de Annuvin será gobernada por Elensefar! Non temos ningún deber "
-"con Weldyn."
+"con Güedin."
 
 #. [message]: speaker=Lord Maddock
 #: data/campaigns/Liberty/scenarios/04_Unlawful_Orders.cfg:344
@@ -1406,7 +1407,7 @@ msgid ""
 "Asheviere, would ya really give up that easy?"
 msgstr ""
 "Fai crecer unha columna vertebral, Maddock. Se che chegan e che fan xurar "
-"lealdade a este Asheviere, ¿renunciarías tan fácil?"
+"lealdade a este Axevier, renunciarías tan fácil?"
 
 #. [message]: speaker=Lord Maddock
 #: data/campaigns/Liberty/scenarios/04_Unlawful_Orders.cfg:352
@@ -1439,7 +1440,7 @@ msgid ""
 "and we are not in the habit of maintaining a large standing army. It will "
 "take time to assemble mercenaries of the right caliber."
 msgstr ""
-"Si, son consciente da propensión da raíña Asheviere a contratar orcos para "
+"Si, son consciente da propensión da raíña Axevier a contratar orcos para "
 "complementar as súas forzas. Tamén comecei a expandir o meu exército, aínda "
 "que creo que as hostilidades son improbables. Pero a poboación de Elensefar "
 "é pequena e non temos o costume de manter un gran exército permanente. "
@@ -1456,14 +1457,14 @@ msgid ""
 msgstr ""
 "O tratado entre Elensefar e o Noroeste é antigo, e non creo que Súa "
 "Maxestade teña a intención de rompelo. Pero non me podo permitir o luxo de "
-"facerme inimigo de Weldyn, como seguramente podes entender. Asheviere parece "
+"facerme inimigo de Güedin, como seguramente podes entender. Axevier parece "
 "estar a gañar a súa guerra civil. O meigo e os seus rebeldes sufriron varias "
 "derrotas. Teño algunhas concesións que terei que facer..."
 
 #. [message]: speaker=Baldras
 #: data/campaigns/Liberty/scenarios/04_Unlawful_Orders.cfg:368
 msgid "And what abouts us? Throw us like dogs to those Wesnothians?"
-msgstr "E nós? A través de nós como cans para eses wesnothianos?"
+msgstr "E nós? A través de nós como cans para eses noroccidentais?"
 
 #. [message]: speaker=Lord Maddock
 #: data/campaigns/Liberty/scenarios/04_Unlawful_Orders.cfg:372
@@ -1483,7 +1484,7 @@ msgid ""
 "come to take the city right from your hands."
 msgstr ""
 "A imaxe máis grande de ti aquí sentado de brazos cruzados esperando ata que "
-"os wesnothianos veñan tomar a cidade directamente das túas mans."
+"os noroccidentais veñan tomar a cidade directamente das túas mans."
 
 #. [message]: speaker=Lord Maddock
 #: data/campaigns/Liberty/scenarios/04_Unlawful_Orders.cfg:380
@@ -1498,8 +1499,7 @@ msgid ""
 "Head out of your behind, Maddock. Open your eyes! Look south and tell me "
 "that again!"
 msgstr ""
-"Head out of your behind, Maddock. Open your eyes! Look south and tell me "
-"that again!"
+"Saca a cabeza do cu, Maddock. Abre os ollos! Mira cara ao sur e repíteme iso!"
 
 #. [message]: speaker=Lord Maddock
 #: data/campaigns/Liberty/scenarios/04_Unlawful_Orders.cfg:397
@@ -1547,14 +1547,14 @@ msgstr "Oh."
 #: data/campaigns/Liberty/scenarios/04_Unlawful_Orders.cfg:481
 msgid "Hold there, soldier! Can we not come to terms without bloodshed?"
 msgstr ""
-"¡Aguanta, soldado! Non podemos chegar a un acordo sen derramamento de sangue?"
+"Aguanta, soldado! Non podemos chegar a un acordo sen derramamento de sangue?"
 
 #. [message]: speaker=Kestrel
 #. [message]: speaker=Lord Maddock
 #. [message]: type=Heavy Infantryman
 #: data/campaigns/Liberty/scenarios/04_Unlawful_Orders.cfg:485
-#: data/campaigns/Liberty/scenarios/04_Unlawful_Orders.cfg:933
-#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:856
+#: data/campaigns/Liberty/scenarios/04_Unlawful_Orders.cfg:937
+#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:857
 msgid "..."
 msgstr "..."
 
@@ -1578,14 +1578,14 @@ msgstr ""
 "adversarios comezan a podrecerse."
 
 #. [wml_message]
-#: data/campaigns/Liberty/scenarios/04_Unlawful_Orders.cfg:592
+#: data/campaigns/Liberty/scenarios/04_Unlawful_Orders.cfg:596
 msgid "Could not convert a $stored_changers[$i].type, please report!"
 msgstr ""
-"Non foi posíbel converter un $stored_changers[$i].type|. Informa disto ao "
+"Non foi posíbel converter un $stored_changers[$i].type. Informa disto ao "
 "equipo de desenvolvemento do xogo!"
 
 #. [message]: speaker=Harper
-#: data/campaigns/Liberty/scenarios/04_Unlawful_Orders.cfg:849
+#: data/campaigns/Liberty/scenarios/04_Unlawful_Orders.cfg:853
 msgid ""
 "Them things look like evil spirits! Are they those undead you told me about, "
 "Uncle?"
@@ -1594,7 +1594,7 @@ msgstr ""
 "falaches, tío?"
 
 #. [message]: speaker=Baldras
-#: data/campaigns/Liberty/scenarios/04_Unlawful_Orders.cfg:853
+#: data/campaigns/Liberty/scenarios/04_Unlawful_Orders.cfg:857
 msgid ""
 "They bears some likeness, but these men almost seem half alive. This be some "
 "kind of truly dreadful sorcery."
@@ -1603,7 +1603,7 @@ msgstr ""
 "unha especie de feiticería verdadeiramente terrible."
 
 #. [message]: speaker=Lord Maddock
-#: data/campaigns/Liberty/scenarios/04_Unlawful_Orders.cfg:864
+#: data/campaigns/Liberty/scenarios/04_Unlawful_Orders.cfg:868
 msgid ""
 "So, their human aspect returns. Whatever these creatures are, we shall crush "
 "them all under the light of the sun."
@@ -1612,17 +1612,17 @@ msgstr ""
 "esmagarémolas a todas baixo a luz do sol."
 
 #. [modify_unit]
-#: data/campaigns/Liberty/scenarios/04_Unlawful_Orders.cfg:886
+#: data/campaigns/Liberty/scenarios/04_Unlawful_Orders.cfg:890
 msgid "Kestrel"
 msgstr "Questrel"
 
 #. [message]: speaker=second_unit
-#: data/campaigns/Liberty/scenarios/04_Unlawful_Orders.cfg:893
+#: data/campaigns/Liberty/scenarios/04_Unlawful_Orders.cfg:897
 msgid "Who are you? What are you?"
 msgstr "Que clase de criatura es ti?"
 
 #. [message]: speaker=Kestrel
-#: data/campaigns/Liberty/scenarios/04_Unlawful_Orders.cfg:897
+#: data/campaigns/Liberty/scenarios/04_Unlawful_Orders.cfg:901
 msgid ""
 "We... are accursed. We were the soldiers of Prince Eldred, the King’s son "
 "and betrayer... when the Prince stooped to black magic, we were damned... "
@@ -1634,7 +1634,7 @@ msgstr ""
 "nestas formas retorcidas."
 
 #. [message]: speaker=Kestrel
-#: data/campaigns/Liberty/scenarios/04_Unlawful_Orders.cfg:901
+#: data/campaigns/Liberty/scenarios/04_Unlawful_Orders.cfg:905
 msgid ""
 "The Queen sent us away... sent us west. Now, our mortal bodies pass... into "
 "another plane of hellish existence..."
@@ -1643,33 +1643,33 @@ msgstr ""
 "mortais pasan... a outro plano de existencia infernal..."
 
 #. [message]: speaker=Lord Maddock
-#: data/campaigns/Liberty/scenarios/04_Unlawful_Orders.cfg:924
+#: data/campaigns/Liberty/scenarios/04_Unlawful_Orders.cfg:928
 msgid "Such is the price for treachery."
 msgstr "Tal é o prezo da traizón."
 
 #. [message]: speaker=Baldras
-#: data/campaigns/Liberty/scenarios/04_Unlawful_Orders.cfg:928
+#: data/campaigns/Liberty/scenarios/04_Unlawful_Orders.cfg:932
 msgid "Maddock, we helped you defend your city. Will you help us now?"
 msgstr "Maddock, axudámosche a defender a túa cidade. Axudarásnos agora?"
 
 #. [message]: speaker=Lord Maddock
-#: data/campaigns/Liberty/scenarios/04_Unlawful_Orders.cfg:938
+#: data/campaigns/Liberty/scenarios/04_Unlawful_Orders.cfg:942
 msgid ""
 "<i>Listen carefully. I shall not openly speak against Asheviere seeing as "
 "some of her spies are in the city... however, rest assured, I certainly do "
 "not trust the Queen and her questionable tactics.</i>"
 msgstr ""
-"<i>Escoita atentamente. Non falarei abertamente en contra de Asheviere, xa "
-"que algúns dos seus espías están na cidade... non obstante, tranquilo, "
+"<i>Escoita atentamente. Non falarei abertamente en contra de Axevier, xa que "
+"algúns dos seus espías están na cidade... non obstante, tranquilo, "
 "certamente non confío na Raíña e nas súas tácticas cuestionables.</i>"
 
 #. [message]: speaker=Baldras
-#: data/campaigns/Liberty/scenarios/04_Unlawful_Orders.cfg:942
+#: data/campaigns/Liberty/scenarios/04_Unlawful_Orders.cfg:946
 msgid "<i>What can ya offer us then?</i>"
 msgstr "<i>Que podes ofrecernos entón?</i>"
 
 #. [message]: speaker=Lord Maddock
-#: data/campaigns/Liberty/scenarios/04_Unlawful_Orders.cfg:946
+#: data/campaigns/Liberty/scenarios/04_Unlawful_Orders.cfg:950
 msgid ""
 "<i>Well, I do not normally make my relationship with them known, but I can "
 "make an exception. Southeast of here, in Carcyn, you may find assistance "
@@ -1682,11 +1682,11 @@ msgstr ""
 "facer unha excepción. Ao sueste de aquí, en Carcyn, podes atopar axuda dun "
 "dos meus... contactos. Os seus métodos deberían adaptarse mellor ás súas "
 "necesidades. En canto ás túas casas, non podo ofrecerche protección contra "
-"Weldyn, pero podo organizar que se pechen algunhas estradas para atrasar as "
+"Güedin, pero podo organizar que se pechen algunhas estradas para atrasar as "
 "súas patrullas. Iso é o máximo que podo facer por ti.</i>"
 
 #. [message]: speaker=Baldras
-#: data/campaigns/Liberty/scenarios/04_Unlawful_Orders.cfg:950
+#: data/campaigns/Liberty/scenarios/04_Unlawful_Orders.cfg:954
 msgid ""
 "<i>Hmph. Clear that you won’t help us fight, but I gots no more time to be "
 "stayin’ here. If we is going to resist the Crown a second time, we needs "
@@ -1698,7 +1698,7 @@ msgstr ""
 "plan. Espero que non nos envíes á nosa morte, Maddock.</i>"
 
 #. [message]: speaker=Baldras
-#: data/campaigns/Liberty/scenarios/04_Unlawful_Orders.cfg:970
+#: data/campaigns/Liberty/scenarios/04_Unlawful_Orders.cfg:974
 msgid ""
 "More troops be coming from the south! With all them reinforcements, we gots "
 "no chance to defend Elensefar!"
@@ -1707,15 +1707,15 @@ msgstr ""
 "oportunidade de defender a Elensefar!"
 
 #. [message]: speaker=narrator
-#: data/campaigns/Liberty/scenarios/04_Unlawful_Orders.cfg:983
+#: data/campaigns/Liberty/scenarios/04_Unlawful_Orders.cfg:987
 msgid ""
 "Asheviere’s armies assembled and struck before the nascent rebellion could "
 "even be planned. Without the necessary forces, Annuvin soon fell under "
 "Weldyn’s absolute control."
 msgstr ""
-"Os exércitos de Asheviere reuníronse e atacaron antes mesmo de que se "
-"puidese planificar a incipiente rebelión. Sen as forzas necesarias, Annuvin "
-"axiña caeu baixo o control absoluto de Weldyn."
+"Os exércitos de Axevier reuníronse e atacaron antes mesmo de que se puidese "
+"planificar a incipiente rebelión. Sen as forzas necesarias, Annuvin axiña "
+"caeu baixo o control absoluto de Güedin."
 
 #. [scenario]: id=05_Hide_and_Seek
 #: data/campaigns/Liberty/scenarios/05_Hide_and_Seek.cfg:6
@@ -1735,11 +1735,11 @@ msgid ""
 "them younger folk growing up. I don’t got no business here, running around "
 "as some outlaw. Maybe if I was ten years younger..."
 msgstr ""
-"22 Raíz profunda, 501 YW\n"
+"22 Raíz fonda, 501 D.N.\n"
 "\n"
 "Pasaron uns días duros desde que saímos de Elensefar con todas as patrullas "
 "correndo. Indo en barco polo Gran Río, fomos conseguindo evitar que os "
-"wesnothianos, pero estar constantemente atentos é un verdadeiro esforzo. "
+"noroccidentais, pero estar constantemente atentos é un verdadeiro esforzo. "
 "Realmente estou empezando a sentir ese cansazo nos meus ósos... os vellos "
 "coma min deberían estar sentados na casa, descansando os nosos corpos grises "
 "e vixiando os máis novos que medran. Non teño ningún negocio aquí, correndo "
@@ -1917,7 +1917,7 @@ msgstr "Quen vai alí? Detén!"
 #. [message]: speaker=Harper
 #: data/campaigns/Liberty/scenarios/05_Hide_and_Seek.cfg:546
 msgid "They’ve seen us! <i>Run</i>!"
-msgstr "Víronnos, <b>a correr</b>!"
+msgstr "Víronnos, <i>a correr</i>!"
 
 #. [message]: speaker=Baldras
 #: data/campaigns/Liberty/scenarios/05_Hide_and_Seek.cfg:563
@@ -1947,7 +1947,7 @@ msgstr "Por aquí, cara a fraga! Poderemos perdelos nos Bosques Grises."
 msgid ""
 "You can come if you wish, but we are mostly interested in speaking to "
 "Baldras."
-msgstr "Podes vir se queres, pero o que máis nos interesa e falar con Baldrás."
+msgstr "Podes vir se queres, pero o que máis nos interesa e falar con Baldras."
 
 #. [message]: speaker=Baldras
 #: data/campaigns/Liberty/scenarios/05_Hide_and_Seek.cfg:649
@@ -2015,11 +2015,11 @@ msgid ""
 "peaceful, but back then, we had our homes and our friends and our family... "
 "now we be creatures of the dark."
 msgstr ""
-"24 Deeproot, 501 YW\n"
+"24 Raíz fonda, 501 D.N.\n"
 "\n"
-"O sol non brilla en absoluto nestes Grey Woods, pero a verdade sexa dito, "
-"fun afacendome cada vez máis. Descansar na cálida luz do día, falar con "
-"Erwen mentres os vexamos xogar aos nenos no campo... aqueles tempos eran "
+"O sol non brilla en absoluto nestes Bosques Grises, pero a verdade sexa "
+"dito, fun afacendome cada vez máis. Descansar na cálida luz do día, falar "
+"con Erwen mentres os vexamos xogar aos nenos no campo... aqueles tempos eran "
 "moito tempo atrás. As nosas vidas nunca foron realmente pacíficas, pero "
 "daquela, tiñamos as nosas casas, os nosos amigos e a nosa familia... agora "
 "somos criaturas da escuridade."
@@ -2035,11 +2035,11 @@ msgid ""
 "for fun... I never wanted to go, of course. I were always real lazy. Still "
 "am, even now."
 msgstr ""
-"Será moi solitario así. Aínda me teño Harper, e agradezolle a rapaza, pero "
+"Será moi solitario así. Aínda me teño Harper, e agradézolle á rapaza, pero "
 "ela non entende moi ben a un vello coma min. Sei que o pasado é o pasado, "
 "pero non podo evitar pensar na irmá en tempos coma estes. Como ela adoitaba "
 "arrastrarme por algún parvo pequeno, un pequeno traballo aquí e alá para un "
-"pouco de ouro ou unha baratija, ou ás veces só por diversión... Nunca quixen "
+"pouco de ouro ou unha bagatela, ou ás veces só por diversión... Nunca quixen "
 "ir, claro. Sempre fun moi preguiceiro. Aínda estou, aínda agora."
 
 #. [part]
@@ -2050,7 +2050,7 @@ msgid ""
 "don’t know how much she be reminding me of Erwen sometimes..."
 msgstr ""
 "Entón, Harper dime: \"Vamos, tío, estamos nunha aventura! Non sexas tan "
-"mope, vive un pouco!\" Sei que está intentando ser alegre, pero realmente "
+"apagado, vive un pouco!\" Sei que está intentando ser alegre, pero realmente "
 "non sabe canto me lembra a Erwen ás veces..."
 
 #. [part]
@@ -2074,7 +2074,7 @@ msgstr "De calquera xeito, estou aquí agora, nesta aventura."
 #. [side]: type=Shadow Lord, id=Helicrom
 #: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:90
 msgid "Helicrom"
-msgstr "Helicrome"
+msgstr "Helicrom"
 
 #. [side]: type=Shock Trooper, id=Linneus
 #: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:114
@@ -2087,34 +2087,34 @@ msgid "Archarel"
 msgstr "Archarel"
 
 #. [objective]: condition=win
-#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:185
+#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:186
 msgid "Kill all enemy patrols before they reach the outpost"
 msgstr ""
 "Mata a todas as patrullas inimigas antes de que cheguen ao posto avanzado"
 
 # http://www.behindthename.com/name/harper
 #. [objective]: condition=lose
-#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:197
+#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:198
 msgid "Death of Helicrom"
 msgstr "Morte de Helicrom"
 
 #. [objective]: condition=lose
-#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:201
+#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:202
 msgid "Any patrol units survive when turns run out"
 msgstr "Calquera patrulla sobrevive cando se esgotan"
 
 #. [objective]: condition=lose
-#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:205
+#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:206
 msgid "Any allied unit is sighted by the outpost guards"
 msgstr "Calquera unidade aliada é avistada polos gardas do posto de avanzada"
 
 #. [message]: speaker=Baldras
-#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:262
+#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:263
 msgid "The leader, I presumes."
 msgstr "O líder, supoño."
 
 #. [message]: speaker=Helicrom
-#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:266
+#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:267
 msgid ""
 "Indeed, I am Lord Helicrom, the Crow of the Grey Woods. We are acquaintances "
 "of Lord Maddock, who sent word to us of your predicament. I believe we can "
@@ -2125,12 +2125,12 @@ msgstr ""
 "resolver algo para a túa situación."
 
 #. [message]: speaker=Baldras
-#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:270
+#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:271
 msgid "What be your pursuits?"
-msgstr "Cales son os teur propositos?"
+msgstr "Cales son os teus propósitos?"
 
 #. [message]: speaker=Helicrom
-#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:274
+#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:275
 msgid ""
 "The former king’s magic ministry kept a tight control on the training and "
 "employment of mages in Wesnoth. Those of us who dared to... depart from the "
@@ -2139,18 +2139,18 @@ msgid ""
 "cheap."
 msgstr ""
 "O antigo ministro de maxia do rei mantivo un estrito control sobre o "
-"adestramento e emprego dos magos do Noroeste. Aqueles de nós que ousamos… "
+"adestramento e emprego dos meigos do Noroeste. Aqueles de nós que ousamos… "
 "desviarnos das directrices, digamos, fomos tratados con dureza. Moitos de "
 "nós vímonos obrigados a escapar aquí para continuar o noso estudo da nosa "
 "clase de maxia. A nosa seguridade e segredo non son baratos."
 
 #. [message]: speaker=Baldras
-#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:278
+#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:279
 msgid "Then you be fellow outlaws. But why do you wants to help us?"
-msgstr "Entón sexades compañeiros forajidos. Pero por que queres axudarnos?"
+msgstr "Entón sexades compañeiros foraxidos. Pero por que queres axudarnos?"
 
 #. [message]: speaker=Helicrom
-#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:282
+#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:283
 msgid ""
 "<i>Quid pro quo.</i> Our aid is never given freely. You have something that "
 "may be useful to us."
@@ -2159,41 +2159,41 @@ msgstr ""
 "pode ser útil."
 
 #. [message]: speaker=Baldras
-#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:286
+#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:287
 msgid "Manpower. Mages be no good at fighting, I knows. But what for?"
-msgstr "Man de obra. Os magos non son bos para loitar, o sei. Pero para que?"
+msgstr "Man de obra. Os meigos non son bos para loitar, o sei. Pero para que?"
 
 #. [message]: speaker=Helicrom
-#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:290
+#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:291
 msgid ""
 "Understand this. Any weakening of the Throne of Wesnoth, whether it be "
 "occupied by king or queen, aids us. To accomplish that, we must destabilize "
 "their forces in this region. The key is Halstead."
 msgstr ""
-"Entende isto. Calquera debilitamento do Trono de Wesnoth, xa sexa ocupado "
+"Entende isto. Calquera debilitamento do Trono do Noroeste, xa sexa ocupado "
 "por un rei ou unha raíña, axúdanos. Para conseguilo, debemos desestabilizar "
 "as súas forzas nesta rexión. A clave é Halstead."
 
 #. [message]: speaker=Harper
-#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:294
+#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:295
 msgid "That big ol’ fort between Aldril and Elensefar?"
 msgstr "Ese gran castro entre Aldril e Elensefar?"
 
 #. [message]: speaker=Baldras
-#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:298
+#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:299
 msgid ""
 "Aye, Harper. What the mage says be no surprise. It be a bastion of central "
 "importance, rivalin’ Elensefar even. Maddock said the Queen’s troops were "
 "gathering there. But we gots no way to fight a war with them, not since "
 "Maddock won’t send his soldiers to battle."
 msgstr ""
-"Si, Harper. O que di o mago non é ningunha sorpresa. Será un bastión de "
+"Si, Harper. O que di o meigo non é ningunha sorpresa. Será un bastión de "
 "importancia central, rivalizando incluso con Elensefar. Maddock dixo que as "
 "tropas da raíña estaban reunidas alí. Pero non temos forma de loitar con "
 "eles nunha guerra, xa que Maddock non enviará aos seus soldados á batalla."
 
 #. [message]: speaker=Helicrom
-#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:302
+#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:303
 msgid ""
 "Know this, Baldras. During the past week, several patrols have again "
 "ventured across the Great River into Annuvin. A woman named Relana opposed "
@@ -2212,7 +2212,7 @@ msgstr ""
 "sería fuxir máis ao norte cara ao territorio orco."
 
 #. [message]: speaker=Harper
-#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:306
+#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:307
 msgid ""
 "We’d never survive there. But would it be so bad if we just swore fealty to "
 "the Queen?"
@@ -2221,12 +2221,12 @@ msgstr ""
 "raíña?"
 
 #. [message]: speaker=Baldras
-#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:310
+#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:311
 msgid "Only if we gots no other choice. Let’s hear the mage’s plan first."
-msgstr "Só se non temos outra opción. Escoitemos primeiro o plan do mago."
+msgstr "Só se non temos outra opción. Escoitemos primeiro o plan do meigo."
 
 #. [message]: speaker=Helicrom
-#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:314
+#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:315
 msgid ""
 "I’m not asking you to fight a war. A direct fight against Weldyn’s armies "
 "would be undoubtedly foolish. However, we have other means within our grasp. "
@@ -2236,44 +2236,44 @@ msgid ""
 "their forces before they ever arrive at their destination."
 msgstr ""
 "Non che pido que fagas unha guerra. Unha loita directa contra os exércitos "
-"de Weldyn sería sen dúbida unha tontería. Non obstante, temos outros medios "
+"de Güedin sería sen dúbida unha parvada. Non obstante, temos outros medios "
 "ao noso alcance. De Dan'Tonk a Halstead, o camiño máis rápido pasa polo paso "
-"entre os Brown Hills e as montañas Gryphon seguido da camiñada por estes "
-"Grey Woods. Estamos nunha posición privilegiada para roer ás súas tropas, "
-"paralizando as súas forzas antes de que cheguen ao seu destino."
+"entre os Outeiros Pardos e as Montañas Grifón seguido da camiñada por estes "
+"Bosques Grises. Estamos nunha posición privilegiada para roer ás súas "
+"tropas, paralizando as súas forzas antes de que cheguen ao seu destino."
 
 #. [message]: speaker=Baldras
-#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:318
+#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:319
 msgid "Then what?"
 msgstr "Entón que?"
 
 #. [message]: speaker=Helicrom
-#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:322
+#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:323
 msgid "I am sure you can guess, magistrate."
 msgstr "Estou seguro de que pode adiviñar, maxistrado."
 
 #. [message]: speaker=Baldras
-#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:326
+#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:327
 msgid "You means to sack Halstead itself."
 msgstr "Queres despedir o propio Halstead."
 
 #. [message]: speaker=Harper
-#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:330
+#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:331
 msgid "There’s no way we can fight them all... can we?"
 msgstr "Non hai maneira de loitar contra todos eles... si?"
 
 #. [message]: speaker=Baldras
-#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:334
+#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:335
 msgid ""
 "I don’t know. But, for now, ambushing them patrols be easy enough. That’ll "
 "slow them Wesnothians down enough for us to figure out the next step."
 msgstr ""
 "non sei. Pero, polo de agora, emboscarlles as patrullas é bastante fácil. "
-"Iso ralentizará o suficiente aos wesnothianos para que descubramos o "
-"seguinte paso."
+"Iso minorará o suficiente aos noroccidentais para que descubramos o seguinte "
+"paso."
 
 #. [message]: speaker=Helicrom
-#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:338
+#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:339
 msgid ""
 "In the last day, my scouts have counted five platoons of troops marching "
 "towards the garrison. We must eliminate them all before they reach the "
@@ -2287,12 +2287,12 @@ msgstr ""
 "nós."
 
 #. [message]: speaker=Harper
-#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:349
+#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:350
 msgid "The first platoon approaches..."
 msgstr "Achégase o primeiro pelotón..."
 
 #. [message]: speaker=Helicrom
-#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:384
+#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:385
 msgid ""
 "We shall pincer them from the other side of this path. When we are done, no "
 "one shall fear the open roads and night sky more than the armies of Weldyn. "
@@ -2300,92 +2300,92 @@ msgid ""
 msgstr ""
 "Atacareinos en pinza desde o outro lado deste camiño. Cando rematemos con "
 "eles, ninguén temerá máis os camiños abertos e o ceo nocturno que o exército "
-"de Weldyn. Atacade rápido, en silencio… e non deixes a ninguén con vida."
+"de Güedin. Atacade rápido, en silencio… e non deixes a ninguén con vida."
 
 #. [message]: speaker=Linneus
-#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:506
+#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:507
 msgid "It’s an ambush! Run!"
 msgstr "Unha emboscada, correde!"
 
 #. [message]: speaker=Helicrom
-#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:521
+#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:522
 msgid ""
 "Ah, here it is. I was wondering where I had misplaced my favorite blade."
 msgstr "Ah, aquí está. Preguntábame onde perdera a miña lámina favorita."
 
 #. [message]: speaker=unit
-#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:555
+#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:556
 msgid "Hey, I found some old coins in this shack."
 msgstr "Oe, atopei unhas moedas antigas nesta cabana."
 
 #. [message]: speaker=unit
-#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:591
+#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:592
 msgid "Bleagh, a slimy tentacle. Why’s it so big?"
 msgstr "Bleagh, un tentáculo viscoso. Por que é tan grande?"
 
 #. [message]: speaker=unit
-#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:604
+#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:605
 msgid "There’s a rusty key here. I wonder if it could be useful?"
 msgstr "Aquí hai unha chave oxidada. Pregúntome se podería ser útil?"
 
 #. [message]: speaker=unit
-#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:631
+#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:632
 msgid "There is a waterlogged coffin here."
 msgstr "Aquí hai un cadaleito encharcado."
 
 #. [message]: speaker=unit
-#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:644
+#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:645
 msgid "Hey, that key fits in this coffin. Should I open it?"
 msgstr "Ei, esa chave cabe neste cadaleito. Debo abrilo?"
 
 #. [option]
-#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:649
+#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:650
 msgid "No, that be a terrible idea."
 msgstr "Non, esa é unha idea terrible."
 
 #. [option]
-#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:656
+#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:657
 msgid "Fine, do it."
 msgstr "Ben, faino."
 
 #. [message]: speaker=unit
-#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:671
+#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:672
 msgid "What is this disgusting monster?"
 msgstr "Que é este monstro noxento?"
 
 #. [message]: speaker=Helicrom
-#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:676
+#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:677
 msgid ""
 "A ghoul, a creature of disease and pestilence. Kill the putrid thing. Its "
 "stench is making me sick."
 msgstr ""
-"Un ghoul, unha criatura de enfermidades e pestes. Mata o putrefacto. O seu "
-"fedor está a enfermar."
+"Un necrófago, unha criatura de enfermidades e pestes. Mata o putrefacto. O "
+"seu fedor está a enfermar."
 
 #. [message]: speaker=Helicrom
-#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:701
+#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:702
 msgid ""
 "Disgusting though it may be, perhaps that creature’s corpse could be useful."
 msgstr ""
 "Por repugnante que poida ser, quizais o cadáver desa criatura poida ser útil."
 
 #. [message]: speaker=unit
-#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:716
+#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:717
 msgid "Should I use this potion?"
 msgstr "Debo usar esta poción?"
 
 #. [option]
-#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:718
+#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:719
 msgid "Yes, I’ll use it."
 msgstr "Si, vouno usar."
 
 #. [object]: id=poison_weapon
-#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:726
+#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:727
 msgid "Vile Concoction"
-msgstr "Vile brebaje"
+msgstr "Brebaxe vil"
 
 #. [object]: id=poison_weapon
-#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:728
+#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:729
 msgid ""
 "This unit’s melee weapons gain the poison special and this unit gains a "
 "small number of hitpoints."
@@ -2394,41 +2394,41 @@ msgstr ""
 "unidade gaña un pequeno número de puntos de vida."
 
 #. [option]
-#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:762
+#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:763
 msgid "No, I’ll leave it for someone else."
 msgstr "Non, deixollo para outra persoa."
 
 #. [message]: type=Heavy Infantryman
-#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:848
+#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:849
 msgid "Doesn’t something about these woods feel weird to you, sir?"
 msgstr "Non lle parece raro algo destes bosques, señor?"
 
 #. [message]: type=Spearman,Pikeman
-#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:852
+#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:853
 msgid "Afraid of ghosts, soldier?"
 msgstr "Tes medo ás pantasmas, soldado?"
 
 #. [message]: role=master_at_arms
-#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:943
+#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:944
 msgid ""
 "Woods, woods, woods and more woods! Bah, that general had better have a good "
 "reason for dragging me out to Halstead with all these oafs."
 msgstr ""
 "Bosques, bosques, bosques e máis bosques! Bah, mellor que ese xeneral tivese "
-"un bo motivo para arrastrarme ata Halstead con todos estes ruidos."
+"un bo motivo para arrastrarme ata Halstead con todos estes palurdos."
 
 #. [message]
-#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:950
+#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:951
 msgid "But cap’n, we’re your loyal troops..."
 msgstr "Pero capitán, somos as túas tropas leais..."
 
 #. [message]: role=master_at_arms
-#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:954
+#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:955
 msgid "Shut it and keep moving."
 msgstr "Péllao e segue en movemento."
 
 #. [message]: speaker=Archarel
-#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:975
+#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:976
 msgid ""
 "Several platoons of troops were supposed to arrive today. I wonder if "
 "something happened to them."
@@ -2436,7 +2436,7 @@ msgstr ""
 "Hoxe debían chegar varios pelotóns de tropas. Pregúntome se lles pasou algo."
 
 #. [message]: speaker=Archarel
-#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:992
+#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:993
 msgid ""
 "Something about these woods seems quite unnatural. Perhaps we should stop "
 "sending our soldiers this way."
@@ -2445,7 +2445,7 @@ msgstr ""
 "de enviar aos nosos soldados deste xeito."
 
 #. [message]: speaker=Archarel
-#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:1008
+#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:1009
 msgid ""
 "Troops, to arms! Show these fugitive scum the meaning of the Queen’s law!"
 msgstr ""
@@ -2453,7 +2453,7 @@ msgstr ""
 "da Raíña!"
 
 #. [message]: speaker=Helicrom
-#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:1012
+#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:1013
 msgid ""
 "With the outpost aware of our presence, we can no longer harry their "
 "reinforcements. Their forces will soon grow too powerful for us to resist."
@@ -2463,7 +2463,7 @@ msgstr ""
 "poidamos resistir."
 
 #. [message]: speaker=narrator
-#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:1028
+#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:1029
 msgid ""
 "The next morning, the local night patrol returned to the nearby outpost. "
 "They were surprised to see their fellow soldiers engaged in combat with the "
@@ -2474,12 +2474,12 @@ msgstr ""
 "combatendo contra a banda de vándalos da que tanto oíran falar."
 
 #. [message]: speaker=Baldras
-#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:1088
+#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:1089
 msgid "It be done. Their patrols be shattered and broken."
 msgstr "Que se faga. As súas patrullas serán esnaquizadas e rotas."
 
 #. [message]: speaker=Helicrom
-#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:1093
+#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:1094
 msgid ""
 "Well done, but the fight is far from over. We will not be able to employ "
 "these tactics when more platoons arrive. You must make your choice. Will you "
@@ -2490,21 +2490,21 @@ msgstr ""
 "loitar? Ou volverás á túa aldea e pedirás amnistía?"
 
 #. [message]: speaker=Baldras
-#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:1098
+#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:1099
 msgid ""
 "Amnesty? Knowing these Wesnothians, they’ll have my head. Then again, if I "
 "could gives my life to save my whole village, I would."
 msgstr ""
-"¿Amnistía? Coñecendo a estes wesnothianos, terán a miña cabeza. Por outra "
+"Amnistía? Coñecendo a estes noroccidentais, terán a miña cabeza. Por outra "
 "banda, se puidese dar a miña vida para salvar a miña aldea enteira, faríao."
 
 #. [message]: speaker=Harper
-#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:1103
+#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:1104
 msgid "We need you! Uncle..."
 msgstr "Necesitamos de ti! tío..."
 
 #. [message]: speaker=Baldras
-#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:1108
+#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:1109
 msgid ""
 "I know what you is going to say, Harper. That we should be fighting for our "
 "homes, just like we do against them orcs. But we be risking everything on "
@@ -2515,18 +2515,18 @@ msgstr ""
 "rapaza."
 
 #. [message]: speaker=Harper
-#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:1113
+#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:1114
 msgid ""
 "If we go back like this, that means we’ll surrender to them Wesnothians and "
 "live our whole lives in oppression. You saw how they were sending so many "
 "soldiers and even orcs against us."
 msgstr ""
-"Se volvemos así, iso significa que nos entregaremos a estes wesnothianos e "
+"Se volvemos así, iso significa que nos entregaremos a estes noroccidentais e "
 "viviremos toda a nosa vida na opresión. Viches como mandaban tantos soldados "
 "e ata orcos contra nós."
 
 #. [message]: speaker=Helicrom
-#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:1118
+#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:1119
 msgid ""
 "The girl is naive, but her spirit is in the right place. You risk your homes "
 "and the lives of your people, yes, but what good will they be if you live in "
@@ -2537,18 +2537,18 @@ msgstr ""
 "na tiranía? Créeme, estiven alí. Prefiro morrer que volver."
 
 #. [message]: speaker=Baldras
-#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:1123
+#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:1124
 msgid ""
 "Yes... Erwen would’ve said the same. If we march on Halstead, we gots to "
 "burn it to the ground before the Queen’s forces rally. If we does that, "
 "Weldyn won’t have no foothold in Annuvin no more."
 msgstr ""
 "Si... Erwen diría o mesmo. Se marchamos sobre Halstead, teremos que queimalo "
-"ata o chan antes de que as forzas da raíña se reúnan. Se facemos iso, Weldyn "
+"ata o chan antes de que as forzas da raíña se reúnan. Se facemos iso, Güedin "
 "xa non terá un punto de apoio en Annuvin."
 
 #. [message]: speaker=Helicrom
-#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:1128
+#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:1129
 msgid ""
 "It would be months before they could reassemble their forces here. Enough "
 "time for you to secure your homes, or relocate."
@@ -2557,28 +2557,28 @@ msgstr ""
 "suficiente para protexer as túas casas ou mudarte."
 
 #. [message]: speaker=Baldras
-#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:1133
+#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:1134
 msgid "Then it be decided. We’ll attack the fort together. Luck be with us."
 msgstr "Despois decidirase. Atacaremos o forte xuntos. A sorte acompáñanos."
 
 #. [message]: speaker=unit
-#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:1174
+#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:1175
 msgid ""
 "Lieutenant, we were assaulted by a band of outlaws en route to the outpost. "
 "We were barely able to evade them and make it here!"
 msgstr ""
-"Tenente, fomos asaltados por unha banda de forajidos camiño do posto de "
+"Tenente, fomos asaltados por unha banda de foraxidos camiño do posto de "
 "avanzada. Apenas puidemos evadilos e chegamos aquí!"
 
 #. [message]: speaker=second_unit
-#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:1194
+#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:1195
 msgid "Look there! Outlaws and bandits roam these woods, harrying our patrols!"
 msgstr ""
-"Mira alí! Forajidos e bandidos percorren estes bosques, acosando as nosas "
+"Mira alí! Foraxidos e bandidos percorren estes bosques, acosando as nosas "
 "patrullas!"
 
 #. [message]: speaker=Helicrom
-#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:1211
+#: data/campaigns/Liberty/scenarios/06_The_Hunters.cfg:1212
 msgid "This is the end for me..."
 msgstr "Este é o final para min..."
 
@@ -2601,12 +2601,12 @@ msgid ""
 "alongside the Grey Woods, completing the way between the two cities. With "
 "this, the alliance can truly be deemed a coalition of men."
 msgstr ""
-"Dos Anais de Alduin, 98 YW\n"
+"Dos Anais de Alduin, 98 D.N.\n"
 "\n"
-"Hai unha vintena e oito anos, en 70 YW, o rei de Wesnoth e o señor de "
+"Hai unha vintena e oito anos, en 70 D.N., o rei do Noroeste e o señor de "
 "Elensefar asinaron un tratado de comercio e alianza co fin de aumentar a "
 "seguridade da humanidade. A realización deste tratado requiriu a creación "
-"dun camiño seguro entre Weldyn e Elensefar, con todo tipo de criaturas ou "
+"dun camiño seguro entre Güedin e Elensefar, con todo tipo de criaturas ou "
 "bestas hostís arrastradas destas terras civilizadas. Desde Dan'Tonk, o "
 "establecemento de Aldril e Carcyn asegurou o paso perigoso xunto aos Bosques "
 "Grises, completando o camiño entre as dúas cidades. Con isto, a alianza "
@@ -2622,9 +2622,9 @@ msgid ""
 "hill, we spent these years raising an immense stronghold from the earth’s "
 "living rock."
 msgstr ""
-"Para conmemorar o concordato, hai seis anos, os señores de Weldyn e "
+"Para conmemorar o concordato, hai seis anos, os señores de Güedin e "
 "Elensefar decretaron que se erixise un monumento no corazón destas antigas "
-"terras salvaxes. Nós, os magos de Alduin, prestamos os nosos servizos para "
+"terras salvaxes. Nós, os meigos de Alduin, prestamos os nosos servizos para "
 "demostrar toda a destreza e poder da maxia humana. Sobre unha serie de "
 "antigas catacumbas nun outeiro escaso, pasamos estes anos levantando un "
 "inmenso bastión da rocha viva da terra."
@@ -2641,9 +2641,9 @@ msgid ""
 "inconceivable. Halstead, as we have named it, is impenetrable. No one shall "
 "ever overcome these tidal waves of stone."
 msgstr ""
-"Rematada, como está neste día, esta centinela do oeste agora se eleva a "
+"Rematada, como está neste día, esta sentinela do oeste agora se eleva a "
 "centos de pasos de altura, un gran monolito que se alza sobre as chairas. A "
-"visión destas colosais paredes, incluso para nós, os magos, é impresionante "
+"visión destas colosais paredes, incluso para nós, os meigos, é impresionante "
 "e aterradora. Tan altas estas torres cumpre e tan poderosas estas murallas "
 "érguense que tal fazaña parece máis unha forza da natureza que unha obra do "
 "home. Que fixemos esta montaña como humanos insignificantes é case "
@@ -2653,7 +2653,7 @@ msgstr ""
 #. [side]: type=General, id=Dommel
 #: data/campaigns/Liberty/scenarios/07_Glory.cfg:53
 msgid "Dommel"
-msgstr "Dómel"
+msgstr "Dommel"
 
 #. [side]: type=Orcish Warlord, id=Vashna
 #: data/campaigns/Liberty/scenarios/07_Glory.cfg:99
@@ -2691,7 +2691,7 @@ msgid ""
 "alliance."
 msgstr ""
 "Si, pode haber algunhas verdades niso. As vellas historias cóntannos que "
-"noutros tempos, Elensefar e Weldyn tiñan uns auténticos magos fortes, moito "
+"noutros tempos, Elensefar e Güedin tiñan uns auténticos meigos fortes, moito "
 "máis hábiles que aqueles que só fan política hoxe en día. Axudaron a "
 "domesticar as terras entre as cidades e forxaron os muros da propia Halstead "
 "para honrar a alianza."
@@ -2714,7 +2714,7 @@ msgid ""
 "to most is that the original construction of the castle was flawed."
 msgstr ""
 "Non te preocupes, Halstead ten unha debilidade. O que falou Baldras era en "
-"parte certo. As ordes anteriores dos magos axudaron a levantar a fortaleza. "
+"parte certo. As ordes anteriores dos meigos axudaron a levantar a fortaleza. "
 "O que non se sabe á maioría é que a construción orixinal do castelo estaba "
 "viciada."
 
@@ -2729,10 +2729,10 @@ msgid ""
 "learn of their error."
 msgstr ""
 "Estes muros foron levantados sobre un sistema de catacumbas, que comunican "
-"as catro torres co torreón central. Aínda que parecen impresionantes, os "
+"as catro torres coa torre central. Aínda que parecen impresionantes, os "
 "túneles nunca estiveron destinados a soportar un peso tan tremendo. "
 "Engadíronse máis tarde soportes para manter o medio, que finalmente comezou "
-"a colapsar sen eles. Por suposto, isto foi secretado polos magos, que non "
+"a colapsar sen eles. Por suposto, isto foi ocultado polos meigos, que non "
 "querían que outros se enterasen do seu erro."
 
 #. [message]: speaker=Harper
@@ -2786,7 +2786,7 @@ msgid ""
 "band of stinky raider orcs into Halstead without a fight."
 msgstr ""
 "Como se puidesen ser reais. Sería un parvo e un burro deixar entrar a "
-"Halstead a unha banda de orcos apestosos asaltantes sen loitar."
+"Halstead a unha banda de orcos fedorentos asaltantes sen loitar."
 
 #. [message]: speaker=Vashna
 #: data/campaigns/Liberty/scenarios/07_Glory.cfg:330
@@ -2834,7 +2834,7 @@ msgid ""
 "Infighting among the forces of Weldyn does not bode well for the new queen, "
 "but is awfully convenient for us..."
 msgstr ""
-"A loita interna entre as forzas de Weldyn non augura nada bo para a nova "
+"A loita interna entre as forzas de Güedin non augura nada bo para a nova "
 "raíña, pero é moi conveniente para nós..."
 
 #. [message]: role=farseer
@@ -2864,7 +2864,7 @@ msgid ""
 "lances! Let us trample the armies of Weldyn beneath our steeds!"
 msgstr ""
 "Ei, cabaleiros de Elensefar, a batalla comezou antes da nosa chegada. "
-"Preparade as vosas lanzas! Pisemos os exércitos de Weldyn baixo os nosos "
+"Preparade as vosas lanzas! Pisemos os exércitos de Güedin baixo os nosos "
 "corceis!"
 
 #. [message]: role=farseer
@@ -2882,7 +2882,7 @@ msgid ""
 "Gwydion be Lord Maddock’s son... more be hinging on victory than I thought. "
 "This battle don’t just be about our little villages no more."
 msgstr ""
-"Gwydion é fillo de Lord Maddock... depende máis da vitoria do que pensaba. "
+"Güidion é fillo de Lord Maddock... depende máis da vitoria do que pensaba. "
 "Esta batalla xa non se trata só das nosas pequenas aldeas."
 
 #. [message]: speaker=narrator
@@ -2892,7 +2892,7 @@ msgid ""
 "Wesnoth’s main army began to arrive..."
 msgstr ""
 "Nin sequera pasara un día completo antes de que comezasen a chegar os "
-"primeiros elementos avanzados do exército principal de Wesnoth..."
+"primeiros elementos avanzados do exército principal do Noroeste..."
 
 #. [message]: speaker=narrator
 #: data/campaigns/Liberty/scenarios/07_Glory.cfg:462
@@ -2905,8 +2905,8 @@ msgstr "Esa tarde chegou outra avanzada do exército principal do Noroeste…"
 msgid ""
 "I think... I think they’re trying to storm Halstead itself... the fools!"
 msgstr ""
-"Cre… creo que intentan derrubar a fortaleza de Alsten! Están definitivamente "
-"tolos."
+"Cre… creo que intentan derrubar a fortaleza de Alsten... Están "
+"definitivamente tolos!"
 
 #. [message]: speaker=Dommel
 #: data/campaigns/Liberty/scenarios/07_Glory.cfg:525
@@ -2968,7 +2968,7 @@ msgid ""
 "arrived. The battle was soon finished. Every last man from the rebellion was "
 "executed."
 msgstr ""
-"Tras varios días de feroces combates, chegou o groso do exército de Weldyn. "
+"Tras varios días de feroces combates, chegou o groso do exército de Güedin. "
 "A batalla rematou axiña. Todos os homes da rebelión foron executados."
 
 #. [message]: speaker=Baldras
@@ -2982,7 +2982,7 @@ msgid ""
 "No one was able to get to Baldras in time. He and many of his companions "
 "died that day beneath the stronghold of Halstead."
 msgstr ""
-"Ninguén foi capaz de chegar ata Baldrás a tempo. El e moitos dos seus "
+"Ninguén foi capaz de chegar ata Baldras a tempo. El e moitos dos seus "
 "compañeiros morreron ese día dentro da fortaleza de Alsten."
 
 #. [message]: speaker=Baldras
@@ -3053,7 +3053,7 @@ msgid ""
 "It were a real shock. I were so stunned, I barely even remember what "
 "happened after."
 msgstr ""
-"03 Scryer's Bloom, 501 YW\n"
+"03 Floración do vidente, 501 D.N.\n"
 "\n"
 "Foi un verdadeiro choque. Quedei tan abraiado que case non lembro o que "
 "pasou despois."
@@ -3073,7 +3073,7 @@ msgstr ""
 "Agora volvemos cara ao norte, cara a Carcyn e Elensefar. Esas patrullas "
 "parecen estar en auténtico desorde, na súa maioría parecen estar cabalgando "
 "de volta ao sur para reagruparse. Parece que realmente perturbamos a cadea "
-"de mando de Weldyn."
+"de mando de Güedin."
 
 #. [part]
 #: data/campaigns/Liberty/scenarios/08_Epilogue.cfg:22
@@ -3102,11 +3102,11 @@ msgid ""
 "late... but now that I thinks of it, it be real weird that so few died. The "
 "others must’ve escaped to somewhere. But I didn’t see any clues here."
 msgstr ""
-"10 Scryer's Bloom, 501 YW\n"
+"10 Floración do vidente, 501 D.N.\n"
 "\n"
 "Hoxe volvemos a Dallben, pero a aldea estaba baleira. Houbo algúns corpos e "
 "algunhas casas queimadas, pero non foron asaltados nin nada. Debeu ser unha "
-"das patrullas de Wesnoth, maldixo a eses malditos apestados! Cando vin a "
+"das patrullas do Noroeste, maldixo a eses malditos apestados! Cando vin a "
 "escena cos meus ollos por primeira vez, pensei que fallamos, que era "
 "demasiado tarde... pero agora que o penso, é moi raro que morran tan poucos. "
 "Os outros deben de escapar a algún lugar. Pero aquí non vin pistas."
@@ -3121,7 +3121,7 @@ msgid ""
 msgstr ""
 "Mandei a Harper a Delwyn. Espero que atope algo alí. Mentres tanto, "
 "descansarei un pouco este corpo canso e vou ver a irmá, quizais collela uns "
-"lírios. Parece que esta será probablemente a última vez que a vexa..."
+"lirios. Parece que esta será probablemente a última vez que a vexa..."
 
 #. [part]
 #: data/campaigns/Liberty/scenarios/08_Epilogue.cfg:34
@@ -3161,10 +3161,10 @@ msgid ""
 "Harper got back today from Delwyn. Said she didn’t find no one alive there, "
 "but she did bring back a note she found. Let’s see what it says."
 msgstr ""
-"14 Scryer's Bloom, 501 YW\n"
+"14 Floración do vidente, 501 D.N.\n"
 "\n"
 "Harper volveu hoxe de Delwyn. Dixo que non atopou a ninguén vivo alí, pero "
-"que traeu unha nota que atopou. A ver que di."
+"que trouxo unha nota que atopou. A ver que di."
 
 #. [part]
 #: data/campaigns/Liberty/scenarios/08_Epilogue.cfg:46
@@ -3229,7 +3229,7 @@ msgstr ""
 #. [unit_type]: id=Thug_Peasant
 #: data/campaigns/Liberty/units/Villagers.cfg:20
 msgid "Villager"
-msgstr "Vilán"
+msgstr "Aldeán"
 
 #. [unit_type]: id=Thug_Peasant
 #: data/campaigns/Liberty/units/Villagers.cfg:23
@@ -3237,14 +3237,14 @@ msgid ""
 "Peasants live in the small hamlets and villages scattered across the Wesnoth "
 "countryside."
 msgstr ""
-"Os labregos viven nas pequenas aldeas e vilas esparexidas polas terras do "
+"Os labregos viven nas pequenas aldeas e aldeas esparexidas polas terras do "
 "reino."
 
 # vilán vello FIXADO
 #. [unit_type]: id=Bandit_Peasant
 #: data/campaigns/Liberty/units/Villagers.cfg:36
 msgid "Village Elder"
-msgstr "Vilán vello"
+msgstr "Ancián da aldea"
 
 #. [unit_type]: id=Bandit_Peasant
 #: data/campaigns/Liberty/units/Villagers.cfg:39
@@ -3253,7 +3253,7 @@ msgid ""
 "guided by a group of elders, who are the village’s wisest and most "
 "experienced residents."
 msgstr ""
-"Cada unha das vilas esparexidas polas terras do Reino do Noroeste adoita "
+"Cada unha das aldeas esparexidas polas terras do Reino do Noroeste adoita "
 "estar dirixida por un grupo de vellos, que son os aldeáns máis sabios e con "
 "máis experiencia."
 
@@ -3271,16 +3271,16 @@ msgid ""
 "their shoulders. Provincial officials tend to choose senior village elders "
 "as magistrates so that legal and customary authority will coincide."
 msgstr ""
-"Toda a vila recorre aos anciáns para que os guíen. Fortes e sabios, os "
+"Toda a aldea recorre aos anciáns para que os guíen. Fortes e sabios, os "
 "anciáns responsabilízanse do benestar da comunidade. Os oficiais provinciais "
-"adoitan elixir aos anciáns da vila coma maxistrados de xeito que as "
+"adoitan elixir aos anciáns da aldea coma maxistrados de xeito que as "
 "autoridades legal e tradicional coincidan."
 
 # vilán ancián FIXADO
 #. [female]: gender=female
 #: data/campaigns/Liberty/units/Villagers.cfg:59
 msgid "female^Senior Village Elder"
-msgstr "Vilá anciá"
+msgstr "Anciá da aldea"
 
 # labrego xove FIXADO
 #. [unit_type]: id=Footpad_Peasant
@@ -3316,7 +3316,7 @@ msgid ""
 "The watchmen are men and women who protect the villages from marauders, both "
 "human and otherwise, that prowl the Wesnoth countryside at night."
 msgstr ""
-"Os vixías son persoas que protexen as vilas dos roldadores, tanto humanos "
+"Os vixías son persoas que protexen as aldeas dos roldadores, tanto humanos "
 "coma doutra especie, que roldan pola noite as terras do reino."
 
 # vixía FIXADO
@@ -3339,7 +3339,7 @@ msgid ""
 "native toughness and knowledge of local conditions make them formidable on "
 "their home ground."
 msgstr ""
-"As vilas da fronteira teñen milicias dedicadas a rexeitar aos hostís. Aínda "
+"As aldeas da fronteira teñen milicias dedicadas a rexeitar aos hostís. Aínda "
 "que estes raianos non están adestrados e armados de acordo cos estándares "
 "militares, a súa resistencia e o seu coñecemento das condicións locais "
 "convértenos en guerreiros formidábeis no seu propio terreo."
@@ -3363,7 +3363,7 @@ msgid ""
 "bring in much of their food supply. Their stealth and intimate knowledge of "
 "local terrain can be valuable assets in combat."
 msgstr ""
-"As vilas, sobre todo en zonas salvaxes preto das fronteiras, dependen dos "
+"As aldeas, sobre todo en zonas salvaxes preto das fronteiras, dependen dos "
 "cazadores para obter boa parte do seu subministro de comida. Son silandeiros "
 "e coñecen moi ben as terras locais, o que os converte nun recurso valioso "
 "para o combate."
@@ -3382,7 +3382,7 @@ msgid ""
 "and swamps."
 msgstr ""
 "Os trampeiros son cazadores capaces que proporcionan comida e abrigos a "
-"varias vilas. A súa experiencia na caza fainos máis valiosos pola noite e "
+"varias aldeas. A súa experiencia na caza fainos máis valiosos pola noite e "
 "nos bosques e brañas."
 
 # labrego mestre cazador FIXADO

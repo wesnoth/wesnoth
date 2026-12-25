@@ -128,7 +128,7 @@ static config parse_entity(std::string::const_iterator& beg, std::string::const_
 		case UNKNOWN:
 			if(*beg == '#') {
 				type = DECIMAL;
-			} else if(isalnum(*beg) || *beg == '_') {
+			} else if(utils::portable_isalnum(*beg) || *beg == '_') {
 				type = NAMED;
 				s << *beg;
 			} else {
@@ -136,7 +136,7 @@ static config parse_entity(std::string::const_iterator& beg, std::string::const_
 			}
 			break;
 		case NAMED:
-			if(!isalnum(*beg)) {
+			if(!utils::portable_isalnum(*beg)) {
 				throw parse_error(beg, "invalid entity: non-alphanumeric characters after '&'.");
 			}
 			s << *beg;
@@ -144,14 +144,14 @@ static config parse_entity(std::string::const_iterator& beg, std::string::const_
 		case DECIMAL:
 			if(*beg == 'x') {
 				type = HEX;
-			} else if(isdigit(*beg)) {
+			} else if(utils::portable_isdigit(*beg)) {
 				s << *beg;
 			} else {
 				throw parse_error(beg, "invalid entity: unexpected characters after '&#', numbers or 'x' expected.");
 			}
 			break;
 		case HEX:
-			if(isxdigit(*beg)) {
+			if(utils::portable_isxdigit(*beg)) {
 				s << *beg;
 			} else {
 				throw parse_error(beg, "invalid entity: unexpected characters after '&#x', hexadecimal digits expected.");
@@ -248,12 +248,35 @@ static config parse_text_until(std::string::const_iterator& beg, std::string::co
 static std::string parse_name(std::string::const_iterator& beg, std::string::const_iterator end)
 {
 	std::ostringstream s;
-	for(; beg != end && (isalnum(*beg) || *beg == '_'); ++beg) {
+	for(; beg != end && (utils::portable_isalnum(*beg) || *beg == '_'); ++beg) {
 		s << *beg;
 	}
 	return s.str();
 }
 
+/**
+ * Parses a single attribute of the form name=value, name='value' or name="value".
+ * In a new-style tag, a bare name with no value is also accepted.
+ *
+ * A value should be either quoted or unquoted. A value that starts with a single or double quote is considered
+ * quoted and must end with the same quote; an unquoted value must not start with a quote. A quoted value may
+ * contain white-space, `<` and `>`, but not a blank line. An unquoted value ends at white-space, `<`, `>`,
+ * or the end of the input. In both cases, a backslash makes the next character literal, and only the entities
+ * `&lt;` `&gt;` `&apos;` `&quot;` `&amp;` and numeric ones are allowed. Any other named entity is an error
+ * here, unlike in body text, where unknown entities are kept as they are.
+ *
+ * @param[in,out] beg Points to the first character of the attribute name.
+ *                    On successful return, it points to the last character of the attribute:
+ *                    the closing quote of a quoted value, or the last byte of an unquoted value or bare name.
+ *                    It never equals @p end on successful return, so the caller may safely increment it.
+ * @param end         Points just past the end of the input.
+ * @param old_style   Whether this attribute belongs to an old-style tag (eg ``<header>text='...'</header>``).
+ *                    Old-style attributes must be one of a known set of names and must have a value.
+ * @return            A pair with the attribute name as first and its value as second.
+ *
+ * @throws parse_error If the attribute is malformed, including a quoted value with no closing quote
+ *                     (in either style of tag). The value of @p beg is unspecified when this happens.
+ */
 static std::pair<std::string, std::string> parse_attribute(std::string::const_iterator& beg, std::string::const_iterator end, bool old_style)
 {
 	std::string attr = parse_name(beg, end);
@@ -264,9 +287,9 @@ static std::pair<std::string, std::string> parse_attribute(std::string::const_it
 		throw parse_error(beg, "dummy error: not an old-style attribute name"); // old-style=true caller ignores parse errors
 	}
 
-	while(isspace(*beg)) ++beg;
+	while(beg != end && utils::portable_isspace(*beg)) ++beg;
 
-	if(*beg != '=') {
+	if(beg == end || *beg != '=') {
 		if(old_style) {
 			throw parse_error(beg, "attribute missing value in old-style tag");
 		} else {
@@ -277,11 +300,16 @@ static std::pair<std::string, std::string> parse_attribute(std::string::const_it
 		}
 	}
 	++beg;
-	while(isspace(*beg)) ++beg;
+	while(beg != end && utils::portable_isspace(*beg)) ++beg;
 
 	std::string value;
-	if(*beg == '\'' || *beg == '"') {
+	if(beg != end && (*beg == '\'' || *beg == '"')) {
 		config res = parse_text_until(beg, end, *beg++);
+		if(beg == end) {
+			// No closing quote. Throw rather than return with beg == end,
+			// as the caller would increment beg past end.
+			throw parse_error(beg, "unterminated quoted attribute value");
+		}
 		if(res.has_child("character_entity")) {
 			throw parse_error(beg, "unsupported entity in attribute value");
 		} else if(res.all_children_count() > 1) {
@@ -293,7 +321,7 @@ static std::pair<std::string, std::string> parse_attribute(std::string::const_it
 	} else {
 		std::ostringstream s;
 		bool found_slash = false;
-		for(; beg != end && *beg != '>' && *beg != '<' && !isspace(*beg); ++beg) {
+		for(; beg != end && *beg != '>' && *beg != '<' && !utils::portable_isspace(*beg); ++beg) {
 			if(*beg == '&') {
 				auto entity = parse_entity(beg, end);
 				if(beg == end) {
@@ -356,14 +384,14 @@ static config parse_tag_contents(std::string::const_iterator& beg, std::string::
 	// This also parses the matching closing tag!
 	config res;
 	for(; check_for_attributes && beg != end && *beg != '<'; ++beg) {
-		if(isspace(*beg)) continue;
+		if(utils::portable_isspace(*beg)) continue;
 		auto save_beg = beg;
 		try {
 			auto [key, val] = parse_attribute(beg, end, true);
 			res[key] = val;
 		} catch(parse_error&) {
 			beg = save_beg;
-			while(beg != end && isspace(*beg)) ++beg;
+			while(beg != end && utils::portable_isspace(*beg)) ++beg;
 			break;
 		}
 	}
@@ -416,16 +444,20 @@ static std::pair<std::string, config> parse_tag(std::string::const_iterator& beg
 	bool auto_closed = false;
 	config elem;
 	for(; beg != end && *beg != '>'; ++beg) {
-		if(isspace(*beg)) continue;
+		if(utils::portable_isspace(*beg)) continue;
 		if(*beg == '/' && (beg + 1) != end && *(beg + 1) == '>') {
 			auto_closed = true;
-		} else if(isalnum(*beg) || *beg == '_') {
+		} else if(utils::portable_isalnum(*beg) || *beg == '_') {
 			const auto& [key, value] = parse_attribute(beg, end, false);
 			if(beg == end) {
 				throw parse_error(beg, "unexpected end of stream following attribute");
 			}
 			elem[key] = value;
 		}
+	}
+	if(beg == end) {
+		// eg an attribute value with a missing closing quote consumed the '>'
+		throw parse_error(beg, "Unterminated opening tag " + tag_name);
 	}
 	if(auto_closed) {
 		assert(*beg == '>');

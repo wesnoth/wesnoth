@@ -18,10 +18,11 @@
 #include "apple_version.hpp"
 
 #import "game_version.hpp"
+#include "platform.hpp"
 
 #import <Foundation/Foundation.h>
 
-#if defined(SDL_PLATFORM_IOS)
+#if WESNOTH_PLATFORM(IOS)
 #import <UIKit/UIKit.h>
 #endif
 
@@ -34,7 +35,7 @@ namespace apple {
 		//
 
 		std::string version_string;
-#if defined(SDL_PLATFORM_IOS)
+#if WESNOTH_PLATFORM(IOS)
 		version_string = "Apple iOS ";
 #else
 		if (@available(macOS 10.12, *)) {

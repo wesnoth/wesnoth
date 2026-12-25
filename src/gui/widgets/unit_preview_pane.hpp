@@ -16,11 +16,12 @@
 
 #include "gui/widgets/container_base.hpp"
 
-#include <string>
+#include "units/types.hpp"
 #include "utils/optional_reference.hpp"
 
+#include <string>
+
 class unit;
-class unit_type;
 
 namespace gui2
 {
@@ -98,7 +99,8 @@ private:
 		T attacks,
 		const int attacks_left,
 		const int max_attacks,
-		tree_view_node& parent_node);
+		tree_view_node& parent_node,
+		const unit* u = nullptr);
 
 	enum state_t {
 		ENABLED

@@ -24,6 +24,7 @@
 #include "language.hpp"
 #include "log.hpp"
 #include "game_version.hpp"
+#include "platform.hpp"
 
 #include "tests/utils/game_config_manager_tests.hpp"
 
@@ -31,18 +32,28 @@
 
 static preproc_map setup_test_preproc_map()
 {
-	preproc_map defines_map;
+	preproc_map target;
 
-#if defined(__APPLE__)
-	defines_map.try_emplace("APPLE");
+#ifdef __APPLE__
+	target.try_emplace("APPLE");
 #endif
 
-	defines_map.try_emplace("WESNOTH_VERSION", game_config::wesnoth_version.str());
-	defines_map.try_emplace("WESNOTH_VERSION_MAJOR", std::to_string(game_config::wesnoth_version.major_version()));
-	defines_map.try_emplace("WESNOTH_VERSION_MINOR", std::to_string(game_config::wesnoth_version.minor_version()));
-	defines_map.try_emplace("WESNOTH_VERSION_REVISION", std::to_string(game_config::wesnoth_version.revision_level()));
-	defines_map.try_emplace("WESNOTH_VERSION_SPECIAL", game_config::wesnoth_version.special_version());
-	return defines_map;
+#ifdef __ANDROID__
+	target.try_emplace("ANDROID");
+#endif
+
+#if WESNOTH_PLATFORM(IOS)
+	target.try_emplace("IPHONEOS");
+#endif
+
+	target.try_emplace("WESNOTH_VERSION", game_config::wesnoth_version.str());
+
+	target.try_emplace("WESNOTH_VERSION_MAJOR", std::to_string(game_config::wesnoth_version.major_version()));
+	target.try_emplace("WESNOTH_VERSION_MINOR", std::to_string(game_config::wesnoth_version.minor_version()));
+	target.try_emplace("WESNOTH_VERSION_REVISION", std::to_string(game_config::wesnoth_version.revision_level()));
+	target.try_emplace("WESNOTH_VERSION_SPECIAL", game_config::wesnoth_version.special_version());
+
+	return target;
 }
 
 /**

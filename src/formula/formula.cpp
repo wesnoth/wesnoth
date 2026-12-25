@@ -43,7 +43,7 @@ namespace utils {
 				return form.evaluate().string_cast();
 			} catch(const wfl::formula_error& e) {
 				ERR_NG << "Formula in WML string cannot be evaluated due to "
-					<< e.type << "\n\t--> \"";
+					<< e.type << "\n\t--> \"" << formula << "\"";
 				return "";
 			}
 		}
@@ -540,7 +540,7 @@ public:
 			std::string key = key_variant.as_string();
 			bool valid = true;
 			for(char c : key) {
-				if(!isalpha(c) && c != '_') {
+				if(!utils::portable_isalpha(c) && c != '_') {
 					valid = false;
 					break;
 				}
