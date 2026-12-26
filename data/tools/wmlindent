@@ -91,8 +91,10 @@ def opener(str):
     # [allow_undo][/allow_undo] which we want to treat as a no-op.
     elif (str.startswith("[") and not closer(str) and not "[/" in str):
         return True
-    # Trailing ( opens a scope to be closed by ).
+    # Trailing ( and named arguments such as (WML= open a scope closed by ).
     elif str.endswith("(\n") and '#' not in str:
+        return True
+    elif str.endswith("=\n") and '#' not in str and re.search(r"(?:^|\s)\(\w+=$", str):
         return True
     else:
         return str.startswith(tuple(opener_prefixes))
