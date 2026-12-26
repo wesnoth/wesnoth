@@ -99,13 +99,28 @@ game_config_manager* game_config_manager::get()
 	return singleton;
 }
 
+std::vector<game_config::scoped_preproc_define> game_config_manager::cmdline_preprocess_defines()
+{
+	std::vector<game_config::scoped_preproc_define> defs;
+
+	if(cmdline_opts_.preprocess_defines) {
+		for(const std::string& define : *cmdline_opts_.preprocess_defines) {
+			if(!define.empty()) {
+				defs.emplace_back(define, true);
+			}
+		}
+	}
+
+	return defs;
+}
+
 bool game_config_manager::init_game_config(FORCE_RELOAD_CONFIG force_reload)
 {
 	// Add preproc defines according to the command line arguments.
 	game_config::scoped_preproc_define multiplayer("MULTIPLAYER", cmdline_opts_.multiplayer);
 	game_config::scoped_preproc_define test("TEST", cmdline_opts_.test.has_value());
-	game_config::scoped_preproc_define mptest("MP_TEST", cmdline_opts_.mptest);
 	game_config::scoped_preproc_define editor("EDITOR", cmdline_opts_.editor.has_value());
+	auto defines_from_cmdline = cmdline_preprocess_defines();
 #ifdef __ANDROID__
 	game_config::scoped_preproc_define android("ANDROID", true);
 #endif
@@ -691,8 +706,7 @@ void game_config_manager::load_game_config_for_game(
 		!classification.era_define.empty());
 	game_config::scoped_preproc_define multiplayer("MULTIPLAYER",
 		classification.is_multiplayer());
-	game_config::scoped_preproc_define mptest("MP_TEST", cmdline_opts_.mptest &&
-		classification.is_multiplayer());
+	auto defines_from_cmdline = cmdline_preprocess_defines();
 
 	//
 	// NOTE: these deques aren't used here, but the objects within are utilized as RAII helpers.
@@ -733,10 +747,10 @@ void game_config_manager::load_game_config_for_create(bool is_mp, bool is_test)
 {
 	game_config::scoped_preproc_define multiplayer("MULTIPLAYER", is_mp);
 	game_config::scoped_preproc_define test("TEST", is_test);
-	game_config::scoped_preproc_define mptest("MP_TEST", cmdline_opts_.mptest && is_mp);
 	/** During an mp game the default difficulty define is also defined so better already load it now if we already must reload config cache. */
 	game_config::scoped_preproc_define normal(
 		DEFAULT_DIFFICULTY, !map_includes(old_defines_map_, cache_.get_preproc_map()));
+	auto defines_from_cmdline = cmdline_preprocess_defines();
 
 	try {
 		load_game_config_with_loadscreen(NO_INCLUDE_RELOAD, nullptr, "");

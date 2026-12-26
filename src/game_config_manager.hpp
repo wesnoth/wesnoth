@@ -71,6 +71,13 @@ private:
 	void set_multiplayer_hashes();
 	void set_unit_data();
 
+	/**
+	 * Handle any options given on the command line via --preprocess-defines.
+	 *
+	 * The return value is expected to be held in a local variable.
+	 */
+	std::vector<game_config::scoped_preproc_define> cmdline_preprocess_defines();
+
 	const commandline_options& cmdline_opts_;
 
 	config game_config_;

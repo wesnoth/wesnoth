@@ -594,7 +594,7 @@ static int process_command_args(commandline_options& cmdline_opts)
 			cmdline_opts.preprocess_defines.value_or<decltype(cmdline_opts.preprocess_defines)::value_type>({}));
 	}
 
-	if(cmdline_opts.preprocess_defines || cmdline_opts.preprocess_input_macros || cmdline_opts.preprocess_path) {
+	if(cmdline_opts.preprocess_input_macros || cmdline_opts.preprocess_path) {
 		// It would be good if this was supported for running tests too, possibly for other uses.
 		// For the moment show an error message instead of leaving the user wondering why it doesn't work.
 		PLAIN_LOG << "That --preprocess-* option is only supported when using --preprocess or --validate.";
