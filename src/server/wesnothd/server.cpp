@@ -188,6 +188,37 @@ static bool make_change_diff(const simple_wml::node& src,
 	return true;
 }
 
+/**
+ * Returns the match id sent by the host, or an empty string if there isn't one or it isn't a UUID.
+ *
+ * The value comes from the client, so it can't be trusted. Something which doesn't fit in the database column would make
+ * the whole insert fail, and the game would then not be recorded at all.
+ */
+static std::string get_valid_match_id(const simple_wml::node& multiplayer)
+{
+	std::string id = multiplayer["match_id"].to_string();
+	if(id.size() != 36) {
+		return "";
+	}
+
+	for(std::size_t i = 0; i < id.size(); ++i) {
+		const bool is_separator = i == 8 || i == 13 || i == 18 || i == 23;
+		if(is_separator ? id[i] != '-' : !utils::portable_isxdigit(id[i])) {
+			return "";
+		}
+	}
+
+	return id;
+}
+
+/** The lobby gets a copy of [multiplayer], but only the players of a game have any use for its match id. */
+static void hide_match_id(simple_wml::node& description)
+{
+	if(description.has_attr("match_id")) {
+		description.set_attr("match_id", "");
+	}
+}
+
 static std::string player_status(const wesnothd::player_record& player)
 {
 	auto [d, h, m, s] = chrono::deconstruct_duration<chrono::days, std::chrono::hours, std::chrono::minutes, std::chrono::seconds>(player.time_logged_on());
@@ -1819,6 +1850,7 @@ void server::handle_player_in_game(player_iterator p, simple_wml::document& data
 
 			if(const simple_wml::node* m = data.child("multiplayer")) {
 				m->copy_into(desc);
+				hide_match_id(desc);
 			} else {
 				WRN_SERVER << p->client_ip() << "\t" << player.name() << "\tsent scenario data in game:\t\""
 						   << g.name() << "\" (" << g.id() << ", " << g.db_id() << ") without a 'multiplayer' child.";
@@ -1972,6 +2004,7 @@ void server::handle_player_in_game(player_iterator p, simple_wml::document& data
 		// Update the game's description.
 		if(const simple_wml::node* m = scenario->child("multiplayer")) {
 			m->copy_into(desc);
+			hide_match_id(desc);
 		} else {
 			WRN_SERVER << p->client_ip() << "\t" << player.name() << "\tsent scenario data in game:\t\""
 					   << g.name() << "\" (" << g.id() << ", " << g.db_id() << ") without a 'multiplayer' child.";
@@ -2046,7 +2079,7 @@ void server::handle_player_in_game(player_iterator p, simple_wml::document& data
 				WRN_SERVER << "Game content info missing for game with uuid '" << uuid_ << "', game ID '" << g.db_id() << "', named '" << g.name() << "'";
 			}
 
-			user_handler_->db_insert_game_info(uuid_, g.db_id(), server_id_, g.name(), g.is_reload(), m["observer"].to_bool(), !m["private_replay"].to_bool(), g.has_password());
+			user_handler_->db_insert_game_info(uuid_, g.db_id(), server_id_, g.name(), g.is_reload(), m["observer"].to_bool(), !m["private_replay"].to_bool(), g.has_password(), get_valid_match_id(m));
 
 			const simple_wml::node::child_list& sides = g.get_sides_list();
 			for(unsigned side_index = 0; side_index < sides.size(); ++side_index) {

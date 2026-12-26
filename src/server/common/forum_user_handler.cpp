@@ -237,8 +237,8 @@ void fuh::async_get_and_send_game_history(boost::asio::io_context& io_service, w
 	 });
 }
 
-void fuh::db_insert_game_info(const std::string& uuid, int game_id, const std::string& version, const std::string& name, int reload, int observers, int is_public, int has_password){
-	conn_.insert_game_info(uuid, game_id, version, name, reload, observers, is_public, has_password);
+void fuh::db_insert_game_info(const std::string& uuid, int game_id, const std::string& version, const std::string& name, int reload, int observers, int is_public, int has_password, const std::string& match_id){
+	conn_.insert_game_info(uuid, game_id, version, name, reload, observers, is_public, has_password, match_id);
 }
 
 void fuh::db_update_game_end(const std::string& uuid, int game_id, const std::string& replay_location){

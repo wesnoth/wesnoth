@@ -146,8 +146,9 @@ public:
 	 * @param observers Whether observers are allowed.
 	 * @param is_public Whether the game's replay will be publicly available.
 	 * @param has_password Whether the game has a password.
+	 * @param match_id The id shared by all the reloads of the same match. If empty then NULL is stored.
 	 */
-	void db_insert_game_info(const std::string& uuid, int game_id, const std::string& version, const std::string& name, int reload, int observers, int is_public, int has_password);
+	void db_insert_game_info(const std::string& uuid, int game_id, const std::string& version, const std::string& name, int reload, int observers, int is_public, int has_password, const std::string& match_id);
 
 	/**
 	 * Update the game related information when the game ends.
