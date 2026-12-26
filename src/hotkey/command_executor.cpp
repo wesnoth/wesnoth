@@ -14,6 +14,7 @@
 */
 
 #include "hotkey/command_executor.hpp"
+#include "hotkey/hotkey_command.hpp"
 #include "hotkey/hotkey_item.hpp"
 
 #include "gui/gui.hpp"
@@ -580,7 +581,7 @@ void jhat_event(const SDL_Event& event, command_executor* executor)
 void key_event(const SDL_Event& event, command_executor* executor)
 {
 	if (!executor) return;
-	event_queue(event,executor);
+	event_queue(event, executor);
 }
 
 void keyup_event(const SDL_Event&, command_executor* executor)
@@ -636,17 +637,22 @@ void command_executor::queue_command(const SDL_Event& event, int index)
 
 void command_executor::execute_command_wrap(const command_executor::queued_command& command)
 {
-	auto ui_cmd = hotkey::ui_command(*command.command, command.index);
+	execute_command(*command.command, command.index, command.press, command.release);
+}
+
+bool command_executor::execute_command(const hotkey_command& cmd, int index, bool press, bool release)
+{
+	auto ui_cmd = hotkey::ui_command(cmd, index);
 	if (!can_execute_command(ui_cmd)
-			|| do_execute_command(ui_cmd, command.press, command.release)) {
-		return;
+			|| do_execute_command(ui_cmd, press, release)) {
+		return false;
 	}
 
-	if (!command.press) {
-		return; // none of the commands here respond to a key release
+	if (!press) {
+		return false; // none of the commands here respond to a key release
 	}
 
-	switch(command.command->command) {
+	switch(cmd.command) {
 		case HOTKEY_FULLSCREEN:
 			video::toggle_fullscreen();
 			break;
@@ -684,9 +690,11 @@ void command_executor::execute_command_wrap(const command_executor::queued_comma
 			}
 			break;
 		default:
-			DBG_G << "command_executor: unknown command number " << command.command->command << ", ignoring.";
+			DBG_G << "command_executor: unknown command number " << cmd.command << ", ignoring.";
 			break;
 	}
+
+	return true;
 }
 
 void command_executor_default::set_button_state()

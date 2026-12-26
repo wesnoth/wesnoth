@@ -98,7 +98,6 @@ editor/toolkit/brush.cpp
 editor/toolkit/editor_toolkit.cpp
 fake_unit_manager.cpp
 fake_unit_ptr.cpp
-floating_textbox.cpp
 formula/callable_objects.cpp
 formula/debugger.cpp
 formula/debugger_fwd.cpp
@@ -145,6 +144,7 @@ gui/core/canvas.cpp
 gui/core/event/dispatcher.cpp
 gui/core/event/distributor.cpp
 gui/core/event/handler.cpp
+gui/core/event/map_dispatcher.cpp
 gui/core/gui_definition.cpp
 gui/core/linked_group_definition.cpp
 gui/core/log.cpp
@@ -194,6 +194,7 @@ gui/dialogs/editor/tod_new_schedule.cpp
 gui/dialogs/end_credits.cpp
 gui/dialogs/file_dialog.cpp
 gui/dialogs/file_progress.cpp
+gui/dialogs/floating_textbox.cpp
 gui/dialogs/folder_create.cpp
 gui/dialogs/formula_debugger.cpp
 gui/dialogs/fps_report.cpp
