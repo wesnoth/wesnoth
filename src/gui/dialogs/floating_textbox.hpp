@@ -27,7 +27,8 @@ namespace gui2::dialogs {
 	class floating_textbox : public modeless_dialog {
 	public:
 		enum MODE { NONE, SEARCH, MESSAGE, COMMAND, AI };
-		floating_textbox(MODE mode, const std::string& label, const std::string& check_label = "", bool checked = false);
+
+		floating_textbox();
 
 		MODE mode() const { return mode_; }
 		bool checked() const;

@@ -1307,7 +1307,7 @@ struct dialog_tester<floating_textbox>
 {
 	floating_textbox* create()
 	{
-		return new floating_textbox(floating_textbox::MESSAGE, "test: ", "", false);
+		return new floating_textbox();
 	}
 };
 

@@ -80,6 +80,7 @@
 #include "units/types.hpp"
 #include "whiteboard/manager.hpp"
 #include "sound.hpp"
+#include <memory>
 
 static lg::log_domain log_engine("engine");
 #define ERR_NG LOG_STREAM(err, log_engine)
@@ -102,10 +103,11 @@ menu_handler::menu_handler(play_controller& pc)
 	: gui_(nullptr)
 	, pc_(pc)
 	, game_config_(game_config_manager::get()->game_config())
-	, textbox_info_()
+	, textbox_info_(nullptr)
 	, last_search_()
 	, last_search_hit_()
 {
+	textbox_info_ = std::make_shared<floating_textbox>();
 }
 
 menu_handler::~menu_handler()
@@ -114,7 +116,7 @@ menu_handler::~menu_handler()
 
 void menu_handler::set_gui(game_display* gui)
 {
-	textbox_info_.reset();
+	textbox_info_ = std::make_shared<floating_textbox>();
 	gui_ = gui;
 }
 

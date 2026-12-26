@@ -36,32 +36,27 @@ namespace gui2::dialogs {
 
 REGISTER_DIALOG(floating_textbox);
 
-floating_textbox::floating_textbox(MODE mode, const std::string& label, const std::string& check_label, bool checked)
+floating_textbox::floating_textbox()
 	: modeless_dialog(window_id())
-	, check_(nullptr)
-	, mode_(mode)
-	, label_string_(label)
-	, check_label_(check_label)
-	, initially_checked_(checked)
-	, active_(false)
+	, active_(true)
 {
-	active_ = true;
-	set_properties(mode_, label_string_, check_label_, initially_checked_);
-
 	connect_signal_mouse_left_click(find_widget<button>("cancel"), std::bind(&floating_textbox::on_exit, this));
 
+	box_ = find_widget<text_box>("box", false, true);
 	box_->connect_signal<event::SDL_KEY_DOWN>(std::bind(
 		&floating_textbox::key_down, this, std::placeholders::_2, std::placeholders::_3, std::placeholders::_5, std::placeholders::_6));
+	keyboard_capture(box_);
+
+	check_ = find_widget<toggle_button>("mode_toggle", false, true);
 }
 
 void floating_textbox::set_properties(MODE mode, const std::string& label_str, const std::string& check_label, bool checked)
 {
 	mode_ = mode;
 	find_widget<label>("label").set_label(label_str);
-	box_ = find_widget<text_box>("box", false, true);
-	keyboard_capture(box_);
 
-	check_ = find_widget<toggle_button>("mode_toggle", false, true);
+	if(check_ == nullptr) return;
+
 	if(check_label.empty()) {
 		check_->set_visible(visibility::invisible);
 	} else {
