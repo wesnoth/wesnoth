@@ -347,14 +347,13 @@ static int impl_sndsrc_set(lua_State* L) {
 	config cfg;
 	if(lua_isnil(L, 3)) {
 		resources::soundsources->remove(id);
-	} else if(luaW_toconfig(L, 3, cfg)) {
+	} else {
+		if(!luaW_toconfig(L, 3, cfg)) {
+			get_source(L, 3)->write(cfg);
+		}
 		cfg["id"] = id;
 		soundsource::sourcespec spec(cfg);
 		resources::soundsources->add(spec);
-		resources::soundsources->update();
-	} else {
-		auto& src = get_source(L, 3);
-		resources::soundsources->add(*src);
 		resources::soundsources->update();
 	}
 	return 0;

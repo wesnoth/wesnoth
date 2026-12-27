@@ -60,6 +60,7 @@ sourcespec manager::get(const std::string &id)
 	positional_source_iterator it = sources_.find(id);
 	if(it != sources_.end()) {
 		it->second->write_config(cfg);
+		cfg["id"] = id;
 	}
 	return cfg;
 }
