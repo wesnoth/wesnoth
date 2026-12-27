@@ -147,7 +147,7 @@ void story_viewer::display_part()
 
 	sound::stop_sound(VOICE_SOUND_SOURCE_ID);
 	if(!current_part_->voice().empty()) {
-		sound::play_sound(current_part_->voice());
+		sound::play_sound_positioned(current_part_->voice(), 0, 0, VOICE_SOUND_SOURCE_ID);
 	}
 
 	config cfg;
