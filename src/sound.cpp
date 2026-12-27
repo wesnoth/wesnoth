@@ -113,6 +113,11 @@ public:
 		DBG_AUDIO << "cache miss for " << filename;
 		MIX_Audio* audio = MIX_LoadAudio(mixer, filename.data(), false);
 
+		// Failures are cached too, so a broken file isn't read again on every attempt to play it.
+		if(!audio) {
+			ERR_AUDIO << "Could not load sound file '" << filename << "': " << SDL_GetError();
+		}
+
 		if(cache.size() == max_size) {
 			auto to_erase = least_recently_used();
 			DBG_AUDIO << "Dropping music file from cache: " << to_erase->first;
@@ -665,6 +670,11 @@ void play_new_music()
 	MIX_StopTrack(music_channels[0], 0);
 
 	MIX_Audio* music = music_cache.get_or_insert(mixer, filename);
+	if(!music) {
+		want_new_music = false;
+		return;
+	}
+
 	MIX_SetTrackAudio(music_channels[0], music);
 
 	// Fade in the new music
@@ -939,6 +949,10 @@ void play_sound_internal(const std::string& files,
 	}
 
 	MIX_Audio* sound = sound_cache.get_or_insert(mixer, real_path);
+	if(!sound) {
+		return;
+	}
+
 	MIX_SetTrackAudio(free_channel, sound);
 
 	sdl3_properties props;
