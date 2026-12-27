@@ -55,6 +55,8 @@ static config get_title_area_decor_config()
 static const unsigned int LAYER_BACKGROUND = 1;
 static const unsigned int LAYER_TEXT = 2;
 
+static const int VOICE_SOUND_SOURCE_ID = 255;
+
 REGISTER_DIALOG(story_viewer)
 
 story_viewer::story_viewer(const std::string& scenario_name, const config& cfg_parsed)
@@ -115,6 +117,8 @@ void story_viewer::pre_show()
 
 void story_viewer::post_show()
 {
+	sound::stop_sound(VOICE_SOUND_SOURCE_ID);
+
 	// Bring the game display back again, if appropriate
 	display::get_singleton()->set_prevent_draw(game_was_already_hidden_);
 }
@@ -126,7 +130,6 @@ void story_viewer::update_current_part_ptr()
 
 void story_viewer::display_part()
 {
-	static const int VOICE_SOUND_SOURCE_ID = 255;
 	// Update Back button state. Doing this here so it gets called in pre_show too.
 	find_widget<button>("prev").set_active(part_index_ != 0);
 
