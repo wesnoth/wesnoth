@@ -837,7 +837,7 @@ static void set_track_distance(MIX_Track* track, unsigned int distance)
 {
 	// set_sound_volume overwrites MIX_SetTrackGain, and MIX_SetTrackStereo is broken on mono devices.
 	MIX_SetTrackCookedCallback(track, [](void* userdata, MIX_Track*, const SDL_AudioSpec*, float* pcm, int samples) {
-		const float gain = 1.f / std::max(1.f, static_cast<float>(reinterpret_cast<std::uintptr_t>(userdata)));
+		const float gain = 1.f - static_cast<float>(reinterpret_cast<std::uintptr_t>(userdata)) / distance_silent;
 		std::transform(pcm, pcm + samples, pcm, [gain](float sample) { return sample * gain; });
 	}, reinterpret_cast<void*>(static_cast<std::uintptr_t>(distance)));
 }
@@ -845,7 +845,7 @@ static void set_track_distance(MIX_Track* track, unsigned int distance)
 void reposition_sound(unsigned id, unsigned int distance)
 {
 	if(MIX_Track* track = get_positional_channel(id)) {
-		if(distance == distance_silent) {
+		if(distance >= distance_silent) {
 			MIX_StopTrack(track, 0);
 		} else {
 			set_track_distance(track, distance);
@@ -904,7 +904,7 @@ void play_sound_internal(const std::string& files,
 		const std::chrono::milliseconds& loop_ticks = 0ms,
 		const std::chrono::milliseconds& fadein_ticks = 0ms)
 {
-	if(files.empty() || !mixer) {
+	if(files.empty() || distance >= distance_silent || !mixer) {
 		return;
 	}
 
