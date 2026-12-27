@@ -391,7 +391,7 @@ static int impl_source_get(lua_State* L) {
 	return luaW_getmetafield(L, 1, m);
 }
 
-static int impl_source_set(lua_State* L) {
+static int set_source_attrib(lua_State* L) {
 	lua_sound_source& src = get_source(L, 1);
 	const char* m = luaL_checkstring(L, 2);
 	modify_int_attrib("delay", src->set_minimum_delay(std::chrono::milliseconds{value}));
@@ -426,7 +426,14 @@ static int impl_source_set(lua_State* L) {
 		src->set_locations(locs);
 	}
 
+	return 0;
+}
+
+static int impl_source_set(lua_State* L) {
+	set_source_attrib(L);
+
 	// Now apply the change
+	lua_sound_source& src = get_source(L, 1);
 	resources::soundsources->add(*src);
 	resources::soundsources->update();
 	return 0;
