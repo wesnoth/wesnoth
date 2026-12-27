@@ -163,7 +163,7 @@ private:
 	}
 };
 
-constexpr std::size_t music_cache_limit = 30;
+constexpr std::size_t music_cache_limit = 1;
 constexpr std::size_t sound_cache_limit = 500;
 
 audio_cache music_cache{music_cache_limit};
