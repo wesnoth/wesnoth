@@ -27,6 +27,7 @@
 #include <SDL3_mixer/SDL_mixer.h>
 
 #include <algorithm>
+#include <cstdint>
 #include <list>
 #include <mutex>
 #include <numeric>
@@ -832,17 +833,22 @@ void write_music_play_list(config& snapshot)
 	}
 }
 
+static void set_track_distance(MIX_Track* track, unsigned int distance)
+{
+	// set_sound_volume overwrites MIX_SetTrackGain, and MIX_SetTrackStereo is broken on mono devices.
+	MIX_SetTrackCookedCallback(track, [](void* userdata, MIX_Track*, const SDL_AudioSpec*, float* pcm, int samples) {
+		const float gain = 1.f / std::max(1.f, static_cast<float>(reinterpret_cast<std::uintptr_t>(userdata)));
+		std::transform(pcm, pcm + samples, pcm, [gain](float sample) { return sample * gain; });
+	}, reinterpret_cast<void*>(static_cast<std::uintptr_t>(distance)));
+}
+
 void reposition_sound(unsigned id, unsigned int distance)
 {
 	if(MIX_Track* track = get_positional_channel(id)) {
 		if(distance == distance_silent) {
 			MIX_StopTrack(track, 0);
 		} else {
-			MIX_Point3D pos;
-			pos.x = 0;
-			pos.y = distance;
-			pos.z = 0;
-			MIX_SetTrack3DPosition(track, &pos);
+			set_track_distance(track, distance);
 		}
 	}
 }
@@ -928,11 +934,9 @@ void play_sound_internal(const std::string& files,
 	const auto localized = filesystem::get_localized_path(filename.value_or(""));
 	std::string real_path = localized.value_or(filename.value());
 
-	MIX_Point3D pos;
-	pos.x = 0;
-	pos.y = distance;
-	pos.z = 0;
-	MIX_SetTrack3DPosition(free_channel, &pos);
+	if(group == sound_tracks::type::sound_source) {
+		set_track_distance(free_channel, distance);
+	}
 
 	MIX_Audio* sound = sound_cache.get_or_insert(mixer, real_path);
 	MIX_SetTrackAudio(free_channel, sound);
