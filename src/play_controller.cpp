@@ -584,7 +584,7 @@ void play_controller::init_side_end()
 		did_tod_sound_this_turn_ = true;
 		const time_of_day& tod = gamestate().tod_manager_.get_time_of_day();
 		LOG_NG << "playing ToD sound: " << tod.sounds;
-		sound::play_sound(tod.sounds, sound_tracks::type::sound_source);
+		sound::play_sound(tod.sounds, sound_tracks::type::sound_fx);
 	}
 	whiteboard_manager_->on_init_side();
 }
