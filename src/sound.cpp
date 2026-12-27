@@ -869,9 +869,21 @@ bool is_sound_playing(int id)
 	return track && MIX_TrackPlaying(track);
 }
 
-void stop_sound(unsigned id)
+void stop_sound(unsigned id, const std::chrono::milliseconds& fade_out)
 {
-	reposition_sound(id, distance_silent);
+	MIX_Track* track = get_positional_channel(id);
+	if(!track) {
+		return;
+	}
+
+	if(fade_out > 0ms) {
+		// Release the id now, so another sound can use it while this one fades out.
+		MIX_SetTrackStoppedCallback(track, nullptr, nullptr);
+		std::scoped_lock lock(soundsource_map_mutex);
+		soundsource_map.erase(id);
+	}
+
+	MIX_StopTrack(track, MIX_TrackMSToFrames(track, fade_out.count()));
 }
 
 namespace
