@@ -94,6 +94,7 @@ public:
 	// add or replace a soundsource
 	void add(const sourcespec &source);
 	void remove(const std::string &id);
+	void clear();
 	sourcespec get(const std::string &id);
 	bool contains(const std::string& id);
 	void update();

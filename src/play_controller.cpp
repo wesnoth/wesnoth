@@ -345,6 +345,8 @@ void play_controller::reset_gamestate(const config& level, int replay_pos)
 	// game state, so they need to be cleared here on reset. Refer GitHub #10866.
 	gui_->remove_overlays();
 
+	soundsources_manager_->clear();
+
 	/* First destroy the old game state, then create the new one.
 	This is necessary to ensure that while the old AI manager is being destroyed,
 	all its member objects access the old manager instead of the new. */

@@ -75,6 +75,11 @@ void manager::remove(const std::string &id)
 	}
 }
 
+void manager::clear()
+{
+	sources_.clear();
+}
+
 bool manager::contains(const std::string& id)
 {
 	return sources_.find(id) != sources_.end();
