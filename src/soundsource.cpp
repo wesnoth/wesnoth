@@ -111,6 +111,7 @@ void manager::write_sourcespecs(config& cfg) const
 
 positional_source::positional_source(const sourcespec& spec)
 	: last_played_()
+	, next_roll_()
 	, min_delay_(spec.minimum_delay())
 	, chance_(spec.chance())
 	, loops_(spec.loops())
@@ -141,7 +142,7 @@ void positional_source::update(const std::chrono::steady_clock::time_point& time
 	// Endless loops play whenever they are in range, so delay and chance don't apply.
 	const bool endless = loops_ < 0;
 
-	if((!endless && time - last_played_ < min_delay_) || sound::is_sound_playing(id_))
+	if((!endless && (time - last_played_ < min_delay_ || time < next_roll_)) || sound::is_sound_playing(id_))
 		return;
 
 	if(endless || randomness::rng::default_instance().get_random_int(1, 100) <= chance_) {
@@ -166,6 +167,8 @@ void positional_source::update(const std::chrono::steady_clock::time_point& time
 			return;
 
 		sound::play_sound_positioned(files_, loops_, distance_volume, id_);
+	} else {
+		next_roll_ = time + 1s;
 	}
 }
 

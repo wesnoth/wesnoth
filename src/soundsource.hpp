@@ -34,6 +34,7 @@ class sourcespec;
  */
 class positional_source {
 	std::chrono::steady_clock::time_point last_played_;
+	std::chrono::steady_clock::time_point next_roll_;
 	std::chrono::milliseconds min_delay_;
 	int chance_;
 	int loops_;
