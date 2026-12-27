@@ -425,7 +425,7 @@ std::string current_driver()
 std::vector<std::string> enumerate_drivers()
 {
 	std::vector<std::string> res;
-	int num_drivers = SDL_GetNumVideoDrivers();
+	int num_drivers = SDL_GetNumAudioDrivers();
 
 	for(int n = 0; n < num_drivers; ++n) {
 		const char* drvname = SDL_GetAudioDriver(n);
