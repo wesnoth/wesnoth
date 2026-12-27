@@ -136,12 +136,13 @@ bool positional_source::is_global() const
 
 void positional_source::update(const std::chrono::steady_clock::time_point& time, const display &disp)
 {
-	if (time - last_played_ < min_delay_ || sound::is_sound_playing(id_))
+	// Endless loops play whenever they are in range, so delay and chance don't apply.
+	const bool endless = loops_ < 0;
+
+	if((!endless && time - last_played_ < min_delay_) || sound::is_sound_playing(id_))
 		return;
 
-	int i = randomness::rng::default_instance().get_random_int(1, 100);
-
-	if(i <= chance_) {
+	if(endless || randomness::rng::default_instance().get_random_int(1, 100) <= chance_) {
 		last_played_ = time;
 
 		// If no locations have been specified, treat the source as if
