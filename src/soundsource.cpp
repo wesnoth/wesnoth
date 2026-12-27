@@ -19,6 +19,8 @@
 #include "sound.hpp"
 #include "soundsource.hpp"
 
+#include <cmath>
+
 namespace soundsource {
 
 using namespace std::chrono_literals;
@@ -196,9 +198,13 @@ int positional_source::calculate_volume(const map_location &loc, const display &
 	if((check_shrouded_ && disp.shrouded(loc)) || (check_fogged_ && disp.fogged(loc)))
 		return sound::distance_silent;
 
-	rect area = disp.map_area();
-	map_location center = disp.hex_clicked_on(area.x + area.w / 2, area.y + area.h / 2);
-	int distance = distance_between(loc, center);
+	// Measure in fractions of a hex, so the volume changes smoothly while scrolling.
+	const rect area = disp.map_area();
+	const point source = disp.get_location(loc);
+	const double half_hex = disp.hex_size() / 2.0;
+	const double dx = (source.x + half_hex - area.x - area.w / 2.0) / disp.hex_width();
+	const double dy = (source.y + half_hex - area.y - area.h / 2.0) / disp.hex_size();
+	const double distance = std::hypot(dx, dy);
 
 	if(distance <= range_) {
 		return 0;
