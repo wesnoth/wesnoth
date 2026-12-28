@@ -2285,7 +2285,7 @@ def hack_syntax(filename, lines):
         if lines[i].lstrip().startswith("#"):
             pass
         # Looking out for "#" used for color markup
-        precomment = re.split(r'\s#', lines[i], 1)[0]
+        precomment = re.split(r'\s#', lines[i], maxsplit=1)[0]
         comment = lines[i][len(precomment):]
         if '\\' in precomment:
             while re.search(r'(?<!\\)\\(?!\\)[^ ={}"]+\.(png|ogg|wav|webp|jpe?g|map|mask|cfg)\b', precomment, flags=re.IGNORECASE):
