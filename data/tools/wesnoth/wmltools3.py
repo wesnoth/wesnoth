@@ -7,7 +7,7 @@ wmltools.py -- Python routines for working with a Battle For Wesnoth WML tree
 
 from functools import total_ordering
 import collections
-import sys, os, re, sre_constants, hashlib, glob, gzip
+import sys, os, re, hashlib, glob, gzip
 import string
 import enum
 import bisect
@@ -680,7 +680,7 @@ class CrossRef:
             pattern = pattern.replace("\\", "\\\\")
         try:
             pattern = re.compile(pattern)
-        except sre_constants.error:
+        except re.error:
             print("wmlscope: confused by %s" % pattern, file=sys.stderr)
             return None
         # only examine the strings whose last few characters match
