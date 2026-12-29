@@ -24,6 +24,7 @@
 
 #include <thread>
 #include <algorithm>
+#include <cstdlib>
 #include <vector>
 
 static lg::log_domain log_draw_man("draw/manager");
@@ -166,10 +167,20 @@ void sparkle()
 		drew_something |= draw_manager::expose();
 	}
 
-	if (drew_something) {
-		// We only need to flip the screen if something was drawn.
+	// Normally we present a new screen only if something was drawn. However,
+	// external tools like the Steam overlay hook into the present call and can only
+	// draw or respond to input when it occurs, so they appeared frozen on static
+	// screens. Presenting every frame costs significant GPU power even when idle,
+	// so only do so when launched from Steam.
+	// Refer GitHub #9152
+	static const bool always_present = std::getenv("SteamAppId") != nullptr;
+	if (drew_something || always_present) {
 		video::render_screen();
-	} else {
+	}
+
+	// Rendering may not be vsync-limited, so continue to sleep the rest of the frame
+	// when idle to avoid spinning needlessly.
+	if (!drew_something) {
 		wait_for_vsync();
 	}
 
