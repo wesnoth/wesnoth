@@ -184,7 +184,7 @@ const typename TList::value_type& get_best_resolution(const TList& list, const T
 
 } // namespace
 
-resolution_definition_ptr get_control(const std::string& control_type, const std::string& definition)
+styled_widget_definition_ptr get_control_definition(const std::string& control_type, const std::string& definition)
 {
 	const auto& current_types = current_gui->second.widget_types;
 	const auto& default_types = default_gui->second.widget_types;
@@ -220,24 +220,31 @@ resolution_definition_ptr get_control(const std::string& control_type, const std
 	if(!control && definition != "default") {
 		LOG_GUI_G << "Control: type '" << control_type << "' definition '" << definition
 				  << "' not found, falling back to 'default'.";
-		return get_control(control_type, "default");
+		return get_control_definition(control_type, "default");
 	}
 
 	VALIDATE(control,
 		formatter() << "Control: definition '" << definition << "' not found for styled_widget " << control_type);
 
-	// Finally, resolve the appropriate resolution
-	const auto& resolutions = (*control)->second->resolutions;
-
-	VALIDATE(!resolutions.empty(),
+	VALIDATE(!(*control)->second->resolutions.empty(),
 		formatter() << "Control: type '" << control_type << "' definition '" << definition << "' has no resolutions.");
 
-	return get_best_resolution(resolutions, [&](const resolution_definition_ptr& ptr) {
+	return (*control)->second;
+}
+
+resolution_definition_ptr get_best_control_resolution(const styled_widget_definition& definition)
+{
+	return get_best_resolution(definition.resolutions, [](const resolution_definition_ptr& ptr) {
 		return point(
 			static_cast<int>(ptr->window_width),
 			static_cast<int>(ptr->window_height)
 		);
 	});
+}
+
+resolution_definition_ptr get_control(const std::string& control_type, const std::string& definition)
+{
+	return get_best_control_resolution(*get_control_definition(control_type, definition));
 }
 
 const builder_window::window_resolution& get_window_builder(const std::string& type)

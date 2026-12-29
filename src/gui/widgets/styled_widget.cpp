@@ -53,7 +53,8 @@ styled_widget::styled_widget(const implementation::builder_styled_widget& builde
 	, use_tooltip_on_label_overflow_(builder.use_tooltip_on_label_overflow)
 	, tooltip_(builder.tooltip)
 	, help_message_(builder.help)
-	, config_(get_control(control_type, definition_))
+	, widget_definition_(get_control_definition(control_type, definition_))
+	, config_(get_best_control_resolution(*widget_definition_))
 	, canvases_(config_->state.begin(), config_->state.end())
 	, renderer_()
 	, text_alignment_(PANGO_ALIGN_LEFT)
@@ -178,7 +179,52 @@ void styled_widget::layout_initialize(const bool full_initialization)
 
 	if(full_initialization) {
 		shrunken_ = false;
+
+		// The screen size may have changed since the last full layout, so
+		// pick up any change of resolution before the sizes are calculated.
+		update_definition_resolution();
 	}
+}
+
+void styled_widget::update_definition_resolution()
+{
+	if(!can_update_definition_resolution()) {
+		return;
+	}
+
+	resolution_definition_ptr best = get_best_control_resolution(*widget_definition_);
+	if(best == config_) {
+		return;
+	}
+
+	// Canvases changed after construction (by Lua, for example) no longer
+	// match the definition, so leave the widget as it is.
+	if(std::any_of(canvases_.begin(), canvases_.end(), [](const canvas& c) { return c.has_custom_shapes(); })) {
+		DBG_GUI_L << LOG_HEADER << " keeping the old resolution, canvases have custom shapes.";
+		return;
+	}
+
+	// The state count should be the same for every resolution of a definition.
+	if(best->state.size() != canvases_.size()) {
+		ERR_GUI_L << LOG_HEADER << " keeping the old resolution, the new one has "
+			<< best->state.size() << " states instead of " << canvases_.size() << ".";
+		return;
+	}
+
+	DBG_GUI_L << LOG_HEADER << " switching to the resolution for " << best->window_width
+		<< 'x' << best->window_height << ".";
+
+	std::vector<canvas> canvases(best->state.begin(), best->state.end());
+	for(std::size_t i = 0; i < canvases.size(); ++i) {
+		canvases[i].copy_variables_from(canvases_[i]);
+	}
+
+	config_ = std::move(best);
+	canvases_ = std::move(canvases);
+	cached_text_font_size_ = 0;
+
+	update_canvas();
+	queue_redraw();
 }
 
 void styled_widget::request_reduce_width(const unsigned maximum_width)

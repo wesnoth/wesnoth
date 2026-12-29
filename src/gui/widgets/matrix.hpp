@@ -219,6 +219,12 @@ public:
 private:
 	/** Inherited from styled_widget, implemented by REGISTER_WIDGET. */
 	virtual const std::string& get_control_type() const override;
+
+	/** The content is built from the resolution when the widget is built. */
+	bool can_update_definition_resolution() const override
+	{
+		return false;
+	}
 };
 
 // }---------- DEFINITION ---------{

@@ -127,12 +127,14 @@ public:
 	{
 		clear_shapes(force);
 		parse_cfg(cfg);
+		has_custom_shapes_ = true;
 	}
 
 	void set_shapes(std::vector<std::unique_ptr<shape>>&& shapes, const bool force = false)
 	{
 		clear_shapes(force);
 		shapes_ = std::move(shapes);
+		has_custom_shapes_ = true;
 	}
 
 	/**
@@ -143,6 +145,17 @@ public:
 	void append_shapes(const config& cfg)
 	{
 		parse_cfg(cfg);
+		has_custom_shapes_ = true;
+	}
+
+	/**
+	 * Whether @ref set_shapes or @ref append_shapes was called after
+	 * construction, so the shapes no longer only come from the widget
+	 * definition.
+	 */
+	bool has_custom_shapes() const
+	{
+		return has_custom_shapes_;
 	}
 
 	/** Update WFL size variables. */
@@ -170,6 +183,14 @@ public:
 	wfl::variant get_variable(const std::string& key)
 	{
 		return variables_.query_value(key);
+	}
+
+	/** Copies all WFL variables from another canvas, replacing any with the same name. */
+	void copy_variables_from(const canvas& other)
+	{
+		for(const auto& [key, value] : other.variables_) {
+			variables_.add(key, value);
+		}
 	}
 
 private:
@@ -206,6 +227,9 @@ private:
 
 	/** Action function definitions for the canvas. */
 	wfl::action_function_symbol_table functions_;
+
+	/** Whether @ref set_shapes or @ref append_shapes was called after construction. */
+	bool has_custom_shapes_ = false;
 
 	/**
 	 * Parses a config object.

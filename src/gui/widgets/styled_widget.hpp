@@ -309,6 +309,19 @@ protected:
 	/***** ***** ***** ***** miscellaneous ***** ***** ***** *****/
 
 	/**
+	 * Whether this widget may switch to another resolution of its definition
+	 * after construction, when the screen size changes.
+	 *
+	 * Widgets that copy values from their resolution when they are built, or
+	 * build child widgets from it, must return false unless they can update
+	 * those too.
+	 */
+	virtual bool can_update_definition_resolution() const
+	{
+		return true;
+	}
+
+	/**
 	 * Updates the canvas(ses).
 	 *
 	 * This function should be called if either the size of the widget changes
@@ -380,6 +393,9 @@ private:
 	 */
 	t_string help_message_;
 
+	/** The definition of this widget, with all of its resolutions. */
+	styled_widget_definition_ptr widget_definition_;
+
 	/**
 	 * Contains the pointer to the configuration.
 	 *
@@ -410,6 +426,16 @@ private:
 	 * drawn.
 	 */
 	std::vector<canvas> canvases_;
+
+	/**
+	 * Switches to the resolution of the widget definition that best fits the
+	 * current screen size, if it differs from the one in use.
+	 *
+	 * The resolution is picked when the widget is built, so without this a
+	 * widget that outlives a resize would keep the sizes meant for the old
+	 * screen size.
+	 */
+	void update_definition_resolution();
 
 public:
 	/**

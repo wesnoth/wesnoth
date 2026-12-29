@@ -220,6 +220,15 @@ private:
 	/** The grid which holds the child objects. */
 	grid grid_;
 
+	/**
+	 * Containers build their grid from their resolution, so they keep the one
+	 * picked when they were built.
+	 */
+	bool can_update_definition_resolution() const override
+	{
+		return false;
+	}
+
 	/** Returns the space used by the border. */
 	virtual point border_space() const;
 
