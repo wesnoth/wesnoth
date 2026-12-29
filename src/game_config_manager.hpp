@@ -24,6 +24,8 @@
 #include "terrain/type_data.hpp"
 #include "utils/optional_fwd.hpp"
 
+#include <deque>
+
 class game_classification;
 class game_config_manager
 {
@@ -70,6 +72,13 @@ private:
 	void load_addons_cfg();
 	void set_multiplayer_hashes();
 	void set_unit_data();
+
+	/**
+	 * Handle any options given on the command line via --preprocess-defines.
+	 *
+	 * The return value is expected to be held in a local variable.
+	 */
+	std::deque<game_config::scoped_preproc_define> cmdline_preprocess_defines();
 
 	const commandline_options& cmdline_opts_;
 

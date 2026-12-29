@@ -34,8 +34,17 @@ namespace game_config
 /**
  * Used to set and unset scoped defines to preproc_map
  *
- * This is preferred form to set defines that aren't global
- **/
+ * Although this is the preferred method to set defines that aren't global,
+ * it's just a convenience wrapper; the defines aren't treated specially.
+ * Creating two instances for the same define breaks the assumptions of the
+ * wrapper; the define will be removed during the first destructor call.
+ * Calling config_cache::clear_defines() will remove the defines, despite
+ * the instance of this class remaining in scope.
+ *
+ * The @ref add_ member allows this to be used similarly to a std::optional.
+ * Instances can be unconditionally declared as local variables, which are
+ * only active if constructed with that member being true.
+ */
 template<typename T>
 class scoped_preproc_define_internal
 {

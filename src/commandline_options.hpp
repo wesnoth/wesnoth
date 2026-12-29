@@ -207,8 +207,6 @@ public:
 	bool headless_unit_test;
 	/** True if --noreplaycheck was given on the command line. Dependent on --unit. */
 	bool noreplaycheck;
-	/** True if --mp-test was given on the command line. */
-	bool mptest;
 	/** True if --usercache-path was given on the command line. Prints path to cache directory and exits. */
 	bool print_usercache_path;
 	/** Non-empty if --usercache-dir was given on the command line. Sets the cache dir to the specified one. */
