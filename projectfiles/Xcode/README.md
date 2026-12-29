@@ -4,6 +4,8 @@ This README describes the way to create the wesnoth release packages for macOS.
 ## iOS status
 The default Xcode dependency workflow in this directory remains macOS-oriented.
 
+Initialize the submodules first (`git submodule update --init --recursive`), and use a checkout path without spaces.
+
 For the iOS simulator dependency bootstrap and audit workflow, use:
 
 - `projectfiles/Xcode/ios/build_ios_deps`
