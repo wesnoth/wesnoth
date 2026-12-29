@@ -59,6 +59,8 @@ that is syntactically unbalanced.  Unbalanced double quotes that aren't part
 of a multiline literal will also confuse it.  You will receive warnings
 if there's an indent open at end of file or if a closer occurs with
 indent already zero; these two conditions strongly suggest unbalanced WML.
+Indentation and string continuation warnings cause exit status 1 after
+all input has been processed.
 """
 
 import sys, os, argparse, filecmp, re, signal
@@ -127,7 +129,8 @@ def strip_comment(line, in_string):
     return result.rstrip()
 
 def reindent(name, infp, outfp):
-    "Reindent WML."
+    "Reindent WML and return whether any warnings were emitted."
+    warned = False
     dostrip = True
     in_lua = False
     seen_wml = False
@@ -178,6 +181,7 @@ def reindent(name, infp, outfp):
         if instring:
             if opener(transformed) or closer(transformed):
                 print('wmlindent: "%s", line %d: Expected string, received tag.' % (name, countlines), file=sys.stderr)
+                warned = True
         # Track whether we've seen real WML rather than just macro definitions
         elif transformed.startswith("#define"):
             saved_indent = indent_level
@@ -195,6 +199,7 @@ def reindent(name, infp, outfp):
         if closer(transformed):
             if indent_level == 0:
                 print('wmlindent: "%s", line %d: close tag %s with indent already zero.' % (name, countlines, transformed.strip()), file=sys.stderr)
+                warned = True
             else:
                 indent_level -= 1
         # Cope with blank lines outside of multiline literals
@@ -249,6 +254,8 @@ def reindent(name, infp, outfp):
     # Pure macro files look like they have unbalanced indents.  That's OK
     if indent_level != 0 and seen_wml:
         print('wmlindent: "%s". line %d: end of file with indent nonzero (%d).' % (name, countlines, indent_level), file=sys.stderr)
+        warned = True
+    return warned
 
 def allwmlfiles(directory):
     "Get names of all WML files under dir, or dir itself if not a directory."
@@ -275,10 +282,11 @@ def allwmlfiles(directory):
     return datafiles
 
 def convertor(linefilter, arglist, exclude):
-    "Apply a filter to command-line arguments."
+    "Apply a filter to all inputs and return whether any warned."
     if not arglist:
-        linefilter("standard input", sys.stdin, sys.stdout)
+        return linefilter("standard input", sys.stdin, sys.stdout)
     else:
+        warned = False
         found_valid_path = False
         for arg in arglist:
             for filename in allwmlfiles(arg):
@@ -290,7 +298,8 @@ def convertor(linefilter, arglist, exclude):
                 else:
                     try:
                         with open(filename,"r",encoding="utf8") as infp, open(filename + ".out","w",encoding="utf8") as outfp:
-                            linefilter(filename, infp, outfp)
+                            # Accumulate warnings without short-circuiting later files.
+                            warned |= linefilter(filename, infp, outfp)
                     except bailout as e:
                         print('wmlindent: "%s", %d: %s' % (e.filename, e.lineno, e.msg), file=sys.stderr)
                         os.remove(filename + ".out")
@@ -322,6 +331,7 @@ def convertor(linefilter, arglist, exclude):
             if not found_valid_path:
                 print("wmlindent: no WML file found, exiting", file=sys.stderr)
                 sys.exit(1)
+        return warned
 
 def sigint_handler(signal, frame):
     """This function defines what happens when the SIGINT signal is encountered by pressing ctrl-c during runtime. 
@@ -371,5 +381,4 @@ reindented WML on stdout.""")
     for i,arg in enumerate(arguments):
         if arg.endswith('"'):
             arguments[i] = arg[:-1]
-    convertor(lambda n, f1, f2: reindent(n, f1, f2),
-              arguments, "|".join(exclude))
+    sys.exit(convertor(reindent, arguments, "|".join(exclude)))
