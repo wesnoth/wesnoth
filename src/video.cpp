@@ -34,6 +34,7 @@
 #include <SDL3/SDL_init.h>
 #include <SDL3/SDL_render.h> // SDL_Texture
 
+#include <algorithm>
 #include <cassert>
 #include <vector>
 
@@ -85,6 +86,7 @@ static void init_test();
 static bool update_framebuffer();
 static bool update_test_framebuffer();
 static point draw_offset();
+static point usable_output_size();
 
 
 void init(fake type)
@@ -225,7 +227,7 @@ bool update_framebuffer()
 	SDL_SetRenderTarget(*window, nullptr);
 
 	// Find max valid pixel scale at current output size.
-	point osize(window->get_output_size());
+	point osize(usable_output_size());
 	max_scale_ = std::min(
 		osize.x / pref_constants::min_window_width,
 		osize.y / pref_constants::min_window_height);
@@ -270,7 +272,7 @@ bool update_framebuffer()
 		window->set_logical_size(osize.x / scale, osize.y / scale);
 		lsize = window->get_logical_size();
 		wsize = window->get_size();
-		osize = window->get_output_size();
+		osize = usable_output_size();
 		LOG_DP << "  new lsize: " << lsize;
 		LOG_DP << "  new wsize: " << wsize;
 		LOG_DP << "  new osize: " << osize;
@@ -410,7 +412,38 @@ point window_output_size()
 		return test_resolution_;
 	}
 	// As we are rendering via an abstraction, we should never need this.
-	return window->get_output_size();
+	return usable_output_size();
+}
+
+/**
+ * The part of the window's output (in pixels) that the game draws into.
+ *
+ * On iOS this excludes the horizontal safe-area insets. In landscape on
+ * iPhones with rounded display corners and a sensor housing, the area
+ * outside the safe area is partly not visible, and iOS does not deliver
+ * touches in the rounded corners to the app at all (they go to the home
+ * screen behind it). Without this the top bar's Menu button, drawn in the
+ * top-left corner, cannot be tapped.
+ *
+ * The insets are applied symmetrically because the logical presentation
+ * centers the game canvas in the window. The bottom inset (home indicator)
+ * is left in use: it is visible and touchable, and the horizontal insets
+ * already keep the canvas clear of the rounded corners.
+ */
+static point usable_output_size()
+{
+	point osize(window->get_output_size());
+#if WESNOTH_PLATFORM(IOS)
+	const point wsize(window->get_size());
+	SDL_Rect safe;
+	if(wsize.x > 0 && SDL_GetWindowSafeArea(*window, &safe)) {
+		const int inset = std::max(safe.x, wsize.x - safe.x - safe.w);
+		if(inset > 0 && 2 * inset < wsize.x) {
+			osize.x -= (2 * inset * osize.x) / wsize.x;
+		}
+	}
+#endif
+	return osize;
 }
 
 point window_size()
