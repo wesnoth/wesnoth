@@ -91,7 +91,7 @@ class halo_impl
 		double cached_zoom_ = 1.0;
 
 		// The map location the halo is attached to, if any
-		map_location map_loc_ = {-1, -1};
+		map_location map_loc_;
 
 		display* disp = nullptr;
 	};
@@ -176,7 +176,7 @@ void halo_impl::effect::update()
 	}
 	double zf = disp->get_zoom_factor();
 
-	if(map_loc_.x != -1 && map_loc_.y != -1) {
+	if(map_loc_ != map_location::null_location()) {
 		// If the halo is attached to a particular map location,
 		// make sure it stays attached.
 		auto [x, y] = disp->get_location_rect(map_loc_).center();
@@ -215,11 +215,12 @@ void halo_impl::effect::update()
 
 	screen_loc_ = {xpos, ypos, w, h};
 
-	// Queue display updates if position has changed
-	if(screen_loc_ != last_draw_loc_) {
+	// Shroud changes can expose or hide the entire halo without moving it.
+	const rect draw_loc = visible() ? screen_loc_ : rect{};
+	if(draw_loc != last_draw_loc_) {
 		queue_undraw();
 		queue_redraw();
-		last_draw_loc_ = screen_loc_;
+		last_draw_loc_ = draw_loc;
 	}
 }
 
@@ -228,7 +229,7 @@ bool halo_impl::effect::visible()
 	// Source is shrouded
 	// The halo will be completely obscured here, even if it would
 	// technically be large enough to peek out of the shroud.
-	if(map_loc_.x != -1 && map_loc_.y != -1 && disp->shrouded(map_loc_)) {
+	if(map_loc_ != map_location::null_location() && disp->shrouded(map_loc_)) {
 		return false;
 	}
 
