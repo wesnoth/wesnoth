@@ -132,10 +132,10 @@ time_interval_to_string() {
 vcpkg_install_log_has_retryable_network_error() {
 	local log_path=$1
 
-	# Hosted runners occasionally hit one-off DNS or connection failures while
-	# fetching source tarballs. Retry only those download-shaped failures.
+	# Hosted runners occasionally hit one-off DNS, connection or server failures
+	# while fetching source tarballs. Retry only those download-shaped failures.
 	grep -Eq \
-		"curl operation failed with error code (6|7|28|35|52|56)|Couldn't resolve host name|Failed to connect|Operation timed out|SSL connect error|Connection reset by peer" \
+		"curl operation failed with error code (6|7|18|28|35|52|56)([^0-9]|$)|curl operation failed with response code (408|429|500|502|503|504)([^0-9]|$)|Download timed out|Couldn't resolve host name|Failed to connect|Operation timed out|SSL connect error|Connection reset by peer" \
 		"${log_path}"
 }
 

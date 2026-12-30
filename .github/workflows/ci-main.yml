@@ -286,16 +286,54 @@ jobs:
     runs-on: macos-15
     env:
       CFG: ${{ matrix.cfg }}
+      # outside of the vcpkg checkout, since build_macos_deps only clones vcpkg if that directory doesn't exist yet
+      VCPKG_DOWNLOADS: ${{ github.workspace }}/projectfiles/Xcode/temp/vcpkg-downloads
+      VCPKG_DEFAULT_BINARY_CACHE: ${{ github.workspace }}/projectfiles/Xcode/temp/vcpkg-archives
 
     steps:
       - uses: actions/checkout@v6
         with:
           submodules: "recursive"
 
+      - name: Prepare vcpkg cache directories and image version
+        run: |
+          mkdir -p "$VCPKG_DOWNLOADS" "$VCPKG_DEFAULT_BINARY_CACHE"
+          echo "IMAGE_VERSION=$ImageVersion" >> "$GITHUB_ENV"
+
+      # Contains both the built packages and the source archives, so that a rebuild doesn't depend on every upstream server working.
+      # vcpkg checks for itself which packages are still usable, so it's safe to start from an older cache.
+      # Outdated files are carried over to the new cache; increase the number in both keys to start from scratch.
+      - name: Restore vcpkg cache
+        id: vcpkg-cache
+        uses: actions/cache/restore@v5
+        with:
+          path: |
+            ${{ env.VCPKG_DEFAULT_BINARY_CACHE }}
+            ${{ env.VCPKG_DOWNLOADS }}/*
+            !${{ env.VCPKG_DOWNLOADS }}/tools
+            !${{ env.VCPKG_DOWNLOADS }}/temp
+            !${{ env.VCPKG_DOWNLOADS }}/*.part
+          key: macos-vcpkg-0001-${{ env.IMAGE_VERSION }}-${{ hashFiles('vcpkg.json', 'projectfiles/Xcode/macos/**', 'projectfiles/Xcode/vcpkg_common.bash') }}
+          restore-keys: macos-vcpkg-0001-
+
       - name: Get dependencies
         run: |
           HOMEBREW_NO_AUTO_UPDATE=1 brew install autoconf autoconf-archive automake cmake libtool scons
           ./projectfiles/Xcode/macos/build_macos_deps
+
+      # Saved here rather than at the end of the job, so that failing tests don't prevent it.
+      - name: Save vcpkg cache
+        if: steps.vcpkg-cache.outputs.cache-hit != 'true'
+        uses: actions/cache/save@v5
+        with:
+          path: |
+            ${{ env.VCPKG_DEFAULT_BINARY_CACHE }}
+            ${{ env.VCPKG_DOWNLOADS }}/*
+            !${{ env.VCPKG_DOWNLOADS }}/tools
+            !${{ env.VCPKG_DOWNLOADS }}/temp
+            !${{ env.VCPKG_DOWNLOADS }}/*.part
+          key: ${{ steps.vcpkg-cache.outputs.cache-primary-key }}
+
       - name: Build translations
         run: scons translations build=release --debug=time nls=true jobs=2
       - name: Build wesnoth, wesnothd, campaignd and unit tests

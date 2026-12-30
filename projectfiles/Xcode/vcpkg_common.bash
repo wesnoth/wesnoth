@@ -15,7 +15,15 @@ vcpkg_checkout_has_baseline() {
 }
 
 clone_vcpkg_checkout() {
-	git clone --filter=blob:none "${vcpkg_repo_url}" "${vcpkg_root}"
+	# Start at the baseline instead of the latest commit. vcpkg's own scripts and
+	# tool version affect whether cached packages can be reused, so otherwise
+	# unrelated vcpkg changes would cause everything to be rebuilt.
+	git clone --filter=blob:none --no-checkout "${vcpkg_repo_url}" "${vcpkg_root}" || return
+	if ! git -C "${vcpkg_root}" reset --quiet --hard "${vcpkg_baseline}"; then
+		# Don't leave an empty checkout behind, the next run would try to use it.
+		rm -rf "${vcpkg_root}"
+		return 1
+	fi
 }
 
 refresh_vcpkg_checkout() {
