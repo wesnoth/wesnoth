@@ -1,4 +1,12 @@
 #!/bin/bash
+# Run the multiplayer client/server integration test.
+#
+# The --mp-test option defines MP_TEST while multiplayer WML is loaded. That
+# makes data/_main.cfg include data/test/multiplayer/, whose test1 scenario is
+# selected by data/test/plugin/host.lua below. The scenario then advances to
+# test2 while data/test/plugin/join.lua verifies that both clients can create,
+# join, and complete the game through wesnothd.
+
 set -e #Error if any line errors
 set -m #Enable job control
 set -v #Print shell commands as they are read
