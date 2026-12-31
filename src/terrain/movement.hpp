@@ -16,7 +16,15 @@
 #pragma once
 
 #include "gettext.hpp"
+#include "terrain/translation.hpp"
 #include "tstring.hpp"
+
+#include <functional>
+#include <set>
+#include <vector>
+
+class terrain_type;
+class terrain_type_data;
 
 struct terrain_movement
 {
@@ -32,3 +40,27 @@ struct terrain_movement
 		return translation::icompare(name, other.name) < 0;
 	}
 };
+
+/** A terrain type together with a unit's cost to move into it. */
+struct terrain_cost
+{
+	const terrain_type& type;
+	int moves;
+};
+
+/**
+ * Selects the terrains to show to the player when listing a unit's movement costs.
+ *
+ * Fog, shroud, off-map terrains and terrains that are aliases of others are left
+ * out, as are impassable terrains which have hide_if_impassable set.
+ *
+ * @param tdata          The terrain database.
+ * @param terrains       The terrains to choose from, usually the encountered ones.
+ * @param max_moves      The unit's maximum movement points.
+ * @param movement_cost  Returns the unit's movement cost for a terrain.
+ */
+std::vector<terrain_cost> get_listed_terrain_costs(
+	const terrain_type_data& tdata,
+	const std::set<t_translation::terrain_code>& terrains,
+	int max_moves,
+	const std::function<int(const t_translation::terrain_code&)>& movement_cost);

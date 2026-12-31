@@ -26,6 +26,7 @@
 #include "preferences/preferences.hpp"  // for encountered_terrains, etc
 #include "units/race.hpp"               // for unit_race, etc
 #include "serialization/markup.hpp"     // for markup related utilities
+#include "terrain/movement.hpp"         // for get_listed_terrain_costs
 #include "terrain/terrain.hpp"          // for terrain_type
 #include "terrain/translation.hpp"      // for operator==, ter_list, etc
 #include "terrain/type_data.hpp"        // for terrain_type_data, etc
@@ -839,31 +840,20 @@ std::string unit_topic_generator::operator()() const {
 
 		// Organize terrain movetype data
 		std::set<terrain_movement_info> terrain_moves;
-		for(t_translation::terrain_code terrain : prefs::get().encountered_terrains()) {
-			if(terrain == t_translation::FOGGED || terrain == t_translation::VOID_TERRAIN || t_translation::terrain_matches(terrain, t_translation::ALL_OFF_MAP)) {
-				continue;
-			}
-			const terrain_type& info = tdata->get_terrain_info(terrain);
-			const int moves = movement_type.movement_cost(terrain);
-			const bool cannot_move = moves > type_.movement();
-			if(cannot_move && info.hide_if_impassable()) {
-				continue;
-			}
+		const auto costs = get_listed_terrain_costs(*tdata, prefs::get().encountered_terrains(), type_.movement(),
+			[&movement_type](const t_translation::terrain_code& terrain) { return movement_type.movement_cost(terrain); });
 
-			if(info.is_indivisible() && info.is_nonnull()) {
-				terrain_movement_info movement_info =
-				{
-					info.name(),
-					info.id(),
-					100 - movement_type.defense_modifier(terrain),
-					moves,
-					movement_type.vision_cost(terrain),
-					movement_type.jamming_cost(terrain),
-					movement_type.get_defense().capped(terrain)
-				};
-
-				terrain_moves.insert(movement_info);
-			}
+		for(const auto& [info, moves] : costs) {
+			const t_translation::terrain_code terrain = info.number();
+			terrain_moves.insert({
+				info.name(),
+				info.id(),
+				100 - movement_type.defense_modifier(terrain),
+				moves,
+				movement_type.vision_cost(terrain),
+				movement_type.jamming_cost(terrain),
+				movement_type.get_defense().capped(terrain)
+			});
 		}
 
 		// Add movement table rows

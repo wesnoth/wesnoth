@@ -35,6 +35,7 @@
 #include "serialization/markup.hpp"
 #include "team.hpp"
 #include "terrain/movement.hpp"
+#include "terrain/type_data.hpp"
 #include "tod_manager.hpp"
 #include "units/unit.hpp"
 #include "units/helper.hpp"
@@ -692,14 +693,12 @@ static config unit_moves(const reports::context& rc, const unit* u, bool is_visi
 	}
 
 	tooltip << _("Movement Costs:") << "\n";
-	for (t_translation::terrain_code terrain : prefs::get().encountered_terrains()) {
-		if (terrain == t_translation::FOGGED || terrain == t_translation::VOID_TERRAIN || t_translation::terrain_matches(terrain, t_translation::ALL_OFF_MAP))
-			continue;
+	if (auto tdata = terrain_type_data::get()) {
+		const auto costs = get_listed_terrain_costs(*tdata, prefs::get().encountered_terrains(), u->total_movement(),
+			[u](const t_translation::terrain_code& terrain) { return u->movement_cost(terrain); });
 
-		const terrain_type& info = rc.map().get_terrain_info(terrain);
-
-		if (info.union_type().size() == 1 && info.union_type()[0] == info.number() && info.is_nonnull()) {
-			terrain_moves.emplace(info.name(), u->movement_cost(terrain));
+		for (const auto& [info, moves] : costs) {
+			terrain_moves.emplace(info.name(), moves);
 		}
 	}
 
