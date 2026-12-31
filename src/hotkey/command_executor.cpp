@@ -643,9 +643,12 @@ void command_executor::execute_command_wrap(const command_executor::queued_comma
 bool command_executor::execute_command(const hotkey_command& cmd, int index, bool press, bool release)
 {
 	auto ui_cmd = hotkey::ui_command(cmd, index);
-	if (!can_execute_command(ui_cmd)
-			|| do_execute_command(ui_cmd, press, release)) {
+	if(!can_execute_command(ui_cmd)) {
 		return false;
+	}
+
+	if(do_execute_command(ui_cmd, press, release)) {
+		return true;
 	}
 
 	if (!press) {
