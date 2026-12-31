@@ -1705,6 +1705,9 @@ bool display::set_zoom(unsigned int amount, const bool validate_value_and_set_in
 	redraw_background_ = true;
 	invalidate_all();
 
+	// Zooming out at a map edge moves the screen centre, so sound sources need to update their volume.
+	scroll_event_.notify_observers();
+
 	return true;
 }
 

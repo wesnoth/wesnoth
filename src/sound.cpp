@@ -27,6 +27,7 @@
 #include <SDL3_mixer/SDL_mixer.h>
 
 #include <algorithm>
+#include <cstdint>
 #include <list>
 #include <mutex>
 #include <numeric>
@@ -112,6 +113,11 @@ public:
 		DBG_AUDIO << "cache miss for " << filename;
 		MIX_Audio* audio = MIX_LoadAudio(mixer, filename.data(), false);
 
+		// Failures are cached too, so a broken file isn't read again on every attempt to play it.
+		if(!audio) {
+			ERR_AUDIO << "Could not load sound file '" << filename << "': " << SDL_GetError();
+		}
+
 		if(cache.size() == max_size) {
 			auto to_erase = least_recently_used();
 			DBG_AUDIO << "Dropping music file from cache: " << to_erase->first;
@@ -157,7 +163,7 @@ private:
 	}
 };
 
-constexpr std::size_t music_cache_limit = 30;
+constexpr std::size_t music_cache_limit = 1;
 constexpr std::size_t sound_cache_limit = 500;
 
 audio_cache music_cache{music_cache_limit};
@@ -419,7 +425,7 @@ std::string current_driver()
 std::vector<std::string> enumerate_drivers()
 {
 	std::vector<std::string> res;
-	int num_drivers = SDL_GetNumVideoDrivers();
+	int num_drivers = SDL_GetNumAudioDrivers();
 
 	for(int n = 0; n < num_drivers; ++n) {
 		const char* drvname = SDL_GetAudioDriver(n);
@@ -664,6 +670,11 @@ void play_new_music()
 	MIX_StopTrack(music_channels[0], 0);
 
 	MIX_Audio* music = music_cache.get_or_insert(mixer, filename);
+	if(!music) {
+		want_new_music = false;
+		return;
+	}
+
 	MIX_SetTrackAudio(music_channels[0], music);
 
 	// Fade in the new music
@@ -832,17 +843,22 @@ void write_music_play_list(config& snapshot)
 	}
 }
 
+static void set_track_distance(MIX_Track* track, unsigned int distance)
+{
+	// set_sound_volume overwrites MIX_SetTrackGain, and MIX_SetTrackStereo is broken on mono devices.
+	MIX_SetTrackCookedCallback(track, [](void* userdata, MIX_Track*, const SDL_AudioSpec*, float* pcm, int samples) {
+		const float gain = 1.f - static_cast<float>(reinterpret_cast<std::uintptr_t>(userdata)) / distance_silent;
+		std::transform(pcm, pcm + samples, pcm, [gain](float sample) { return sample * gain; });
+	}, reinterpret_cast<void*>(static_cast<std::uintptr_t>(distance)));
+}
+
 void reposition_sound(unsigned id, unsigned int distance)
 {
 	if(MIX_Track* track = get_positional_channel(id)) {
-		if(distance == distance_silent) {
+		if(distance >= distance_silent) {
 			MIX_StopTrack(track, 0);
 		} else {
-			MIX_Point3D pos;
-			pos.x = 0;
-			pos.y = distance;
-			pos.z = 0;
-			MIX_SetTrack3DPosition(track, &pos);
+			set_track_distance(track, distance);
 		}
 	}
 }
@@ -853,9 +869,21 @@ bool is_sound_playing(int id)
 	return track && MIX_TrackPlaying(track);
 }
 
-void stop_sound(unsigned id)
+void stop_sound(unsigned id, const std::chrono::milliseconds& fade_out)
 {
-	reposition_sound(id, distance_silent);
+	MIX_Track* track = get_positional_channel(id);
+	if(!track) {
+		return;
+	}
+
+	if(fade_out > 0ms) {
+		// Release the id now, so another sound can use it while this one fades out.
+		MIX_SetTrackStoppedCallback(track, nullptr, nullptr);
+		std::scoped_lock lock(soundsource_map_mutex);
+		soundsource_map.erase(id);
+	}
+
+	MIX_StopTrack(track, MIX_TrackMSToFrames(track, fade_out.count()));
 }
 
 namespace
@@ -898,7 +926,7 @@ void play_sound_internal(const std::string& files,
 		const std::chrono::milliseconds& loop_ticks = 0ms,
 		const std::chrono::milliseconds& fadein_ticks = 0ms)
 {
-	if(files.empty() || !mixer) {
+	if(files.empty() || distance >= distance_silent || !mixer) {
 		return;
 	}
 
@@ -928,13 +956,15 @@ void play_sound_internal(const std::string& files,
 	const auto localized = filesystem::get_localized_path(filename.value_or(""));
 	std::string real_path = localized.value_or(filename.value());
 
-	MIX_Point3D pos;
-	pos.x = 0;
-	pos.y = distance;
-	pos.z = 0;
-	MIX_SetTrack3DPosition(free_channel, &pos);
+	if(group == sound_tracks::type::sound_source) {
+		set_track_distance(free_channel, distance);
+	}
 
 	MIX_Audio* sound = sound_cache.get_or_insert(mixer, real_path);
+	if(!sound) {
+		return;
+	}
+
 	MIX_SetTrackAudio(free_channel, sound);
 
 	sdl3_properties props;

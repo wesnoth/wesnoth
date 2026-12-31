@@ -76,7 +76,7 @@ constexpr inline int distance_none = 0;
 bool is_sound_playing(int id);
 
 // Stop sound associated with a given id
-void stop_sound(unsigned id);
+void stop_sound(unsigned id, const std::chrono::milliseconds& fade_out = std::chrono::milliseconds{0});
 
 // Play sound, or random one of comma-separated sounds.
 void play_sound(const std::string& files, sound_tracks::type group = sound_tracks::type::sound_fx, unsigned int repeats = 0);

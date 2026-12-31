@@ -154,7 +154,6 @@ play_controller::play_controller(const config& level, saved_game& state_of_game)
 	, skip_replay_(false)
 	, skip_story_(state_of_game.skip_story())
 	, did_autosave_this_turn_(true)
-	, did_tod_sound_this_turn_(false)
 	, map_start_()
 	, start_faded_(true)
 	, victory_music_()
@@ -345,6 +344,8 @@ void play_controller::reset_gamestate(const config& level, int replay_pos)
 	// Item overlays (including their halos) are stored on the display, not the
 	// game state, so they need to be cleared here on reset. Refer GitHub #10866.
 	gui_->remove_overlays();
+
+	soundsources_manager_->clear();
 
 	/* First destroy the old game state, then create the new one.
 	This is necessary to ensure that while the old AI manager is being destroyed,
@@ -580,12 +581,6 @@ void play_controller::do_init_side()
 
 void play_controller::init_side_end()
 {
-	if(!did_tod_sound_this_turn_) {
-		did_tod_sound_this_turn_ = true;
-		const time_of_day& tod = gamestate().tod_manager_.get_time_of_day();
-		LOG_NG << "playing ToD sound: " << tod.sounds;
-		sound::play_sound(tod.sounds, sound_tracks::type::sound_source);
-	}
 	whiteboard_manager_->on_init_side();
 }
 

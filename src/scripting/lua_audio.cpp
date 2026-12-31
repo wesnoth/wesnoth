@@ -105,6 +105,16 @@ static int impl_track_collect(lua_State* L)
 	return 0;
 }
 
+static sound::volume relative_volume(sound::volume current, sound::volume preference)
+{
+	// Changing the preference resets the relative volume to 100%, so report that when it can't be calculated.
+	if(preference == sound::silence) {
+		return sound::full_volume;
+	}
+
+	return current / preference;
+}
+
 static int impl_music_get(lua_State* L) {
 	if(lua_isnumber(L, 2)) {
 		push_track(L, sound::get_track(lua_tointeger(L, 2) - 1));
@@ -141,7 +151,7 @@ static int impl_music_get(lua_State* L) {
 	}
 	// This calculation reverses the one used in [volume] to get back the relative volume level.
 	// (Which is the same calculation that's duplicated in impl_music_set.)
-	return_float_attrib("volume", (sound::get_music_volume() / prefs::get().music_volume()).as_percent());
+	return_float_attrib("volume", relative_volume(sound::get_music_volume(), prefs::get().music_volume()).as_percent());
 	return luaW_getmetafield(L, 1, m);
 }
 
@@ -347,14 +357,13 @@ static int impl_sndsrc_set(lua_State* L) {
 	config cfg;
 	if(lua_isnil(L, 3)) {
 		resources::soundsources->remove(id);
-	} else if(luaW_toconfig(L, 3, cfg)) {
+	} else {
+		if(!luaW_toconfig(L, 3, cfg)) {
+			get_source(L, 3)->write(cfg);
+		}
 		cfg["id"] = id;
 		soundsource::sourcespec spec(cfg);
 		resources::soundsources->add(spec);
-		resources::soundsources->update();
-	} else {
-		auto& src = get_source(L, 3);
-		resources::soundsources->add(*src);
 		resources::soundsources->update();
 	}
 	return 0;
@@ -392,7 +401,7 @@ static int impl_source_get(lua_State* L) {
 	return luaW_getmetafield(L, 1, m);
 }
 
-static int impl_source_set(lua_State* L) {
+static int set_source_attrib(lua_State* L) {
 	lua_sound_source& src = get_source(L, 1);
 	const char* m = luaL_checkstring(L, 2);
 	modify_int_attrib("delay", src->set_minimum_delay(std::chrono::milliseconds{value}));
@@ -427,7 +436,14 @@ static int impl_source_set(lua_State* L) {
 		src->set_locations(locs);
 	}
 
+	return 0;
+}
+
+static int impl_source_set(lua_State* L) {
+	set_source_attrib(L);
+
 	// Now apply the change
+	lua_sound_source& src = get_source(L, 1);
 	resources::soundsources->add(*src);
 	resources::soundsources->update();
 	return 0;
@@ -463,7 +479,7 @@ static int impl_audio_get(lua_State* L)
 	std::string m = luaL_checkstring(L, 2);
 	if(m != "volume") return 0;
 	sound::volume vol = prefs::get().sound_volume();
-	lua_pushnumber(L, (sound::get_sound_volume() / vol).as_percent());
+	lua_pushnumber(L, relative_volume(sound::get_sound_volume(), vol).as_percent());
 	return 1;
 }
 

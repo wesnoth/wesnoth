@@ -19,6 +19,8 @@
 #include "sound.hpp"
 #include "soundsource.hpp"
 
+#include <cmath>
+
 namespace soundsource {
 
 using namespace std::chrono_literals;
@@ -58,6 +60,7 @@ sourcespec manager::get(const std::string &id)
 	positional_source_iterator it = sources_.find(id);
 	if(it != sources_.end()) {
 		it->second->write_config(cfg);
+		cfg["id"] = id;
 	}
 	return cfg;
 }
@@ -71,6 +74,11 @@ void manager::remove(const std::string &id)
 	else {
 		sources_.erase(it);
 	}
+}
+
+void manager::clear()
+{
+	sources_.clear();
 }
 
 bool manager::contains(const std::string& id)
@@ -109,6 +117,7 @@ void manager::write_sourcespecs(config& cfg) const
 
 positional_source::positional_source(const sourcespec& spec)
 	: last_played_()
+	, next_roll_()
 	, min_delay_(spec.minimum_delay())
 	, chance_(spec.chance())
 	, loops_(spec.loops())
@@ -136,12 +145,13 @@ bool positional_source::is_global() const
 
 void positional_source::update(const std::chrono::steady_clock::time_point& time, const display &disp)
 {
-	if (time - last_played_ < min_delay_ || sound::is_sound_playing(id_))
+	// Endless loops play whenever they are in range, so delay and chance don't apply.
+	const bool endless = loops_ < 0;
+
+	if((!endless && (time - last_played_ < min_delay_ || time < next_roll_)) || sound::is_sound_playing(id_))
 		return;
 
-	int i = randomness::rng::default_instance().get_random_int(1, 100);
-
-	if(i <= chance_) {
+	if(endless || randomness::rng::default_instance().get_random_int(1, 100) <= chance_) {
 		last_played_ = time;
 
 		// If no locations have been specified, treat the source as if
@@ -163,6 +173,8 @@ void positional_source::update(const std::chrono::steady_clock::time_point& time
 			return;
 
 		sound::play_sound_positioned(files_, loops_, distance_volume, id_);
+	} else {
+		next_roll_ = time + 1s;
 	}
 }
 
@@ -195,9 +207,13 @@ int positional_source::calculate_volume(const map_location &loc, const display &
 	if((check_shrouded_ && disp.shrouded(loc)) || (check_fogged_ && disp.fogged(loc)))
 		return sound::distance_silent;
 
-	rect area = disp.map_area();
-	map_location center = disp.hex_clicked_on(area.x + area.w / 2, area.y + area.h / 2);
-	int distance = distance_between(loc, center);
+	// Measure in fractions of a hex, so the volume changes smoothly while scrolling.
+	const rect area = disp.map_area();
+	const point source = disp.get_location(loc);
+	const double half_hex = disp.hex_size() / 2.0;
+	const double dx = (source.x + half_hex - area.x - area.w / 2.0) / disp.hex_width();
+	const double dy = (source.y + half_hex - area.y - area.h / 2.0) / disp.hex_size();
+	const double distance = std::hypot(dx, dy);
 
 	if(distance <= range_) {
 		return 0;

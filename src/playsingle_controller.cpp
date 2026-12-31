@@ -285,7 +285,9 @@ void playsingle_controller::finish_side_turn()
 		if(is_regular_game_end()) {
 			return;
 		}
-		did_tod_sound_this_turn_ = false;
+		if(!is_skipping_replay()) {
+			sound::play_sound(gamestate().tod_manager_.get_time_of_day().sounds);
+		}
 	}
 
 	gamestate_->player_number_ = next_player_number;

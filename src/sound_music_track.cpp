@@ -45,6 +45,10 @@ std::string title_from_file(const std::string& track_path)
 		const std::string comment_string(user_comments[i]);
 		const auto comment_list = utils::split_view(comment_string, '=');
 
+		if(comment_list.size() < 2) {
+			continue;
+		}
+
 		if(comment_list[0] == "TITLE" || comment_list[0] == "title") {
 			title = comment_list[1];
 			break;
