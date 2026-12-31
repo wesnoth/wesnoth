@@ -13,6 +13,7 @@
 ### User interface
 ### WML Engine
 ### Miscellaneous and Bug Fixes
+   * GUI.pyw: added support for wmllint's `--exclude` option
 ### Android
 
 ## Version 1.19.29

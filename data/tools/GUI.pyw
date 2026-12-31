@@ -839,6 +839,30 @@ class WmllintTab(Frame):
                             column=0,
                             sticky=W,
                             padx=10)
+        # putting the checkbutton and the entry in two columns looks terrible in
+        # this specific tab, so I need to nest them inside a Frame
+        self.exclude_frame = Frame(self.options_frame)
+        self.exclude_frame.grid(row=5,
+                                column=0,
+                                sticky=W)
+        self.exclude_variable = BooleanVar()
+        self.exclude_check = Checkbutton(self.exclude_frame,
+                                         text=_("Exclude file names matching regular expression:"),
+                                         variable=self.exclude_variable,
+                                         command=self.exclude_callback)
+        self.exclude_check.grid(row=0,
+                                column=0,
+                                sticky=W,
+                                padx=10)
+        self.regexp_variable = StringVar()
+        self.regexp_entry = EntryContext(self.exclude_frame,
+                                         textvariable=self.regexp_variable,
+                                         width=10,
+                                         state=DISABLED)
+        self.regexp_entry.grid(row=0,
+                               column=1,
+                               sticky=E + W,
+                               padx=10)
 
         self.columnconfigure(0, weight=1)
         self.columnconfigure(1, weight=1)
@@ -853,6 +877,12 @@ class WmllintTab(Frame):
         else:
             self.known_variable.set(False)
             self.known_check.configure(state=NORMAL)
+
+    def exclude_callback(self):
+        if self.exclude_variable.get():
+            self.regexp_entry.configure(state=NORMAL)
+        else:
+            self.regexp_entry.configure(state=DISABLED)
 
 
 class WmlscopeTab(Frame):
@@ -1450,6 +1480,9 @@ Please select a directory or disable the "Skip core directory" option."""))
             wmllint_command_string.append("--known")
         if self.wmllint_tab.spell_variable.get():
             wmllint_command_string.append("--nospellcheck")
+        if self.wmllint_tab.exclude_variable.get():
+            wmllint_command_string.append("--exclude")
+            wmllint_command_string.append(self.wmllint_tab.regexp_variable.get())
         if not self.wmllint_tab.skip_variable.get():
             wmllint_command_string.append(WESNOTH_CORE_DIR)
         if os.path.exists(umc_dir):  # add-on exists
