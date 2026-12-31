@@ -154,15 +154,9 @@ static inline std::string get_mp_tooltip(int total_movement, const std::function
 		return "";
 	}
 
-	for(t_translation::terrain_code terrain : prefs::get().encountered_terrains()) {
-		if(terrain == t_translation::FOGGED || terrain == t_translation::VOID_TERRAIN || t_translation::terrain_matches(terrain, t_translation::ALL_OFF_MAP)) {
-			continue;
-		}
-
-		const terrain_type& info = tdata->get_terrain_info(terrain);
-		if(info.is_indivisible() && info.is_nonnull()) {
-			terrain_moves.emplace(info.name(), get(terrain));
-		}
+	const auto costs = get_listed_terrain_costs(*tdata, prefs::get().encountered_terrains(), total_movement, get);
+	for(const auto& [info, moves] : costs) {
+		terrain_moves.emplace(info.name(), moves);
 	}
 
 	for(const terrain_movement& tm: terrain_moves)
