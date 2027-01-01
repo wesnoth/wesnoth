@@ -94,9 +94,14 @@ class LuaStr00:
 
 
 
+# Scan past indexing brackets (e.g. dialog["title"]), but stop at quotes,
+# long string openers ([[ or [=[ etc.) and comments that may contain quotes.
+_lua_string_prefix = r'''(?:(?!--|\[=*\[)[^"'])*?(_?)\s*'''
+
+
 class LuaStr01:
     def __init__(self):
-        rx = r'''(?:[^["']*?)(_?)\s*"((?:\\"|[^"])*)("?)'''
+        rx = _lua_string_prefix + r'"((?:\\"|[^"])*)("?)'
         self.regex = re.compile(rx)
         self.iffail = 'lua_str02'
 
@@ -124,7 +129,7 @@ class LuaStr01:
 
 class LuaStr02:
     def __init__(self):
-        rx = r'''(?:[^["']*?)(_?)\s*'((?:\\'|[^'])*)('?)'''
+        rx = _lua_string_prefix + r"'((?:\\'|[^'])*)('?)"
         self.regex = re.compile(rx)
         self.iffail = 'lua_str03' # 'lua_gowml' #'lua_str03'
 
@@ -152,7 +157,7 @@ class LuaStr02:
 
 class LuaStr03:
     def __init__(self):
-        rx = r'''(?:[^["']*?)(_?)\s*\[(=*)\[(.*?)]\2]'''
+        rx = _lua_string_prefix + r'\[(=*)\[(.*?)]\2]'
         self.regex = re.compile(rx)
         self.iffail = 'lua_str03o'
 
@@ -174,7 +179,7 @@ class LuaStr03:
 
 class LuaStr03o:
     def __init__(self):
-        rx = r'''(?:[^["']*?)(_?)\s*\[(=*)\[(.*)'''
+        rx = _lua_string_prefix + r'\[(=*)\[(.*)'
         self.regex = re.compile(rx)
         self.iffail = 'lua_gowml'
 
