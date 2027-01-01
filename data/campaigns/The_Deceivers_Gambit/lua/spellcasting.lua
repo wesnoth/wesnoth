@@ -211,16 +211,25 @@ function display_skills_dialog(selecting)
 
                             -- errors (extra spaces are to center the text)
                             elseif (wml.variables['spellcasted_this_turn']) then
-                                dialog2[buttonid].label = small and _"<span size='small'>1 spell/turn</span>" or _"<span> Can only cast\n1 spell per turn</span>"
+                                dialog2[buttonid].label = small and _"<span size='small'>1 spell/turn</span>" or "<span>"..
+                                    -- po: This is a button label, and is part of a large skill/spell picker dialog. The space for this label is about 15 English characters wide; place linebreaks so that this string wraps at or before that width.
+                                    -- po: If you add a linebreak, place extra spaces as needed to center the two lines.
+                                    _" Can only cast\n1 spell per turn".."</span>"
                                 dialog2[buttonid].enabled = false
                             elseif (delfador.race~='human') then
-                                dialog2[buttonid].label = small and _"<span size='small'>Polymorphed</span>" or _"<span>  Blocked by\n  Polymorph</span>"
+                                dialog2[buttonid].label = small and _"<span size='small'>Polymorphed</span>" or "<span>"..
+                                    -- po: This is a button label, and is part of a large skill/spell picker dialog. The space for this label is about 15 English characters wide; place linebreaks so that this string wraps at or before that width.
+                                    -- po: If you add a linebreak, place extra spaces as needed to center the two lines.
+                                    _"  Blocked by\n  Polymorph".."</span>"
                                 dialog2[buttonid].enabled = false
                             elseif (wesnoth.units.find_on_map{ id='Delfador', T.filter_location{radius=3, T.filter{id='delfador_mirror3'}} }[1]) then   -- mirror delfador counterspell
-                                dialog2[buttonid].label = small and _"<span size='small'>Counterspelled</span>" or _"<span>  Blocked by\n Counterspell</span>"
+                                dialog2[buttonid].label = small and _"<span size='small'>Counterspelled</span>" or "<span>"..
+                                    -- po: This is a button label, and is part of a large skill/spell picker dialog. The space for this label is about 15 English characters wide; place linebreaks so that this string wraps at or before that width.
+                                    -- po: If you add a linebreak, place extra spaces as needed to center the two lines.
+                                    _"  Blocked by\n Counterspell".."</span>"
                                 dialog2[buttonid].enabled = false
                             elseif (wml.variables['counterspell_active'] and not wesnoth.units.find_on_map{ id='delfador_mirror3' }[1]) then -- delfador counterspell
-                                dialog2[buttonid].label = small and _"<span size='small'>Counterspelled</span>" or _"<span>  Blocked by\n Counterspell</span>"
+                                dialog2[buttonid].label = small and _"<span size='small'>Counterspelled</span>" or "<span>".._"  Blocked by\n Counterspell".."</span>"
                                 dialog2[buttonid].enabled = false
                             elseif (skill.xp_cost and skill.xp_cost>delfador.experience) then
                                 dialog2[buttonid].label = small and _"<span size='small'>No XP</span>" or label('Insufficient XP')
@@ -247,7 +256,7 @@ function display_skills_dialog(selecting)
                         -- attacks and passives are plain labels, so they can't be clicked or disabled.
                         -- but polymorph still blocks them, so make that clear to the player (especially for important passives like Contingency)
                         elseif (delfador.race~='human' and not skill.id:find('polymorph', 1, true)) then
-                            dialog2[buttonid].label = _"<span>  Blocked by\n  Polymorph</span>"
+                            dialog2[buttonid].label = "<span>".._"  Blocked by\n  Polymorph".."</span>"
                         end
                     end
                     initialize_button("button"..i, skill2);
