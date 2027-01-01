@@ -202,13 +202,16 @@ utils::optional<std::size_t> get_current_track_index()
 		return utils::nullopt;
 	}
 
-	// The current track could be incidental music and not in the playlist
-	auto iter = utils::ranges::find(playlist, current_track);
+	// The current track could be incidental music and not in the playlist.
+	// Compare by value, as find_track() and commit_music_changes() do: the
+	// playlist entry may be a different object for the same track, for
+	// example after set_track() replaced it with a copy.
+	auto iter = find_track(*current_track);
 	if(iter == playlist.end()) {
 		return utils::nullopt;
 	}
 
-	return std::distance(playlist.begin(), iter);
+	return std::distance(playlist.cbegin(), iter);
 }
 
 std::shared_ptr<music_track> get_current_track()
@@ -258,7 +261,7 @@ void remove_track(unsigned int i)
 	}
 
 	// Let the track finish playing
-	if(current_track && current_track == playlist[i]) {
+	if(current_track && *current_track == *playlist[i]) {
 		current_track->set_play_once(true);
 	}
 
@@ -371,9 +374,7 @@ std::shared_ptr<sound::music_track> choose_track()
 
 	std::shared_ptr next_track = playlist[next_index];
 	DBG_AUDIO << "Next track will be " << next_track->file_path();
-	if(current_track) {
-		played_before.push_back(current_track->file_path());
-	}
+	played_before.push_back(next_track->file_path());
 	return next_track;
 }
 
@@ -713,23 +714,24 @@ void play_music_config(const config& music_node, bool allow_interrupt_current_tr
 		playlist.clear();
 	}
 
+	auto iter = find_track(*track);
 	// Avoid 2 tracks with the same name, since that can cause an infinite loop
 	// in choose_track(), 2 tracks with the same name will always return the
 	// current track and track_ok() doesn't allow that.
-	if(find_track(*track) == playlist.end()) {
+	if(iter == playlist.end()) {
 		auto insert_at = (i >= 0 && static_cast<std::size_t>(i) < playlist.size())
 			? playlist.begin() + i
 			: playlist.end();
 
 		// Copy the track pointer so our local variable remains non-null.
-		playlist.insert(insert_at, track);
+		iter = playlist.insert(insert_at, track);
 	} else {
 		ERR_AUDIO << "tried to add duplicate track '" << track->file_path() << "'";
 	}
 
 	// They can tell us to start playing this list immediately.
 	if(track->immediate()) {
-		set_current_track(std::move(track));
+		set_current_track(*iter);
 		play_music();
 	} else if(!track->append() && !allow_interrupt_current_track && current_track) {
 		// Make sure the current track will finish first

@@ -1109,6 +1109,7 @@
 		91FAC70A1C7FBC3400DAB2C3 /* lua_formula_bridge.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 91FAC7091C7FBC2C00DAB2C3 /* lua_formula_bridge.cpp */; };
 		91FBBADB1CB6D1B700470BFE /* markov_generator.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 91FBBAD91CB6D1B700470BFE /* markov_generator.cpp */; };
 		92644A76AAB2F29A77107DC0 /* charconv.hpp in Headers */ = {isa = PBXBuildFile; fileRef = A03A423AB502FE015C91F1C9 /* charconv.hpp */; };
+		9518328230D68788001FA946 /* test_music.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 9518328130D68788001FA946 /* test_music.cpp */; };
 		955700D82FC0E81B004DDC03 /* libwebpmux.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 955700D72FC0E81B004DDC03 /* libwebpmux.dylib */; };
 		955700D92FC0E81B004DDC03 /* libwebpmux.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 955700D72FC0E81B004DDC03 /* libwebpmux.dylib */; platformFilters = (macos, ); };
 		955700EA2FC0F07B004DDC03 /* libwebpmux.dylib in Copy Frameworks */ = {isa = PBXBuildFile; fileRef = 955700D72FC0E81B004DDC03 /* libwebpmux.dylib */; platformFilters = (macos, ); settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
@@ -2456,6 +2457,7 @@
 		91FAC7091C7FBC2C00DAB2C3 /* lua_formula_bridge.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = lua_formula_bridge.cpp; sourceTree = "<group>"; };
 		91FBBAD91CB6D1B700470BFE /* markov_generator.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = markov_generator.cpp; sourceTree = "<group>"; };
 		91FBBADA1CB6D1B700470BFE /* markov_generator.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; path = markov_generator.hpp; sourceTree = "<group>"; };
+		9518328130D68788001FA946 /* test_music.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = test_music.cpp; sourceTree = "<group>"; };
 		955700D72FC0E81B004DDC03 /* libwebpmux.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = libwebpmux.dylib; path = lib/libwebpmux.dylib; sourceTree = "<group>"; };
 		9577DD182C1E0AD20031135F /* ai_target.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; path = ai_target.hpp; sourceTree = "<group>"; };
 		9577DD1A2C1E0AF40031135F /* campaign_type.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; path = campaign_type.hpp; sourceTree = "<group>"; };
@@ -4911,6 +4913,7 @@
 				2AC74C76BE76F62C771A81E1 /* test_lua_ptr.cpp */,
 				91E356111CACA6CB00774252 /* test_map_location.cpp */,
 				91E356121CACA6CB00774252 /* test_mp_connect.cpp */,
+				9518328130D68788001FA946 /* test_music.cpp */,
 				91E356131CACA6CB00774252 /* test_recall_list.cpp */,
 				91E356141CACA6CB00774252 /* test_rng.cpp */,
 				D911474D925FA88D5B856A0E /* test_sdl.cpp */,
@@ -6450,6 +6453,7 @@
 				91A214FA1CAD66B900927AEA /* hotkey_manager.cpp in Sources */,
 				46F92D802174F6A300602C1C /* static_registry.cpp in Sources */,
 				91A214FB1CAD66CC00927AEA /* picture.cpp in Sources */,
+				9518328230D68788001FA946 /* test_music.cpp in Sources */,
 				91AF5654284D90ED007A7652 /* walker_container.cpp in Sources */,
 				91A214FC1CAD66CC00927AEA /* image_modifications.cpp in Sources */,
 				46F92E322174F6A400602C1C /* custom_tod.cpp in Sources */,
