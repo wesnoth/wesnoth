@@ -94,6 +94,7 @@ class LuaStr00:
 
 
 
+# This matches strings delimited by double quotes
 class LuaStr01:
     def __init__(self):
         rx = r'''(?:[^["']*?)(_?)\s*"((?:\\"|[^"])*)("?)'''
@@ -122,6 +123,7 @@ class LuaStr01:
 
 
 
+# This matches strings delimited by single quotes
 class LuaStr02:
     def __init__(self):
         rx = r'''(?:[^["']*?)(_?)\s*'((?:\\'|[^'])*)('?)'''
@@ -150,6 +152,8 @@ class LuaStr02:
 
 
 
+# This finds strings delimited by long brackets (Lua's [==[ ... ]==] strings),
+# which are opened and closed on the same line.
 class LuaStr03:
     def __init__(self):
         rx = r'''(?:[^["']*?)(_?)\s*\[(=*)\[(.*?)]\2]'''
@@ -172,6 +176,8 @@ class LuaStr03:
 
 
 
+# This finds the start of strings delimited by long brackets (Lua's [==[ ... ]==] strings),
+# which (as they didn't get found by LuaStr03) don't end on the same line.
 class LuaStr03o:
     def __init__(self):
         rx = r'''(?:[^["']*?)(_?)\s*\[(=*)\[(.*)'''
@@ -653,6 +659,7 @@ class LuaPl30:
 #-----------------------------------------------------------------------------
 # Now the final states:
 #     LuaGowmlState
+#     LuaTableIndexState
 #     LuaFinalState
 #-----------------------------------------------------------------------------
 
@@ -660,7 +667,7 @@ class LuaPl30:
 class LuaGowmlState:
     def __init__(self):
         self.regex = re.compile(r'.*?>>\s*')
-        self.iffail = 'lua_final'
+        self.iffail = 'lua_table_index'
 
     def run(self, xline, lineno, match):
         _nextstate = 'lua_idle'
@@ -670,6 +677,34 @@ class LuaGowmlState:
         else:
             xline = xline [ match.end(): ]
         return (xline, _nextstate)
+
+
+
+# The regexes for Lua's short literal strings (delimited by single and double quotes)
+# ignore anything after an opening square bracket. That means they don't misparse
+# long literal strings (delimited by "[[", "[==[", etc) that have single and double
+# quotes inside.
+#
+# However, it also means they skip the rest of the line after a table-index, for
+# example: x[id].name = _ "Alice"
+#
+# This removes the part until the first "]", then makes another pass of the state machine.
+#
+# This assumes that all the string-search regexs have already run, meaning that it will
+# never be run if the first [ on the line is the opening of a long literal string.
+#
+# Double indices, such as x[units[id]], aren't supported. The part of the regex that
+# matches the index includes an exclusion of "\[" so that such lines aren't matched;
+# hopefully they won't need to be.
+class LuaTableIndexState:
+    def __init__(self):
+        rx = r'''\s*([a-zA-Z0-9_]+)\s*\[[^\[\]]+?\]'''
+        self.regex = re.compile(rx)
+        self.iffail = 'lua_final'
+
+    def run(self, xline, lineno, match):
+        xline = xline [ match.end(): ]
+        return (xline, 'lua_str00')
 
 
 
@@ -723,6 +758,7 @@ def setup_luastates():
                                    ('lua_pl20', LuaPl20),
                                    ('lua_pl30', LuaPl30),
                                    ('lua_gowml', LuaGowmlState),
+                                   ('lua_table_index', LuaTableIndexState),
                                    ('lua_final', LuaFinalState)]:
         st = stateclass()
         pywmlx.state.machine.addstate(statename,
