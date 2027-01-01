@@ -41,6 +41,16 @@ struct mp_game_settings
 	std::string mp_scenario;
 	std::string mp_scenario_name;
 	std::string mp_campaign;
+
+	/**
+	 * Identifies the logical match this game belongs to.
+	 *
+	 * Only the host generates it, when creating a new multiplayer game (see mp::initial_level_config).
+	 * Everyone else receives it with the rest of these settings, so it ends up in every player's saves
+	 * and is kept when the game is reloaded. Empty for saves created before this attribute existed.
+	 */
+	std::string match_id;
+
 	std::map<std::string, std::string> side_users;
 
 	int num_turns;

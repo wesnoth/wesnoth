@@ -23,6 +23,10 @@
 #include "saved_game.hpp"
 #include "serialization/markup.hpp"
 
+#include <boost/uuid/uuid.hpp>
+#include <boost/uuid/uuid_generators.hpp>
+#include <boost/uuid/uuid_io.hpp>
+
 static lg::log_domain log_engine("engine");
 #define LOG_NG LOG_STREAM(info, log_engine)
 #define ERR_NG LOG_STREAM(err, log_engine)
@@ -68,6 +72,13 @@ config initial_level_config(saved_game& state)
 	config& scenario = state.get_starting_point();
 	if(state.mp_settings().saved_game == saved_game_mode::type::no) {
 		state.set_random_seed();
+
+		// The id must stay the same for the whole match, so it's only generated if there isn't one yet: moving on to
+		// the next scenario of a campaign also gets here. Loaded games never do, which means that a save without an id
+		// remains without one, since there is no way to know which match it comes from.
+		if(state.classification().is_multiplayer() && state.mp_settings().match_id.empty()) {
+			state.mp_settings().match_id = boost::uuids::to_string(boost::uuids::random_generator()());
+		}
 	}
 
 	if(scenario["objectives"].empty()) {

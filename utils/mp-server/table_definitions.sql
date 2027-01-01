@@ -68,6 +68,8 @@ create table extra
 -- OBSERVERS: Y/N flag for whether the game allows observers
 -- PASSWORD: Y/N flag for whether the game had a password set
 -- PUBLIC: Y/N flag for whether the game will have a publicly accesible replay created for it
+-- MATCH_ID: identifies the match this game belongs to, a match saved and continued later has one row per reload, all with the same value
+--           NULL if the host didn't send a valid id, such as when loading a save created before this column existed
 create table game_info
 (
     INSTANCE_UUID    CHAR(36) NOT NULL,
@@ -82,9 +84,11 @@ create table game_info
     OBSERVERS        BIT(1) NOT NULL,
     PASSWORD         BIT(1) NOT NULL,
     PUBLIC           BIT(1) NOT NULL,
+    MATCH_ID         CHAR(36) NULL DEFAULT NULL,
     PRIMARY KEY (INSTANCE_UUID, GAME_ID)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
 CREATE INDEX START_TIME_IDX ON game_info(START_TIME);
+CREATE INDEX MATCH_ID_IDX ON game_info(MATCH_ID);
 
 -- information about the players in a particular game present in game_info
 -- this is accurate at the start of the game, but is not currently updated if a side changes owners, someone disconnects, etc

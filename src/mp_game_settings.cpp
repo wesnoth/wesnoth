@@ -37,6 +37,7 @@ mp_game_settings::mp_game_settings() :
 	mp_scenario(),
 	mp_scenario_name(),
 	mp_campaign(),
+	match_id(),
 	side_users(),
 	num_turns(0),
 	village_gold(0),
@@ -68,6 +69,7 @@ mp_game_settings::mp_game_settings(const config& cfg)
 	, mp_scenario(cfg["mp_scenario"].str())
 	, mp_scenario_name(cfg["mp_scenario_name"].str())
 	, mp_campaign(cfg["mp_campaign"].str())
+	, match_id(cfg["match_id"].str())
 	, side_users(utils::map_split(cfg["side_users"]))
 	, num_turns(cfg["mp_num_turns"].to_int())
 	, village_gold(cfg["mp_village_gold"].to_int())
@@ -107,6 +109,7 @@ config mp_game_settings::to_config() const
 	cfg["mp_scenario"] = mp_scenario;
 	cfg["mp_scenario_name"] = mp_scenario_name;
 	cfg["mp_campaign"] = mp_campaign;
+	cfg["match_id"] = match_id;
 	cfg["side_users"] = utils::join_map(side_users);
 	cfg["experience_modifier"] = xp_modifier;
 	cfg["mp_countdown"] = mp_countdown;

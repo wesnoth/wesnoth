@@ -139,7 +139,8 @@ public:
 		int reload,
 		int observers,
 		int is_public,
-		int has_password);
+		int has_password,
+		const std::string& match_id);
 
 	/**
 	 * @see forum_user_handler::db_update_game_end().

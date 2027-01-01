@@ -446,12 +446,12 @@ void dbconn::write_user_int(const std::string& column, const std::string& name, 
 	}
 }
 
-void dbconn::insert_game_info(const std::string& uuid, int game_id, const std::string& version, const std::string& name, int reload, int observers, int is_public, int has_password)
+void dbconn::insert_game_info(const std::string& uuid, int game_id, const std::string& version, const std::string& name, int reload, int observers, int is_public, int has_password, const std::string& match_id)
 {
 	try
 	{
-		modify(connection_, "INSERT INTO `"+db_game_info_table_+"`(INSTANCE_UUID, GAME_ID, INSTANCE_VERSION, GAME_NAME, RELOAD, OBSERVERS, PUBLIC, PASSWORD) VALUES(?, ?, ?, ?, ?, ?, ?, ?)",
-			{ uuid, game_id, version, name, reload, observers, is_public, has_password });
+		modify(connection_, "INSERT INTO `"+db_game_info_table_+"`(INSTANCE_UUID, GAME_ID, INSTANCE_VERSION, GAME_NAME, RELOAD, OBSERVERS, PUBLIC, PASSWORD, MATCH_ID) VALUES(?, ?, ?, ?, ?, ?, ?, ?, NULLIF(?, ''))",
+			{ uuid, game_id, version, name, reload, observers, is_public, has_password, match_id });
 	}
 	catch(const mariadb::exception::base& e)
 	{

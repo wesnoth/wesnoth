@@ -20,6 +20,7 @@
 #include "game_config_manager.hpp"
 #include "game_display.hpp"
 #include "game_initialization/connect_engine.hpp"
+#include "game_initialization/mp_game_utils.hpp"
 #include "hotkey/hotkey_manager.hpp"
 #include "mt_rng.hpp"
 #include "saved_game.hpp"
@@ -88,6 +89,56 @@ static ng::side_engine create_side_engine(const config& defaults,
 
 BOOST_FIXTURE_TEST_SUITE( mp_connect, mp_connect_fixture )
 
+
+BOOST_AUTO_TEST_CASE( match_id_new_game )
+{
+	// A new game gets an id, which is what the server and the other players receive.
+	BOOST_CHECK(state.mp_settings().match_id.empty());
+	const config level = mp::initial_level_config(state);
+	const std::string id = state.mp_settings().match_id;
+	BOOST_CHECK_EQUAL(id.size(), 36);
+	BOOST_CHECK_EQUAL(level.mandatory_child("multiplayer")["match_id"].str(), id);
+
+	// It has to survive the round trip through a save, or through the network for the players that join.
+	saved_game other;
+	mp::level_to_gamestate(level, other);
+	BOOST_CHECK_EQUAL(other.mp_settings().match_id, id);
+
+	// Moving on to the next scenario is still the same match.
+	mp::initial_level_config(state);
+	BOOST_CHECK_EQUAL(state.mp_settings().match_id, id);
+
+	// The game state is reused for every game hosted in the same session, and is cleared in between.
+	state.mp_settings() = {};
+	BOOST_CHECK(state.mp_settings().match_id.empty());
+	mp::initial_level_config(state);
+	BOOST_CHECK_EQUAL(state.mp_settings().match_id.size(), 36);
+	BOOST_CHECK_NE(state.mp_settings().match_id, id);
+}
+
+BOOST_AUTO_TEST_CASE( match_id_loaded_game )
+{
+	// Saves created before match ids existed don't get one when they are loaded.
+	state.mp_settings().saved_game = saved_game_mode::type::midgame;
+	const config without_id = mp::initial_level_config(state);
+	BOOST_CHECK(state.mp_settings().match_id.empty());
+	BOOST_CHECK(without_id.mandatory_child("multiplayer")["match_id"].empty());
+
+	// Otherwise the one from the save is kept.
+	const std::string id = "01234567-89ab-cdef-0123-456789abcdef";
+	state.mp_settings().match_id = id;
+	const config with_id = mp::initial_level_config(state);
+	BOOST_CHECK_EQUAL(state.mp_settings().match_id, id);
+	BOOST_CHECK_EQUAL(with_id.mandatory_child("multiplayer")["match_id"].str(), id);
+}
+
+BOOST_AUTO_TEST_CASE( match_id_singleplayer )
+{
+	// Only multiplayer games are matches.
+	state.classification().type = campaign_type::type::scenario;
+	mp::initial_level_config(state);
+	BOOST_CHECK(state.mp_settings().match_id.empty());
+}
 
 BOOST_AUTO_TEST_CASE( flg_map_settings2 )
 {
