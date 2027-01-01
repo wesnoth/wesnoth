@@ -372,7 +372,13 @@ std::shared_ptr<sound::music_track> choose_track()
 	std::shared_ptr next_track = playlist[next_index];
 	DBG_AUDIO << "Next track will be " << next_track->file_path();
 	if(current_track) {
-		played_before.push_back(current_track->file_path());
+		const auto& id = current_track->file_path();
+		// track_ok() stops at the second most recent play of a track.
+		// For other tracks, an older duplicate adds no distinct path.
+		if(std::count(played_before.begin(), played_before.end(), id) == 2) {
+			played_before.erase(std::find(played_before.begin(), played_before.end(), id));
+		}
+		played_before.push_back(id);
 	}
 	return next_track;
 }
