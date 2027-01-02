@@ -273,9 +273,9 @@ void scrollbar::handle_event(const SDL_Event& event)
 	{
 		const SDL_MouseWheelEvent& e = event.wheel;
 		bool on_groove = groove.contains(sdl::get_mouse_location());
-		if (on_groove && e.y < 0) {
+		if (on_groove && e.integer_y < 0) {
 			move_position(scroll_rate_);
-		} else if (on_groove && e.y > 0) {
+		} else if (on_groove && e.integer_y > 0) {
 			move_position(-scroll_rate_);
 		}
 		break;

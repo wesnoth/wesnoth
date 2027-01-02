@@ -101,7 +101,7 @@ public:
 	bool is_right_click(const SDL_MouseButtonEvent& event) const;
 
 	/** Called when scrolling with the mouse wheel. */
-	virtual void mouse_wheel(int xscroll, int yscroll, bool browse);
+	virtual void mouse_wheel(float xscroll, float yscroll, bool browse);
 
 	/**
 	 * Derived classes can override this to disable mousewheel scrolling under
@@ -244,6 +244,10 @@ protected:
 
 	/** Relative to middle click scrolling */
 	point scroll_start_;
+
+	/** Fractional mouse wheel scroll remainder (for hi-res wheels) */
+	float scroll_wheel_remainder_x_{0.0f};
+	float scroll_wheel_remainder_y_{0.0f};
 
 	/** Drag start position */
 	point drag_from_;

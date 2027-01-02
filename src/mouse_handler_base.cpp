@@ -332,18 +332,26 @@ void mouse_handler_base::left_drag_end(int /*x*/, int /*y*/, const bool browse)
 	move_action(browse);
 }
 
-void mouse_handler_base::mouse_wheel(int scrollx, int scrolly, bool browse)
+void mouse_handler_base::mouse_wheel(float scrollx, float scrolly, bool browse)
 {
 	float x, y;
 	sdl::get_mouse_state(&x, &y);
 
-	int movex = scrollx * prefs::get().scroll_speed();
-	int movey = scrolly * prefs::get().scroll_speed();
-
 	// Don't scroll map if cursor is not in gamemap area
 	if(!gui().map_area().contains(x, y)) {
+		scroll_wheel_remainder_x_ = 0.0f;
+		scroll_wheel_remainder_y_ = 0.0f;
 		return;
 	}
+
+	const float speed = static_cast<float>(prefs::get().scroll_speed());
+	scroll_wheel_remainder_x_ += scrollx * speed;
+	scroll_wheel_remainder_y_ += scrolly * speed;
+
+	const int movex = static_cast<int>(scroll_wheel_remainder_x_);
+	const int movey = static_cast<int>(scroll_wheel_remainder_y_);
+	scroll_wheel_remainder_x_ -= static_cast<float>(movex);
+	scroll_wheel_remainder_y_ -= static_cast<float>(movey);
 
 	if(movex != 0 || movey != 0) {
 		CKey pressed;
