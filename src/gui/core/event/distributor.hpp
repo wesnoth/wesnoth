@@ -138,7 +138,7 @@ private:
 	void signal_handler_sdl_touch_motion(
 		const event::ui_event event, bool& handled, const point& coordinate, const point& distance);
 
-	void signal_handler_sdl_wheel(const event::ui_event event, bool& handled, const point& coordinate);
+	void signal_handler_sdl_wheel(const event::ui_event event, bool& handled, const point& coordinate, const point& distance);
 
 	void signal_handler_show_helptip(const event::ui_event event, bool& handled, const point& coordinate);
 };
@@ -273,6 +273,9 @@ private:
 	 * widget. These functions are called by the SDL event handling functions.
 	 */
 
+	void signal_handler_sdl_key_up(const SDL_Keycode key,
+									 const SDL_Keymod modifier,
+									 const std::string& unicode);
 	void signal_handler_sdl_key_down(const SDL_Keycode key,
 									 const SDL_Keymod modifier,
 									 const std::string& unicode);

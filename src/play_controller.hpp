@@ -18,6 +18,7 @@
 
 #include "controller_base.hpp"
 #include "game_end_exceptions.hpp"
+#include "gui/core/event/map_dispatcher.hpp"
 #include "help/help.hpp"
 #include "hotkey/command_executor.hpp"
 #include "menu_events.hpp"
@@ -314,7 +315,8 @@ protected:
 	friend struct scoped_savegame_snapshot;
 	void play_slice_catch();
 	bool have_keyboard_focus() override;
-	void process_focus_keydown_event(const SDL_Event& event) override;
+
+	// TODO needs migration
 	void process_keydown_event(const SDL_Event& event) override;
 	void process_keyup_event(const SDL_Event& event) override;
 
@@ -328,10 +330,6 @@ protected:
 	void finish_side_turn_events();
 	void finish_turn(); //this should not throw an end turn or end level exception
 	bool enemies_visible() const;
-
-	void enter_textbox();
-	void textbox_move_vertically(bool up);
-	void tab();
 
 public:
 	/** returns 0 if no such team was found. */
@@ -360,6 +358,7 @@ protected:
 	events::mouse_handler mouse_handler_;
 	events::menu_handler menu_handler_;
 	std::unique_ptr<hotkey_handler> hotkey_handler_;
+	gui2::event::map_dispatcher map_dispatcher_;
 	std::unique_ptr<soundsource::manager> soundsources_manager_;
 	persist_manager persist_;
 
