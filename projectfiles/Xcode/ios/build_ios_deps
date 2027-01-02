@@ -1,6 +1,20 @@
 #!/usr/bin/env bash
 
 root_dir=$(cd "$(dirname "$0")/../../.." && pwd)
+
+case "$root_dir" in
+*[[:space:]]*)
+	echo "Error: the checkout path contains whitespace: $root_dir" >&2
+	echo "Autotools-based ports (e.g. libiconv) and vcpkg's install step fail on such paths." >&2
+	echo "Move or clone the repository to a path without spaces; a symlink is not enough." >&2
+	exit 1
+	;;
+esac
+
+if [ ! -f "$root_dir/src/modules/lua/lua.h" ]; then
+	echo "Error: the lua submodule is missing. Run: git submodule update --init --recursive" >&2
+	exit 1
+fi
 ios_tag=${IOS_TAG:-v0.0.1}
 ios_deployment_target=${IOS_DEPLOYMENT_TARGET:-15.0}
 
@@ -112,5 +126,6 @@ if [ "$ios_build_device_deps" = "1" ]; then
 fi
 
 echo "==> Done. Built triplets:"
-[ "$ios_build_simulator_deps" = "1" ] && echo "    - $ios_sim_triplet"
-[ "$ios_build_device_deps" = "1" ] && echo "    - $ios_device_triplet"
+# Use if-statements: a trailing false test would make a successful run exit 1.
+if [ "$ios_build_simulator_deps" = "1" ]; then echo "    - $ios_sim_triplet"; fi
+if [ "$ios_build_device_deps" = "1" ]; then echo "    - $ios_device_triplet"; fi
