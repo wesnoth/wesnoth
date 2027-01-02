@@ -913,7 +913,9 @@ void mouse_handler::teleport_action()
 void mouse_handler::select_or_action(bool browse)
 {
 	if(!pc_.get_map().on_board(last_hex_)) {
-		tooltips::click(drag_from_.x, drag_from_.y);
+		// without this, the location becomes stale
+		const point pos = sdl::get_mouse_location();
+		tooltips::click(pos.x, pos.y);
 		return;
 	}
 

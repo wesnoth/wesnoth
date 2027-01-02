@@ -69,9 +69,7 @@ map_dispatcher::map_dispatcher(play_controller& controller)
 	// Mouse Hotkeys
 	register_hotkey(hotkey::HOTKEY_SELECT_AND_ACTION, [this](auto&&...) {
 		auto& mhandler = controller_.get_mouse_handler_base();
-		if (mhandler.get_last_hex().valid()) {
-			mhandler.select_or_action(controller_.is_browsing());
-		}
+		mhandler.select_or_action(controller_.is_browsing());
 
 		// we also want to run the mouse handler, see mouse_left_down below,
 		// otherwise drag does not work.
