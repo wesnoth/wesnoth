@@ -184,8 +184,6 @@ play_controller::play_controller(const config& level, saved_game& state_of_game)
 
 	try {
 		init(level);
-		mouse_handler_.set_gui2_tooltip(true);
-		map_dispatcher_.connect();
 	} catch(...) {
 		DBG_NG << "Caught exception initializing level: " << utils::get_unknown_exception_type();
 		clear_resources();
@@ -264,6 +262,8 @@ void play_controller::init(const config& level)
 
 		mouse_handler_.set_gui(gui_.get());
 		menu_handler_.set_gui(gui_.get());
+		mouse_handler_.set_gui2_tooltip(true);
+		map_dispatcher_.connect();
 
 		LOG_NG << "done initializing display... " << timer();
 

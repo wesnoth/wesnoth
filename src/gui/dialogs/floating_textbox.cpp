@@ -48,6 +48,12 @@ floating_textbox::floating_textbox()
 	keyboard_capture(box_);
 
 	check_ = find_widget<toggle_button>("mode_toggle", false, true);
+
+	// We want this to connect at show() time, not at build time
+	// this allows the background map dispatcher to stay at correct
+	// event queue position and not hog focus.
+	// show() autoconnects, so a manual connect() isn't needed.
+	disconnect();
 }
 
 void floating_textbox::set_properties(MODE mode, const std::string& label_str, const std::string& check_label, bool checked)

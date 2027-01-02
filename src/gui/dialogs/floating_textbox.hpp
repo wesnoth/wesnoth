@@ -68,7 +68,7 @@ namespace gui2::dialogs {
 		MODE mode_;
 
 		std::string label_string_, check_label_;
-		bool initially_checked_, active_;
+		bool active_;
 		std::vector<std::string> command_history_;
 
 		std::function<bool(const std::string&)> do_enter_;

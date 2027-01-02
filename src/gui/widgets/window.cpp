@@ -469,8 +469,6 @@ void window::show_non_modal(/*const unsigned auto_close_timeout*/)
 
 	generate_dot_file("show", SHOW);
 
-	assert(status_ == status::NEW);
-
 	set_mouse_behavior(event::dispatcher::mouse_behavior::hit);
 
 	show_mode_ = show_mode::modeless;
