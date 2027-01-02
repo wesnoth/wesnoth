@@ -155,16 +155,16 @@ void palette_manager::handle_event(const SDL_Event& event) {
 
 
 	if (event.type == SDL_EVENT_MOUSE_WHEEL) {
-		if (event.wheel.y > 0) {
+		if (event.wheel.integer_y > 0) {
 			scroll_up();
-		} else if (event.wheel.y < 0) {
+		} else if (event.wheel.integer_y < 0) {
 			scroll_down();
 		}
 
-		if (event.wheel.x < 0) {
+		if (event.wheel.integer_x < 0) {
 			active_palette().prev_group();
 			scroll_top();
-		} else if (event.wheel.x > 0) {
+		} else if (event.wheel.integer_x > 0) {
 			active_palette().next_group();
 			scroll_top();
 		}

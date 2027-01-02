@@ -401,7 +401,7 @@ void sdl_event_handler::handle_event(const SDL_Event& event)
 			break;
 
 		case SDL_EVENT_MOUSE_WHEEL:
-			mouse_wheel(get_mouse_position(), event.wheel.x, event.wheel.y);
+			mouse_wheel(get_mouse_position(), event.wheel.integer_x, event.wheel.integer_y);
 			break;
 
 		case SHOW_HELPTIP_EVENT:

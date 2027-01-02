@@ -101,7 +101,7 @@ public:
 	bool is_right_click(const SDL_MouseButtonEvent& event) const;
 
 	/** Called when scrolling with the mouse wheel. */
-	virtual void mouse_wheel(int xscroll, int yscroll, bool browse);
+	virtual void mouse_wheel(float xscroll, float yscroll, bool browse);
 
 	/**
 	 * Derived classes can override this to disable mousewheel scrolling under
