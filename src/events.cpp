@@ -608,6 +608,16 @@ void pump()
 					video::update_buffers(false);
 					break;
 
+				// On iOS the game canvas excludes the safe-area insets (see
+				// video.cpp), so treat a safe-area change like a resize.
+				case SDL_EVENT_WINDOW_SAFE_AREA_CHANGED:
+					LOG_DP << "events/SAFE_AREA_CHANGED";
+					video::update_buffers(false);
+					event.type = SDL_EVENT_WINDOW_PIXEL_SIZE_CHANGED;
+					event.window.data1 = video::window_size().x;
+					event.window.data2 = video::window_size().y;
+					break;
+
 			// Resized comes after size_changed.
 			// Here we can trigger any watchers for resize events.
 			// Video settings such as game_canvas_size() will be correct.
